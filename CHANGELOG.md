@@ -5,11 +5,11 @@ All notable changes to this project. Format loosely follows [Keep a Changelog](h
 ## [0.29.0] — 2026-11-28
 
 ### Added
-- 1854: entries on the Spilsluizen get their yard of 1832 from Grunnlink's quay table (Grunnlink v0.48, method on its page /omnummering/kades): noordzijde 1-9 and zuidzijde 3-11 of the 1899 numbers, as approximate. In a dry run on copies 8 more entries go on the map (2,467). Boterdiep gets no yard from that table.
+- 1854: entries on the Spilsluizen get their yard of 1832 from Grunnlink's quay table (Grunnlink v0.48, method on its page /omnummering/kades): noordzijde 1-9 and zuidzijde 3-11 of the 1899 numbers, as approximate. 8 more entries go on the map. The refreshed Grunnlink answers also bring its register parcels for three entries on the Schuitendiep (D 71, D 73, D 73a): 2,472 on the map, on 1,350 yards. Boterdiep gets no yard from that table.
 - `omnummer_wijkadressen.py --refresh-sides` asks Grunnlink again for every wijk number on a quay side; the matcher stops before it changes anything when the quay yards are missing from the cache.
 
 ### Fixed
-- 1854: a house number of 1899 that Grunnlink gives with a quay side is no longer looked up as today's number, unless a quay rule converts it. Ten entries were linked that way (K 3 via "Guldenstraat 2", D 111 via "Peperstraat 14", X 51 via "Winschoterdiep 14"): six move to an approximate yard, four lose their link.
+- 1854: a house number of 1899 that Grunnlink gives with a quay side is no longer looked up as today's number, unless a quay rule converts it. Ten entries were linked that way (K 3 via "Guldenstraat 2", D 111 via "Peperstraat 14", X 51 via "Winschoterdiep 14"): eight move to an approximate yard, two lose their link (X 51).
 
 ## [0.28.1] — 2026-11-17
 
