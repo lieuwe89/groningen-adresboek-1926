@@ -6,6 +6,7 @@ All notable changes to this project. Format loosely follows [Keep a Changelog](h
 
 ### Fixed
 - 1926: street-register highlights no longer run across columns. Word ids run across a printed row while OCR lines are per column, so an entry could take a line from the neighbouring column (Groenhof on p. 678 spanned the page). `pipeline/columns.py` drops such lines in `align_page`; `scripts/fix_column_bleed.py` applied it to the live JSON and DB: 6,902 entries, page-wide boxes 5,135 → 418. Name and occupation registers are not filtered.
+- 1926: the residents of Dr. C. Hofstede de Grootkade on p. 678 (36 per the golden page) were listed as Hoendiepskade, some twice. 42 entries corrected through `scripts/apply_admin_fixes.py` and `_pipeline/fixes/2026-11-28-hofstede-de-grootkade.csv`: street, shifted house numbers, location and person; matching name-register persons merged (Groenhof is one person again). Duplicates stay visible until the street register is re-extracted.
 
 ## [0.29.0] — 2026-11-28
 
