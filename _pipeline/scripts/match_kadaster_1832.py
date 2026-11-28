@@ -18,8 +18,11 @@ more wijk numbers come together; entries whose point falls on a parcel without p
 tables of 1832 are there (output/oat/oat_groningen.csv, transcribed from the RCE scans), the owner's
 name corrects a link that is one yard off and places unlinked entries (owner_yards). A wijk number for
 which Grunnlink gives the parcel of 1832 itself (column parcel1832: population registers of 1830/1840
-against the owner tables) goes to that yard where today's address gives no exact one. For the quay streets the script also corrects address_modern in
-the page JSONs: apply_omnummering.py wrote the house number of 1899 there as today's.
+against the owner tables; on Spilsluizen Grunnlink's quay table) goes to that yard where today's address gives no exact one.
+A house number of 1899 that Grunnlink gives with a quay side is never looked up as today's number, unless QUAY_SIDES
+converts it. Boterdiep gets no yard from the quay table, but the owner-name rule can still place an entry there
+(O 128 and O 216, 2026-11-28). For the quay streets and quay sides the script also corrects address_modern in the page JSONs:
+apply_omnummering.py wrote the house number of 1899 there as today's.
 
 Needs DATA_ROOT/maps/percelen_1832.geojson (HisGIS parcels, from ~/projects/Kadaster).
 Run build_db.py afterwards.
@@ -68,14 +71,19 @@ KX, KY = 111_320 * math.cos(math.radians(53.22)), 110_574
 # Fitted 2026-11-15 on corner houses: a wijk number that also has an address in a side street, found today
 # within 12 m of the quay. Every check on the same wijk number is at most one house off, so the yard is
 # "this one or the next": the entry is placed as approximate.
-# Left out, the street stays unlinked there: Noorderhaven Z.Z. (wijk I), Boterdiep O.Z., Schuitendiep W.Z.,
-# Spilsluizen, Lopendediep (no or one check) and Boterdiep W.Z. (checks up to two houses off).
+# Left out, the street stays unlinked there: Noorderhaven Z.Z. (wijk I), Schuitendiep W.Z., Lopendediep (no or one check).
+# Spilsluizen stays out: its yards come from Grunnlink's quay table (column parcel1832, certainty quay/quay-run/
+# quay-shared; method on https://grunnlink.lieuwejongsma.nl/omnummering/kades). Boterdiep stays out (W.Z.: a fit 2k + c
+# was up to three houses off; O.Z.: rebuilt, one corner check), and the quay table gives it no yard. The owner-name rule (owner_place) still looks
+# along all of today's Boterdiep and places an entry there on a single namesake: O 128 and O 216 (2026-11-28).
 # Schuitendiep O.Z. 1-43 of 1899 is not today's Schuitendiep: those numbers come out below 1 and are skipped.
 # Value: (c, first and last number of 1899 the fit was made on). Outside that range nothing is converted:
 # Grunnlink also files wijk X ("Buiten") under Damsterdiep zuidzijde, further out than the corner houses reach.
 QUAY_SIDES = {("Noorderhaven", "noordzijde"): (1, 1, 28), ("Damsterdiep", "zuidzijde"): (-3, 4, 36),
               ("Damsterdiep", "noordzijde"): (-2, 1, 33), ("Schuitendiep", "oostzijde"): (-86, 44, 91)}
 # The side comes from Grunnlink (column side, v0.40.0). Where it gives none, the wijk tells the side.
+# Spilsluizen entries placed through the quay table: 10 on 2026-11-28. Fewer means cache.json predates the table.
+QUAY_FLOOR = 10
 QUAY_WIJK = {("Noorderhaven", "L"): "noordzijde", ("Damsterdiep", "Q"): "zuidzijde", ("Damsterdiep", "P"): "noordzijde",
              ("Schuitendiep", "O"): "oostzijde", ("Schuitendiep", "P"): "oostzijde"}
 
@@ -223,7 +231,7 @@ def grunnlink_anchors(rows: list, placed: set, renumbered: set, bag: dict, tree,
     """(wijk, number) -> (Grunnlink street, yard index) for the wijk numbers within GAP of an unplaced entry.
 
     Also numbers the book never prints: Grunnlink knows A 37 and A 40 around A 39, the book only A 36 and A 41.
-    Fetched once per number into omnummer_wijkadressen.py's cache; today's point from the BAG, quay streets left out.
+    Fetched once per number into omnummer_wijkadressen.py's cache; today's point from the BAG, quay streets and quay sides left out.
     """
     cache = json.loads(GRUNNLINK_CACHE.read_text()) if GRUNNLINK_CACHE.exists() else {}
     try:
@@ -240,7 +248,7 @@ def grunnlink_anchors(rows: list, placed: set, renumbered: set, bag: dict, tree,
         if not (n.isdecimal() and v and v.get("kind") == "house" and len(v["results"]) == 1):
             continue
         street, number = v["results"][0]["street"], v["results"][0].get("newNumber") or ""
-        xy = street not in renumbered and re.match(r"\d", number) and bag_point(bag, street, number)
+        xy = street not in renumbered and not v["results"][0].get("side") and re.match(r"\d", number) and bag_point(bag, street, number)
         if not xy:
             continue
         p = metres(Point(xy))
@@ -402,6 +410,18 @@ def bag_point(index: dict, street: str, number: str):
     return None
 
 
+def side_number(row: dict, street: str, number: str, grunnlink: dict) -> bool:
+    """Is the house number of 1899 used for today's lookup a quay number, numbered per side in the Omnummerboek?
+
+    True when the entry has a side and (street, number) is not one of its Grunnlink rows without a side. That keeps
+    the side street of a corner house (K 2: Guldenstraat 2, Lopendediep N.Z. 3) and catches a quay number filed
+    under the side street (K 3: Guldenstraat is 4, the 2 is Lopendediep N.Z.) and a quay street renumbered_streets()
+    misses (X 51: Winschoterdiep O.Z. 14).
+    """
+    results = (grunnlink.get(f'{row["wijk"]} {row["number"]}') or {}).get("results", [])
+    return bool(row["side"]) and not any(h.get("street") == street and h.get("newNumber") == number and not h.get("side") for h in results)
+
+
 def renumbered_streets(found: list) -> set:
     """Streets whose house numbers of 1899 are no longer today's.
 
@@ -454,11 +474,14 @@ def main() -> None:
     rejected = street_rejected()
     yard_of_uid: dict = {}
     exact_uid: dict = {}             # uid -> yard index, exact links only
+    raw_of: dict = {}                # uid -> the address the entry was placed by
+    grunnlink = json.loads(GRUNNLINK_CACHE.read_text()) if GRUNNLINK_CACHE.exists() else {}
 
     def place(row, i, raw, xy, approx):
         pid = "hisgis-" + yards[i]["properties"]["osm"].replace("/", "-")
         used[pid] = yards[i]
         yard_of_uid[row["uid"]] = i
+        raw_of[row["uid"]] = raw
         scan, idx = row["uid"].rsplit(":", 1)
         a = matches.setdefault(pid, {"addresses": {}})["addresses"].setdefault(
             raw.lower(), {"lat": xy[1], "lng": xy[0], "entries": [], "raw": raw})
@@ -485,6 +508,9 @@ def main() -> None:
                     stats["no_house_address"] += 1
                     continue
                 # "ambiguous": the old house was split up; take the first of the modern numbers
+                # shortcut: streets and numbers are sorted apart, so the first of each can come from two different Grunnlink
+                # rows (19 entries without a quay side on 2026-11-28, such as A 163); side_number() catches the ones with a
+                # side. Upgrade once the owner has decided which row wins: the book's street or the first one.
                 street, number = row["modern_street"].split(" / ")[0], row["modern_number"].split(" / ")[0]
                 xy = pdok_point(street, number, cache)
                 if not xy:
@@ -498,7 +524,7 @@ def main() -> None:
 
         renumbered = renumbered_streets(found)
         for row, street, number, xy in found:
-                quay = street in renumbered
+                quay = street in renumbered or side_number(row, street, number, grunnlink)
                 if quay:
                     # two streets on one wijk number: the first number need not belong to the first street
                     side = row.get("side") or QUAY_WIJK.get((street, row["wijk"]), "")
@@ -583,7 +609,9 @@ def main() -> None:
     # Grunnlink's own check on wijk K: 9 of 10 such parcels on the house or its neighbour. So approximate, like the rest.
     # Grunnlink v0.42 gives parcels for wijk A-S (84% same or adjoining yard in its own hold-out): an exact link through
     # today's address goes first, the register parcel fills in where that failed or only gave an approximation.
-    place_by_number([(r, i) for r, i in by_register if r["uid"] not in placed], "on_map_register")
+    register = [(r, i) for r, i in by_register if r["uid"] not in placed]
+    stats["on_map_register_quay"] = sum(r["parcel_certainty"].startswith("quay") for r, _ in register)
+    place_by_number(register, "on_map_register")
     check_register = Counter()
     for r, i in by_register:  # the register parcel against the exact links: is it as good as Grunnlink says?
         if r["uid"] in exact_uid:
@@ -623,10 +651,21 @@ def main() -> None:
     anchors = grunnlink_anchors(by_book, placed, renumbered, bag, tree, geoms, premises)
     place_by_number(interpolate_grunnlink(by_book, placed, anchors, geoms), "on_map_grunnlink_neighbours")
 
-    # Quay streets: the number Grunnlink gives is that of 1899, not today's. Show today's (approximate) number
+    # These checks come before write_modern(): a stale cache must stop the run before the page JSONs change.
+    assert stats["on_map_register_quay"] >= QUAY_FLOOR, (f'only {stats["on_map_register_quay"]} entries placed through the quay '
+                                                         "table: run omnummer_wijkadressen.py with --refresh-sides")
+    assert all(r["uid"] in yard_of_uid and parcel[yard_of_uid[r["uid"]]] == ("G", 984) for r in rows if (r["wijk"], r["number"]) == ("A", "211")), "A 211 is not on G 984"
+    # No entry placed by its address may carry a house number of 1899 that Grunnlink gives on a quay side outside QUAY_SIDES.
+    quay_today = [f'{r["uid"]} via {raw_of[r["uid"]]}' for r in rows if r["uid"] in placed
+                  and raw_of[r["uid"]] != f'{r["book_street"]} {r["wijk"]} {r["number"]}'
+                  and any(h.get("side") and (h["street"], h["side"]) not in QUAY_SIDES and raw_of[r["uid"]] == f'{h["street"]} {h.get("newNumber")}'
+                          for h in grunnlink.get(f'{r["wijk"]} {r["number"]}', {}).get("results", []))]
+    assert not quay_today, f"a quay number of 1899 was placed as today's address: {quay_today}"
+
+    # Quay streets and quay sides: the number Grunnlink gives is that of 1899, not today's. Show today's (approximate) number
     # for the entries placed through QUAY_SIDES and the street alone for the rest.
     modern = {r["uid"]: quay_modern.get(r["uid"], r["modern_street"]) for r in rows
-              if r["status"] in ("house", "ambiguous") and renumbered & set(r["modern_street"].split(" / "))
+              if r["status"] in ("house", "ambiguous") and (r["side"] or renumbered & set(r["modern_street"].split(" / ")))
               and not (r["street_check"] == "differs" and review_key(r) in rejected)}
     # On the map, but Grunnlink knows no address of today: the house is gone. The site shows a label for MODERN_GONE.
     modern.update({r["uid"]: MODERN_GONE for r in rows if r["status"] == "none" and r["uid"] in placed})

@@ -14,9 +14,15 @@ with Grunnlink's street flags a wrong reading or an earlier renumbering of the w
 side: the quay side Grunnlink reads from the Omnummerboek ("noordzijde"); each side had its own house numbers.
 parcel1832 / parcel_certainty: the parcel of the 1832 cadastre Grunnlink gives for the wijk number ("K 865"),
 found through the population registers of 1830/1840 and the owner tables ("owner"), or counted on from such a
-number ("run").
+number ("run"). Where the answer has none, a quay house takes the yard of Grunnlink's quay table (row-level
+parcel1832, method on https://grunnlink.lieuwejongsma.nl/omnummering/kades): "quay" on a fixed point, "quay-run"
+counted between two fixed points, "quay-shared" the yard of the other number on the same wijk number; the yard is
+"this one or the adjoining one". With several quay rows the weakest certainty wins.
 
-Usage:  ADRESBOEK_BOOK=1854 python scripts/omnummer_wijkadressen.py [YEAR=1854]
+Usage:  ADRESBOEK_BOOK=1854 python scripts/omnummer_wijkadressen.py [YEAR=1854] [--refresh-sides]
+  --refresh-sides  ask Grunnlink again for every cached wijk number with a quay row (a row with a side), so
+                   cache.json picks up the yards of the quay table. Needed once after Grunnlink changes that
+                   table; match_kadaster_1832.py stops with this hint while the cache has none.
 """
 
 import csv
@@ -54,6 +60,32 @@ def lookup(wijk: str, number: str, cache: dict) -> dict:
     return cache[key]
 
 
+def year_hits(data: dict, year: int = 1854) -> list:
+    """The answer's rows with a street that were valid in `year`."""
+    return [r for r in data.get("results", []) if r.get("street")
+            and r.get("period", {}).get("from", 0) <= year < r.get("period", {}).get("until", 9999)]
+
+
+QUAY_CERTAINTY = ("quay", "quay-run", "quay-shared")  # strongest first
+
+
+def quay_parcel(hits: list) -> tuple[str, str] | None:
+    """(parcel, certainty) from the quay rows' own parcel1832, or None.
+
+    Every quay row (one with a side) must name a yard, all the same one; a side-street row without a yard does not
+    block it (A 210 = Spilsluizen Z.Z. 9 + Tweede Drift 5). A pair by 'sequence' only is too weak to place.
+    """
+    quay = [r for r in hits if r.get("side")]
+    parcels = [r.get("parcel1832") or {} for r in quay]
+    yards = {(str(p.get("sectie")), str(p.get("perceel"))) for p in parcels}
+    if (not quay or len(yards) != 1 or not all(p.get("sectie") and p.get("perceel") for p in parcels)
+            or any((r.get("paired") or {}).get("certainty") == "sequence" for r in hits)):
+        return None
+    unknown = {p.get("certainty") for p in parcels} - set(QUAY_CERTAINTY)
+    assert not unknown, f"Grunnlink gives a quay certainty this script does not know: {unknown}"
+    return " ".join(yards.pop()), max((p["certainty"] for p in parcels), key=QUAY_CERTAINTY.index)
+
+
 def norm(street: str) -> str:
     s = (street or "").lower()
     s = re.sub(r"^(o\.|n\.|r\.|gr\.|kl\.|oude|nieuwe|groote|grote|kleine|gedempte|buiten|voor|bij de|bij het|bij|op de|achter de|achter)\s+", "", s)
@@ -67,9 +99,21 @@ def same_street(book: str, modern: str) -> bool:
     return bool(a and b) and (a[:5] in b or b[:5] in a or SequenceMatcher(None, a, b).ratio() > 0.75)
 
 
-def main(year: int) -> None:
+def main(year: int, refresh_sides: bool = False) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
+    q = lambda n, p=None, **k: {"side": "zuidzijde", "newNumber": n, "parcel1832": p and dict(zip(("sectie", "perceel", "certainty"), p.split())), **k}
+    assert quay_parcel([q("9", "G 983 quay"), {"newNumber": "5"}]) == ("G 983", "quay")  # side-street row without a yard
+    assert quay_parcel([q("10", "G 984 quay"), q("11", "G 984 quay-run")]) == ("G 984", "quay-run")
+    assert quay_parcel([q("10", "G 984 quay"), q("11", "G 984 quay-shared")]) == ("G 984", "quay-shared")
+    assert quay_parcel([q("10", "G 984 quay"), q("11", "G 987 quay-run")]) is None  # two yards
+    assert quay_parcel([q("10", "G 984 quay"), q("11")]) is None  # a quay row without a yard
+    assert quay_parcel([q("1", "F 145 quay", paired={"certainty": "sequence"})]) is None
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    if refresh_sides:
+        stale = [k for k, v in cache.items() if any(r.get("side") for r in (v or {}).get("results", []))]
+        print(f"--refresh-sides: asking Grunnlink again for {len(stale)} wijk numbers with a quay row")
+        for k in stale:
+            del cache[k]
     rows, stats = [], Counter()
     try:
         for f in sorted(JSON_DIR.glob("*.json")):
@@ -88,8 +132,7 @@ def main(year: int) -> None:
                         stats["none"] += 1
                         continue
                     data = lookup(wijk, number, cache)
-                    hits = [r for r in data.get("results", []) if r.get("street")
-                            and r.get("period", {}).get("from", 0) <= year < r.get("period", {}).get("until", 9999)]
+                    hits = year_hits(data, year)
                     numbers = sorted({r["newNumber"] for r in hits if r.get("newNumber")})
                     streets = sorted({r["street"] for r in hits})
                     if hits:
@@ -104,6 +147,8 @@ def main(year: int) -> None:
                     parcel = data.get("parcel1832") or {}
                     if parcel.get("sectie") and parcel.get("perceel"):
                         row["parcel1832"], row["parcel_certainty"] = f'{parcel["sectie"]} {parcel["perceel"]}', parcel.get("certainty") or ""
+                    elif quay_parcel(hits):
+                        row["parcel1832"], row["parcel_certainty"] = quay_parcel(hits)
                     row["notes"] = ",".join(n for n in data.get("notes", []) if n not in ("city", "snapshot"))
                     if data.get("results") and not hits:
                         row["notes"] += ",known_only_in_other_period"
@@ -120,4 +165,5 @@ def main(year: int) -> None:
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 1854)
+    args = [a for a in sys.argv[1:] if a != "--refresh-sides"]
+    main(int(args[0]) if args else 1854, "--refresh-sides" in sys.argv)
