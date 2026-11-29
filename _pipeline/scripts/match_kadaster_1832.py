@@ -39,6 +39,7 @@ import time
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from shapely import transform
@@ -49,7 +50,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from match_addresses import expanded_streets  # noqa: E402
 from apply_omnummering import review_key, street_rejected  # noqa: E402
-from omnummer_wijkadressen import CACHE as GRUNNLINK_CACHE, lookup, same_street  # noqa: E402
+from omnummer_wijkadressen import CACHE as GRUNNLINK_CACHE, lookup, norm, same_street, year_hits  # noqa: E402
 
 from pipeline.config import DATA_ROOT, JSON_DIR, OUTPUT_DIR  # noqa: E402
 
@@ -107,6 +108,12 @@ RUN_W, RUN_MIN, RUN_SHARE = 6, 3, 0.6
 # yard that collects PILE or more wijk numbers this way is not house-accurate. Its entries are no anchors and
 # are approximate; parcel_run may still give them their own parcel (it can for few: 7 of 144 numbers, 2026-11-15).
 PILE = 3
+# Owner's verdicts on the row rule (output/omnummering/paarreview*.csv, 2026-11-29): (wijk number, book street) -> the
+# street of the Grunnlink row to take, or None for no address of today. F 298a, S 285, W 47: the row in the book's street
+# lies off the neighbours, so its 1899 number is probably not today's; R 333: "Molendrift" is not the Ypenmolendrift.
+OWNER_ROW = {("F 298a", "Heerestraat"): None, ("S 285", "Zuiderdiep"): None, ("W 47", "Buiten Ebbingepoort"): None,
+             ("R 333", "Molendrift"): "Herebinnensingel"}
+NOT_SAME_PERSON = {"P 294a"}  # Zuidema on Schuitendiep O.Z. 79, fifteen houses from Zuidema of P 223 (owner, 2026-11-29)
 MODERN_GONE = "verdwenen"  # address_modern of a placed entry without an address of today; lib/entryPresentation.ts matches it
 GAP, NEAR_M = 3, 15
 # Owners of 1832 against the names of 1854 (measured 2026-11-16 on 1,962 exact links): the owner's surname stands
@@ -293,7 +300,7 @@ def same_person(rows: list, placed: set, yard_of_uid: dict, initials: dict) -> l
             seen[who(row)].append(row)
     out = []
     for row in rows:
-        if row["uid"] in placed or not all(who(row)):
+        if row["uid"] in placed or not all(who(row)) or f'{row["wijk"]} {row["number"]}' in NOT_SAME_PERSON:
             continue
         found = {yard_of_uid[o["uid"]] for o in seen.get(who(row), ()) if same_street(row["book_street"], o["book_street"])}
         if len(found) == 1:
@@ -444,7 +451,34 @@ def renumbered_streets(found: list) -> set:
     return out
 
 
+def today_row(key: str, book: str, hits: list):
+    """The one Grunnlink row (valid in 1854) whose street and number give the address of today, or None.
+
+    Several rows on one wijk number (a corner house, a house split up): in one street the lowest number, as before;
+    in several streets the row in the street the book prints, of several the closest in name (same_street() also
+    takes Gedempte Zuiderdiep for "Bij de Zuiderkuipen", S 347). No row in that street: none, rather no point than a
+    point on the wrong house (owner, 2026-11-29). OWNER_ROW overrides.
+    """
+    hits = [h for h in hits if h.get("newNumber")]
+    if (key, book) in OWNER_ROW:
+        return next((h for h in hits if h["street"] == OWNER_ROW[key, book]), None)
+    if len({h["street"] for h in hits}) <= 1:
+        return min(hits, key=lambda h: h["newNumber"], default=None)
+    close = lambda a, b: SequenceMatcher(None, a, b).ratio()
+    hits = [h for h in hits if same_street(book, h["street"])]
+    return min(hits, key=lambda h: (-close(norm(book), norm(h["street"])), -close(book.lower(), h["street"].lower()),
+                                    h["street"], h["newNumber"]), default=None)
+
+
 def main() -> None:
+    r = lambda s, n: {"street": s, "newNumber": n}
+    assert today_row("A 163", "Achter-den-muur", [r("Peperstraat", "21"), r("Schuitendiep", "14")]) is None
+    assert today_row("D 111", "Peperstraat", [r("Schuitendiep", "14"), r("Peperstraat", "21")]) == r("Peperstraat", "21")
+    assert today_row("D 19", "Oosterstraat", [r("Papengang", "12"), r("Papengang", "10")]) == r("Papengang", "10")
+    assert today_row("S 81", "Gr. Raamstraat", [r("Kleine Raamstraat", "16"), r("Raamstraat", "9"), r("Raamstraat", "3")])["street"] == "Raamstraat"
+    assert today_row("S 347", "Bij de Zuiderkuipen", [r("Gedempte Zuiderdiep", "176"), r("Zuiderkuipen", "1")]) == r("Zuiderkuipen", "1")
+    assert today_row("R 333", "Molendrift", [r("Ypenmolendrift", "20"), r("Herebinnensingel", "20")]) == r("Herebinnensingel", "20")
+    assert today_row("W 47", "Buiten Ebbingepoort", [r("Nieuwe Ebbingestraat", "25"), r("Boterdiep", "48")]) is None
     OUT.mkdir(parents=True, exist_ok=True)
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
     yards = [f for f in json.loads(PARCELS.read_text(encoding="utf-8"))["features"] if f["properties"]["laag"] == "erf"]
@@ -476,6 +510,7 @@ def main() -> None:
     exact_uid: dict = {}             # uid -> yard index, exact links only
     raw_of: dict = {}                # uid -> the address the entry was placed by
     grunnlink = json.loads(GRUNNLINK_CACHE.read_text()) if GRUNNLINK_CACHE.exists() else {}
+    side_of: dict = {}               # uid -> quay side of the Grunnlink row the address of today comes from
 
     def place(row, i, raw, xy, approx):
         pid = "hisgis-" + yards[i]["properties"]["osm"].replace("/", "-")
@@ -507,11 +542,15 @@ def main() -> None:
                 if row["status"] not in ("house", "ambiguous"):
                     stats["no_house_address"] += 1
                     continue
-                # "ambiguous": the old house was split up; take the first of the modern numbers
-                # shortcut: streets and numbers are sorted apart, so the first of each can come from two different Grunnlink
-                # rows (19 entries without a quay side on 2026-11-28, such as A 163); side_number() catches the ones with a
-                # side. Upgrade once the owner has decided which row wins: the book's street or the first one.
-                street, number = row["modern_street"].split(" / ")[0], row["modern_number"].split(" / ")[0]
+                # street and number from one Grunnlink row: addresses.csv sorts them apart, so its first street and
+                # first number can come from two rows (Peperstraat 14 from Peperstraat 21 + Schuitendiep 14)
+                key = f'{row["wijk"]} {row["number"]}'
+                hit = today_row(key, row["book_street"], year_hits(grunnlink.get(key) or {}))
+                if not hit:
+                    stats["no_row_in_book_street"] += 1
+                    continue
+                street, number = hit["street"], hit["newNumber"]
+                side_of[row["uid"]] = hit.get("side") or ""
                 xy = pdok_point(street, number, cache)
                 if not xy:
                     bag = bag or bag_index()
@@ -526,9 +565,8 @@ def main() -> None:
         for row, street, number, xy in found:
                 quay = street in renumbered or side_number(row, street, number, grunnlink)
                 if quay:
-                    # two streets on one wijk number: the first number need not belong to the first street
-                    side = row.get("side") or QUAY_WIJK.get((street, row["wijk"]), "")
-                    number = " / " not in row["modern_street"] and quay_number_today(street, side, number)
+                    side = side_of[row["uid"]] or QUAY_WIJK.get((street, row["wijk"]), "")
+                    number = quay_number_today(street, side, number)
                     if number:
                         bag = bag or bag_index()
                         xy = pdok_point(street, number, cache) or bag_point(bag, street, number)
