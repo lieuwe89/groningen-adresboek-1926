@@ -11,6 +11,7 @@ import logging
 from difflib import SequenceMatcher
 from pathlib import Path
 
+from pipeline.columns import drop_other_column_words, line_x1_by_word
 from pipeline.ocr import OcrPage, OcrWord
 
 logger = logging.getLogger(__name__)
@@ -315,6 +316,7 @@ def align_page(
 
     elif section == "street_register":
         i = 0
+        line_x1 = line_x1_by_word((w.id, w.bbox[0], w.line_id) for w in word_index.values())
         for street in gemini_result.get("streets", []):
             # Resolve street heading bbox
             heading_ids = street.get("street_heading_word_ids", [])
@@ -327,6 +329,9 @@ def align_page(
                     entry["address_street"] = street.get("street_name")
                     entry["address_street_expanded"] = street.get("street_name_expanded")
                 entry["uid"] = f"{stem}:{i:04d}"
+                for field in ("word_ids", "name_word_ids", "address_word_ids"):
+                    entry[field] = _coerce_word_ids(entry.get(field, []))
+                drop_other_column_words(entry, line_x1, ocr_page.width)
                 align_entry(entry, ocr_page)
                 i += 1
 

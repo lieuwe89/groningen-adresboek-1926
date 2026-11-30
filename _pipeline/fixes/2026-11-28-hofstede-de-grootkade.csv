@@ -1,0 +1,43 @@
+stem,idx,address_street,address_number,name_prefix,initials,name,occupation,golden_seq,note
+1769_19525-1926_0682,12,Dr. C. Hofstede de Grootkade,,,,,,88,Wed. J. C. A. Boers
+1769_19525-1926_0682,13,Dr. C. Hofstede de Grootkade,,,,,,89,
+1769_19525-1926_0682,14,Dr. C. Hofstede de Grootkade,,,,,,90,
+1769_19525-1926_0682,15,Dr. C. Hofstede de Grootkade,,,,,,91,
+1769_19525-1926_0682,16,Dr. C. Hofstede de Grootkade,,,,,,92,
+1769_19525-1926_0682,17,Dr. C. Hofstede de Grootkade,,,,,,93,
+1769_19525-1926_0682,18,Dr. C. Hofstede de Grootkade,,,,,,94,
+1769_19525-1926_0682,19,Dr. C. Hofstede de Grootkade,,,,,,95,
+1769_19525-1926_0682,20,Dr. C. Hofstede de Grootkade,,,,,,96,
+1769_19525-1926_0682,124,Dr. C. Hofstede de Grootkade,13,,,,,96,duplicate of idx 20
+1769_19525-1926_0682,21,Dr. C. Hofstede de Grootkade,,,,,,97,
+1769_19525-1926_0682,22,Dr. C. Hofstede de Grootkade,,,,,Beambte Ned. Bank,98,
+1769_19525-1926_0682,23,Dr. C. Hofstede de Grootkade,,NULL,D.,Alberts,Beambte Ned. Bank,98,"duplicate of idx 22 (was ""Ned. Bank"")"
+1769_19525-1926_0682,24,Dr. C. Hofstede de Grootkade,,,,,,99,
+1769_19525-1926_0682,25,Dr. C. Hofstede de Grootkade,,,,,,100,
+1769_19525-1926_0682,26,Dr. C. Hofstede de Grootkade,,,,,,101,
+1769_19525-1926_0682,27,Dr. C. Hofstede de Grootkade,,,,Coöp „De Toekomst”,,102,
+1769_19525-1926_0682,126,Dr. C. Hofstede de Grootkade,18—18c,Pakh.,,Coöp „De Toekomst”,,102,duplicate of idx 27
+1769_19525-1926_0682,28,Dr. C. Hofstede de Grootkade,,,,,,103,
+1769_19525-1926_0682,29,Dr. C. Hofstede de Grootkade,,,,,,104,
+1769_19525-1926_0682,125,Dr. C. Hofstede de Grootkade,,,,,,104,duplicate of idx 29
+1769_19525-1926_0682,65,Dr. C. Hofstede de Grootkade,,,,,,106,
+1769_19525-1926_0682,66,Dr. C. Hofstede de Grootkade,,,,,,107,
+1769_19525-1926_0682,68,Dr. C. Hofstede de Grootkade,,,,,,108,
+1769_19525-1926_0682,69,Dr. C. Hofstede de Grootkade,,,,,,109,
+1769_19525-1926_0682,70,Dr. C. Hofstede de Grootkade,,,,,,110,
+1769_19525-1926_0682,72,Dr. C. Hofstede de Grootkade,,,,,,111,
+1769_19525-1926_0682,73,Dr. C. Hofstede de Grootkade,,,,,,112,
+1769_19525-1926_0682,74,Dr. C. Hofstede de Grootkade,,,,,,113,
+1769_19525-1926_0682,75,Dr. C. Hofstede de Grootkade,33,,,,,114,
+1769_19525-1926_0682,67,Dr. C. Hofstede de Grootkade,34,,,,,115,
+1769_19525-1926_0682,76,Dr. C. Hofstede de Grootkade,34,,,,,115,duplicate of idx 67
+1769_19525-1926_0682,77,Dr. C. Hofstede de Grootkade,35,,,,,116,
+1769_19525-1926_0682,78,Dr. C. Hofstede de Grootkade,36,,,,,117,
+1769_19525-1926_0682,80,Dr. C. Hofstede de Grootkade,37,,,,,118,
+1769_19525-1926_0682,83,Dr. C. Hofstede de Grootkade,,,,,,118,duplicate of idx 80
+1769_19525-1926_0682,82,Dr. C. Hofstede de Grootkade,38,,,,,119,
+1769_19525-1926_0682,85,Dr. C. Hofstede de Grootkade,,,,,,119,duplicate of idx 82
+1769_19525-1926_0682,86,Dr. C. Hofstede de Grootkade,,,,,,120,
+1769_19525-1926_0682,87,Dr. C. Hofstede de Grootkade,,,,,,121,
+1769_19525-1926_0682,89,Dr. C. Hofstede de Grootkade,,,,,,122,
+1769_19525-1926_0682,90,Dr. C. Hofstede de Grootkade,,,,,,123,
