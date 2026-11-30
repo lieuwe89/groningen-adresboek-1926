@@ -2,9 +2,13 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
-## [Unreleased]
+## [0.30.0] — 2026-11-30
+
+### Changed
+- 1854: for a wijk number that Grunnlink gives several addresses for, the address of today comes from one Grunnlink row: the row in the street the book prints, and none when no row matches (the owner's rule, judged per entry in `output/omnummering/paarreview*.csv`). Before, the first street and the first number were taken apart, which gave 38 entries an address Grunnlink never names (A 163 was looked up at "'t Klooster 14"; the rows are 't Klooster 7 and Hardewikerstraat 14). 60 entries change: 36 move, 12 gain a point, 5 lose theirs, 7 keep their yard on another ground. 2,496 on the map, on 1,377 yards.
 
 ### Fixed
+- 1854: the address of today shown with such an entry follows the chosen row ("Grote Markt 39", was "Gelkingestraat / Grote Markt 2 / 39"); where no row was chosen, every Grunnlink row shows as its own pair. 67 texts.
 - 1926: street-register highlights no longer run across columns. Word ids run across a printed row while OCR lines are per column, so an entry could take a line from the neighbouring column (Groenhof on p. 678 spanned the page). `pipeline/columns.py` drops such lines in `align_page`; `scripts/fix_column_bleed.py` applied it to the live JSON and DB: 6,902 entries, page-wide boxes 5,135 → 418. Name and occupation registers are not filtered.
 - 1926: the residents of Dr. C. Hofstede de Grootkade on p. 678 (36 per the golden page) were listed as Hoendiepskade, some twice. 42 entries corrected through `scripts/apply_admin_fixes.py` and `_pipeline/fixes/2026-11-28-hofstede-de-grootkade.csv`: street, shifted house numbers, location and person; matching name-register persons merged (Groenhof is one person again). Duplicates stay visible until the street register is re-extracted.
 
