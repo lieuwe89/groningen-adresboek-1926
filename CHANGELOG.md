@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.31.3] — 2026-12-02
+
+### Fixed
+- Deploy: the image pull on the VPS gets up to five tries (was two), 15 seconds apart. ghcr.io over IPv6 reset the connection twice in a row on v0.31.1, which left 1854 a version behind.
+
 ## [0.31.2] — 2026-12-02
 
 ### Fixed
