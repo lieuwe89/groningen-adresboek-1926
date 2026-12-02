@@ -268,8 +268,9 @@ export async function PATCH(
       `).run(JSON.stringify(["geocode_error"]), next.edited_at, id, next.edited_at);
     }
     syncEntryDerivedData(db, id);
-    const { linkToNearestBuilding } = await import("@/lib/adminDbSync");
+    const { linkToNearestBuilding, recountBuildings } = await import("@/lib/adminDbSync");
     linkToNearestBuilding(db, id);
+    recountBuildings(db);
   }
 
   const overrideResult = await saveOverrideBestEffort(

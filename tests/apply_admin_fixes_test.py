@@ -59,6 +59,16 @@ class ApplyAdminFixesTest(unittest.TestCase):
         self.assertEqual(db.execute("SELECT person_id FROM entries ORDER BY rowid").fetchall(), [(1,), (1,), (1,), (3,), (4,)])
         self.assertEqual(db.execute("SELECT id, entry_count FROM persons ORDER BY id").fetchall(), [(1, 3), (3, 1), (4, 1)])
 
+    def test_recount_buildings(self):
+        db = sqlite3.connect(":memory:")
+        db.execute("CREATE TABLE entries (stable_id TEXT, pand_id TEXT)")
+        db.execute("CREATE TABLE buildings (pand_id TEXT, entry_count INT)")
+        db.executemany("INSERT INTO buildings VALUES (?, ?)", [("old", 2), ("new", 0), ("other", 9)])
+        db.executemany("INSERT INTO entries VALUES (?, ?)", [("a:1", "old"), ("a:2", "new")])  # a:2 moved old -> new
+        fixes.recount_buildings(db, {"old", "new", None})
+        self.assertEqual(db.execute("SELECT pand_id, entry_count FROM buildings ORDER BY pand_id").fetchall(),
+                         [("new", 1), ("old", 1), ("other", 9)])
+
 
 if __name__ == "__main__":
     unittest.main()

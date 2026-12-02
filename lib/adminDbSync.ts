@@ -160,6 +160,15 @@ export function linkToNearestBuilding(db: DB, stableId: string): void {
 }
 
 /**
+ * Sets buildings.entry_count right for every pand whose count is off. An address
+ * edit takes an entry off one pand and may put it on another; the map reads the count.
+ */
+export function recountBuildings(db: DB): void {
+  const linked = "(SELECT count(*) FROM entries WHERE entries.pand_id = buildings.pand_id)";
+  db.prepare(`UPDATE buildings SET entry_count = ${linked} WHERE entry_count <> ${linked}`).run();
+}
+
+/**
  * Finds an existing person record that matches the entry, or creates a new one.
  * Uses the same logic as cluster_persons.py: Name + Initials match AND (Address OR Occupation).
  */

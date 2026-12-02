@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import Database from "better-sqlite3";
 
-import { syncEntryDerivedData } from "../lib/adminDbSync.ts";
+import { linkToNearestBuilding, recountBuildings, syncEntryDerivedData } from "../lib/adminDbSync.ts";
 
 function createDb() {
   const db = new Database(":memory:");
@@ -121,4 +121,21 @@ test("syncEntryDerivedData removes explicit organizations from person clusters",
   };
   assert.equal(person.entry_count, 1);
   assert.equal(person.canonical_name, "J. Smoth");
+});
+
+test("an address edit moves the entry count from the old pand to the new one", () => {
+  const db = new Database(":memory:");
+  db.exec(`
+    CREATE TABLE entries (id INTEGER PRIMARY KEY, stable_id TEXT, lat REAL, lng REAL, pand_id TEXT);
+    CREATE TABLE buildings (pand_id TEXT, centroid_lat REAL, centroid_lng REAL, entry_count INTEGER);
+    INSERT INTO buildings VALUES ('old', 53.2, 6.5, 2), ('new', 53.21, 6.56, 0), ('other', 53.3, 6.6, 1);
+    INSERT INTO entries VALUES (1, 's:0', 53.2, 6.5, 'old'), (2, 's:1', 53.21, 6.56, NULL), (3, 's:2', 53.3, 6.6, 'other');
+  `);
+  // s:1 was on 'old'; the PATCH cleared its pand and geocoded it next to 'new'.
+  linkToNearestBuilding(db, "s:1");
+  recountBuildings(db);
+  assert.deepEqual(
+    db.prepare("SELECT pand_id, entry_count FROM buildings ORDER BY pand_id").all(),
+    [{ pand_id: "new", entry_count: 1 }, { pand_id: "old", entry_count: 1 }, { pand_id: "other", entry_count: 1 }]
+  );
 });
