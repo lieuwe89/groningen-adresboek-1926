@@ -1,0 +1,160 @@
+# Page 1769_19525-1926_0697 (printed p. 693), read from the scan on 2026-12-02.
+# @  column (1-3): clamps the boxes to that column
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = most common in the DB) 	 org
+# Word ids are w_NNNN of the page JSON, as ranges. Empty number ids: the OCR missed the number, or the line shares the number above.
+# Kerklaan 64 A. ten Cate has no word ids at all: the OCR skipped the line. Kerklaan 72 is printed without a resident: no entry.
+@	1
+S		Kerklaan	Kerklaan
+E	25	26-28	107b	Wed. F.	Clei
+E	33	34-36,48-49	109	C.	Wijbenga	Assuradeur en Aanspreker.
+E	58	59-61	109a	J.	Lubbers	Expediteur.
+E	68	69-72	109b	Wed. A. Th.	Roberts
+E	78	79-82	111	Mej. G.	Bartels	Moeskerij.
+E		88-90	111	F.	Smit	Werkman.
+E	106	103-105	113	J.	Laméris	Koemelker.
+E	114	107-109	115	G.	Grave	Groenteventer.
+E	122	123-126	117	J.	van Dijken	Koemelker.
+E	143	140-142	119	N.	Mennes	Koemelker.
+E	148	149-151	123	F.	Mulder	Moesker.
+E	158	159-161	125	H.	Lameris	Moesker.
+E	170	171-175	127	T.	v. d. Tuin	Moesker.
+E		201-205	2	Wed. B. J. N.	Kollee
+E	216	210-212	4	F.	Kraan	Brievenbest.
+E	231	228-230	6	H. G.	Mulder
+E	244	240-243	8	G.	v. d. Land
+E	254	255-257	10	A.	Reiziger	Architect.
+E	270	258-259	12	J.	Kramer
+E	280	273-275	14	J.	Diele	Schilder.
+E	286	287-290,295-296	16	A. J.	Brokken	Manufact. en Handelsr.	Manufacturen en Handelsreiziger
+E	309	310-312,322-323	18-20	H.	Delstra	Rijwielmag. en Reperateur.	Rijwielmagazijn en Reparateur
+E	328	329-331	22	M.	Molenkamp	Stucad.kn.	Stucadoorsknecht
+E	339	340-342	24	H.	Stijkel	Machinist.
+E	353	354-356	26	Wed. H.	Alberts
+E	375	362-366,376-378	28	B.	Schaap	Salon v. Scheren en Haarsnijden, Sigarenmag.	Salon voor Scheren en Haarsnijden, Sigarenmagazijn
+E	384	385-388	30	L. W.	Mulder	Uurwerkm.
+E		398-400	30	Mej. J.	Wildeboer
+E	411	412-413	32	H.	Mooij
+E	430	431-433,441-443	34	F. J.	Driesens	Drogist. en Verfw.	Drogisterij en Verfwaren
+E	454	455-459	36	L. J.	van Duinen	Kleerm.
+E	473	474-476	38	G.	de Groot
+E	477	478-481	40	T. W.	Lohman	Metselaar.
+E	488	489-491,500	42-42a	J.	Walrecht	Schrijfbeh., Leesbibliotheek.	Schrijfbehoeften, Leesbibliotheek
+E	507	508-510	44	Wed. J.	Franssen
+E	516	517-521,527-529	46	F. L. H.	Berger	Meubelm. en in Vleeschwaren.
+E		544-546	46	Mej. G.	Kamps
+E	558	552-554	48	J.	Wijbenga	Huisschilder.
+E	565	566-568	50	W.	Bakker	Handelsr.
+E		572-574	50	G.	Lüschen	Stucadoorskn.
+E	582	583-585	52	Wed. P.	Oldenborger
+E		597-600	52	Wed. A.	Kobus	Melkverk.
+E	605	606-608	54	H.	Smid	Koopman.
+E	621	611-614	56	H.	v. Slooten	Turfventer.
+E		628-631,637	56	C. H.	van Schuilenborgh	Chauffeur.
+E	641	642-644	58	B.	Bekkes	Mag.bed.
+E		657-659	58	H.	Madiol	Schilder.
+E	660	661-663	60	J.	Schut	Schipper.
+E		680-683	60	S. A.	Gunter	Mag.bed.
+E	684	685-688	62	Wed. J.	de Roo
+E		709-711	62	Wed. G.	Roggen
+E			64	A.	ten Cate	Broodventer.
+E		719-720	64	O.	Velzing
+@	2
+E	19	20-23	66	F. E.	Bakker	Timmerm.kn.
+E		29-32	66	Wed. A.	van Geuns
+E	41	42-44	68	P.	Timmer	Koemelker.
+E	54	55-57,62-63	70	Chr.	Hillebrink	Werkman en Winkelier.
+E	91	92-94	74	D.	Sennema	Schilder.
+E	95	96-98	76	E.	Wolthuis	Koemelker.
+E	110	111-113	78	D.	de Vries
+E	121	119-120	80	G.	Bloemendal
+E	135	131-134,147	82	A.	Wagenborg	Kuiper en Vatenhandel.
+E	152	153-155	84	P.	Mellema	Kleermaker.
+E	163	164-166	86	J.	Wolthuis	Kasknecht.
+E	177	178-182	88	H.	Klein	Handel in Turf.
+E	187	188-190	90	Wed. G.	Achterop
+E		196-198	90	O.	Achterop	Rijksklerk.
+E	206	207-209	92	G.	Leffers	Loodgieter.
+E	217	218-222	94	W. M.	ter Borg	Monteur.
+E	232	233-235	96	A.	Gazendam	Werkman.
+E	249	250-253	98	S.	Wouda	Wegw. N.S.
+E	260	261-263	100	G.	Berends	Koemelker.
+E	276	277-279	102	J.	Leverman	Koemelker.
+E	291	292-294	104	A.	Wit	Moesker.
+E	297-298	299-301	104¹	J.	Kleinstra	Melkventer.
+E	313	314-316	106	H.	Bierling	Koemelker.
+E	324	325-327	108	F.	Mensinga	Koemelker.
+E	332	333-334	110	L.	Bierling
+E	343	344-347	112	Wed. J. F.	Lang
+E	357	358-360	112b	J.	Drost	Handelsreiziger.
+E	367	368-370	112¹	F.	Wiegers	Broodbez.
+E		379-381	112¹	R.	Wiegers	Meubelm.
+E	389	390-392	112a	K.	Haan	Matroos.
+E	401	402-404	112²	G. H.	Riepma
+E	414	415-416,434-437	114		Electrische Timmerfabr. Fa. B. van Dijk			org
+E	444	445-447	116	B.	Bierling	Koemelker.
+E	460	461-463	118	Wed. J.	Bartels
+S	482-483	Kerkstraat (Helpman)	Helper Kerkstraat
+E	525	526	1		Hulppostkantoor			org
+E	536	537-539	3	A.	Nijboer	Slager.
+E		547-550,555-557,569-570	5	Th. W.	Lohman	Centrale verwarming, Sanit. Gas- en Waterleiding.	Centrale verwarming, Sanitair, Gas- en Waterleiding
+E	575	576-578,586-590	7		Timmer- en Meubelfabr. van J. Timmer & Zonen			org
+E		595-596	7	H.	Timmer
+E	601	602-604	9	S.	Bouman	Koemelker.
+E	615	616-620	11	W.	v. d. Kooy	Bierbr.
+E	632	622-624	11¹	A.	Barkhuis	Timmerman.
+E	633	634-636	13	W.	Meesters	Proc.houder.
+E	645	646-647	15		Bierb. Keizer-Barbarossa			org
+E	651	652-656	17	K.	v. d. Berg	Werkman.
+E	665	666-671	2	F. L.	La Roij	Gem. Rein.
+E	675	676-679	4		Autogarage v. J. Bronda			org
+E	694	695-699	6	Chr.	v. d. Veen	Koem.	Koemelker
+E	700	701-703	8	J.	Buirma	Koemelker.
+E	706	707-708	10	G.	Buirma
+@	3
+E	24	15-18	12	J. E.	Scholte	Handelsreiz.
+E	37	38-40	14	W.	Kettler	Smidskn.
+E	50	45-47	16	G.	Renkema	Melkslijter.
+E		51-53	16	J.	Dusseljee	Timmerman.
+E	73	64-67	18	Wed. J. H.	Dijkstra
+E		74-76	18	M.	Kwant	Stalknecht.
+E	83	84-87	20	G. H.	IJsseldijk	Werkm.
+E	99	100-102	20a	P.	Breedland	Kleerm.
+E	118	115-117	22	J.	Eisinga	Meesterkn.
+E	127	128-130	22a	A.	Rensema	Brievenbest.
+E		136-139,144-146	22a	B. C.	Rensema Azn.	Ambt. Prov. Griffie.
+E	162	156-157	24	K.	Olthoff
+E	176	167-169	26	P. J.	Ketel
+E	183	184-186	28	A.	Vos	Schoenmaker.
+E	191	192-195,199-200	28a	Mej. J. H.	Oosting	Onderw. Handw.	Onderwijzeres Handwerken
+E		213-215	28a	C.	Stavenuiter	Klerk.
+E	223	224-227	28b	P.	Geurts	Hoofd Mach.	Hoofdmachinist
+E	236	237-239	30	H.	Veldman	Timmerman.
+E	245	246-248	30a	F.	Berghuis	Kantoorbed.
+E	264	265-269,271-272	32	S.	de Vries Jr.	Redacteur „Gron. Dagblad”.	Redacteur „Groninger Dagblad”
+E	281	282-285,302-303	32a	J.	Oetler	Adj. Commies Prov. Griffie.	Adjunct-Commies Provinciale Griffie
+E		304-308	32a	J. C.	Oetler	Med. Stud.
+E	317	318-321,335-338	34	S.	Hoekstra	Hoofd Opz. b. d. Gem. werken.	Hoofdopzichter bij de Gemeentewerken
+E	348	349-352,361	34a	Chr. A.	Arnoldus	Comm. Strafgevangenis.	Commies Strafgevangenis
+E	371	372-374,382-383	34b	J. E.	Wagenborg	Mach. N.S.	Machinist N.S.
+E	393	394-397	36	J.	Born	Ambt. N.S.
+E	405	406-410	36a	P. M. J.	Vuyk	Vertegenw.
+E	425	426-429,438-440	36b	J.	van Muylwijk	Boekh. b. h. Kadaster.	Boekhouder bij het Kadaster
+E	448	449-453	38	P. J.	Bliek	Serg. Majoor.	Sergeant-Majoor
+E	464	465-468	38a	H. P.	Froon	Monteur.
+E	469	470-472	40	A.	Dekker	Winkelbed.
+E	484	485-487	40a	J.	Bugel	Manufact.	Manufacturen
+E	496	497-499	40b	W.	Hoexum	Assuradeur.
+E	503	504-506	42	P.	Ludeling	Handelsr.
+E	511	512-515	42a	D. W.	Smit	Telegrafist.
+E		522-524	42a	A.	Abbringa	Kantoorbed.
+E	530	531-535	44	J. R.	v. Ingen	Rijksboekh.
+E	540	541-543,551	44a	D.	Klom	Werkman Strafgevangenis.
+E	559	560-564,571	46	Mej.	van der Linden van Sprankhuizen
+E		579-581	46	Mej. C.	Sasburg
+E	591	592-594	46a	Wed. S.	Jonker
+S	609-610,625-627	Ketwich Verschuurlaan (Mr. E. v.)	Van Ketwich Verschuurlaan
+E		648-650	1	Mevr. A.	Kingma
+S	664	Klaverpad	Klaverpad
+E	712	713-714	1	G.	Nubé
+E	715	716-718	3	P. A.	Nanninga
