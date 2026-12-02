@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.7] — 2026-12-02
+
+### Fixed
+- 1926: a widow or a Mej. listed in both registers is one person again. The extraction writes "Wed." and "Mej." either as a prefix or at the front of the initials (about 2,000 entries), and the person matching compared the initials as written, so "Wed. F. Clei" in the street register and "F. Clei" with prefix "Wed." in the name register stayed apart. `cluster_persons.py` leaves a leading Wed./Mej./Mevr./Gez. out of the initials; entries that differ only by the title must carry the same title, so "Wed. J. Kramer" does not join the "J. Kramer" next to her. `cluster_persons.py merge <db> --write` merged the persons this kept apart on the live data: 318 of 46,270.
+
 ## [0.30.6] — 2026-12-02
 
 ### Fixed
