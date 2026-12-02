@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.9] — 2026-12-02
+
+### Fixed
+- The building counts on the map stay right after an address edit. The admin now recounts `buildings.entry_count` when an entry moves to another pand, and `apply_admin_fixes.py` does the same for every pand a CSV fix touches; before, the old pand kept the entry in its count.
+
 ## [0.30.8] — 2026-12-02
 
 ### Fixed
