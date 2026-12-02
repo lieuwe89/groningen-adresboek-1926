@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.11] — 2026-12-02
+
+### Fixed
+- 1926: the person matching leaves Jhr., Ir. and Drs. at the front of the initials out of the comparison too. One more person merged on the live data (Jhr. A. J. B. Verheijen); 31 entries carry such a title in the initials.
+
 ## [0.30.10] — 2026-12-02
 
 ### Fixed
