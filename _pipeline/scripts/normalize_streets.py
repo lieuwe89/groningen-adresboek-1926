@@ -920,6 +920,19 @@ ORDINAL_ALIAS = {
 #     "Visscherstraat" -> "Visserstraat" or "Roodeweg" -> "Rodeweg" where
 #     the rest of the compound stays canonical after the substitution.
 SPELLING_FIXES = (
+    # Voor / Buiten 't voormalig Klein Poortje, in every spelling the book and
+    # the LLM produced ("Voor v/m. Kleinpoortje", "V. v/m. Kl. Poortje",
+    # "Voor voorm. Kleinpoortje", bare "Kl. Poortje"; the LLM expanded v/m to
+    # "Voorheen" or "van/mevrouw"). A bare "Kl. Poortje" is the Voor street:
+    # Buiten has no heading in the 1926 street register. BAG keeps the name.
+    (
+        re.compile(
+            r"^(?:(?P<bt>Bt\.?|Buiten)|Voor|V\.)?\s*(?:v\s*[/.]?\s*m\.?|voorm\.?|"
+            r"(?:'t\s+)?voormalig|voorheen)?\s*kl(?:\.|eine?)?[\s-]*poort(?:je|\.e)$",
+            re.IGNORECASE,
+        ),
+        lambda m: ("Buiten" if m["bt"] else "Voor") + " 't voormalig Klein Poortje",
+    ),
     (re.compile(r"\bGroote\b"), "Grote"),
     (re.compile(r"\bgroote\b"), "grote"),
     (re.compile(r"\bHooge\b"), "Hoge"),

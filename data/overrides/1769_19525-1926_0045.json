@@ -1,0 +1,24 @@
+{
+  "1769_19525-1926_0045:21": {
+    "fields": {
+      "address_street": "Winschoter-kade",
+      "address_street_expanded": "Winschoterkade",
+      "address_number": "9",
+      "address_full": "Winschoterkade 9"
+    },
+    "flags": {},
+    "fingerprint": "sha1:51c99016fce2b5be2fcf9ff238645cb434934f5b",
+    "edited_at": "2026-12-02T18:17:03.698Z"
+  },
+  "1769_19525-1926_0045:23": {
+    "fields": {
+      "address_street": "Kl. Poortje",
+      "address_street_expanded": "Voor 't voormalig Klein Poortje",
+      "address_number": "11",
+      "address_full": "Voor 't voormalig Klein Poortje 11"
+    },
+    "flags": {},
+    "fingerprint": "sha1:2a715ddb232138fd46661d89ee2a65a70595771d",
+    "edited_at": "2026-12-02T18:17:03.698Z"
+  }
+}

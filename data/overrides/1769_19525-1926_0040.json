@@ -1,0 +1,24 @@
+{
+  "1769_19525-1926_0040:25": {
+    "fields": {
+      "address_street": "Kl. Poortje",
+      "address_street_expanded": "Voor 't voormalig Klein Poortje",
+      "address_number": "4",
+      "address_full": "Voor 't voormalig Klein Poortje 4"
+    },
+    "flags": {},
+    "fingerprint": "sha1:d3b71a2ed95d4d2b2d041790fc8623f4488c221c",
+    "edited_at": "2026-12-02T18:17:03.698Z"
+  },
+  "1769_19525-1926_0040:26": {
+    "fields": {
+      "address_street": "Kl. Poortje",
+      "address_street_expanded": "Voor 't voormalig Klein Poortje",
+      "address_number": "4",
+      "address_full": "Voor 't voormalig Klein Poortje 4"
+    },
+    "flags": {},
+    "fingerprint": "sha1:8cb9eecd87c073170b1e9401135474f7bcfac9a2",
+    "edited_at": "2026-12-02T18:17:03.698Z"
+  }
+}

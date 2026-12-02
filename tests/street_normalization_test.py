@@ -17,6 +17,7 @@ def load_script(name: str):
 
 match_addresses = load_script("match_addresses")
 geocode_addresses = load_script("geocode_addresses")
+normalize_streets = load_script("normalize_streets")
 
 
 class StreetNormalizationTest(unittest.TestCase):
@@ -76,6 +77,30 @@ class StreetNormalizationTest(unittest.TestCase):
         for historical, base in examples.items():
             with self.subTest(historical=historical):
                 self.assertIn(base, match_addresses.expanded_streets(historical))
+
+    def test_klein_poortje_spellings_normalise_to_bag_name(self):
+        voor = "Voor 't voormalig Klein Poortje"
+        examples = {
+            "Voor v/m. Kleinpoortje.": voor,
+            "V. v/m. Kl. Poortje": voor,
+            "Voor v.m. Klein- poortje": voor,
+            "Voor v/m. Kl.poort.e": voor,
+            "Voor voorm. Kleinpoortje": voor,
+            "Kl. Poortje": voor,
+            "Kleinpoortje": voor,
+            "Voorheen Kleinpoortje": voor,
+            "Bt. v/m. Kl.\nPoortje": "Buiten 't voormalig Klein Poortje",
+            "Engelenpoortje": None,
+            "Kleine Poortstraat": None,
+        }
+
+        for book, expected in examples.items():
+            with self.subTest(book=book):
+                self.assertEqual(expected, normalize_streets.normalized_street(book, None))
+        self.assertEqual(
+            ("voor 't voormalig klein poortje", 9, "a"),
+            match_addresses.parse_book_address(voor + " 9a"),
+        )
 
     def test_pdok_query_aliases_include_bulk_ocr_corrections(self):
         examples = {
