@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.2] — 2026-12-02
+
+### Fixed
+- 1926: street register p. 693 is rewritten from the scan, as p. 694 was. The extraction had kept 39 entries where the page has 147: it dropped Kerklaan 2-40 and 66-118 and most of Kerkstraat (Helpman), left Kerklaan 107b-127 without a street, and filed Kerklaan 42-64 under Kerkstraat (Helpman) and Kerkstraat (Helpman) 2-10 under Klaverpad. The page lists each entry once now, in reading order; 122 are linked to 77 panden (`_pipeline/fixes/2026-12-02-pagina-0697.py`).
+
 ## [0.30.1] — 2026-12-02
 
 ### Fixed
