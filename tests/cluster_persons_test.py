@@ -43,6 +43,9 @@ class ClusterPersonsTest(unittest.TestCase):
         self.assertEqual(cluster_persons.split_title("F.", "Mevr. Wed."), ("f", frozenset({"mevr", "wed"})))
         self.assertEqual(cluster_persons.split_title("W. E. D."), ("wed", frozenset()))
         self.assertEqual(cluster_persons.split_title("Gez."), ("", frozenset({"gez"})))
+        self.assertEqual(cluster_persons.split_title("Prof. Dr. J."), ("j", frozenset({"prof", "dr"})))
+        self.assertEqual(cluster_persons.split_title("J.", "Prof. Dr."), ("j", frozenset({"prof", "dr"})))
+        self.assertEqual(cluster_persons.split_title("M. R.", "Mevr."), ("mr", frozenset({"mevr"})))
 
     def test_cluster_ignores_where_the_title_stands(self):
         db = make_db(persons_per_entry=False)
