@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.6] — 2026-12-02
+
+### Fixed
+- 1926: R. Müller and J. R. Tholen on street register p. 691 stand on the two lines under "1 S. de Beer" without a number of their own, so the extraction left their number empty. Both are at Gedempte Kattendiep 1 now, on the same pand (`_pipeline/fixes/2026-12-02-kattendiep-0695-nummer-1.csv`).
+
 ## [0.30.5] — 2026-12-02
 
 ### Fixed
