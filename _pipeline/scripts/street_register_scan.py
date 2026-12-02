@@ -406,26 +406,35 @@ def align(json_dir: str, work_dir: str, tsv_dir: str, db_path: str, csv_path: st
             columns.append([words, rows, got, is_number])
         # Where the OCR ran two printed lines together its words come in the wrong order and stay loose.
         # Such a word goes to the row, in any column, that still lacks exactly that word; nearest in height wins.
-        lacking = []
+        lacking, misfit = [], set()
+        near = lambda t, cw: t == cw or len(cw) > 3 and difflib.SequenceMatcher(None, t, cw).ratio() >= 0.75
         for c, (words, rows, got, _) in enumerate(columns):
             y = 0.0
             for i, r in enumerate(rows):
-                mine = [w for (w, _), g in zip(words, got) if g == i]
+                if r["kind"] == "E" and r["hit"] < 0.6 * r["n_chars"]:  # mostly another row's words: let them go
+                    got[:] = [None if g == i else g for g in got]
+                mine = [k for k, g in enumerate(got) if g == i]
                 want = [chars(t) for t in r["text"].split()]
-                for w in mine:
-                    if chars(w["text"]) in want:
-                        want.remove(chars(w["text"]))
-                y = sum(w["bbox"][1] for w in mine) / len(mine) if mine else y + 17  # no words: a line further down
+                odd = []
+                for k in mine:
+                    cw = chars(words[k][0]["text"])
+                    want.remove(cw) if cw in want else odd.append((k, cw))
+                # A word its row does not spell, not even nearly, may be another row's (OCR lines run together).
+                misfit |= {(c, k) for k, cw in odd if cw and not any(near(t, cw) for t in want)}
+                y = sum(words[k][0]["bbox"][1] for k in mine) / len(mine) if mine else y + 17  # no words: a line on
                 r["extra"], r["y"] = [], y
-                lacking += [(t, c, i) for t in want if len(t) > 1]
+                lacking += [(t, c, i) for t in want if t]
         for c, (words, rows, got, _) in enumerate(columns):
             for k, ((w, _), g) in enumerate(zip(words, got)):
-                cand = [(abs(columns[c2][1][i]["y"] - w["bbox"][1]), n) for n, (t, c2, i) in enumerate(lacking)
-                        if g is None and t == chars(w["text"])]
-                if cand and min(cand)[0] < 80:
-                    _, c2, i = lacking.pop(min(cand)[1])
+                cw = chars(w["text"])
+                # Goes to the row that lacks this word (or nearly this word); a single letter only on its own line.
+                cand = [(t != cw, dy, n) for n, (t, c2, i) in enumerate(lacking)
+                        if cw and (g is None or (c, k) in misfit and (c2, i) != (c, g)) and near(t, cw)
+                        and (dy := abs(columns[c2][1][i]["y"] - w["bbox"][1])) < (80 if len(cw) > 1 else 15)]
+                if cand:
+                    _, c2, i = lacking.pop(min(cand)[2])
                     columns[c2][1][i]["extra"].append(w)
-                    got[k] = -1  # placed in another column's row
+                    got[k] = -1  # placed in another row
         for c, (words, rows, got, is_number) in enumerate(columns, 1):
             lines.append(f"@\t{c}")
             loose = [w for (w, _), g in zip(words, got) if g is None]
@@ -456,7 +465,10 @@ def align(json_dir: str, work_dir: str, tsv_dir: str, db_path: str, csv_path: st
                 else:
                     stats["entries"] += 1
                     stats["no_words"] += not mine
-                    stats["weak"] += bool(mine) and r["hit"] < 0.6 * r["n_chars"]
+                    have = sum(len(chars(w["text"])) for w in mine)
+                    stats["weak"] += bool(mine) and not 0.6 * r["n_chars"] <= have <= 1.5 * r["n_chars"]
+                    if not 0.6 * r["n_chars"] <= have <= 1.5 * r["n_chars"]:  # for a look at the scan
+                        print(f"  check {stem} col {c}: {r['text']}  <-  {' '.join(w['text'] for w in mine) or '(no words)'}")
                     num = [w for (w, _), g, n in zip(words, got, is_number) if g == i and n]
                     if not num and r["number"]:  # a short number the alignment matched elsewhere
                         num = [w for w in mine if chars(w["text"]) == chars(r["number"])][:1]
