@@ -323,6 +323,16 @@ def tie(words: list[tuple[dict, int]], rows: list[dict]) -> tuple[list[int | Non
 SIDE = re.compile(r"\s*\(?\b[NZOW]\.\s?Z\.?\)?\s*$")
 
 
+# Headings the reviewed street list does not have (or has in an OCR spelling), named as their neighbours are there.
+HEADINGS = {
+    "Brouwersgang (Schuitend. O.Z.)": "Schuitend. O.Z. Brouwersgang",
+    "H. L. Wichersstraat (Verlengde)": "Verlengde H.L. Wichersstraat",
+    "Petersstraat (C. H.)": "C.H. Petersstraat",
+    "Snikkevaardersgang (Binnen Damsterdiep)": "Snikkevaardersgang",
+    "Verversgang (Schuitendiep)": "Verversgang",
+}
+
+
 def street_namer(db_path: str, csv_path: str):
     """heading as printed -> the name the rest of the book files the street under (the BAG name where one exists).
     Order: the reviewed street list, what the DB's entries under this heading mostly have, the pipeline's normaliser."""
@@ -338,6 +348,8 @@ def street_namer(db_path: str, csv_path: str):
     db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
 
     def name(heading: str) -> tuple[str, str]:
+        if heading in HEADINGS:
+            return HEADINGS[heading], "script"
         row = listed.get(key(heading)) or listed.get(key(SIDE.sub("", heading)))
         if row and row["bag_name"]:
             return row["bag_name"], "list"
