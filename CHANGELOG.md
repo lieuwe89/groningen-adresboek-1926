@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.31.0] — 2026-12-02
+
+### Changed
+- 1926: a title stands in the name prefix, not in the initials. The extraction wrote "Wed. J." in the initials of 2,278 entries; they now read initials "J." with prefix "Wed." (Weduwe), as most entries already did. A title joins the titles the prefix has, before a tussenvoegsel ("Wed. Dr.", "Mej. v. d."), and is written out from a fixed list (Mr. is Meester). 1,772 persons lost the doubled title in their name ("Wed. G. Weduwe Ronner" is "G. Weduwe Ronner"). `_pipeline/scripts/move_titles.py` does it on a live DB and `build_db.py` on a rebuild; the page JSON stays as extracted.
+
 ## [0.30.12] — 2026-12-02
 
 ### Changed
