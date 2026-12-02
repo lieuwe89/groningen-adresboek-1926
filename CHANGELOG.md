@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.31.1] — 2026-12-02
+
+### Fixed
+- Deploy: the 1926 and 1854 jobs run one after the other (`max-parallel: 1`). Side by side on one host, the pull of one job broke on the pull or prune of the other ("failed to extract layer ... no such file or directory"), which left 1854 a version behind.
+
 ## [0.31.0] — 2026-12-02
 
 ### Changed

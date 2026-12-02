@@ -17,6 +17,8 @@ jobs:
       packages: write
     strategy:
       fail-fast: false
+      # Both books deploy to one host: a pull next to the other job's pull or prune breaks ("failed to extract layer").
+      max-parallel: 1
       matrix:
         # One image per address book: NEXT_PUBLIC_BOOK is inlined at build time (lib/book.ts).
         include:
