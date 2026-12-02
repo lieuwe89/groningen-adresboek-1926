@@ -100,7 +100,8 @@ def build(db_path: str, geojson_path: str, page_json: str, payload_path: str) ->
         p, g = f["properties"], f["geometry"]
         for a in p["addresses"]:
             key = normalise_street(a["openbare_ruimte"])
-            if key in bag_streets:
+            # Old gemeente Groningen only, as match_addresses.py: Haren has a Kerklaan too.
+            if key in bag_streets and "9700" <= (a.get("postcode") or "9700")[:4] <= "9749":
                 index.setdefault((key, a["huisnummer"], (a["huisletter"] or "").lower()), p["pand_id"])
         pts = [c for poly in ([g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"])
                for ring in poly for c in ring]
@@ -219,7 +220,8 @@ def apply(db_path: str, json_dir: str, overrides_dir: str, payload_path: str) ->
     page_id = conn.execute("SELECT id FROM pages WHERE stem = ?", (stem,)).fetchone()[0]
     current = [dict(r) for r in conn.execute("SELECT * FROM entries WHERE page_id = ? ORDER BY entry_index", (page_id,))]
 
-    if [r["fingerprint"] for r in current] == [r["fingerprint"] for r in rows]:
+    same = lambda rs: [(r["fingerprint"], r["pand_id"]) for r in rs]  # a corrected payload applies again
+    if same(current) == same(rows):
         sys.exit("already applied: the page has these entries")
     ov = Path(overrides_dir) / f"{stem}.json"
     touched = [r["stable_id"] for r in current
@@ -285,6 +287,9 @@ def apply(db_path: str, json_dir: str, overrides_dir: str, payload_path: str) ->
                     (pid, b["geometry"], w, s, e, n, (s + n) / 2, (w + e) / 2, b["address_count"], b["bouwjaar"]))
             conn.execute("UPDATE buildings SET entry_count = (SELECT count(*) FROM entries WHERE pand_id = ?) "
                          "WHERE pand_id = ?", (pid, pid))
+        # The first payload (f7d2ea7) added panden of the Kerklaan in Haren (gemeente code 0017); drop them again.
+        conn.execute(f"DELETE FROM buildings WHERE entry_count = 0 AND pand_id LIKE '0017%' "
+                     f"AND pand_id IN ({','.join('?' * len(pands))})", [*pands])
         conn.execute("INSERT INTO entries_fts(entries_fts) VALUES ('rebuild')")
 
     page["streets"] = payload["streets"]
