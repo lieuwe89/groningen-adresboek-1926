@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.5] — 2026-12-02
+
+### Fixed
+- 1926: the six Kattendiep entries at the foot of street register p. 691 had the street written out as "Gedempte Kattendiep (Ged.)" and matched no address. They read "Gedempte Kattendiep" now, as p. 692 continues the street; numbers 1, 5 and 7 sit on the pand of their name-register entry (`_pipeline/fixes/2026-12-02-kattendiep-0695.csv`, through `apply_admin_fixes.py`).
+
 ## [0.30.4] — 2026-12-02
 
 ### Fixed
