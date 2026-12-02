@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.31.2] — 2026-12-02
+
+### Fixed
+- 1926: a title without a space after its period ("Mej.J.A.M.") is recognised as a title too. Four entries got it moved to the prefix: Mej. J.A.M. Admiraal (three times) and Mej. T. de Groot.
+
 ## [0.31.1] — 2026-12-02
 
 ### Fixed

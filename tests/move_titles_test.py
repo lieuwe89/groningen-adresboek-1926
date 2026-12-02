@@ -16,6 +16,9 @@ class MoveTitlesTest(unittest.TestCase):
         self.assertEqual(m("Mej. A.", "v. d.", "van der"), ("A.", "Mej. v. d.", "Mejuffrouw van der"))
         self.assertEqual(m("Prof. Dr. D.", None, None), ("D.", "Prof. Dr.", "Professor Doctor"))
         self.assertEqual(m("Gez.", None, None), (None, "Gez.", "Gezusters"))
+        self.assertEqual(m("Mej.J.A.M.", "Mej.", "Mejuffrouw"), ("J.A.M.", "Mej.", "Mejuffrouw"))  # no space
+        self.assertEqual(m("Mej.T.", None, None), ("T.", "Mej.", "Mejuffrouw"))
+        self.assertIsNone(m("Wedekind", None, None))
         self.assertIsNone(m("M. R.", "Mevr.", "Mevrouw"))  # initials, not "Mr."
         self.assertIsNone(m(None, "Wed.", "Weduwe"))
 
