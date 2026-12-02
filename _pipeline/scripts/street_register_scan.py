@@ -351,7 +351,9 @@ def street_namer(db_path: str, csv_path: str):
         if heading in HEADINGS:
             return HEADINGS[heading], "script"
         row = listed.get(key(heading)) or listed.get(key(SIDE.sub("", heading)))
-        if row and row["bag_name"]:
+        # A lowercase bag_name is a later rename (Lissabonsteeg -> lissabonstraat): the book keeps its own name,
+        # match_addresses.HISTORICAL_RENAMES finds the pand.
+        if row and row["bag_name"] and row["bag_name"] != row["bag_name"].lower():
             return row["bag_name"], "list"
         most = db.execute("SELECT address_street_expanded, count(*) FROM entries WHERE rtrim(address_street, '.') = ? "
                           "AND address_street_expanded IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 1",
