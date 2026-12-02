@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.4] — 2026-12-02
+
+### Fixed
+- 1926: 21 entries of street register p. 693, Kerklaan 34 and 38-62, were linked to panden of the Kerklaan in Haren by the rewrite of 0.30.2. The BAG lookup of `_pipeline/fixes/2026-12-02-pagina-0697.py` now keeps to the old gemeente Groningen, as the p. 692 script does; the payload is rebuilt (122 entries linked to 74 panden) and `apply` accepts a corrected payload over an earlier one and removes the Haren panden it had added.
+
 ## [0.30.3] — 2026-12-02
 
 ### Fixed
