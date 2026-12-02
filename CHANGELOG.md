@@ -2,6 +2,12 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.1] — 2026-12-02
+
+### Fixed
+- 1926: street register p. 694 is rewritten from the scan. The extraction had dropped column 2 (Voor v/m. Kleinpoortje 9-12a and both 't Kloosters), filed the tail of Klaverpad under Kerklaan and repeated the Kleine gang (Schuitendiep) block five times under Butjesstraat: 156 entries where the page has 144. The page lists each entry once now, in reading order; 89 are linked to 40 panden. `_pipeline/fixes/2026-12-02-pagina-0698.py` replaces a page as a whole from a transcription tied to the OCR word ids, and refuses a page that has an override, an edit or a flag, because entry ids are positional.
+- 1926: Voor 't voormalig Klein Poortje is linked to BAG. The book prints the street as "Voor v/m. Kleinpoortje", "Kl. Poortje" and more, and v/m was expanded as "Voorheen"; every spelling now normalises to the name BAG still has, and three bestelhuis addresses in the beurtveer tables are corrected (`_pipeline/fixes/2026-12-02-klein-poortje.py`).
+
 ## [0.30.0] — 2026-11-30
 
 ### Changed
