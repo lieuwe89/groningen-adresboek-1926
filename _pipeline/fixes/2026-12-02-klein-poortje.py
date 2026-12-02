@@ -16,6 +16,7 @@ data/overrides (read from the scan), written by build.
 
   build:  python3 2026-12-02-klein-poortje.py build <local.sqlite> <buildings.geojson> <payload.json>
   apply:  python3 2026-12-02-klein-poortje.py apply <target.sqlite> <payload.json>   (stdlib only)
+  overrides: python3 2026-12-02-klein-poortje.py overrides <data/overrides> <prod overrides dir>
 
 apply only touches an entry whose address_street/address_number/edited_at are
 still what build saw, so a later admin edit on prod wins.
@@ -173,5 +174,16 @@ if __name__ == "__main__":
         build(*sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "apply":
         apply(*sys.argv[2:])
+    elif len(sys.argv) == 4 and sys.argv[1] == "overrides":
+        # overrides <repo data/overrides> <prod overrides dir>: add FIXES entries,
+        # keep every override prod already has (an admin edit there wins).
+        for stem in {sid.split(":")[0] for sid in FIXES}:
+            src = json.loads((Path(sys.argv[2]) / f"{stem}.json").read_text(encoding="utf-8"))
+            dst_path = Path(sys.argv[3]) / f"{stem}.json"
+            dst = json.loads(dst_path.read_text(encoding="utf-8")) if dst_path.exists() else {}
+            added = [sid for sid in FIXES if sid.startswith(stem + ":") and sid not in dst]
+            dst.update({sid: src[sid] for sid in added})
+            dst_path.write_text(json.dumps(dst, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print(f"{dst_path}: added {added}")
     else:
         sys.exit(__doc__)
