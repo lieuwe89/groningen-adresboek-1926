@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.3] — 2026-12-02
+
+### Fixed
+- 1926: street register p. 692 is rewritten from the scan, as p. 693 and 694 were. The extraction had kept 91 rows for 76 of the page's 138 entries: it dropped the whole third column (Kerklaan 33-107a), left Kattendiep (Ged.) 11-38 without a street, cut 12 entries into two rows and turned the "Loopt van ..." lines into entries. The page lists each entry once now, in reading order; 134 are linked to 71 panden (`_pipeline/fixes/2026-12-02-pagina-0696.py`). The BAG lookup of this script keeps to the old gemeente Groningen, because Haren has a Kerklaan too.
+
 ## [0.30.2] — 2026-12-02
 
 ### Fixed
