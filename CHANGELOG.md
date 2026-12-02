@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.10] — 2026-12-02
+
+### Fixed
+- Deploy: the image prune at the end of the VPS deploy no longer fails the job. The 1926 and 1854 jobs run at once on the same host and Docker refuses a second prune ("a prune operation is already running"), which turned the 1854 job red after the container was already updated.
+
 ## [0.30.9] — 2026-12-02
 
 ### Fixed

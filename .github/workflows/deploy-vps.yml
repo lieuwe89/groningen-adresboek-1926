@@ -72,4 +72,5 @@ jobs:
             docker compose up -d --remove-orphans
             sleep 5
             docker compose ps --status running --format '{{.Service}} {{.Status}}' | grep -q '^app ' || { echo "app container not running"; docker compose logs --tail=40; exit 1; }
-            docker image prune -f
+            # The 1926 and 1854 jobs run at once on this host; the second prune is refused. Not a failed deploy.
+            docker image prune -f || true
