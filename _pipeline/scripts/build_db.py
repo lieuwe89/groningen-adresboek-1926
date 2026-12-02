@@ -31,6 +31,8 @@ sys.path.insert(0, str(ROOT))
 from pipeline.json_export import _collect_entries_for_index  # noqa: E402
 
 from pipeline.config import BUILDINGS_DIR, DATA_ROOT, OUTPUT_DIR  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from move_titles import move_title  # noqa: E402
 
 # 1926 (no ADRESBOEK_BOOK): DATA_ROOT == ROOT, DB in the repo. Other books keep
 # their DB next to their data, outside the repo.
@@ -582,6 +584,11 @@ def main() -> None:
 
             original_address_norm = normalize_address(entry.get("address_full"))
             entry = correct_entry_address(entry)
+            # "Wed. J." in the initials: the title goes to the prefix. The fingerprint stays the extracted entry's.
+            moved = move_title(entry.get("initials"), entry.get("name_prefix"), entry.get("name_prefix_expanded"))
+            if moved:
+                entry = {**entry, "_fingerprint": entry.get("_fingerprint") or fingerprint(entry),
+                         **dict(zip(("initials", "name_prefix", "name_prefix_expanded"), moved))}
             address_full = entry.get("address_full")
             address_norm = normalize_address(address_full)
 
