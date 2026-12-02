@@ -91,6 +91,7 @@ def layout(page: dict) -> dict:
     for w in words:
         by_line.setdefault(w["line_id"], []).append(w)
     height = page["dimensions"]["height"]
+    words_by_id = {w["id"]: w for w in words}
     furniture = set()
     for line in by_line.values():
         text, y = " ".join(w["text"] for w in line), line[0]["bbox"][1]
@@ -98,6 +99,10 @@ def layout(page: dict) -> dict:
         if (y < 0.25 * height and HEADER.search(text)) or (y < 0.085 * height and re.fullmatch(r"\d{1,3}", text)) or \
                 (y > 0.75 * height and FOOTER.search(text)):
             furniture |= {w["id"] for w in line}
+    # What the OCR saw above the page number or below the footer is the edge of the scan.
+    tops = [words_by_id[i]["bbox"][1] for i in furniture if words_by_id[i]["bbox"][1] < 0.5 * height]
+    bottoms = [words_by_id[i]["bbox"][3] for i in furniture if words_by_id[i]["bbox"][1] > 0.5 * height]
+    furniture |= {w["id"] for w in words if (tops and w["bbox"][3] < min(tops)) or (bottoms and w["bbox"][1] > max(bottoms))}
     body = [w for w in words if w["id"] not in furniture]
     # Column left edges: the house numbers are left-aligned, so the starts of lines that open with a number
     # pile up there. Lines the OCR ran across a gutter only thin the pile of the right-hand column.
@@ -184,24 +189,26 @@ def run(work_dir: str, part: str = "0/1") -> None:
     todo = [work / line.split("\t")[0] for line in (work / "strips.tsv").read_text().splitlines()][k::n]
     todo = [p for p in todo if not p.with_suffix(".txt").exists()]
     print(f"{len(todo)} strips to read", flush=True)
-    failed = 0
     for i, image in enumerate(todo, 1):
-        for attempt in range(3):  # an empty answer with status SUCCESS is transient
+        errors = empty = 0
+        while not image.with_suffix(".txt").exists():
             try:
                 text = agy(image)
-            except Exception as e:  # quota, network: wait and go on; the run is resumable
+            except Exception as e:  # quota or network: the 5-hour limit comes back by itself, so wait
+                errors += 1
                 print(f"{image.name}: {e}", flush=True)
-                text = ""
-                time.sleep(120)
+                if errors > 36:
+                    sys.exit("6 hours of errors: stopping. Run again to resume.")
+                time.sleep(600)
+                continue
             if text.count("\nE|") > 3 or text.count("\n") > 10:
                 image.with_suffix(".txt").write_text(text, encoding="utf-8")
                 print(f"[{i}/{len(todo)}] {image.name}: {text.count(chr(10)) + 1} rows", flush=True)
-                break
-        else:
-            failed += 1
-            print(f"[{i}/{len(todo)}] {image.name}: FAILED after 3 attempts", flush=True)
-            if failed >= 5:
-                sys.exit("5 strips failed: stopping (quota?). Run again to resume.")
+            else:  # an empty answer with status SUCCESS is transient
+                empty += 1
+                if empty >= 3:
+                    print(f"[{i}/{len(todo)}] {image.name}: FAILED, 3 empty answers", flush=True)
+                    break
     print("done", flush=True)
 
 
@@ -298,15 +305,18 @@ def tie(words: list[tuple[dict, int]], rows: list[dict]) -> tuple[list[int | Non
             rows[b_row[blk.b + k]]["hit"] += 1
             in_number[a_word[blk.a + k]] += 1 if b_num[blk.b + k] else -1
     got = [max(v, key=v.get) if v else None for v in votes]
-    for i, g in enumerate(got):  # a word the reading has differently: with its neighbours, else with its line
-        if g is None:
-            prev = next((got[j] for j in range(i - 1, -1, -1) if got[j] is not None), None)
-            nxt = next((got[j] for j in range(i + 1, len(got)) if got[j] is not None), None)
-            same_line = lambda j: 0 <= j < len(words) and words[j][1] == words[i][1]
-            if prev is not None and (prev == nxt or same_line(i - 1)):
-                got[i] = prev
-            elif nxt is not None and same_line(i + 1) and (prev is None or nxt - prev <= 1):
-                got[i] = nxt
+    # A printed line of which the reading has under 40% is a line the model skipped: its words stay loose,
+    # whatever stray letters matched. Elsewhere a word the reading spells differently goes with its line.
+    seen, size = {}, {}
+    for (w, line), v in zip(words, votes):
+        seen[line] = seen.get(line, 0) + sum(v.values())
+        size[line] = size.get(line, 0) + len(chars(w["text"]))
+    for i, (w, line) in enumerate(words):
+        if seen[line] < 0.4 * size[line]:
+            got[i] = None
+        elif got[i] is None:
+            near = sorted((abs(j - i), j) for j in range(len(words)) if words[j][1] == line and votes[j])
+            got[i] = max(votes[near[0][1]], key=votes[near[0][1]].get) if near else None
     return got, [n > 0 for n in in_number]
 
 
@@ -389,9 +399,34 @@ def align(json_dir: str, work_dir: str, tsv_dir: str, db_path: str, csv_path: st
         if street[0]:
             lines.append(f"S\t\t{street[0]}\t{street[1]}")
         stats = {"entries": 0, "unread": [], "no_words": 0, "weak": 0, "bad": 0, "numbers": []}
-        for c, (words, text) in enumerate(zip(column_words(page, cols, furniture), texts), 1):
+        columns = []
+        for words, text in zip(column_words(page, cols, furniture), texts):
             rows = reading(text)
             got, is_number = tie(words, rows)
+            columns.append([words, rows, got, is_number])
+        # Where the OCR ran two printed lines together its words come in the wrong order and stay loose.
+        # Such a word goes to the row, in any column, that still lacks exactly that word; nearest in height wins.
+        lacking = []
+        for c, (words, rows, got, _) in enumerate(columns):
+            y = 0.0
+            for i, r in enumerate(rows):
+                mine = [w for (w, _), g in zip(words, got) if g == i]
+                want = [chars(t) for t in r["text"].split()]
+                for w in mine:
+                    if chars(w["text"]) in want:
+                        want.remove(chars(w["text"]))
+                y = sum(w["bbox"][1] for w in mine) / len(mine) if mine else y + 17  # no words: a line further down
+                r["extra"], r["y"] = [], y
+                lacking += [(t, c, i) for t in want if len(t) > 1]
+        for c, (words, rows, got, _) in enumerate(columns):
+            for k, ((w, _), g) in enumerate(zip(words, got)):
+                cand = [(abs(columns[c2][1][i]["y"] - w["bbox"][1]), n) for n, (t, c2, i) in enumerate(lacking)
+                        if g is None and t == chars(w["text"])]
+                if cand and min(cand)[0] < 80:
+                    _, c2, i = lacking.pop(min(cand)[1])
+                    columns[c2][1][i]["extra"].append(w)
+                    got[k] = -1  # placed in another column's row
+        for c, (words, rows, got, is_number) in enumerate(columns, 1):
             lines.append(f"@\t{c}")
             loose = [w for (w, _), g in zip(words, got) if g is None]
             if loose:  # OCR words the reading has no row for
@@ -403,7 +438,7 @@ def align(json_dir: str, work_dir: str, tsv_dir: str, db_path: str, csv_path: st
                     lines.append(f"U\t{ids(real)}\t" + " ".join(w["text"] for w in real))
                     stats["unread"] += [w["text"] for w in real]
             for i, r in enumerate(rows):
-                mine = [w for (w, _), g in zip(words, got) if g == i]
+                mine = [w for (w, _), g in zip(words, got) if g == i] + r["extra"]
                 if r["kind"] == "U":
                     stats["bad"] += 1
                     lines.append(f"U\t{ids(mine)}\t{r['text']}")

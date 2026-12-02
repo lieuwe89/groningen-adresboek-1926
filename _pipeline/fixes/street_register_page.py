@@ -107,7 +107,7 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
 
     db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
-    have = {r[0] for r in db.execute("SELECT pand_id FROM buildings")}
+    have = {r[0]: r[1:] for r in db.execute("SELECT pand_id, centroid_lat, centroid_lng FROM buildings")}
     index, panden = {}, {}
     for f in json.loads(Path(geojson_path).read_text(encoding="utf-8"))["features"]:
         p, g = f["properties"], f["geometry"]
@@ -129,13 +129,17 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
                 "address_count": p.get("address_count", 0), "bouwjaar": p.get("bouwjaar")}
 
     def expansion(occ: str) -> str:
-        """The glossary's expansion, else the one the book's other entries use most for this abbreviation."""
-        if occ.rstrip(".") in glossary:
-            return glossary[occ.rstrip(".")]
-        row = db.execute(
-            "SELECT occupation_expanded FROM entries WHERE rtrim(occupation, '.') = ? AND occupation_expanded <> '' "
-            "GROUP BY 1 ORDER BY count(*) DESC LIMIT 1", (occ.rstrip("."),)).fetchone()
-        return row[0] if row else occ.rstrip(".")
+        """What the book's other entries write for this abbreviation when they agree (5 or more, 4 in 5 the same);
+        else the glossary; else what most of them write. A rare abbreviation's majority is often wrong
+        ("Leer. M.T.S." as Leerling)."""
+        occ = occ.rstrip(".")
+        uses = db.execute(
+            "SELECT occupation_expanded, count(*) FROM entries WHERE rtrim(occupation, '.') = ? "
+            "AND occupation_expanded <> '' GROUP BY 1 ORDER BY 2 DESC", (occ,)).fetchall()
+        total = sum(n for _, n in uses)
+        if total >= 5 and uses[0][1] >= 0.8 * total:
+            return uses[0][0]
+        return glossary.get(occ) or (uses[0][0] if uses else occ)
 
     for tsv in map(Path, tsvs):
         page = read_tsv(tsv)
@@ -189,7 +193,12 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
                 e["fingerprint"] = entry_fingerprint(e)
                 e["uid"] = f"{stem}:{len(rows):04d}"
                 used += e["word_ids"]
-                rows.append({**e, **location(s, e["address_full"])})
+                loc = location(s, e["address_full"])
+                if loc["pand_id"] and loc["geocode_type"] != "adres" and loc["pand_id"] in have:
+                    # The pand came from another entry at this address, whose own point may be a street or
+                    # town centre: the middle of the pand is where the entry is.
+                    loc["lat"], loc["lng"] = have[loc["pand_id"]]
+                rows.append({**e, **loc})
                 block["entries"].append(e)
             blocks.append(block)
 
