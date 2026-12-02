@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.30.12] — 2026-12-02
+
+### Changed
+- 1926: the three page-rewrite scripts (`_pipeline/fixes/2026-12-02-pagina-0696.py`, `-0697.py`, `-0698.py`) pick the person of an entry with the comparison of `cluster_persons.py`, so a title in the initials no longer starts a new person when a page is applied again. `apply` now needs `cluster_persons.py` next to the script on the target host. No data changed.
+
 ## [0.30.11] — 2026-12-02
 
 ### Fixed

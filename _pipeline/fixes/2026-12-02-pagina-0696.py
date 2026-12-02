@@ -19,7 +19,7 @@ while nobody edited the page: apply stops if the target has an override, an
 edit or a flag on it.
 
   build:  python3 2026-12-02-pagina-0696.py build <local.sqlite> <buildings.geojson> <page.json> <payload.json>
-  apply:  python3 2026-12-02-pagina-0696.py apply <target.sqlite> <json_dir> <overrides_dir> <payload.json>   (stdlib only)
+  apply:  python3 2026-12-02-pagina-0696.py apply <target.sqlite> <json_dir> <overrides_dir> <payload.json>   (stdlib and cluster_persons.py)
 """
 from __future__ import annotations
 
@@ -31,6 +31,9 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+# The person comparison of the whole book. On another host: copy cluster_persons.py next to this script.
+sys.path[:0] = [str(HERE.parent / "scripts"), str(HERE)]
+from cluster_persons import same_person, split_title  # noqa: E402
 STEM = "1769_19525-1926_0696"
 TSV = HERE / "2026-12-02-pagina-0696.tsv"
 COLUMN_X = {1: (190, 718), 2: (722, 1260), 3: (1264, 1778)}  # px on the scan, between the gutters
@@ -195,14 +198,15 @@ def person_for(conn: sqlite3.Connection, r: dict, page_id: int, before: dict) ->
     if r["entity_type"] or not r["name"]:
         return None
     key = (norm(r["name"]), norm(r["initials"]))
+    # same_person reads (id, name, initials, occupation, street, number, pand, name_prefix); the id is not used.
+    me = (None, r["name"], r["initials"], r["occupation_expanded"], r["address_street_expanded"],
+          r["address_number"], r["pand_id"], r.get("name_prefix"))
     for c in conn.execute(
-            "SELECT person_id, name, initials, occupation_expanded, address_street_expanded, address_number, pand_id "
-            "FROM entries WHERE name = ? AND person_id IS NOT NULL AND page_id <> ? ORDER BY person_id",
+            "SELECT person_id, name, initials, occupation_expanded, address_street_expanded, address_number, pand_id, "
+            "name_prefix FROM entries WHERE name = ? AND person_id IS NOT NULL AND page_id <> ? ORDER BY person_id",
             (r["name"], page_id)):
-        if (norm(c[1]), norm(c[2])) == key and (
-                (norm(c[3]) and norm(c[3]) == norm(r["occupation_expanded"]))
-                or (norm(c[4]), norm(c[5])) == (norm(r["address_street_expanded"]), norm(r["address_number"]))
-                or (c[6] and c[6] == r["pand_id"])):
+        # A title is not part of the initials: "Wed. F." here is "F." with prefix "Wed." in the name register.
+        if norm(c[1]) == key[0] and split_title(c[2])[0] == split_title(r["initials"])[0] and same_person(c, me):
             return c[0]
     if (*key, norm(r["address_number"])) in before:  # the person this entry had before the rewrite
         return before[(*key, norm(r["address_number"]))]
