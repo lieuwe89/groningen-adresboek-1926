@@ -2,7 +2,8 @@
 """
 Apply entry corrections from a CSV the way the admin PATCH does
 (app/api/admin/page/[stem]/entry/[idx]/route.ts), without the web login:
-override file + DB fields + address_full + location + searchable_text + FTS.
+override file + DB fields + address_full + location + building counts +
+searchable_text + FTS.
 
 CSV columns: stem, idx, then any of address_street, address_number,
 name_prefix, initials, name, occupation. Empty = unchanged, NULL = clear.
@@ -129,6 +130,13 @@ def merge_same_persons(db: sqlite3.Connection, stable_ids: set[str]) -> list[lis
     return merged
 
 
+def recount_buildings(db: sqlite3.Connection, pand_ids: set) -> None:
+    """buildings.entry_count for panden that lost or gained an entry."""
+    for pid in pand_ids - {None}:
+        db.execute("UPDATE buildings SET entry_count = (SELECT count(*) FROM entries WHERE pand_id = ?) "
+                   "WHERE pand_id = ?", (pid, pid))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("csv", type=Path)
@@ -145,6 +153,7 @@ def main() -> None:
     now = datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
     pages: dict[str, list] = {}
     overrides: dict[str, dict] = {}
+    pands: set = set()
 
     for r in rows:
         stem, idx, sid = r["stem"], int(r["idx"]), f"{r['stem']}:{r['idx']}"
@@ -170,6 +179,7 @@ def main() -> None:
         new["searchable_text"] = searchable_text(new)
         new["edited_at"] = now
         changed = [c for c in new if new[c] != old[c]]
+        pands |= {old["pand_id"], new["pand_id"]}
         print(f"{sid:28} {old['address_full']!s:24} -> {new['address_full']:36} pand {old['pand_id']} -> {new['pand_id']}"
               f"  [{', '.join(c for c in changed if c not in ('edited_at', 'searchable_text'))}]")
         db.execute(f"UPDATE entries SET {', '.join(f'{c} = ?' for c in changed)} WHERE stable_id = ?",
@@ -182,6 +192,7 @@ def main() -> None:
                 db.execute("UPDATE persons SET canonical_address = ?, canonical_pand_id = ? WHERE id = ?",
                            (addrs[0][0], addrs[0][1], old["person_id"]))
 
+    recount_buildings(db, pands)
     for g in merge_same_persons(db, ids):
         print(f"merge persons {g[1:]} -> {g[0]}")
 
