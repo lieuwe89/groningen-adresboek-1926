@@ -191,7 +191,7 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
         key = skey(name, name_expanded)
         return key if key in expanded else None  # a street of the name register; not the advertisement line
 
-    seq, printed = [], defaultdict(Counter)
+    seq, printed, scan_read = [], defaultdict(Counter), set()
     for num in range(FIRST, LAST + 1):
         stem = f"{BOOK}{num:04d}"
         path = Path(json_dir) / f"{stem}.json"
@@ -199,7 +199,10 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
             "SELECT e.*, p.stem FROM entries e JOIN pages p ON p.id = e.page_id "
             "WHERE p.stem = ? AND p.section = 'street_register' ORDER BY entry_index", (stem,))]
         if rows and path.exists():
-            seq += reading_order(rows, json.loads(path.read_text(encoding="utf-8")), num, heading_key)
+            page = json.loads(path.read_text(encoding="utf-8"))
+            if "_last_street_reading_order" in page:  # written by street_register_page.py: streets are the scan's headings
+                scan_read.add(stem)
+            seq += reading_order(rows, page, num, heading_key)
         for r in rows:
             if r["pand_id"] and r["address_street"]:
                 printed[skey(r["address_street"], r["address_street_expanded"])][r["address_street"]] += 1
@@ -233,7 +236,9 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
         state = "linked" if r["pand_id"] else ("no number" if not it["n"] else "street" if own else "no street")
         new, source = None, ""
         if state in ("street", "no street") and key and cls in ("twin", "twin-multi", "twin+heading"):
-            if own and own != key and family(own, key):
+            if own and own != key and r["stem"] in scan_read:
+                cls = "street from the scan stays"  # e.g. heading Noorderbinnensingel, name register "Binnensingel"
+            elif own and own != key and family(own, key):
                 cls = "own-street-family"  # e.g. own Verlengde X, twin X: the entry's own street stays
             elif not (expanded_streets(key) & bag_streets or ENDINGS.search(key) and sum(expanded[key].values()) >= 3):
                 cls = "street name unclear"
