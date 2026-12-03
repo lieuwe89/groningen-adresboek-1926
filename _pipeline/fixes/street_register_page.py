@@ -345,6 +345,9 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
                     (pid, b["geometry"], w, s, e, n, (s + n) / 2, (w + e) / 2, b["address_count"], b["bouwjaar"]))
             conn.execute("UPDATE buildings SET entry_count = (SELECT count(*) FROM entries WHERE pand_id = ?) "
                          "WHERE pand_id = ?", (pid, pid))
+        # A pand that only the old, wrong entries stood on: the map draws every building in the table.
+        marks = ",".join("?" * len(pands))
+        conn.execute(f"DELETE FROM buildings WHERE entry_count = 0 AND pand_id IN ({marks})", [*pands])
 
     page["streets"] = payload["streets"]
     last = payload["streets"][-1]
