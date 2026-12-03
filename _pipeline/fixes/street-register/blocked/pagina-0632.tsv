@@ -1,0 +1,142 @@
+# Page 0632 (printed p. 628), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	194-726,726-1264,1264-1809
+X	1-14,721-730	page number, header, footer
+S		Boteringestraat (Nieuwe)	Nieuwe Boteringestraat
+@	1
+E	15	16-20,38	98a	J.	Vos	Gross. Electr.- en motorart.			
+E	43	44-46,50	100-100a	H. F.	Nissink	Manufacturen.			
+E	56	57-61,68	102	J. A. v. d.	Meché	Kruidenierswaren.			
+E		78-80	102	H.	Klären	Winkelbed.			
+E		88-92,104	102	A. v. d.	Hende	Winkeljuffrouw.			Mej.
+E	111	112-114	102a	A.	Lieuwma	Rijksambt.			
+S	133-134	Boteringestraat (Oude)	Oude Boteringestraat
+L	142-146,156-158	Loopt van Groote Markt N.Z. tot Nieuwe Boteringestr.
+E		170-173	1	T. W.	Beerta	Sigarenmagaz.			
+E		188-193,200	1	M. L. v. d.	Berg	Onderwijzeres.			Mej.
+E	214	211-213	3	G.	Datema	Oesterhandel.			
+E	220	221-225	3a	F.	Koopmann	Manuf. en gros.			
+E	234	235-238,243	5	G. B.	Croese	Maison „Coiffure”.			
+E		254-257,266	5	G. van	Dijken	Dameskapster.			
+E		276-277	7	A.	Heeres				
+E	283	284-287	9	H.	Medendorp	Café Rest.			
+E	302	297-301,308	11		Kant. en mag. D. Leefsma	manufacturen.		org	
+E	318	319-320,329-333	11a	Alb.	Hahn	Dir. fa. E. D. Kunst.			
+E		341-343,353-354	11a	J.	Kuiper	Piano Onderw.			Mej.
+E		364-366,369-370	11a	P.	Kerber	Leeraar Moderne Talen.			
+E	381	378-380	13	Ph.	Knorringa	Pelterijen.			
+E	390	391-394,404	15	M.	Vos	Dameshoeden.			Mej.
+E		414-416	15	M.	Vos				Mej.
+E		427-430	15	A. van	Dokkum	Leeraar.			
+E		441-444	15	J. v.	Bussel	Handelsreiz.			
+E	452	453-455	15a	K.	Mekkering	Werkman.			
+E	461	462-465,476	17		Mesdag & Zonen	Effect.- Kant.		org	
+E	490	487-489	19		Kantoor Gem. Belastingen			org	
+E		497-499	19	D.	Smit	Concierge.			
+E	516	512-515,523	21	R.	Eekhoff	Kinderspeelgoederen.		org	Fa.
+E		532-534	21	J. Th.	Eekhoff				
+E		543-545	21	A.	Eekhoff				Mej.
+E	560	556-559,572	23		Kantoor Handels en Landbouwbank			org	
+E		580-582	23	H.	Hartzema	Concierge.			
+E	584	585-587	23a	J.	Bleeker-Evers				Mevr.
+E	602	603-606	25	Ph. van	Dam	Arts.			
+E	624	617-622	27	H. W. H.	Mulder	in Effect			
+E		629-632,639-640	27		Mulder & Sibinga	In Effecten.		org	Fa.
+E		648-653	27	C. A. J. M.	Meddens				Mej.
+E		660-662	27	J.	Hulst				Mej.
+E	676	671-675	29	A. C. de	Regt				Ds.
+E	679	682-686,697-698	31	F. v. d.	Ploeg	Doopsgez. Predik.			Ds.
+E		710-716,719-720	31	E. A. M. v. d.	Ploeg	Leerares M.-O.			Mej.
+@	2
+E	27	28-29	33		Doopsgezinde Kerk			org	
+E	30	31-33	35	J.	Faber	Koster.			
+E		39-41	35	L. H.	Deelman				
+E		47-49	35	J.	Deelman				Mej.
+E	51	52-55	37	T. H.	Hummelen	Notaris.			
+E	69	70-73	37a	A. B.	Bleeker				Mej.
+E		81-83	37a	A.	Lagro				Mej.
+E	99	100-103	39	A. B.	Meijer	Emer.-Pred.			
+E		106-110	39	C.	Meijer	Cand. Ned. Lett.			
+E	123	119-122	41	J. de	Boer	Banketbakker.			
+E	129	130-132,138-140	43		Kantoor Belastingen, Invoerrechten en Accijnzen			org	
+E	152	153-155,162-165	45-45a	And.	Krammer	Tricot. en Modeart. en gros.			
+E	181	174-180,194-197	47	F. de	Vries	(Fa. J. J. Oltmans), Electr. Techn. Bur.			
+E	201	202-205,216	49		Menco en Co.	Confectiefabriek.		org	Fa.
+E		226-228	49	M.	Rozeveld				Wed.
+E	239	240-242,250	51		Bijkant. Haagsche Verz. Sociëteit			org	
+E		258-260	51	H.	Frinking	Directeur			
+E	272	268-271,278	53	H.	Legger	Dir. Bijkantoor „Vesta".			
+E		288-292,303-305	53		Kant. P. J. Wijk Szn.	Comm. in Effecten.		org	
+E	309	310-313	55	Antje	Lentz	Boekh.			Mej.
+E		321-324	55	J. M.	Lentz	Agenturen.			
+E		334-337	55	W. H.	Pothoff—Hulst				Mej.
+E	348	344-347	57		Mag. Sips en Moolenaar			org	
+E		355-358,367	57		Smit & Co's Bouwbureau (Kantoren)			org	
+E		371-373	57	G.	Maathuis				Wed.
+E	382	383-385,395-398	57a	S. W.	Moolenaar	Hoofd Insp. van Pol.			
+E	408	405-407	59	J.	Dado				Wed.
+E	421	417-420	61	H. M.	Adema	Behanger.			
+E	431	432-434,445-446	63		Belastingkantoor (Rijks directe belastingen)			org	
+E		456-459	63	R. H.	Verhallen	Concierge.			
+E	470	466-469	65	J. G.	Hoetink	Notaris.			
+E		477-482,491-492	65	J. A.	Popma	Cond. El. Tr. en Huisbew.			
+E	510	500-505,517	67	H. en M.	Plaat	Dameshoeden.		org	Firma
+E		524-527	67	E. F. de	Maar				
+E		535-539	67	T. Z. de	Maar				Mej.
+E	551	547-550	69	W.	Schutter				Prof. Dr.
+E	571	566-570,577-579	71		Maatsch. tot aanleg en exploitatie v. Laagspanningsnetten			org	
+E	588	589-593	71a	B. J. de	Vries	Huisbew.			
+E	597	598-601,615-616	73		Kant. Ziekte en Ongevallen verg. „Labor"			org	
+E		627-628,636-638	73		Acc. Bureau Bouwman en Houttuin			org	
+E		645-647,659	73	H. M.	Noordberger	Huisbew.			
+E	667	668-670,680-681	75	C.	Procee	Boekhouder en Hoedenmag.			
+E	693	694-696	75a	J.	Fekkes	Timmerman.			
+E	706	707-709,718	77	B.	Bisschop	Sigarenmag., Handelsr.			
+@	3
+E	21	22-26,34-37,42	79		Van Eijle en Ruygers, Staal en Gereedsch. H. Dijkinga, Filiaalhouder,			org	
+E	62	63-67	2		Ass. Kant. Jorrit de Jong			org	
+E		74-77	2		Acc. Kantoor Cor. Visser			org	
+E	84	85-87	2a	A.	Kolen	Schaftkelder.			
+E	93	94-98,105	4	F.	Bolt (Joh. Crebas)	Luxe-Broodbakkerij.		org	Fa.
+E	115	116-118	4a	F.	Bolt				Wed.
+E	128	124-127	6		Bureel Ingenieur d. Telegr			org	
+E	141	135-137	8	R.	Reitsema	Coiffeur.			
+E	151	147-150,159-161	10	Joh.	Bachmann	Piano-, Orgel- en Vioolhandel.		org	Fa.
+E		166-169	10	C. N. A.	du-Mée				
+E	187	182-186,198-199	12		Kantoren N. V. Erv. P. Noordhoff's Uitgeverszaak			org	
+E	215	206-210,217-219	14	L. van	Poppel	Lingeriesmag. „'t Spinnewiel".			Mej.
+E	229	230-233	14a	H. R.	Nanninga	Musicus.			
+E	244	245-249	16	N. G. van	Baarlen				Wed.
+E		251-253	16	H.	Reijdon	Handelsagent.			
+E	267	261-265,273-275	18	W. J. M.	Weersma	Adv. en Proc.			Mr.
+E		279-282,293-296	18		Kant. Mrs. Weersma en Rood, Advocaten en Proc			org	
+E	306	307	18a		Pakkelder			org	
+E	314	315-317,325-328	20	Salko	Polak	Koopman, zie firma M. Polak.			
+E	338	339-340	22		Dames Piel				
+E	349	350-352	22a	J.	Drent	Portier.			
+E	363	359-362,368	24		Kantoren J. B. Wolters, Uitgevers-Mij.			org	
+E	374	375-377,386-389	26		Piano- en Orgelhandel v/h. H. P. Steenhuis			org	
+E		399-403	26	I. R.	Oosterheert	Dir. N.V.			
+E	413	409-412	28	J.	Schaank Fzn.	Boekh.			
+E	422	423-426	28a	K. S.	Blaauw	Kleermaker.			
+E	435	436-440,447-451,460	30	J.	Steenkamp & Zn	Handel in Leder en Schoenmakersfournituren.		org	Firma
+E	475	471-474	32	D. H.	Wachters	Arts.			
+E		483-486	32	S.	Polak	Correspond.			Mej.
+E		493-496	32	S. van	Rein				Mej.
+E	511	506-509,518-522	34		N.V. Mij. van Woninginricht. vh. D. T. Rodenberg			org	
+E	528	529-531	34a	D. P.	Rodenburg				
+E	546	540-542	36	H.	Kasemir	Concierge.			
+E	552	553-555	38		Paleis van Justitie			org	
+E	561	562-565,573-576,583	40-40a	C. de	Breet-Jansen	Plisseer en Stofknoopenfabriek.		org	Firma
+E	607	594-596	42	M.	Feenstra	Tandarts.			
+E	623	608-614,625-626,633-635	44	A. W. L.	Tjarda v. Starkenborgh Stachouwer	Comm. der Koningin.			Jhr. Mr.
+E	654	641-644	46	P. B.	Kramer	Fotograaf.			
+E	658	655-657,663-666,677-678	48	Frans	Vos	Schrijfmach., Copiëer en Rep. inrichting en Kantoorbeh.			
+E	687	688-692	50	D. J.	Brukker	Oogarts.			Dr.
+E	699	700-705,717	52	R. J.	Bos	Firmant Bos en Meijering.			

@@ -1,0 +1,155 @@
+# Page 0744 (printed p. 740), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	214-772,772-1291,1291-1862
+X	1-15,639-648	page number, header, footer
+S		Pelsterstraat	Pelsterstraat
+@	1
+E	23	24-27	48		Magaz. v. Gebr. Schäfers			org	
+E	37	38-40	50-50a	H.	Hansma	Boekb.			
+E	48	49-51	52-54		Magazijn Gebr. Schäfers			org	
+E	59	60-62,67	56	J. J.	Struivenberg	Handelsreiziger.			
+E	75	76-79	58-60		Glaspakh. v. K. Last			org	
+E	87	88-92,100-101	62	E. J.	Frank	Huish. art. en Gros.			
+S	119-120	Pelsterstraat. (Kleine)	Kleine Pelsterstraat
+L	124-126,133-134	Loopt van Heerestraat tot Pelsterstraat.
+E	152	153-156	1a	L. H.	Dreise	Fotograaf.			
+E		162-164	1a	P.	Walles				Wed.
+E	171	172-175,184-185	3		„Capi” (Ivens & Co.)	Fotografie-art., enz.		org	
+E	192	193-195	3a	J.	Thie	Bedrijfschef.			
+E	207	208-212,223	3b	N. W. v.	Eelen	Damesmodeartikelen.			
+E	234	235-237	5-5a	E.	Taai—Luigies				Wed.
+E		248-251	5-5a	P.	Luigies	Azijnfabr.		org	Fa.
+E		255-258	7	T. P.	Vos	Bronwaterhandel.			
+E		267-269	9		N.-Ned. Hypotheek Bank			org	
+E		276-277,286-287	9		Nederl. Middenstands Hypoth. Bank			org	
+E		294-296	9		De Nederl. Spaarbank			org	
+E		301-302,311-312	9		Bijkant. Veendammer Hypotheek Bank			org	
+E	325	326-328	2	A.	Baulig	Caféhouder.			
+E	332	333-334	4		Hotel „Friesland”			org	
+E		340-342	4	G.	Reitsma	Hotelh.			
+E	352	345-349	6	J. v. d.	Tuuk	Rijwielmag.			
+E		358-360	6	F.	Kooy	Kantoorbed.			
+E	374	367-370,379-380	8	H. L.	Kroon	Schoenenmag. en Schoenm.			
+S	393	Peperstraat	Peperstraat
+L	407-409,417-419	Loopt van Poelestraat tot Kl. Peperstraat.
+E		436-438	1	A.	Koster	Manufacturen.			
+E	446	447-451	1a		Gebr. de Jong	Tailleurs.		org	Fa.
+E		460-462	1a	R. de	Jong				
+E	465	466-471	3a	B. S.	Dicker	Hfd. e. Sch.			
+E	478	479	5		Bergplaats			org	
+E		489-495,501-505	7	G. J. F.	Wald	Firma A. Wald & Zn., Gross. in Manufact.			
+E		514-516	7	H. L.	Wald				
+E	527	521-525	9	J. Ch.	Gramberg Jr.	Stucad.			
+E	536	537-539	9a	E.	Pinto				Wed.
+E		548-549	9a	H.	Hart				
+E	556	557-561,569-572,578-579	11		Kantoor en Magazijn J. v. Geuns en Co.	Grossiers in Vitrages.		org	
+E	587	588-591,599	11a	R. v.	Adelsberg	Fotograaf.			Mej.
+E		609-611	11a	K.	Berkelo	Dansleeraar.			
+N	619	13
+E	626	627-630,638	13¹		Bond van Orde door Hervorming			org	
+@	2
+E	16	17-20	13²		Pettenfabr. v. E. Weeber			org	
+E	32	33-36	15	D.	Roos Czn.	Vitrages.			
+E		44-47	15	B. S.	Koets	Chef.			
+E	63	55-58,66	17	B. G.	Tammes	Chocoladefabriek.		org	Firma
+E	80	71-74,84-86	19		Bouwes & Wijk	Commissionnairs in Effecten.		org	
+E		97-99	19	A. L.	Bouwes				
+E	106	107-109	21	Johs.	Prummel	Architect.			
+E	113	114-118,121	23-25		Ten Have en Mekel	Bakkersartikelen.		org	Firma
+E		129-132	23-25	J. J.	Wibbelink				Wed.
+E	142	138-141,146-148	27		Mag. van Joh. Straatman	Heerenmodeart. en gros.		org	
+E		157-161,170	29		Kantoor van Fr. de Boer	Deurwaarder.		org	
+E	179	180-183	29a	C. T.	Bos	Schilder.			
+E	188	189-191	29b	F.	Nienhuis				Wed.
+E	206	196-200	31		Autogarage van E. H. Vos			org	
+E	219	220-222	31a	E. H.	Vos				
+E	233	224-228	33		Autogarage van E. H. Vos			org	
+E	240	241-244	33a	J. R.	Kolman	Chauffeur.			
+E		252-254	33a	F.	Smit	Kleerm.			
+E		262-266,275	33a		Kantoor Best.bond v. d. Kleedingind			org	
+E	281	282-285	35	P. v.	Hogen	Monteur.			
+E		291-293,300	35	A. v.	Hogen—Venema	Verloskundige.			
+E	307	308-310,316	35a	J.	Hiemstra	Bestuurder Kleedingind.			
+E	320	321-324	39	N. C.	Ris	Caféhouder.			
+E	335	336-339,343-344	2	P. E. M.	Teenstra	Med. Stud.			
+E	353	354-357	4	B. A.	Broek	Barbier.			
+E		361-363	4	P.	Buisman	Stuurman.			
+E	375	376-378	6-6a	H.	Welp	Wagenm.			
+E	381	382-387	8-8a	Th.	Alma	in Bier en Lim.			
+E	388	389-392,397-400,405-406	10		Kantoor en Magazijn van J. Koopman in Rijwielen en Onderdeelen			org	
+E	414	415-416,425	10a	E.	Nijholt	Auto-Reparateur.			
+E	430	431-435	12	J. v. d.	Meer	Café.			
+E	441	442-444	12a		Sigarenfabriek, P. Tinga			org	
+E	459	455-458,463	14	Th.	Kiers	Grossier in glaswerkenz			
+E	477	474-476	16	J.	Huisinga	Wijnhandel			
+E		484-488,499-500,512-513	16		De Cock & Cleveringa	Hoofdagentsch. Ferwerda en Tieman.		org	Fa.
+E	526	518-520	18	B.	Muda	Kruidenier.			
+E	532	533-535	18a	I.	Hilbrink				Mej.
+E		545-547	18a	T.	Huisinga				Mej.
+E		554-555	18a		Talens				Mej.
+E		567-568	18a		Poelman				Wed.
+E	580	577	20		Pepergasthuis-kerk			org	
+E	592	586	22		Pepergasthuis			org	
+E		596-598	22	J.	Smit	Huismeester.			
+E		604-608	22	A. M. ten	Tije				Wed.
+E		616-618	22	G.	Kerkstra				Wed.
+E		623-625	22	de	Graaff				Mej.
+E		635-637	22	T.	Barenbroek				Mej.
+@	3
+E		21-22	22	J.	Boddé				
+E		28-31	22	C. A.	Bentla				Mej.
+E		41-43	22	E. J.	Meijwes				
+E		52-54	22	D.	Boumann				Mej.
+E		64-65	22	H.	Posthumus				
+E		68-70	22	T.	Huisinga				Wed.
+E		81-83	22	J.	Pellig				Mej.
+E		93-96	22	H. de	Groot				Wed.
+E		102-105	22	T. de	Vries				Mej.
+E		110-112	22	H. P.	Hemmes				
+E		122-123	22	K.	Talens				
+E		127-128	22	G.	Hollenberg				
+E		135-137	22	J. van	Hoorn				
+E		143-145	22	P.	Wibbens				Wed.
+E		149-151	22	G.	Wibbens				Mej.
+E		165-169	22	A. v. d.	Schaaf				Mej.
+E		176-178	22	B.	Oosting				Mej.
+E		186-187	22	S.	Criens				
+E		201-205	22	H. v. d.	Kamp				Wed.
+E		213-218	22	W. J. A. H.	Uilkens				Wed.
+E		229-232	22	J. M.	Buining				Mej.
+E		238-239	22	A.	Boerma				
+E		245-247	22	H.	Walles				Wed.
+E		259-261	22	K.	Bange				Wed.
+E		270-274	22	S. van den	Bosch				Wed.
+E		278-280	22	W.	Hensen				Wed.
+E		288-290	22	M. J.	Elzer				
+E		297-299	22	N.	Koopmans				Mej.
+E		303-306	22	C. M.	Adriani				Wed.
+E		313-315	22	P.	Wilkens				Wed.
+E		317-319	22	A.	Ritter				Wed.
+E		329-331	22	W. P.	Albers				
+S	350-351	Peperstraat (Kleine)	Kleine Peperstraat
+L	364-366,371-373	Loopt van Oosterstraat tot Ged. Kattendiep.
+E		394-396	1	K.	Bossina Sr.				
+E		401-404,410-413,420-424,426-429	3		Verfmalerij v. K. Bossina. Holl. Agent. en Comm.- handel (Dir. M. C. Bossina & T. H. Guibal)			org	
+E	445	439-440,452-454	5		Import Japan-China Boerema en Spin			org	
+E		464,472-473	7		Handels-Maatschappij „Het Rubberhuis”			org	
+E	480	481-483,496-498	7a	H.	Smith G.zn.	Dir. „Het Rubberhuis”.			
+E	506	507-511,517	7b	J.	Spin	Fa. Boerema en Spin.			
+E	528	529-531	9	J.	Stadtman	Koetsier.			
+E	540	541-544	9a	G. J.	Westerhuis	Tailleur.			
+E	553	550-552	11	E.	Krijthe				Wed.
+E	562	563-566	11a	P. J.	Dado	Musicus.			
+E	573	574-576	11b	J.	Bosklopper	Gasfitter.			
+E	581	582-585	13	J.	Muda	Waschvr.			Wed.
+E		593-595	13	L.	Muda	Werkman.			
+E	600	601-603	13a	E.	Wubbena	Schoenm.			
+E	612	613-615	13b	J.	Derksma				Wed.
+E		620-622	13b	Th.	Wolf	Kleerm.			
+E	631	632-634	15		Openbare Lagere School			org	

@@ -1,0 +1,176 @@
+# Page 0795 (printed p. 791), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	78-613,613-1147,1147-1723
+X	1-14,765-772	page number, header, footer
+S		Winschoterdiep	Winschoterdiep
+@	1
+E	15	16-18	71a	B.	Riks	Schilder.			
+E		29-32	71a	J. H.	Katoen	Schilder.			
+E	51	43-46,52	73	H.	Hager	Agent Levensverzekeringmij.			
+E	62	63-66	73a	T. v.	Weerden	Kleerm.			
+E	85	86-88	75	D.	Smid	Boekbinder.			
+E	93	94-96	75a	J.	Smidt	Werkman.			
+E	105	106-108	77	J.	Krikken	Kruidenier.			
+E	115	116-118	77a	J.	Modderman				Wed.
+E	127	128-130	79a	P.	Mulder	Handelsreiziger.			
+E	140	141-143	79	H.	Marrink	Voerman.			
+E		151-155	79	E. J. R.	Beukema				Mej.
+E	175	167-170	81	K. v.	Slochteren	Voerman.			
+E	180	181-184	81a	F. A.	Fuchten				Wed.
+E	195	196-199,209	83	F. v.	Donderen	Brandstofhandel.			
+E	215	216-217,223-224	83a	W.	Hazekamp	Remmer N.S.			
+E	233	234-237	85	O.	Le Hei	Schoenmaker.			
+E	250	251-253	85a	O.	Zeeman	Werkman.			
+E	259	260-262	87	G.	Wetsema	Handelsagent			
+E	275	271-274	89	T. K.	Boersma	Bakker.			
+E	284	285-289	91a	A. v d.	Berg	Loopkn.			
+E	307	297-300	91	B. S.	Boekhoudt	Timm.			
+E		312-313	91	D.	Boekhoudt				
+E	324	325-327	93	H.	Hoogerman	Winkelier.			
+E	335	336-340	93a	G.	Tepper	Ag. v. Pol.			
+E		353-356	93a	E. de	Vries				Wed.
+E	364	365-368	95	A.	Bakker	Naaister.			Mej.
+E	377	378-381	95a	A. L.	Busscher	Werkman.			
+E	387	388-393	97	H. J. v. d.	Wal	Kleerm.			
+E	401	402-404	97a	H.	Schaap	Wijnkooperskn.			
+E	415	416-418	99	W.	Roossien	Kruidenier.			
+E	429	430-432	99a	M.	Dijkstra	Zilversmid.			
+E		442-445	99a	R. de	Wilde	Likeurstoker.			
+E	456	457-459	101	Jac.	Magnin	Agenturen.			
+E	463	464-466	101a	J.	Koning	Kleermaker.			
+E		477-479	101a	J.	Koning				Wed.
+E	489	490-492	103	G. van	Dam				
+E		497-500	103	K. de	Hoop	Turfventer.			
+E	513	514-517	103a	A.	Zweep Jzn.	Voerm.			
+E		522-523	103a	H.	Gras				
+E	532	533-536,547-550	105		Wagenhuis Firma v. d. Wolde & Zweep	Stalh.		org	
+E	557	558-561	105a	E.	Knol E.zn.	Timmerm.			
+E	571	572-575	107	B. G.	Veenker	Kleerm.			
+E	590	591-594,597	107a	J. v. d.	Boom	Timmermanskn.			
+E	607	608-610	109	G.	Winterwerp	Broodlooper			
+E	616	617-620,630	109a	J. F. B.	Koets	Meubelmakerskn.			
+E		643-647	109a	W. van	Elmpt	Baker			Wed.
+E	653	654-655	111	B.	Huiting				
+E		669-671	111	B.	Hoogerman				Wed.
+E	679	680-683	111a	J. R.	Nienhuis	Kleerm.			
+E		696-698	111a	G. v.	Ingen				
+E	699	700-702	113	J.	Holtkamp	Biljartm.			
+E	711	712-715	113a	J.	Boerema	Schrijv. Post.			
+E	721	722-723,730	115	P.	Rijnbergen	Timmermanskn.			
+E	743	744-747	115a	R. H.	Zielstra				Wed.
+E		752-754,759	115a	V.	Scherling	Naaister.			Mej.
+@	2
+E	19	20-22,33-35	117		N.V. Woning-inr. v/h. D. T. Rodenberg			org	
+E	39	40-42	117a	M.	Boorsma	Timmerm.			
+E	53	54-56	119a	J.	Naaijer	Bedrijfsleider.			
+E	67	68-71	121	H.	Oost	Schrijver Post.			
+E	78	79-84	121a	A. C.	Zwiersen	Ag. v. Pol.			
+E	98	99-101	123	D.	Buurman	Brievenb.			
+E	111	112-114	123a	G. J.	Kolenbrander				
+E	119	120-122	125	S.	Lemstra	Boekh.			
+E	131	132-136	125a	J.	Veen	Ag. v. Pol.			
+E	144	145-146	127	G.	Strabbing				
+E	156	157-160	127a	H. J.	Boon				Wed.
+E		171-174	127a	H. van	Aken				Wed.
+E	185	186-190	129	J. H. C.	Hesse	Pakhuiskn.			
+E	200	201-203	129a	D.	Bazuin	Kleermaker.			
+E	210	211	131		Pakhuis			org	
+E	218	219-221	131a	J.	Wijbrands	Pakh.kn.			
+E	225	226-228	133	E.	Hazenberg	Timmerm.			
+E	238	239-245	133a	H. J. H.	Polko	Ond. mach. S.S.			
+E	254	255-257	135	A.	Zoethout	Brievenbest.			
+E	263	264-266	135a	A.	Roze	Houtbewerker.			
+E		276-277,290	135a	H.	Schoenmaker	Winkelbed.			
+E	301	302-306	137	P. G. de	Lange	Mag.bed.			
+E	314	315-317	137a	J.	Muller	Schilder.			
+E	328	329-331	139a	K.	Rudolphus	Boekh.			
+E	341	342-346	141	E. J.	Fekkes	Werkm. N.S.			
+E	357	358	143		Cementfabriek			org	
+E	369	370-372,382	145	P.	Heslinga	Meesterkn. Cementfabr.			
+E	394	395-399	147	C. en K.	Kerstens				Gez.
+E		405-408	147	N. T.	Hoekstra				Wed.
+E	419	420-422	149	W.	Babtist	Loopkn.			
+E	433	434-436	151	H.	Moorlag	Werkman.			
+E	446	447-449	153	B.	Huisman	Hellingkn.			
+E		453-455	153	E.	Tuinema	Schilder.			
+E	467	468-470	155	L.	Beuving	Winkelier.			
+E	473	474-476	155a	L.	Steenstra	Colporteur.			
+E	485	486-488	155b	L.	Weis	Meubelmaker.			
+E	501	502-504	157	J.	Timmer	Werkman.			
+E	509	510-512	159	M. de	Wilde	"			
+E	524	525-527	161	G. de	Haan	"			
+E	537	538-540	163	D.	Mulder				Wed.
+E		551-555	163	T. v. d.	Veen	Werkman.			
+E	562	563-566	165	W. H. ter	Wiel	"			
+E	576	577-579	167	J.	Broers	Koopman.			
+E	586	587-589	169	K.	Hoekzema	Werkman.			
+E	598	599-602,611	171	H. F.	Noordbergen	Sigarenmaker.			
+E	621	622-625	173	A. ten	Hove	Werkman.			
+E	631	632-634	175	Y.	Heida	Werkman.			
+E	648	640-642	177	H.	Stiksma	Schoenm.			
+E	656	657-659	179	J.	Heerlien	Werkman.			
+E	660	661-663	181	J.	Zuidland	Werkman.			
+E	675	676-678	183	H.	Durville	Werkman.			
+E	690	691-695	185	P. v. d.	Wijk	Werkman.			
+E	703	704-706	187	H.	Schröder	Loopkn.			
+E	716	717-718,724-725	189		Stoomhoutzagerij Nanninga & Zonen			org	
+E	731	732-733	191	H.	Pantjes				
+E	734	735-738	193	D. de	Koe	Houtbewerker.			
+E	748	749-751	195	J.	Mulder	Houtzager.			
+E	760	761-763	197	G.	Vos	Scheepsbouwer.			
+@	3
+E	23	24-28	199		J. Vos & Zoon	Scheepsb.		org	
+E		36-38	199	C.	Bijmolen				Wed.
+E	47	48-50	201	W.	Johannes	Werkman.			
+E	57	58-61	203	T. J.	Kampstra	Werkman.			
+E	72	73-77	205		Scheepsw. J. Vos & Zn			org	
+E	89	90-92	207	H.	Kamps	Koemelker.			
+E	97	102-104,109-110	209	W. E.	Venema	Blokw. N.S.			
+E	123	124-126	211	P.	Tepper	Timmerman.			
+E	137	138-139	213	H.	Mekkering				
+E	147	148-150	215	J.	Mensinga	Chauffeur.			
+E	161	162-166	217	H. v. d.	Leest	Werkman.			
+E	176	177-179	219	A.	Pouwels	Werkman.			
+E	194	191-193	221	R.	Woltman	Werkman.			
+E	204	205-208	223	P.	Rose	Werkman N.S.			
+E	212	213-214,222	225		Dienstgebouw Spoorw.haven Staatsspoorw			org	
+E	229	230-232	227		Provinciaal Electr. Bedrijf			org	
+E	246	247-249,258	229		Gebouw Provinciaal Electr. Bedrijf			org	
+E	267	268-270	231	G.	Niehof	Monteur.			
+E	283	278-282,291-296	233	K.	Oosterhuis	Port. en Magazijnm. b. h. Prov. Electr. Bedr.			
+E		308-311	233	E. de	Wit				Wed.
+E	323	318-322,332-334	235	J. T. M.	Wijs	Bedrijfschef Prov. Electr. Bedrijf.			
+E	347	348-352	237	C. M.	Frings	Bedr. Ing.			
+E	359	360-363	241	P. J.	Kapiteins	Uitvoerder.			
+E	373	374-376	243	H.	Kamphuis	Melkventer.			
+E	383	384-386	245		Pakhuis J. Holwerda			org	
+N	400	247
+E	409	410-414	249	W. P. G.	Arends	Werkm.			
+E	423	424-428	251	W. v. d.	Meer	Werkm.			
+E	437	438-441	253	H. W.	Gerritsen	Mach.			
+E	450	451-452	255	J.	Eisinga				
+E	460	461-462,471-472,480-484	255¹-255²		Tankinstallatie N.V. „Acetylena”, Verkoopkant. der Kon. Ned. Petrol. Mij.			org	
+E	493	494-496	255³	H.	Wortman	Chef.			
+E	505	506-508	257	K.	Sinkgraven	Wachtp.SS.			
+E	518	519-521	259		Scheepswerf en Werkpl			org	
+E	531	528-530,541-546,556	261		Kant. N.V. Scheepswerf v/h. J. Th. Wilmink & Co.	Scheepsbouwmeesters.		org	
+E	567	568-570	263		Scheepswerf en Werkpl			org	
+E	580	581-585,595-596	265		Kantoor N.V. J. Drewes & Co.	Scheepsb.meesters.		org	
+E	603	604-606	265¹	J.	Petie	Magazijnkn.			
+E	612	613-615	267		Scheepswerf en Werkpl			org	
+E	626	627-629	269	A.	Berkenbosch	Monteur.			
+E	635	636-639	271	P. L.	Luider	Werkman.			
+E	649	650-652	273-275	J.	Nienhuis	Hellingkn.			
+E	664	665-668,672-674	277		Scheepswerf en werkn. v. J. Koster Hzn.			org	
+E	684	685-689,707	279		Kantoor van J. Koster Hzn. Scheepsbouwmeester			org	
+E	719	708-710,720	281	L.	Merhottein	Bedrijfschef Scheepswerf.			
+E	726	727-729	283	L.	Kannegieter	Hellingkn.			
+E	739	740-742	285	G.	Feil	Hellingkn.			
+E	755	756-758	287	J.	Hofman	Hellingkn.			
+N	764	289

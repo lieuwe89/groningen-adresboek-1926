@@ -1,0 +1,158 @@
+# Page 0668 (printed p. 664), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	205-736,736-1271,1271-1823
+X	1-14,737-746	page number, header, footer
+S		H. W. Mesdagstraat	H.W. Mesdagstraat
+@	1
+E	22	23-26	57	B. te	Velde				Wed.
+E	32	33-37,45-47	57a	R.	Nijboer Jr.	Adj. Accountant Dir. Bel.			
+E	50	51-53,62-64	59	H.	Hidding	Hoofdcomm. ter Directe Rijksbel.			
+E	81	82-85	2	A. G.	Nauta				Wed.
+E	90	91-94	4	A. v.	Dam				Wed.
+E	101	102-106	4a	R. v. d.	Linden	Boekh.			
+E		112-117	4a	H. A. v. d.	Linden	Agent.			
+E		119-124	4a	F. R. v. d.	Linden	Kant.b.			
+E	137	138-141	6	F. H.	Reijnders				Wed.
+E		149-150	6	A.	Bakker				
+E	154	155-158	6a	E. van	Zeilen	Boekhouder.			
+E		162-164	6a	G.	Buining				Mej.
+E	168	169-172	8	J. H.	Jager	Bouwkundige.			
+E	180	181-183	8a	H.	Pothoff	Schilder.			
+E	194	195-198,203-204	10		Kweekschool met den Bijbel voor Onderwijzers			org	
+E		217-221	10	W. v. d.	Veen	Concierge.			
+E	228	229-232	12	G. de	Vries				Wed.
+E		238-242	12	H. G. de	Vries	Vertegenw.			
+E		251-256	12	G. J. de	Vries	Med. Stud.			
+E		261-264	12	K. de	Vries				Mej.
+E	271	272-274	14	C.	Woldring	Handelsreiz.			
+E	280	281-284,298	14a	G. H.	Mulder	Hoofdcom. Posterijen.			
+E	308	309-311	16	A.	Diederich	Handelsr.			
+E	317	318-320	16a	A.	Kloppenburg				Wed.
+E		327-329	16a	F.	Homan				Wed.
+E		344-348	16a	S.	Wijbenga	Ap. Ass.			Mej.
+E	357	358-362,371	18	G. v. d.	Leeuw	Hoogleeraar.			Prof.
+E	382	383-387,397	18a	A. v. d.	Wissel-Kolk				Mevr.
+E	409	405-408	20	K. T.	Hofstede	Agenturen.			
+E	415	422-424	22	G. P.	Mulder				
+E	434	435-439	24	M. v. d.	Vleugel	Kaash.			
+E		447-449	24	W.	Post				Mej.
+E		464-466,472-473	24	A.	Koopmans	Biol. Stud.			Mej.
+E		484-488	24	A.	Kok	Biol. Stud.			Mej.
+E	500	501-504	26	S. M.	Polman				Wed.
+E		515-516	26		Dames Edens				
+E	524	525-527	28	R. J.	Croon				
+E	542	535-541	30	J. G.	Jordens	Leer. H.B.S.			
+E	553	554-558	32	B.	Symons	Hoogl.			Prof. Dr.
+E	566	567-570,577-580	34	A. A.	Ruding	Leer. M. O. Boekh.			Mej.
+E	589	590-593	34a	J.	Koning Jr.	Musicus.			
+E		602-605	34a	Th. J.	Janse	Assuradeur.			
+E	616	617-618	36	H.	Visser				
+E	628	629-631	36a	L.	Visser	Onderwijzer.			
+E	636	637-639	38	W. ten	Wolde				
+E	640	641-646	40	E. H.	Drenth	H. e. Sch.			
+E	659	654-658	42	P. P. v. d.	Meché				
+E	669	670-673	42a	C.	Ramaker	Leeraar Amb.			
+E	676	677-680	44	P. ten	Bos				Wed.
+E	684	685-686	44a	P.	Dijkhuis				
+E	692	693-695	46	W.	Nalis	Onderwijzer.			
+E	706	707-709	46a	H.	Rietmeijer				Wed.
+E	712	713-716	48	W. P.	Stikker				Wed.
+E	725	726-730	48a	J.	Elzer	Adj. Comm. Secr.			
+@	2
+E	27	19-21	50	W.	Grasmeijer	Boekh.			
+E		30-31	50	J.	Abels				
+E		43-44	50	H.	Christiaans				
+E	54	55-59,65-67	50a	G.	Ahrens	Leer. in Piano-, Orgel- en Harmonieleer.			
+E	72	73-75,78-80	52	J.	Erenstein	Vlasexport, Granen en Meel.			
+E	95	96-100,107	52a	R. A. de	Boer	Dir. Bioscoop.			
+E	108	109-111	52b	Jac.	Leefsma	Handelsag.			
+E	125	126-132	56	B. L.	Catz	Engrosh. in Kol. Waren.			
+E	142	143-148,153	58	J.	Sack	Bact. aan het Landbouwproefstation.			Dr.
+E	159	160-161	58a	K.	Meijer				
+E		173-174	58a	M.	Meijer				
+E		177-179	58a	G.	Meijer				Mej.
+E	189	190-193,205-207	60	E.	Wijnberg	Koopman in oude Metalen, enz.			
+E	212	213-216,226-227	60a	J. W.	Beekman	Dir. R.H.B.S.			Dr.
+E	234	235-237	62	B.	Vogelzang				Wed.
+E	246	247-250,265	62a	M. van	Heyningen-Nanninga				Wed.
+E		275-278	62a	H. S.	Bleeker				Wed.
+E	285	286-289	64	F.	Vaas	Rijks-Opz. Stoomw.			
+E	295	296-297	64a	I.	Nieborg				
+E		302-307,321-323	64a	L. W. F.	Wouda	Hoofdcomm. Prov. Griffie.			Mej. Mr.
+E	330	331-334	66	J. W.	Bakker				Wed.
+E	339	340-343	66a	H. H.	Ettema				Wed.
+E		353-356	66a	E. P.	Frölich	Onderwijzer.			
+E	366	367-370	68	H.	Bakker J.Wzn.	Granen.			
+E	377	378-381	68a	F. J.	Muller	Lederhand.			
+E	392	393-396,402-404	70	P. R.	Roelfsema R.zn.	Kalk en Zandst.fabrik.			
+E	416	417-421,430-433	70a	L. de	Vries	Dir. N.V. Verleur en de Vries.			
+E	443	444-446	72		Schoolgebouw Bijz. School			org	
+E	457	458-463	72a	L.	Huizenga	H. d. Bijz. Sch.			
+E	468	469-471	74	H.	Sulman				Wed.
+E	480	481-483	74a	W.	Kamminga	Chauffeur.			
+E	495	496-499	76	H. A.	Vegter	Kant.bed.			
+E	510	511-514	76a	J. A.	Polderman	Kant.bed.			
+E	520	521-523	78	C.	Hoekstra	Magazijnbed.			
+E	528	529-531	78a	W.	Dijkstra				Wed.
+E		547-552,562-565,573-576	78a	A. P.	Dijkstra	Leidster v. d. Moedercurs. v/d. Prov, Gron. Ver. Het Gr. Kruis.			
+E	584	585-588	80	W. J.	Ensdorff	Acc.			
+E	597	598-601	80a	C. G.	Ensdorff	Boekh.			
+E	610	611-615	82	C. J. de	Vries				Mej.
+E		619-624	82	M. E. de	Vries	Leerares.			Mej.
+S	650	Haddingedwarsstraat	Haddingedwarsstraat
+L	660-662,674-675	Loopt van Haddingestraat tot Folkingestraat.
+E	688	689-691	1-1a	G.	Zijlstra	Gisthandel.			
+E	696	697-701	2	D. S. de	Jong	Rijwielfab.			
+N	710	3
+E	717	718-720,732-736	4		Werkplaats voor rijwielen van D. S. de Jong			org	
+@	3
+E	15	16-18	4a	Th.	Kollé	Rijwielmaker.			
+E	28	29	6		Evangelisatielocaal			org	
+E	38	39-42	6a	N. v.	Dam	Handelsr.			
+E	48	49	6b		Pakhuis			org	
+E	60	61	8		Pakhuis			org	
+E	68	69-71,76-77	8a	G.	Ronner	Aannemer en Bouwkundige.			
+E	86	87-89	10	G.	Kuipers	Café-Rest.			
+S	118	Haddingestraat	Haddingestraat
+L	133-136,151-152	Loopt van Vischmarkt Z.Z. tot Nieuwstad.
+E		165-167	1		Limborgh Meijer				Mevr.
+E	175	176	1a		Pakkelder			org	
+E	184	185-188,199-202	5		N.V. Sajet- en Tricotagehandel v/h. B. Veldkamp			org	
+E	208	209-211	5a	F.	Brander	Magazijnbed.			
+E		222-225,233	7	D. S. de	Jong	Rijwielfabrikant.			
+E	243	244-245	9	A.	Barnstijn				
+E	257	258-260	9a	J.	Stern	Vertegenw.			
+E	266	267-270,279	11	H.	Meijer	Grossier in Sigaren.			
+E	290	291-294,299-301	11¹		Van Dam en Spoelma	Heeren Modes Engros,		org	
+E	316	312-315,324-326	13	M. A. J.	Brokken	Behanger en Stoffeerder.			
+E	335	336-338	15	S.	Bergsma	Wildhandel.			
+E	349	350-352	15a	G.	Kuizinga	Winkelbed.			
+E		363-365	15a	H.	Bergsma	Kleerm.kn.			
+E	372	373-376,388-391,398-401	17		Kantoor en magaz. N.V. Ver. Nederl. Rubberfabr. v/h. Firma Wilhelmy & Co			org	
+E	410	411-414	17a	W.	Reijenga Hzn	Chef.			
+E	425	426-429,440-442	17¹		N.V. Ned. Rubberfabr. v/h. Wilhelmi & Co			org	
+E	450-452	453-456,467	17¹a	R.	Reijenga	Piano Leerares.			Mej.
+E	474	475-479	19	J. W. v.	Dam	Handelsr.			
+E	489	490-494	19a	G. L. de	Haan				Wed.
+E	505	506-509	19b	J. A.	Uchtman	Corresp.			
+E	519	517-518	21		Luthersch Gasthuis			org	
+E		532-534	21	H.	Steinfort				Wed.
+E		543-546	21	H. M.	Borleffs				Mej.
+E		559-561	21	M.	Tiges				Wed.
+E		571-572	21	H.	Diephuis				
+E		581-583	21	L. van	Sluis				
+E		594-596	21	H.	Winterwerp				Wed.
+E		606-609	21	P. C.	Leinweber				Wed.
+E		625-627	21	J. A.	Drenkelfort				
+E		632-635	21	W. J.	Croese				Mej.
+E	651	647-649	23	J.	Gruppelaar	Koster.			
+E		652-653	23		Luthersche Kerk			org	
+E	668	663-667,681	25	A. C.	Schade v. Westrum	Predikant.			
+E	687	682-683,702-705,711	27		Bureel Rijkswaterstaat Hoofding. in het District Groningen			org	
+E		721-724,731	27	J.	Bolhuis	Huisbew. en Meterweger.			

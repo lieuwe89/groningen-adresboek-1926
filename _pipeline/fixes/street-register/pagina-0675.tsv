@@ -1,0 +1,156 @@
+# Page 0675 (printed p. 671), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	72-596,596-1124,1124-1699
+X	1-14,722-729	page number, header, footer
+S		Heereweg	Hereweg
+@	1
+S	18-19	Heereweg (Verlengde)	Verlengde Hereweg
+L	31-33,36-37	Loopt van Heereweg naar Assen.
+E		52-56	1	K. v. d.	Veen	Rijwielh.			
+E	67	68-71	1a	Ph. F.	Barlinckhoff	Boekh.			
+E	75	76-78,83	3	Jac.	Bisschop	Sig.mag. „Stadion”.			
+E	95	96-98,109-112	3a	F. S.	Ravenstein	Techn. Ambt. b/d. Genie.			
+E	118	119-122	5-5a	J.	Schalwald Jr.	Caféh.			
+E		136-138	5-5a	J.	Joze	Incasseerder.			
+E		139-142	7	E. G.	Borgman	Banketb.			
+N	153	7a
+E	163	164-165	9	J.	Tijmens				
+E	175	176-180	9a	J. v. d.	Wal	Meubelm.			
+E	193	194-199	11	A. P. ter	Cock	Electr. Art.			
+E		209-211	11	T.	Eelsema				Wed.
+E	224	225-227	13	K.	Zuidema	Bakker.			
+E		232-234	13	U.	Keegstra	Bakkerskn.			
+E	238	239-240	15		Filiaal „Albino”			org	
+E		247-248	15	D.	Doornbos				
+E	259	260-262	17	P.	Steenhuis	IJsfabr.			
+E	272	264-267	19	S. v.	Mesdag	Schoolarts.			
+E		284-287,290-292	19	T. v.	Mesdag	Adv. en Proc.			Mr.
+E	303	304-307,320-321	21	J.	Drent	Electr. Drukkerij en Papierw.fabriek.			
+E		330-331	21	S.	Jager				
+E	340	338-339	23	E.	Busscher				
+E	345	346-349	23a	G. A.	Nauta				Dr.
+E	350	351-353	25	D. K.	Beintema				
+E		375-378	25	K.	Beintema	Med. Stud.			
+E	385	386-387	27	K.	Bolwijn				
+E	404	395-397	29	J.	Arends	Caféhouder.			
+E	413	411-412	31	R.	Smeenk				
+E	419	420-425	33		Elect. Breiinr. J. E. v. Hasselt			org	
+E		429-433,435-438	33		Gron. Confectiefabr. J. E. v. Hasselt en L. Monasch			org	
+E	449	450-452	33¹	J.	Funcke	Concierge.			
+E	461	462-463	33a	S.	Aptroot				
+E	468	469-471	35	P.	Bügel	Manufacturen.			
+E	478	479-485	35a	M. G.	Boot				
+E	496	497-500,506	37	T. de	Jong	Oud-Schoolopziener.			
+E		517-520	37	P.	Westra	Med. Stud.			
+E	530	526-529	39	E. H.	Sprenger	Steenfabr.			
+E	537	538-540	41	J. W.	Bruns				
+E	557	551-556	43	M. A. v.	Melle				Wed. Dr.
+E		563-566,578-581	43	C. J.	Daubanton	Leerares H. B. S.			Mej.
+E	596	592-595,598	45	H. J.	Venema H.zn.	Bloemenmagaz.			
+E	608	609-611	45¹	K.	Jonkman	Vleeschh.			
+E		622-624	45¹	H.	Jonkman	Slagerskn.			
+E	635	636-638	47	P.	Vorenkamp				Wed.
+E	652	644-646,657	49	Rudolph v.	Eijnsbergen	Bontwerker.			
+E	666	667-671,680-681	51	W. v. d.	Woude	Winkelier en Caféh.			
+E	692	693-695	51¹	J.	Eitens	Koemelker.			
+E	699	700-704,720-721	53	S. J.	Weg	Goud, Zilver en Uurw.			
+@	2
+E	15	16-17	53a	G.	Homan				
+E	24	25-27	55	T.	Noorman	Coiffeur.			
+E		38-40	55	A.	Mekel				Mej.
+E	44	45-46	55a	P.	Homan				
+E	47	48-51,58-60	57	W. J. N.	Mulder	Timmerman en Aann.			
+E		72-74,84-86	57	R. J.	Mulder	N.V. Gron. Glasind.			
+E	91	92-94	59	A. T.	Meijer				
+E	100	101-104,117	61	W. H.	Kuiper	Paardenhandelaar.			
+E	123	124-130	61a	C. H. v. d.	Lely	Kapt. Inf.			
+E	143	144-146	63	H.	Harssema	Groentekw.			
+E	154	155-157	65	A.	Harssema	Veehand.			
+E	166	167-169	67	H.	Busscher	Voermanskn.			
+E	171	172-174	69	T.	Heikens	Stadsreiniger.			
+E	186	187-192	69¹	S. F. J. v.	Dijk	Loopkn.			
+E	202	203-208	69²	B. B.	Jonker	Ag. v. Pol.			
+E	220	221-223	69³	T.	Krul	Werkman.			
+E	230	231	71		School			org	
+E	236	237	77		Bergplaats			org	
+E	245	246	75		Politiepost			org	
+E	253	254-258	77	D.	Dijkema	Hoofd d. Sch.			
+E	268	269-271	79	H.	Boer	Caféh.			
+E	279	280-283	81	P. H.	Homan	Banketbakker.			
+E	293	294-297	81¹	H. J.	Meijer	Comestibl.			
+E	308	309-312,318-319	81a	E. E.	Boonstra	Leeraar Chr. Kweekschool.			
+E	325	326-329	81b	H. J.	Goedemoed	Tailleur.			
+E	334	335-337	83	J.	Arkema	Broodb.			
+E	354	355-357	83a	J.	Ekkelkamp	Letterzetter.			
+E	364	365-367	85	E. de	Schepper				
+E	370	371-374,384	85a	E. J. de	Schepper	Biljartfabriek.			
+E	398	399-403	87	P. v. d.	Wal	Manufact.			
+E	408	409-410	87a	C.	Labrée				
+E		415-418,427-428	87a	W. D.	Labrée	Klerk Gem. Financiën.			
+E	439	440-442,447-448	89		Apotheek en Drogisterij R. Oudman			org	
+E		457-460,466-467	89	A. F.	Prins— Berghuis	Apothekeres.			Mevr.
+E	475	476-477	89a	A.	Vorenkamp				
+E	491	492-495	91	A.	Wijn	Em. Predikant.			
+E	502	503-505,513-516	93	J.	Timmer	Asbestc.platen enz. Mij. en Houth.			
+E	522	523-525	95	J.	Korma	Schilderskn.			
+E	531	532-535,541-545	95¹		Kant. J. Timmer, Asbestc. platen enz. Mij en Houth			org	
+E	560	561-562	97	P.	Toxopeus				
+E	567	568-571	99	H. J.	Makken	Veehouder.			
+E	588	589-591	101	D.	Detmers				Wed.
+E	599	600-602	103	J.	Bronda	Rijwielh.			
+E	612	613-614	105	G.	Toxopeus				
+E	619	620-621	107	A.	Evenhuis				
+E	632	633-634	109	E.	Schuringa				
+E	647	648-651,658-659	111	D. H. van	Bruggen	Dir. Kistenfabr.			
+E	672	673-675	113	T.	Hofkamp				Wed.
+E		678-679	113	C.	Rode				
+E		688-691	113	M.	Prins	Onderw.			Mej.
+E		705-713	113	J. P. van den	Berg	Ess. v. d. Waarborg.			
+@	3
+E	20	21-23	115	Aug.	Behrens	Koopman.			
+E	28	29-30	117	A.	Wilphorst				
+E		34-35	117	J.	Buirma				
+E	41	42-43,57	119	Joh.	Boersma	Hoofd-Redact.			
+E	61	62-66	119a	J. P.	Felix Jr.				Ir.
+E	79	80-82	119b	H.	Oldenbanning				Mej.
+E	87	88-90,99	121	Sj.	Risselade—Hoogmei				Wed.
+E		105-108	121	M. J.	Risselade	Ingen.			
+E		113-116	121	G.	Risselade	Apoth.			Mej.
+E	131	132-135	121a	F. C.	Gerretsen				Dr.
+E	147	148-152	121b	J. F. A.	Rijkholt	Apoth.			
+E	158	159-162,170	123	A. E.	Mesdag	Schilderes.			Mej.
+E		181-185,200-201	123	A.	Mesdag	Ass. a. d. Openb. Leeszaal.			
+E	212	213-219,228-229,235	123a	C. J. G. v. d.	Kamp	Veearts-Keurm. Openb. Slachthuis.			Dr.
+E	241	242-244	123b	H.	Beins				Mej.
+E	249	250-252,263	125	E. M.	Wiersema	Graanfactor.			
+E	273	274-278,288-289	125a	C. v.	Bommel v. Vloten	Cand. Not.			
+E	298	299-302	125b	J. E. J.	Eybergen				
+E	313	314-317	127	A. van	Geuns	Fabrikant.			
+E		322-324,332-333	127	Joh. v.	Geuns—Weinberg	Leer. Lichaamsoef.			
+E	341	342-344	127a	R.	Bolt				Mr.
+E	358	359-363,368-369	127b	J. W. de	Vries	Direct. Gron. Bank.			
+E	379	380-383	129	H. K. J.	Timmer				
+E	388	389-394,405-407,414	129a	J. C. A.	Nieboer	Dir. N.V. Handelsmij. Nieboer en Lindenbergh.			
+N	426	131
+N	434	131a
+E	443	444-446	133	G.	Schaly				Dr.
+E	453	454-456,464-465	133a	T.	Boekholt	Insp. L. Onderw.			
+E	472	473-474	135	F.	Toren				
+E	486	487-490,501	135a	T. H.	Koning	Paardenhandelaar.			
+E	507	508-512,521	137	A. G.	Schoor	Dir. Gron. Zaadtelers-Ver.			
+N	536	137a
+E	546	547-550,558-559	139	G. J. H.	Groenman	Dir. „Edik".			
+E	572	573-577	141	C. E.	Grol	Manuf. Engros.			
+E	582	583-587,597	143	C. E.	Benjamins	Hoogl.			Prof. Dr.
+E	603	604-607,615-618	145	C. A.	Kingma	Dir. Fr.-Gron. Hyp. Bank.			Mr.
+E	625	626-631	147	F. M. Th.	Böhl				Prof. Dr.
+E	643	639-642,653-656	149	M. H.	Wiersema	Dir. Handels- en Landb. Bank.			
+E	660	661-665,676-677	151	J. F. van	Bemmelen	Hoogl.			Prof. Dr.
+E	682	683-687,696-698	153	P. J. v.	Oosten	Lid. Fa. J. Mössinger.			
+E	714	715-719	155	A. G. H.	Zeggelt	Dir.			

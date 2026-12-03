@@ -1,0 +1,155 @@
+# Page 0752 (printed p. 748), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	183-731,731-1274,1274-1821
+X	1-15,648-657	page number, header, footer
+S		Praediniussingel	Praediniussingel
+@	1
+X	48,63,88	53 72 39
+E		16-18	4-6	G.	Reitsma				Zuster
+E		35-37	4-6	M.	Eefting				„
+E		38-39	4-6	I.	Maring				„
+E		61-62	4-6	H.	Hettema				„
+E		73-74	4-6	C.	Afman				„
+E		76-77	4-6	C.	Ruitinga				„
+E		94-95	4-6	F.	Hannauer				„
+E		97-99	4-6	P.	Vierstra				Mej.
+E		110-112	4-6	J.	Danhof	Concierge.			
+S	130	Prinsenstraat	Prinsenstraat
+L	141-143,153-154	Loopt van Heerestraat tot Rademarkt.
+E		168-171	1	G. A.	Swarte				Mej.
+E	176	181-184,194	3		Werkpl. van S. Klugkist, Rijwielmaker			org	
+E	203	204-206	3a	A.	Haan				Wed.
+E		212-214	3a	S.	Klugkist	Rijwielhandel.			
+E	221	222-224	5-5a	E.	Ligthart	Caféhouder.			
+E	229	230-232	7	J.	Bleekman	Schoenm.			
+E	244	245-248	7a	A. L. M.	Schüler				
+E	259	256-258	9	J.	Levie				Wed.
+E	268	269-271	9a	T.	Wierenga	Bedrijfsleid.			
+E		281-283	11		Openb. Lagere School			org	
+E	288	289-291,298	13	F.	Folkers	Kruidenier Depôthouder.			
+E	310	306-309,319	15	H. P. J.	Konings	Kruidenier.			
+E	330	331-333	17	M.	Levit	Koopman.			
+E		338-342	17	J. v.	Hasselt	Koopvr.			Mej.
+E	347	348-351,356-357	19	E. M.	Simmeren	In Metalen.		org	Firma
+E		366-368	19	M.	Simmeren	Koopman.			
+E	375	376-380,382-385,392-394	21-23		Kant. en Pakh. v. Jozef Wijnberg & Co., Lompen en oude Metalen			org	
+E	404	405-407	25	R.	Boonsma	Werkman.			
+E	413	414	27		Pakhuis			org	
+E	419	420-422	29	J.	Pietens				Mej.
+E		437-439	29	J. L.	Overbeeke				
+E	448	449	31		Pakhuis			org	
+E	457	458-462	33	K. v. d.	Berg	Brandstofh.			
+E	467	468-472,480-484,492-493	35-37		Pakhuizen van Fa. I. v. Dam en Zn., In Lompen en Metalen			org	
+E	500	501-505,514-515	37a	I. van	Dam	In Ongeregelde Goederen.			
+E	516	517-519	39	J.	Huizinga	Werkman.			
+E	524	525-527	41	W.	Olthof	Boekbinder.			
+E	535	536-538	41¹	R.	Winters	Koopman.			
+E	545	546-549	41²	H. L.	Kruizenga				Wed.
+E	553	554	41³		Pakhuis			org	
+E	559	560-561	41⁴	F.	Koning				
+E	569	570-572	41⁵	T.	Weening	Werkman.			
+E	586	587-590	43	J. de	Waal	Werkman.			
+E	596	597-600	45	B. de	Boer				Wed.
+E	607	608-611	47	P. de	Bruin	Grondwerker.			
+E	621	616-619	49	B.	Weening	Werkvr.			Mej.
+E		638-639	2	J.	Wildervanck				
+E		647	4		Pakhuis			org	
+@	2
+E	24	19	6		Pakhuis			org	
+E		25-30,40-43	8		Werkpl. van H. K. Bol en Zn	Timmerm. en Aann.		org	
+E	49	50-53	8a	Herm. H.	Bol	Bouwk.			
+E	64	65-67	12	H.	Koetze	Schoenmaker.			
+E	78	79-83	14	A. A. van	Dam	Koopman.			
+E	89	90-93	16	M. de	Vries				Mej.
+E	100	101-109	18	J. en S. de	Lange	Kruideniersw. en Gedistill.			Gez.
+E		118-122,131	18		Werkpl. v. Joel de Lange	Fotograaf.		org	
+E	140	133-139,149-152	20	J. v. d.	Wijk & Zn	In Lompen en Metalen.		org	Wed.
+E	158	155-157	22	W.	Mulder	Werkman.			
+E	164	165-167	22¹	K.	Slemmer				Wed.
+E	180	177-179	24	B.	Hagenou	Werkman.			
+E	190	191-193	26	H.	Leenes	Kruidenier.			
+E	199	200-202,215	28-28a	J. C.	Kappenburg	Limonadefabr.			
+E	218	219-220	30-30a	J.	Hiekema				
+E		233-235	30-30a	J.	Lubbers	Werkman.			
+E	240	241-243	32	S.	Stevens				Wed.
+E		253-255	32	K.	Kroese	Schoenm.			
+E	267	262-266,277-280,292	34		Kantoor en Pakhuis van R. B. Jacobs	Lompen- en Metaalhandel.		org	
+E	297	294-296	36	J.	Wiersema	Werkman.			
+E	303	304-305	38	D.	Huizinga				
+E	315	316-318	38a	G.	Bos	Werkman.			
+E		322-324	38a	J.	Dieters	Sigarenmaker.			
+E	337	334-336	40	H.	Dijkman	Werkman.			
+E	343	344-346	42	F. J.	Eliëns				
+E		353-355	42	B.	Schaveling	Werkman.			
+E	362	363-365	42a	F.	Lommert	Werkman.			
+E		372-374	42a	A.	Tolhuis	Metselaar.			
+N	381	42b
+E	388	389-391	42c	A.	Muller	Werkman.			
+E	400	401-403	44	P.	Pultrum	Meubelm.kn.			
+E	409	410-412	46	M.	Hofman	Werkman.			
+E	426	423-425	48	J.	Hofman	Werkman.			
+E	433	434-436	50	H.	Hollander	Werkman.			
+E	443	444-447,455-456	52-54-56	A. A.	Rap	Logementh. en Caféhouder.			
+E	473	474	58		Pakhuis			org	
+E	478	479	60-62		Pakhuizen			org	
+E	488	489-491	60a	D.	Smit	Voerman.			
+E	506	507-509	64	H.	Troost	Kellner.			
+S	520	Prinsesseweg	Prinsesseweg
+L	528-531,543-544	Loopt van Albertine Agnesplein tot Wilhelminakade.
+E	562	563-565	11	G.	Terpstra	Boekh.			
+E	577	573-576	49	T.	Meier Hzn.	Handelsag.			
+E	582	583-585,601-603	49a	W. J.	Goedegebuure	Onderw. Doofst. Inst.			
+E	612	604-606	51	R.	Brinkman	Arts.			
+E	620	614-615	53	A.	Brinkman—Helmens				
+E	622	623-626	53a	J. de	Wilde	Rijks-Acc.			
+E	630	631-634	55	H. S.	Buiten	Boekh.			
+E	635	636-637,641-642	55a	J.	Maas	Bedrijfsl. Clichéfabr.			
+@	3
+E	20	21-23,31-34	55b	J. v.	Galen	Acc. Contr. Gem. Bel.			
+E	47	44-46	57	P.	Galis	Handelsr.			
+E	54	55-60	57a	J. de	Vries Jr.	Leer. Teek.			
+E	75	68-72	59	H. F. v.	Rosmalen				Wed.
+E	84	85-87,96	61	A.	Mensinga	Groentenh.			Wed.
+E	117	113-116	2³	J.	Hüskes	Bouwk. Opz.			
+E		127-129	2⁴	J.	Walvius	Assuradeur.			
+N	123-126	2⁵
+N	132	2⁶
+E	144	145-148	2⁷	I. J.	Oosterheert	Procur.h.			
+E	159	160-163,172-175	2⁷a	W. F.	Oosterheert	Dir. N.V. Wijnne & Barends.			
+E	185	186-189	2⁹	G. J.	Scholtens				Wed.
+E		195-198	2⁹	M.	Scholtens	Boekh.			Mej.
+E		207-211,216-217	2⁹	C. v. d.	Heiden—Scholtens	Beambte.			Wed.
+E		225-228	4	O. de	Vries	Onderw.			
+E	236	237-239	4a	K.	Dooijes	Handelsr.			
+E	249	250-252,260-261	4b	W. N.	Diepenheim	Ambtenaar N.S.			
+E	276	272-275,284-287,293	6	P.	Bosch	Maatsch. leider, Gen. Consut. Bur. v. Drankzuchtigen.			
+E	299	300-302	6a	P.	Prins	Boekhouder.			
+E	311	312-314,320-321	8	F.	Wiersum	Controleur „Gron. Bank”.			
+E	325	326-329	8a	S. J.	Rutgers	Ingenieur.			
+S	352	Pijpstraat	Pijpstraat
+L	358-361,369-371	Loopt van N. Ebbingestraat tot Ged. Boterdiep.
+E		386-387	1	L.	Arkema				
+E		395-399,408	1	L. J.	Lindeboom				Mevr. Wed.
+E		415-418	1	C. ten	Cate	Stud.			
+E	427	428-432,440-442	3	J. R.	Kuitert	Koperslagerij en Gasart.			Wed.
+E	454	450-453	5		Electr. Meubelfab. H. Smit			org	
+E	463	464-466	7	G. B.	Klein				
+E		475-477,485-487	7		Distr.best. Alg. Ned. Bouwv. Arb. Bond			org	
+E	494	495-499	7a	J. v. d.	Bend	Boekhouder.			
+E	510	511-513	9	K.	Faber	Sigarenmaker.			
+E	521	522-523,532-534	2		Filiaal Manufact.magaz. Rottinghuis & Co.			org	
+E	539	540-542,550-552	2a	O. H.	Smits	Kant.mach. en Meubelen.			
+E	555	556-558	4	N.	Bulthuis	Typograaf.			
+E	566	567-568	4a	D.	Leuver				
+E	578	579-581	6	J.	Stavinga	Handelsr.			
+E	591	592-595	6a	L. B.	Untied	Kellner.			
+S	613	Raamsteeg	Raamsteeg
+L	627-629	Loopt vanaf Agricolastraat.
+N	640	38¹
+E	643	644-646	38²	H.	Das	Werkman.			

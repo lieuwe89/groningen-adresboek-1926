@@ -1,0 +1,150 @@
+# Page 0646 (printed p. 642), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	212-745,745-1293,1293-1845
+X	1-14,706-715	page number, header, footer
+S		Ebbingestraat (Nieuwe)	Nieuwe Ebbingestraat
+@	1
+E	28	26-27	93	H.	Hartzema				
+E		36-38	93	J. L.	Diderich				
+E		41-43,54	93	W. J.	Diderich—Hartzema	Dameshoeden.			
+E	68	55-57	95	J.	Bieman	Boekhandel.			
+E		71-73	95	J.	Drent				Wed.
+E	85	80-84,86-87	97	D. H. v. d.	Vat	In Manufacturen.			
+E	101	102-107	97a	P. A.	Tamsma	Hfd. e. S.			
+E	117	118-120	99		Filiaal „de Toekomst"			org	
+E	130	126-129,140-143	101		N.V. Graan- en Meelhandel, voorheen J. J. Bosman			org	
+E		152-154	101	A.	Bosman				Wed.
+E		161-165,177	101	A. H.	Bosman	Onderwijzeres.			Mej.
+E		184-187	101	J.	Feddema	Onderw.			Mej.
+E	200	197-199	105	W.	Mulder—Aalfs				Wed.
+E		209-210	105	H.	Aalfs				
+N	217	105a
+E	225	226-228	107	J.	Kuipers Lzn.				
+E	235	236-239,249	107a	J. A. v.	Gilse	Effectenhandel.			
+E	257	254-256	109	J.	Smit				Wed.
+E		269-271	109	A.	Smit				Mej.
+E		282-284	109	P.	Smit				Mej.
+E		291-293	109	J.	Hummelen	Student.			
+E	302	303-306	109a	C. M.	Bosman				Mej.
+E		315-318	109a	R.	Bolt	Wijkverpl.			Mej.
+E	332	329-331	111	J. L.	Werda				
+E		340-343	111	I. v. d.	Warf				
+E		353-356,363-366	111	J. v. d.	Warf	Leer. Wis- en Natuurk.			
+E	382	378-381,390	113	A.	Strüber	Comest. en Vleeschw.			
+E	395	396-400	115	H. v. d.	Heide	Sigarenmag.			
+E	407	408-412	115a	H. v. d.	Veen				Wed.
+E	421	422-426	117-117a	A. K. de	Boer	Caféh.			
+E	439	440-444,452	119	M.	Plas	Handel in krachtvoeder.			
+E	465	460-464,476-479	121	de Douarière E. D. van	Holthe tot Echten				Mevr.
+E	489	486-488	123	C.	Maathuis				Wed.
+N	496	125
+E	503	499-502	127	E. W.	Sutherland				Mej.
+E	517	512-516	129	R. A.	Reddingius				Wed. Dr.
+E	527	525-526	131	O.	Clevering				
+E	537	533-536,548-550	133		Viersen en Co.	Apoth. en Drogisterij.		org	Fa.
+E	556	557-559	133a	U.	Uges				Wed.
+E	569	570-572	135	J.	Niewold	Brooddepôt.			
+E	581	582-586,596	135a	G.	Everards	Direct. N. Gron. Broodfabriek.			
+E	602	603-607	137	F. H.	Bach	Leeraar Minerva.			
+E	617	611-616,623	139	B. & T. v.	Eizenga	Pension.			Gez.
+E		631-633	139	J. J.	Goslinga				
+E		642-644	139	H.	Borkent	Stud.			
+E	657	655-656	141	F.	Rietema				
+E	665	666-669	141a	Th.	Bakker				Wed. Dr.
+E		678-680,690-691	141a	E.	Bakker	Apoth. Ass.			Mej.
+E		694-697,700-701	141a	P. v.	Andringa	Apoth. Ass.			Mej.
+@	2
+E	21	22-25	143	J. J.	Folkers	Amanuensis.			
+E	31	32-35	143a	G.	Veenma	Chef drukkerij.			
+E	44	45-48,52-53	145	H. G.	Steenema	Adj. Comm. Rijksbel.			
+E	58	59-62,70	145a	T. W. de	Vries	Amanuensis.			
+E	74	75-76	147	T.	Hoving				
+E	88	89-92,98-100	147a	B.	Raven	Elec. Techn. Ambt. der Telegrafie.			
+E		108-112,121	147a	W. v.	Dijk	Leerares Industrieschool.			Mej.
+E	131	132-134	149	G.	Ensing	Caféhouder.			
+E	144	145-147	151	E.	Schuiringa				Wed.
+E		155-158	151	J. J.	Schuiringa	Paardenh.			
+E	166	167-170,178-180	151a	B.	Bueninck	Leer. Midd. Ond.w. en Kunstschilder.			
+E	188	189-191	153	M.	Wiersum				Mej.
+E	201	202-205,211	153a	A. T.	Bange	Inspect. Rijksbel.			
+E	218	219-222,229-230	155	P. G.	Hagemeijer	Verfwaren Engros.			Wed.
+E	240	241-243,250	155a	H. C.	Kool	Compas-Regelaar.			
+E	258	259-262	157	D.	Ritsema	In Glas.			
+E	276	277-281,285-288	157a	T. H.	Meijer	Leer. G. H. B. S.			Drs.
+E	297	298-301	159	R. P.	Germs	Commissionn.			
+E	307	308-311	161	H. G.	Hoving	Bouwmater.			
+E	319	320-324,333-337,344-347	163a	W. F.	Eckhard Bos	Adj. Dir. N.V. v.h. Fa. Van 't Oever en Bos.			
+E	357	358-360	165a	A.	Reiners				Wed.
+E	376	367-370	167	H. T.	Hoving				Wed.
+E	389	383-385,391-392,404-405	169	A. A.	Bulthuis	Chocolaterie, Sigarenmag. en Kantoorbediende.			
+E	420	413-416	171	M. H.	Speijer	Oppasser.			
+E	438	427-431	173	J. W.	Alting	In Granen.			
+E	451	445-449,453-455	175	O. J.	Bos	Voerman. Brandstof- en Mesthandel.			
+E	466	467-469	175¹	G.	Streuper	Voermanskn.			
+E	480	481-483	175²	S.	Kuipers	Timmermanskn.			
+E		522-524	2	Willem	Veeger	Sig.magazijn.			
+E		529-532	2	W. C.	Veeger				Wed.
+E	543	544-547,555	2¹	Jos.	Veeger	Heeren Modeartikelen.			
+E	564	565-568	4-4a	G. B.	Folmer	Coiffeur.			
+E		577-579	4-4a	J.	Reinders				Mej.
+E	597	594-595,601	6	F.	Groenewold—Kooi	Dameshoeden.			
+E		609-610,622	6	G.	Groenewold	Aannemer.			
+E	628	629-630	6a	B.	Evers				
+E	638	639-641	8-8a	G.	Cremer	Meubelmaker.			
+E	650	651-654	10	S.	Sanders	Fotogr.		org	Firma
+E	664	661-663	12	G.	Schrijver	Sigarenmag.			
+E	674	675-677,686-689,693	14	J. H.	Rosenboom	Chocolade en suikerw. en Gros.			
+E	702	703-705	14a	S.	Klugkist				Wed.
+@	3
+E	15	16-20,29-30,39-40	16	H. C.	Nanninga	Mandenfabriek, Kinderwagens enz.		org	Fa.
+E		49-51	16	A.	Suiding	Schilder.			
+E	63	64-67,69	18	W. R.	Tiddens	Tricotages.		org	Firma
+E		77-79	18	T. van	Popta				
+E	93	94-97	18a	R. W.	Kuiper	Muziekleeraar.			
+E	116	113-115	20	M.	Kuipers	Bakker.			
+E	125	122-124	22	B.	Goldhoorn	Kruideniersw.			
+E	139	135-138	24	G. J.	Zijlstra	Apotheker.			
+E	151	148-150	26	H.	Klugkist	Fruith.			
+E		159-160	26	M.	Klugkist				
+E	171	172-176,181-183	28	T. W.	Kuitert	Goud, Zilver en Uurwerken.		org	Fa.
+E		192-196,206-208	28	I. C.	Kuitert	Gedipl. Zieken- en Kraamvr.verpl.			Mej.
+E		212-216,223-224	28	R. van	Royen	Adj. Comm. Secr.			Mr.
+E	231	232-234	28a	G.	Rietma				Mej.
+E	248	244-247	30	J. J.	Wachters	Arts.			
+E		251-253	30	A.	Geerts				Wed.
+E	268	263-267,272-275,289-290	32	G. C.	Bijlenga	Woll.- garen, Gebr. Goederen en Tricotage Art.		org	Fa.
+E		294-296	32	W.	Bruinhof	Handelsag.			
+E		312-314	32	L.	Mulder				Wed.
+E		325-328,338-339	32	J.	Zuidema	Agentuur en Comm. handel.			
+E	352	348-351	34	W. H.	Bos	Cuisinier.			
+E		361-362	34	J.	Leutscher				
+E	377	371-375,386-388	36	H.	Schut Azn.	Boekdr., Uitgever en Kantoorboekh.		org	Fa.
+E		393-394	36	D.	Rooda				
+E	406	401-403	38	H.	Schripsema	Vleeschh.			
+E		417-419	38	J.	Post				Mej.
+E	432	433-437,450	40	P. de	Gruyter & Zn	Grutterswaren.		org	
+E	456	457-459	40a	S.	Tijmstra	Oliehand.			
+E	470	471-475,484-485	42-42a	A. T.	Leemhuis	Dir. Eerste Gron Handelsmpij.			
+E	490	491-495,497-498	44	J. R. v.	Dijk	Wollen Garen.		org	Fa.
+E	504	505-511	44a	A. M. P. H. v.	Dijk				Mej.
+E		518-521,528	44a	J. A.	Cremer	Onderwijzeres.			Mej.
+E	538	539-542	44¹	H. de	Haas	Bedrijfsl.			
+E	554	551-553	46		Drogisterij Ebel Ebels			org	
+E	560	561-563	46a	Tj.	Ebels	Drogist.			
+E	580	573-576	48	J. F.	Klein	Importeur.			
+E	593	587-592,598-600	50	J. P.	Wald (P. J. Mulder)	Zadelmaker, enz.		org	Fa.
+N	608	52
+E	618	619-621	52a	G.	Bouman				Mej.
+E	627	624-626	54	P.	Schaaphok	IJzerwaren.			
+E	634	635-637	54a	P.	Zuidema	Onderwijzer.			
+E	649	645-648	56	S. v.	Gelder	Vleeschh.			
+E		658-660	56	B. van	Eerden				
+E	670	671-673	56a	Robert	Casparie	Handelsr.			
+E	685	681-684,692	58		Au Bon Marché	Heeren Mode-artikelen.		org	
+E		698-699	58	C.	Walker				

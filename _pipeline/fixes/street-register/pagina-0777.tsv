@@ -1,0 +1,158 @@
+# Page 0777 (printed p. 773), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	112-643,643-1170,1170-1743
+X	1-14,751-758	page number, header, footer
+S		Tuinbouwdwarsstraat	Tuinbouwdwarsstraat
+@	1
+S	15	Tuinbouwstraat	Tuinbouwstraat
+L	31-33,44-45	Loopt van Noorderstationstr. tot Kerklaan.
+E	65	55-57	1	P. de	Poel				
+E	66	67-68,79-81	3	Joh.	Bansberg	Rijwielh. en Rep.			
+E	89	90-93	3a	J.	Groenwold	El. Techn.			
+E	99	100-104,119-121,132	3¹		N. Hindriks en Zoon, El. Steendrukkerij en Cartonnagefabriek			org	
+E		141-142	3¹	H.	Hindriks				
+E	148	149-152	5	G. de	Roosz	Rijksambt.			
+E	163	164-167,177-179	5a	G. J.	Louwerens	Koffiebrander en Theehandel.			
+E	187	188-193	7	J. v. d.	Spek	Scheik.			Dr.
+E	201	202-203	7a	K.	Wiersum—Aldershoff				
+E		215-217	7a	H.	Aldershoff				Mej.
+E		221-224	7a	T.	Bonsema	Onderw.			Mej.
+E	239	240-244	9	A. v. d.	Veen				Wed.
+E		251-253,260	9	M.	Westerhuis	Coupeuse.			Mej.
+E		271-274	9	J. E.	Mebius	Kantoorkl.			
+E	276	277-280,292-296	9a	J.	Meursing	Griffier bij den Raad v. Beroep.			Mr.
+E	306	302-305,317	11	L. J. de	Graaff	Handelsreiziger.			
+E	319	320-322	11a	A.	Schwartz	Kantoorbed.			
+E	328	329-332	13	B. H. E.	Timmer				
+E	339	340-344	13a	T. W. J.	Leicher	Handelsag.			
+E	357	358-361,370	15	J.	Hazeweijer	Leer. M.O. Gymnastiek.			
+E	375	376-378,389-392	15a	B.	Boelema	Leeraar H. H. B. S.			
+E	397	398-401,412-413	17	D. J. v.	Oortmerssen	Referendaris Secr.			
+E	419	420-425,435-438	17a	J. H.	Smit	Dir. N.V. Handelsmij. v.h. E. Potjer.			
+E	446	447-450	19	H.	Mulder	Ambt. SS.			
+E		462-466,474	19	L. G.	Mulder	Leer. Sted. Gymnasium.			
+E	484	485-488	19a	J. N.	Kappelhof	Handelsr.			
+E	493	494-498	21	E. van der	Zaag	Bouwk.			
+E	507	508-511,521	21a	K. R.	Peerlkamp	Onderwijzeres.			Wed.
+E	528	529-530	23	B.	Smits				
+E	538	539-544,555-556	23a	S. K. de	Waard	Adv. en Procureur.			Mr.
+E	565	566-569	25	A. M.	Boelens	Koopman.			
+E	578	579-583,594-595	25a	C. J.	Beunder	Insp. Ass.mij de Nederlanden.			
+E	608	603-607,619-621	27	E. J.	Schuiling	Handel in Paarden en Vee.			
+E	631	632-636	27a	J. C.	Rijkholt	In Effecten.			
+E	645	646-649,658-659	29	J.	Schuurmans	Insp. Ned. Rundv. Stamb.			
+E	664	665-668,679-681,688-692	29a	H.	Bultje	Scheepsbevr. Fr. Gr. Beetw.-Suikerfabr. en Hand. in Grint en Zand.			
+E		703-704	29a		Bultje-Folkerts	Brandst.h.			
+E	713	710-712	31	G.	Sterringa	Onderw.			
+E	723	724-725,737-739	31a	W.	Advocaat	Timmerm. en Aann.			
+@	2
+E	16	17-19,28-30	33	Carl	Schubart	Export Aardapp. en Groenten.			
+E	34	35-37,46-48	33a	J. J.	Kruizinga	Insp. van Pol.			
+E	64	50-54,69	35	H. A.	Hoving	Handel. in Bouwmat			
+E	74	75-78	35a	J.	Beijer	Onderw.			Mej.
+E		85-88	35a	P.	Beijer	Onderw.			Mej.
+E	105	106-108	37	W.	Noordhoff	Restaurateur.			
+E	113	114-118	37a	H. de	Groot	Leer. H.B.S.			
+E	126	127-131	39	W.	Gerrits	Hoofd e. Sch.			
+E	137	138-140,147	39a	K. van	Huizen	Onderwijzer.			
+E	157	158-162	41	M. K.	Drewes	Beton Tech.			
+E	172	173-176	41a	J.	Leest	Leeraar R.H.B.S.			
+E	184	185-186	43	A.	Modderaar				
+E	204	197-200	43a	H. J.	Monkhorst	Onderw.			
+E		212-214,225-226	43a	H. F.	Monkhorst	Phil. Stud.			
+E	231	232-238	45	R. v. d.	Wal	H. e. S.			
+E	247	248-250	45a	W.	Nieboer	Leeraar.			
+E	259	257-258	47		Alkema's Muziekhandel			org	
+E		267-270,281-284,291	47		R.K. Coöp. Bakk. „Zelfhelp", Brood-, Koek- en Banketbakkerij			org	
+E	298	299-301	47a	L.	Bierman	Handelsr.			
+E	313	314-316,323	47b	H. W.	Timmer	Kantoorbed.			
+E		333-334	47b	H.	Timmer				
+E	348	345-347	49	J.	Wagenborg	Kuiperskn.			
+E	353	354-356	49a	K.	Bierma	Kantoorbed.			
+E	366	367-369	51	A.	Pastoor	Timmerman.			
+E	379	380-383	51a	L.	Boonstra	Opz. Abattoir.			
+E	385	386-388	53	S.	Buwalda	Melkventer.			
+E	402	403-407	53a	E.	Maring	Cond. El. Tr.			
+E	414	415-417	55	B.	Mulder				Mej.
+E	426	427-430	55a	R. de	Haan	Werkman.			
+E		439-441	57	H.	Noordhof	Brievenbest.			
+E	451	452-454	57a	G.	Hoff	Timmerm.kn.			
+E	458	459-461	59	J.	Kooy				Wed.
+E	470	471-473	59a	H.	Wagenborg	Kuiper.			
+E	480	481-483	61	W.	Terhuizen				Wed.
+E	499	500-502	61a	J.	Pot	Kantoorbed.			
+E	515	512-514,522-523	63	H.	Heikens	Beambte Ned. Bank.			
+E	531	532-534	63a	M.	Vegter	Kleerm.			
+E	545	546-548	65	H.	Bouwman	Werkman.			
+E		557-559	65	G.	Schuthof	Monteur.			
+E	574	570-573	67	J. P.	Dubois	Drijfriemw.			
+E	584	585-588,596-598	67a	Th.	Kuipers	Dir. N.V. L. A. Stoel.			
+E	609	610-611	69	Joh.	Schutter				
+E	622	623-625	69a	W.	Buur	Aannemer.			
+E	641	637-640	71	B. H.	Feldbrugge	Koopm.			
+E	650	651-652	71a	J.	Beck				
+E	663	660-662	73	J.	Buiten				Wed.
+E		675-678,687	73	F. C.	Buiten	Onderwijzeres.			Mej.
+E	698	699-702	73a	J. M.	Stots	IJzerhandelaar.			
+E	705	706-708	75	G. van	Terwisga				
+E	714	715-718	75a	H. J.	Klunder	Onderw.			
+E	726	727-730	77	A. F.	Nap	Boekh.			
+E	740	741-746	77a	H. H. v.	Elten	Ambt. S.S.			
+@	3
+E	20	21-23	79	H. de	Groot				
+E	24	25-27	79a	G.	Rosenboom	Vert.w.			
+E	38	39-43,49	81	H. Ter	Borg	El. Technisch Bureau.			
+E	58	59-63	81a	P. W. ter	Borg	Letterz.			
+E		70-73	81a	H.	Stoll	Chef Monteur.			
+E	82	83-84	83	D.	Geertsema				
+E	94	95-98	83a	K. T.	Meier				Wed.
+E		109-112	83a	F. H.	Meier				Mej.
+E		122-125	83a	G. E.	Meier				Mej.
+E	136	133-135	85	G.	Keijzers	Handelsbed.			
+E	143	144-146	85a	L.	Nusmann	Handelsr.			
+E	153	154-156	87	A.	Kuiper	Fouragehand.			
+E	168	169-171	87a	W.	Boekholt	Vertegenw.			
+E	180	181-183,194-196	89	J.	Nederhoed	Verhuizingen, Transporten, enz.			
+E	205	206-211,218-220	89a	Jac.	Post Jr.	Dir. der N.V. Het Noorderl. Assurant.kant.			
+E	230	227-229,245-246	91		Gebr. Pentenga	Timmerl. en Aannemers.		org	
+E		254-256	91	A. F.	Pentenga				
+E	261	262-266,275	91a	A. J. v.	Beurden	Hoofdonderwijzer.			
+E	285	286-290	93	Chr. H. de	Jonge Jr.				
+N	297	93a
+E	307	308-312,318	95	D. van	Wartum	In Landbouwmachines.			
+E	324	325-327,335-338	95a	Chr.	Ollemans	Vertegenw. Ned. IJzerh. Hartelust.			
+E	349	350-352	97	G.	Burrie	Boekh.			
+E	362	363-365	97a	T.	Groen	Coupeur.			
+E	371	372-374,384	99	K.	Oosterheert	Kruidenierswaren.			
+E	393	394-396	99a	J.	Göbel	Confectiebed.			
+E	408	409-411,418	101-101a		Autogarage E. Bossinade			org	
+E	431	432-434	101b	K.	Klijnstra	Werkman.			
+E	442	443-445	103	A.	Hoven	Handelsreiz.			
+E	455	456-457	103a	F.	Kwint				
+E	467	468-469	105	L.	Nienhuis				
+E	475	476-479	105a	J. de	Haan	Onderw.			
+E	489	490-492	107	L.	Thörbrugge	Timmerm.			
+E	503	504-506	107a	J.	Kars	Kantoorbed.			
+E	516	517-520	109	J.	Wieringa	Zaalw. Postk.			
+E	524	525-527,535-537	109a	A. N.	Huisman	Dir. N.V. Gema.			
+E	549	550-554	111	O. W.	Keijer	Ass. Post.			
+E	560	561-564	111a	G. J.	Vos	Brievenbest.			
+E	575	576-577	111b	J.	Lust				
+E	589	590-593	113	W.	Dijkema	Ass. Post.			
+E	599	600-602	113a	B.	Alsema	Kleermakerskn.			
+E	612	613-618	113b	H.	Urbach	Ass. b. d. Rijksbel.			
+E	630	626-629	115	J. H.	Jakobs	Werkman.			
+E		642-644	115	A.	Jakobs	Kantoorbed.			
+E	653	654-657	115a	J.	Oosterhof	Ass. Post.			
+E	669	670-674	117	A. v. d.	Veen	Hoofd-best.			
+E		682-686	117	N. v. d.	Veen	Journalist.			
+E	693	694-697,709	117a	J.	Ruiter	Comm. b/.d. Rijksbel.			
+E	719	720-722	117b	L.	Wierenga	Graanhandel.			
+E	731	732-736	119	H. v.	Aalderen	Ass. Post.			
+E	747	748-750	119a	J.	Bakema	Broodbez.			

@@ -1,0 +1,154 @@
+# Page 0745 (printed p. 741), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	68-601,601-1130,1130-1695
+X	1-14,714-721	page number, header, footer
+S		Peperstraat (Kleine)	Kleine Peperstraat
+@	1
+E	25	26-28	17	F. J.	Kostermans				
+E		34-38	17	H.	Kostermans	Leeraar Fransch M.O.			
+E	56	57-59,68	19	W. O.	Burghgraëf	Handelsreiziger.			
+N	89	2
+E	103	97-102,110	4		Kant. v. H. J. v. Hasselt	Tricotage.		org	
+E	122	118	6		Pakhuis			org	
+E	138	129-131	8	A.	Scheffer	Steendrukker.			
+S	149-151	Petersstraat (C. H.)	C.H. Petersstraat
+L	155-160	Achter de M. T. Sch., Korreweg.
+E		171	2		Ambachtsschool			org	
+S	185-186	Petrus Campersingel	Petrus Campersingel
+L	200-203	Loopt vanaf Buiten Damsterd.
+E		219-221	5	N. C.	Kok				
+E	237	238-240	5a	M.	Hanekamp	Schoenm.k.			
+E		247-250	7	J. B.	Nobbe				Wed.
+E	259	260-264	9a	R. de	Vries H.zn.	Voerw.			
+E	280	278-279,291-292	11		Elec. Timmerfabriek R. Jansen			org	
+E	299	300-303	13	H. van	Heuveln	Schilder.			
+E	312	313-314	13a	S.	Huurman				
+E	324	325-327	15	H.	Janssen	Aannemer.			
+E	333	334-337,344-347	15a	F.	Feldkamp	Direct. N.V. v. h. B. Veldkamp.			
+E	360	361-364	17	J. v.	Wering				Wed.
+E	373	374-378	17a	J. J.	Boerma				Wed. Mr.
+E	389	390-393	19	H.	Dijkhuis				Wed. Dr.
+E	399	400-403	19a	C. J.	Voogd	Vertegenw.			
+E	414	415-417,426	21	W. A.	Casparie	Handelsdrukkerij.			
+E	429	430-432	21a	A.	Schloesser	Koopman.			
+E	446	447-449,459	23	R. H.	Woldering	Kant.bed.			
+E	469	470-474,485-487	23a	B. v. d.	Molen	Leeraar W. L. Gymnasium.			
+E	494	495-500	25	D.	Kats	Comm. R. v. A.			
+E	511	512-513	25a	B.	Olthoff				
+E	525	518-520	27	J.	Alkema				Mej.
+E		529-532,540-541	27	Joh.	Reudink	Gedipl. Part. Verpl.			Mej.
+E	554	555-559,564	27a	L. A.	Stoel	Grossier in Tapijten.			
+E	582	583-586	29	H. L.	Bakker	Boekh.			
+E	593	594-599,614-618	29a	J.	Kaajan Jr.	Dir. N.V. v.h. W. K. Wits & Zonen.			
+E	623	624-627,637-640,642-644	31		N.V. Distell. Likeurst., Limonade en Extract. fabr. C. Polak Gzn.			org	
+E	655	656-658	31¹	H.	Hartman	Likeurst.			
+E	659	660-663	31²	G. H.	Hermse	Werkm.			
+E	680	681-683	31³	G.	Olthoff	Werkman.			
+E	694	695-697	31⁴	L.	Pijl	Werkman.			
+N	704	33
+E	710	711-713	35	A.	Leefsma	Bedrijfsleider.			
+@	2
+E	15	16-19,32	35a	Willy	Muller	Koopman in Staalw.			
+E	39	40-43,48-49	37	P. ten	Wolde	Kruidenier en Letterzetter.			
+E	64	65-67	37a	G.	Kromziek	Letterzetter.			
+E	69	70-73	39	H. H.	Hendriks	Boekh.			
+E	74	75-79	39a	H. de	Maar	Opz. Abattoir.			
+E	82	83-88	41	H. J.	Vegter	Best. El. Tr.			
+E	90	91-93	41a	J.	Becherer	Letterz.			
+E	108	104-107	43	M. J.	Zirkzee	Steendrukk.			
+E	115	111-114	45	C. J.	Jans	Drukker.			
+E	123	119-121	47	J.	Ellens	Letterzetter.			
+E	132	133-137	49	J. v. d.	Horst	Boekb.kn.			
+E	144	141-143	51	J.	Nuiver	Letterzetter.			
+E	152	145-148	53	J. A.	Jetses	Letterzetter.			
+E		161-164,168	53	H. J.	Jetses	Mech. Tandtechniker.			
+E	175	172-174	55	M.	Havinga	Werkman.			
+E	180	176-179	57	W. S.	Kans	Meesterkn.			
+E	190	187-189	59	L.	Mekel	Letterzetter.			
+E	204	196-199	61	J. ten	Brink	Magazijnkn.			
+E	211	208-210	63	J.	Alberts	Letterzetter.			
+E	227	222-226	65	J. de	Boer	Pension.			Wed.
+E		232-236	65	J. A. de	Boer	Kantoorbed.			
+E		251-253	65	H.	Hollinga	Onderwijzer.			
+E	268	265-267	67	A.	Brans	Letterzetter.			
+E	281	273-277	69	S. v. d.	Tuin	Letterzetter.			
+E	290	287-289	71	J.	Dontje	Letterzetter.			
+E	304	296-298	73	J.	Woltjer	Letterzetter.			
+E	311	306-310	75	H. v. d.	Veen	Letterzett.			
+E	323	320-322	77	J.	Doorten	Letterzetter.			
+E	332	338-340	79	J.	Niezen				Wed.
+E		348-350	79	C.	Niezen	Letterzetter.			
+E	365	356-359	81	L. R.	Smalbil				Wed.
+E		370-372	81	J.	Reuzer	Koetsier.			
+E	384	385-388	83	F. B.	Ruitinga				Wed.
+E	404	405-407	85	D.	Kroon	Letterzetter.			
+E	410	411-413	87	H.	Nuiver	Letterzetter.			
+E	422	423-425	89	J.	Kuikenga	Drukker.			
+E	433	434-437	91	Ph. J.	Hillebrink	Mag.kn.			
+E	442	443-445	93	H.	Sluip	Machinezetter.			
+E	458	455-457	95	J.	Muller	Drukker.			
+E	464	465-468	97	C. H.	Looman	Drukker.			
+E	480	481-484	99	L. B.	Koops	Letterzetter.			
+E	501	502-505	101	G. C.	Rinket	Letterzetter.			
+E	507	508-510	103	R.	Smilde	Letterzetter.			
+E	521	522-524	105	K.	Zuidema	Letterzetter.			
+E	533	534-536	107	S.	Ruitinga	Letterzetter.			
+E	542	543-546	109	K. ter	Borg	Letterzetter.			
+E	550	551-553	111	E.	Wijngaard	Letterzetter.			
+E	565	566-569	113	E. van	Denderen	Slag.kn.			
+E		578-581	113	J. van	Denderen				Wed.
+E	600	601-603	113a	H.	Smalbil	Letterzetter.			
+E	609	610-613	115	J. van	Ellen				Wed.
+E		628-631,636	115	C. van	Ellen	Kantoorbed.			Mej.
+E	645	646-649,654	115a	H. Ch.	Wagenaar	Chef Drukkerij.			
+E	664	665-667	117	G.	Werner	Roomijsfabr.			
+E	675	676-679	117a	J. P.	Schut	Handelsdrukk.			
+E	684	685-689,700-703,705	119	E. van	Koldam	Dir. N.V. Machinefabr. v.h. Pot & Terborg.			
+@	3
+E	20	21-24	119a	M ter	Borg				Wed.
+E	33	29-31,44-47	121		N.V. Machinefabr. v,h. Pot & Ter Borg			org	
+E	50	51-55,60-63	123	J. H.	Tuntler	Arts, Inspec. v. d. Volksgez.			Dr.
+S	80-81	Petrus Driessenstraat	Petrus Driessenstraat
+E		94-96,109	1	T.	Apol	Concierge Ambachtsschool.			
+E	117	116	2		Nijverheidsschool			org	
+E	124	125-128,139-140	3	W. v. d.	Veen	Concierge Nijverheidssch.			
+S	153-154	Petrus Hendriksz.straat	Petrus Hendrikszstraat
+L	165-167,169-170	Loopt van Gorechtkanaal tot Korreweg.
+E		181-184	1	J. A.	Aukes	Boekhouder.			
+E	191	192-195,205-207	1a	J.	Zandstra	Electr. Techn. Ambt. der Tel.			
+E	212	213-218	3	H. C.	Gelok	H. e. School.			
+E	228	229-231	3a	B.	Pals	Boekhouder.			
+E	241	242-246,254-258	5	W. J. C. v.	Seyl	Opz. b. d. Gem. Waterl.			
+E	269	270-272	5a	J.	Postma	Imstrumentm.			
+E	282	283-286,293-295,305	7	J. v.	Waveren Hogervorst	Agent. en Comm.handel Imp.-Export.			
+E		315-319,328-331,341-343	7		Joh. H. v. Waveren Hogervorst en Co.	Agent. en Comm.hand, Imp.-Exp.		org	Fa.
+E	351	352-355	7a	S. W.	Hendriks	Kellner.			
+E	366	367-369	9	J.	Arnolli	Boekhouder.			
+E	379	380-383	9a	R. de	Graaff	Handelsr.			
+E	394	395-398,408-409	11	J. C. van	Moort	Onderw. Doofst.-Instituut.			
+E	418	419-421,427-428	11a	H.	Kamstra	Beambte Ned. Bank.			
+E	438	439-441	13	G.	Davids	Bankbeambte.			
+E	450	451-454	13a	P.	Haagsma	Ass. Post.			
+E	460	461-463	15	G.	Harms	Vleeschh.			
+E	475	476-479	15a	P. G.	Stikker	Boekhouder.			
+E	488	489-493,506	17	Ph. L.	Barlinckhoff A. Azn.	Kantoorbediende.			
+E	514	515-517	17a	L.	Keijer				Wed.
+E		526-528	17a	G.	Keijer	Klerk.			
+E		537-539	17a	H.	Keijer	Klerk.			
+E		547-549	17a	A. A.	Faber				
+E	570	560-563	19	J. G.	Jansens	Onderw.			
+E	571	572-577	19a	D. v. d.	Veen	Pedel Acad.			
+E	587	588-592	21	G. v. d.	Tuin	Uitvoerder.			
+E	604	605-608	21a	A. N.	Cohen	Handelsr.			
+E	619	620-622	23	E.	Bac	Pianostemmer.			
+E	632	633-635,641	23a	G.	Wolrich—Jongman				Wed.
+E		650-653	23a	J. H.	Wolrich	Boekh.			
+E	668	669-674	25	R.	Roelink	Aman. Physiologisch Lab.			
+E	690	691-693,698-699	25a	K. F.	Kielman	Insp. Brandverz.			
+E	706	707-709	27	A.	Niewold	Onderwijzer.			

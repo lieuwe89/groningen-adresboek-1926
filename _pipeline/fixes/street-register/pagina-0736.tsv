@@ -1,0 +1,137 @@
+# Page 0736 (printed p. 732), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	180-713,713-1246,1246-1812
+X	1-14,666-675	page number, header, footer
+S		Oosterstraat	Oosterstraat
+@	1
+E	19	15-18,30-31	43	J. W.	Hommes	In Tricotages.		org	Fa.
+E		35-38	43	J. M.	Huisman	Etaleur.			
+E	46	47-49	43a	Z.	Cohen	Stoffenh.			
+E		56-58	43a	H.	Sion				Wed.
+E	68	69-72	45	Ph. de	Vogel	Kunsthand.			
+E	77	78-82,92-94	47	H. de	Langen	Stoffenv., Chem. Wasscherij.		org	Firma
+E		104-107,115	47	W. de	Langen	Chem. Stoffenv.			
+E	125	126-128,134	49		„Mag. Edison”	In Radio-art.		org	
+E	152	142-146,158	51	H.	Witting & Zoon	Heerenartikelen.		org	Firma
+E		161-164,174	51	L. N.	Nissink	Heerenmodeartikelen.			
+E		183-187	51	L. A. J.	Wolf				Wed.
+N	199	53
+N	207	53a
+E	215	216-219	53b		Kaaskelder v. J. Kooistra			org	
+E	225	226-231,239	55	B. v. d.	Veen	Uurwerk en Muziekinstrumentenmaker.			
+E	256	249-254,261	57	J. W. de	Vries	Glas- en Aardewerk.			
+E	271	272-275	57a	P. v. d.	Hey				
+E		281-282	57a		Bulthuis—Nap				Mevr.
+E	291	292-294	59	A.	Pool			org	Firma
+E		300-303	59	M. van	Sandbrink	Adm.			
+E	313	314-316	59a	H. R.	Struvé				
+E		324-325	59a		Pol				Mevr.
+E	341	336-340	61	A. H. v.	Glansbeek	Kach.fabr.			
+E		344-347,359	61	R. M.	Paagman	Huisjuff.			Mej.
+E	361	362-365	63	A. ter	Veer	Sigarenmag.			
+E		374-376	63	J.	Werkman				Mej.
+E	386	387-391	65	G. N. v.	Dam				Wed.
+E	399	400-403	65a	I. van	Hoorn	Onderwijzer.			
+E	415	416-419,430-431	67	J. P.	Albers	Sigarenmag. en Handelsreiziger.			
+E	444	445-448,453	67a		Dames Duns en Reinders	Coupeuses.			
+E		465-468	67a	N.	Reinders	Modes.			Mej.
+E	472	473-474,481-483	69		Augura	Grooth. in Schoolbeh.		org	Firma
+E		493-496	69	D. v.	Barneveld	Tuinman.			
+E		505-506	69	G.	Fokkens				
+E	511	512-514,518-520	69a	G. P.	Franke	Groenten en Fruit.			
+E	531	532-534	71	Kl.	Zuidhof	Banketbakker.			
+E	560	561-563,575	2	C.	Schlichter	Schoenenmagazijn.			
+E	576-577	578-580,593	4-4a	T. H.	Thiadens	Rijwielhand.			
+E	599	600-602	6	H.	Bosch	Papierhand.			
+E		610-613	6	E. de	Boer	Werkman.			
+E	626	622-625,633-634	8	J. H.	Sodenkamp	Depoth. Velo Waschmachines.			
+E	644	645-647,658-659	8a	R.	Magermans	Vert.w. Velo Waschmachines.			
+@	2
+E	20	21-24,32	10	J. D.	Janssen D.Azn	Schoenenfabr.			
+E	39	40-42	10a		Matthijs	Damesconf.			Gez.
+E	50	51-54	12-12a	J.	Vissel	Huish. Art.			
+E	59	60-63,73	14	G. C.	Albering	Werkkleeding.			Wed.
+E		83-86	14	A. H. J.	Albering				
+E	95	96-98	14a	F.	Schoningh				Mej.
+E		108-112	14a	A. M.	Collet	Med. Stud.			
+E	116	117-119,129	16		Kerremans en Magermans	Heerenkleeding.		org	
+E		135-137	16	Joh. J.	Kerremans				
+E	147	148-151,159	18	E.	Noordhoff	Lederh. en Schoenm.fournituren.			
+E	165	166-169	18a	J. F.	Blöte	Photograaf.			
+E		175-177	18a	P.	Colijn	Bloemenkoopm.			
+E	188	189-192,200	20	M.	Mentjes van Hoorn	Comestibles.			
+E	208	209-212,220-223	20a	H. J.	Zeeven	Makelaar. Woning en Ass. Kant.			
+E		232-235	20a	H. H.	Zeeven				Wed.
+E	243	240-242	22	C.	Raken—Bruining				Wed
+E	255	257-259	24	J.	Folkers	Kruiden.waren.			
+E	262	263-266	24a	H.	Jager	Arts.			Dr.
+E	276	277-279,283-284,286-290	26	P.	Rianda	Granito-Fabr. en Schoorsteenveger, Fa. D. Tonini & Co.			
+E		304-308	26	A. v.	Voorn	Huisjuff.			Mej.
+E	317	318-320	26a	D.	Schuitema				Mevr.
+E	330	326-329,342	28	H. A.	Schlichting	Schoenenmagazijn.		org	Firma
+E	348	349-351	28a	H. A.	Schlichting				
+E		356-358	28a	H.	Boezeman				Mej.
+E		366-368	28a	R.	Boezeman	Damesconf.			
+E	381	377-380	30	H. J.	Sissingh	Wijnhandel.			
+E		392-396	30	A. A.	Smith	Wijnhandel.		org	Fa.
+E	404	405-409	30a	G. B.	Sissingh Corstius				Wed.
+E	420	421-424,432-433	32-34	A. J.	Smaal	Comestibles en Kruidenier.			
+E		439-443,452	32-34	D. v.	Dijk	Onderw. Handw.			Mej.
+E	460	461-464,471	36	G.	Stukje	Delicatessen en Comestibles.			
+E	484	485-486	36a	R.	Fruitema				
+E		489-492	36a	A. E.	Roelink				Wed.
+E		502-504,516-517	36a	Tj. van	Heuvel	Insp. Levensverz.			
+E	521	522-526,535-536	38-38a	J. W.	Beumer	In Rijw. en Motoren.			
+E		538-542	38-38a	M. A. B.	Toxopeus	Stud.			
+E	550	547-549,552-555,559	40	Jan	Oswald	Koperslager, Kachelmag. en in Winkeletalages.			
+E	570	568-569,571-573	42		Duitsch Modehuis	Fa. Gebr. Bamberg.		org	
+E	585	586-588	42a	S.	Jacobs	Koopman.			
+E	595	596-598	42b		Pakhuis	J. Oswald.		org	
+E	604	605-609	44	R. L. A.	Muller	Fabrikant.			
+E	614	615-617	44a	G. W.	Kortrijk				
+E	627	628	44b		Pakkelder			org	
+E	635	636-638,648-652,660-662	46		Gebr. Holtman	Auto en Rijtuig art. en Imp. Leer en Waschdoeken.		org	
+@	3
+E		25-29,33-34	46	H.	Daggers en Zonen	Schoenen Engros.		org	Fa.
+E		43-45,55	46	C.	Veldman	Huisjuffr.			Mej.
+E	67	64-66,74-76	48	G.	Beute	Meubelmag., Stoff. en Beh.			
+E	87	88-91	48a	A. J.	Feberwee	Architect.			
+E	99	100-103,113-114	48b	Jac.	Sormani	Gedistill. Wijnen, Likeurstokerij.		org	Fa.
+E	124	120-123,130-133	50	M. W.	Garmann	Dameshoeden, Maison D. Vos.			
+E		138-141	50	J. H.	Garmann	Koopman.			
+E	153	154-157,160	50a	J. P.	Casparie Wzn.	Steendrukker.			
+E		170-173	50a	C. J.	Dopheide				Mej.
+E		178-182	50a	P. R.	Brons	Med. Stud.			
+E	193	194-198	50b	G. v. d.	Bles	Loopknecht.			
+E	206	201-205,213-214,224	52	Wed. J. H.	Remmers	Rijwielfabrikant, Kachels, Brandkasten.		org	Fa.
+E		236-238	52	H. H.	Remmers				
+E	244	245-248,260	52a	Jo	Oud	Leerares Solozang.			Mej.
+E		267-270,280	52a	J de	Bree	Hoofd-Bewaarschool.			Mej.
+N	285	54
+E	295	296-299	56	K.	Bossina Jr.	Verfh.			
+E	309	310-312	56a	A.	Veeninga				Wed.
+E		321-323	56a	A.	Kersters	Werkman.			
+E	331	332-335,343	58	K.	Bossina	Handel in Verfwaren.			
+E	352	353-355,360	60-60a	G. A.	Schwenke	Manufact.			
+E	373	369-372	62	A.	Greiner	Beddenfabr.		org	Firma
+E		382-385	62	Th. H.	Witting				Wed.
+E		397-398	62	K.	Hofkamp				
+E	410	411-414	62a	Th. G.	Greiner	Handelsreiz.			
+E	425	426-429,434-438,449-451	64		N.V. Gron. Lakfabr. Verfw. en Chemic.handel, v.h. v. 't Oever & Bos			org	
+E	454	455-459,469-470	64a	Wed. J. G. van 't	Oever—Bos				Mevr.
+E	475	476-480,487-488	66		Magazijn van H. J. Boekholt, in Machinerieën			org	
+E	497	498-501	66a	H. J.	Boekholt	Machinerieën.			
+E	515	507-510,527	68		Filiaal J. Koning, Kristal, Aardew			org	
+E		528-530,537	68	G.	Penterman	Winkeljuffr.			Mej.
+E	543	544-546,551	68a	G.	Bokma	Wijkverpleegster.			Mej.
+E		556-558,564-567,574	68a	A.	Bokma	1e Operatiezuster Huid- en Geslachtsziekten.			Mej.
+E		581-584	68a	E.	Bokma	Verpl.			Mej.
+E	594	589-592,603	70	F.	Branbergen	Hotel en Lunchroom.			
+E	618	619-621,629-632,639-643	72		Gebr. Frank	Kachels, Geëmaill. en gegalv.art. en gros en detail.		org	Firma
+E	653	654-657,663-665	72a	S.	Frank	Lid der Fa. Gebr. Frank.			

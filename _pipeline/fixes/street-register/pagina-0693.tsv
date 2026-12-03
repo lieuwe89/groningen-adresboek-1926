@@ -1,0 +1,161 @@
+# Page 0693 (printed p. 44), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	48-598,598-1124,1124-1694
+X	1-14,685-693	page number, header, footer
+S		Johan Willem Frisostraat	Johan Willem Frisostraat
+@	1
+E	21	22-25,31-34	72	B. J. H.	Pieters	Ambt. b. d. Bel.			
+E	45	46-48,54-55	72e	A.	Wiegerinck	Propag.dist Metaalbew bond.			
+E	57	58-60	74	H.	Blouw	Handelsreiziger.			
+E	76	77-79	74a	P.	Huitema	Opz.			
+E	85	86-90	76	J. J. de	Vries	Lithograaf.			
+E	99	100-102	76a	H.	Dolfin	Mag.kn.			
+E	119	116-118	78	L.	Poelstra	Timmerman.			
+E	126	127-129	78a	J.	Koops	Onderw.			
+E	135	136-139	80	H. van	Dijken	Boekh.			
+E	148	149-153	80a	C. v. d.	Meulen	Journalist.			
+E	165	166-167,176-177	82	A.	Ringenaldus	Teek. Kadaster.			
+E	186	187-188	82a	H.	Ketel				
+E	194	195-198	84	J. J.	Twenhaar	Boekh.			
+E	207	208-210	84a	H. J.	Tiemersma				
+E		219-222,229-231	84a	Gee G.	Tiemersma	Leer. M. O.			Mej.
+E	238	239-243	86	K. v. d.	Laan	Bouwk.			
+E	252	253-255,259-260	86a	J. D.	Meijer	Teek. Kadaster.			
+E	271	272-275	88	A. de	Jonge	Timmerm.kn.			
+E	282	283-285,292	88a	J. W.	Welbergen	Kantoorbed.			
+S	307	Jonkerstraat	Jonkerstraat
+L	314-317,326-327	Loopt van Ged. Zuiderdiep tot Ganzevoortsingel.
+E		339-341	1	C.	Feringa				Mej.
+E		347-351	1	K. v. d.	Berg				Wed.
+E		356-359	1	G. de	Wit	Kruideniersbed.			
+E		367-369	1	H.	Bloem	Colporteur.			
+E		378-380	1	H.	Hamming	Handelsr.			
+E	388	389-393	3	E. v. d.	Veen	Timmerm.			
+E	395	396-398	5-7	J.	Drenth	Caféh.			
+E	407	408-410	9	H.	Mennes	Koemelker.			
+E	419	416-418	11	J.	Schillern	Volkslogement.			
+E	428	429-430	13	J.	Visser				
+E	443	441-442	15	J.	Beekman				
+E	452	453-455	17	H.	Schrijver	Zandh.			
+E	464	465-468	19		Pakhuis v. H. Schrijver			org	
+E	480	476-479	21		Bergplaats van J. Schillern			org	
+E		494-497	2	A. W.	Hoekstra	Koopm.			
+E	505	506-508	2a	M.	Cohen	Slager.			
+E		517-519	2a	E.	Oosterhuis	Rijwielm.			
+E	527	524-526	4	J.	Sijvers	Werkman.			
+E	535	536-538	6	J.	Israël	koopman.			
+E	552	549-551	8	D.	Mulder	Werkm.			
+E	562	563-566	10		Pakhuis van J. Visser			org	
+E	571	572-574	12	H.	Bock				Wed.
+E	581	582-585	14	D. H.	Simmeren	Koopm.			
+E	591	589-590	16	A.	Groeninga				
+E	599	600-602	16a	H.	Huiseling	Sigarenm.			
+E	613	614-616	18	A.	Stiksma				Wed.
+E	624	625-628	18a	J. H.	Reinders				Wed.
+E	635	636-638	20	H.	Elderman	Sigarenm.			
+E	639	640-642,650-651	20a	J.	Wallinga	Werkman Gem. Tram.			
+E	662	663-666,684	22	A.	Stiksma	Handelsr. en Kruidenier.			
+@	2
+X	352	是人多
+S	15-16	Jozef Israëlsplein	Jozef Israëlsplein
+L	35-40,49-50	Ligt in 't midden van de Jozef Israëlsstraat.
+E		68-71	1	J. ter	Weer	Bakker.			
+E	80	81-84	1a	T.	Westra	Pension.			Wed.
+E		95-98	1a	R. van	Strik	Stud.			
+E		108-111	1a	G.	Nieveen	Onderw.			Mej.
+E		120-124,133	1a	H. J.	Houwens Post	Jur. Student.			
+E		143-147	2	M. v. d.	Rhoer	Veeh.			
+E	158	159-164	2a	W. H. J. v. d.	Heyden				
+E	175	172-174	3	E.	Bloem	Schoenmaker.			
+E	178	179-182,189	3a	J.	Hoenderken	Huis-Onderwijzeres.			Mej.
+E		199-201	3a	J.	Staal-Freie				Mevr.
+E	218	213-217,223	4	M.	Hindriks	in Wijnen en Gedistilleerd.			
+E	234	235-237	4a	K. O.	Hoolboom				
+E	244	245-248,258	5	R. T.	Evenhuis	Insp. Verzekering.			
+E	261	262-264	5a	J.	Kubbenga	Magazijnkn.			
+E	276	277-280	6	H.	Hoekstra	In Groenten.			
+E	286	287-288	6a	A.	Ave				
+E		293-297,299-301	7	A. de	Groof	Magazijn van Schrijfbeh. en Sigaren.			
+E		308-310	8	A.	Kolbeek	Kruidenier.			
+E		318-320,325	9	Chr. G.	Stoetzer	Muziekleeraar.			
+E	329	330-333,342	10	E.	Clemens Schröner	Dir. Muziekschool.			
+S	365-366	Jozef Israëlsstraat	Jozef Israëlsstraat
+L	375-377,381-383	Loopt van Melkweg tot Friesche Straatweg.
+E		404-406	1	S.	Kooi	Expediteur.			
+E		413-415	1	B.	Houtman	Kantoorbed.			
+E		425-427	1	W.	Schuitema	Kantoorb.			
+E	436	437-440	3	R.	Jacobs Bzn.	Boekdrukker.			
+E	451	446-450	5	D. H. M. van	Lessen				
+E	460	461-463	7	L.	Bulthuis				Wed.
+E		474-475	7	W.	Bulthuis				
+E		482-485	9	J. A.	Jacobs	Koopman.			
+E	493	490-492	11	Jac.	Dijkhuizen	Coiffeur.			
+E		502-504	11	H.	Dijkhuizen				Wed.
+E	512	513-516,523	11a	D.	Bieze Jzn.	Kapitein Lemmerstoombootmij.			
+E		531-534	11a	D.	Bieze	Damesconf.			Mej.
+E	544	545-548	13	G. de	Vries	Meubelm.			
+E	557	558-561,570	13a	J. Th.	Feldbrugge	Han-delsreiziger.			
+E		577-580,588	13a	G. J. B.	Feldbrugge	Handelsreiziger.			
+E	595	596-598	15	G.	Knap	Arts.			
+E		608-612	15	J. C.	Knap	Jur. Stud.			
+E		619-623	15	J. G.	Knap	Jur. Stud.			
+E		630-634,647-649	15	H. W.	Knap	Adv. en Procureur.			Mej. Mr.
+E	652	653-656	17	C.	Pesman	Gem. Arts.			
+E	667	668-671,678	19	H.	Nieveen	Dir. Lemmer-boot-maatschappij.			
+@	3
+E	26	17-20	21	J. C.	Neuteboom	IJzerh.			
+E		27-30	21	L.	Bousema	Huisj.			Mej.
+E	44	41-43	23	H.	Nieubuurt	Graanh.			
+E	56	51-53	25	H.	Nagel	Koffiehandel.			
+E	67	61-66	27	T. en L. P.	Sikkema				Dames
+E		72-75	27	F. de	Vries				Mej.
+E	91	92-94	29	H.	Pastoor	Aannemer.			
+E		103-107	29	R. van	Noord	Jur. Stud.			
+E	125	112-115	31	G. de	Boer				Mvr.
+E	134	130-132	33	J.	Buikema				Wed.
+E		140-142	33	J.	Hovingh				Wed.
+E		154-157,168-171	33	H. van	Apeldoorn	Leeraar R. H. B. S.			
+E	185	183-184	35		Heeres-Hofman				Mevr.
+E		190-193	35	H.	Hofman	Leerares.			Mej.
+E		202-206,211-212	35	J. C. van	Hout	Jur. Stud.			Mej.
+E		224-228,232-233	35	R. G. v.	Eldik	Med. Stud.			Mej.
+E		249-251,256-257	35	L.	Daamen	Litt. Stud.			Mej.
+E	270	265-269,281	37	J. A.	Maagh Meijer	Rijks Ambtenaar.			
+E	291	289-290	39	W.	Hofman				
+N	298	41
+E	306	302-305	43	A. J.	Kolbe	Banketb.			
+E		311-313	43	C.	Heller	Kleermaker.			
+E	321	322-324,328	43a	E.	Triezenberg	Piano Onderw.			
+E	334	335-338	45	P. H.	Smeele	Musicus.			
+E	343	344-346	45a	C.	Dekker	Handelsr.			
+E		353-355	45a	C.	Dekker				Wed.
+E	360	361-364	47	W. de	Boer	Banketb.			
+E	370	371-374	49	J. J.	Lanting				Dr.
+E	387	384-386,394	51	M.	Lingmont	Leeraar. Teekenen.			
+E	399	400-403	53	H. H.	Mulder	Meubelm.			
+E		411-412	53	J.	Timmer				
+E		420-424	53	A. E.	Kiers	Jur. Stud.			
+E		431-435	53	J. T. S. v.	Efferen				
+E		444-445	53	J.	Zoovelen				
+E	459	456-458	55	J. W.	Versteeg				
+E		469-473,481	55	P. M. A.	Versteeg	Hoofdonderwijzeres.			Mej.
+E		486-489	55	W. A.	Versteeg	Med.Stud.			
+E	501	498-500	57		Stricker	Pension.			Mevr.
+E		509-511	57	W. L.	Zonnevylle				
+E		520-522,528-530	57	J. R.	Vegter	Hoofd Com. Post.			
+E	543	539-542	59	G.	Rode	Pension.			Mej.
+E		553-556,567-569	59	O. H.	Dijkstra	Ass. Acad. Ziekenhuis.			Dr.
+E		575-576,586-587	59	H.	Doorenbos	Em. Predikant.			
+E	592	593-594	61	A.	Eissing				
+E		603-607	61	R. v.	Dam	Theol. Stud.			
+E		617-618,629	61	J.	Steenhuis	Administrateur.			
+E	643	644-646	63	F.	Dolfin	Boekh.			
+E	657	658-661	63a	I. van	Weering	Onderw.			
+E	672	673-677	65	J. W. de	Jager	Acc.			
+E	679	680-683	65a	H. G.	Glimminga	Boekh.			

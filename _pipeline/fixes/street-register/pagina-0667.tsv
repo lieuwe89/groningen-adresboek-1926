@@ -1,0 +1,160 @@
+# Page 0667 (printed p. 663), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	95-632,632-1157,1157-1726
+X	1-14,748-756	page number, header, footer
+S		H. L. Wichersstraat	H.L. Wichersstraat
+@	1
+E	21	22-24	21	Th.	Mulder	Werkman.			
+E	26	27-29	21a	H.	Nijland	Magazijnbed.			
+E	41	42-45	23	R.	Dijkstra	Waschvr.			Wed.
+E	55	56-59	23a	H.	Hummel	Gem. Rein.			
+E	72	73-75	25	K.	Janssens	Koetsier.			
+E	77	78-80	25a	B.	Folkers				Wed.
+E	96	97-99	27	L.	Klompker	Loopknecht.			
+E	105	106-108	27a	A.	Heijerman	Drukker.			
+E	114	115-117	29	IJ.	Bousma	Bediende.			
+E	121	122-125	29a	B.	Doedens	Gem. Rein.			
+E	137	138-140	31	J.	Wip	Suikerkoker.			
+E	146	147-149	31a	O.	Koolman	Broodlooper.			
+E	157	158-161	33	F. v. d.	Veen				
+E	171	172-174	35	F.	Luider	Werkman.			
+E	185	186-188	6	D.	Tap	Voeger.			
+E	201	202-206	6a	G. J. ten	Berge				Wed.
+E	211	212-214	8	P.	Rentjes	Kantoorbed.			
+E	224	225-228	8a	A. J.	Woortman	Melkontv.			
+E	237	234-236	10	J.	Faber	Timmerman.			
+E	248	249-251	10a	A.	Bos	Timmerman.			
+E	263	264-267	12	J. de	Vries	Houtw.			
+E	279	280-282	12a	H.	Luiken	Houtbewerker.			
+E	283	284-287	14	K.	Burgler	Conducteur S.S.			
+E	294	295-298	14a	G.	Groen	Gem. Reiniger.			
+E	305	306-309	16	L.	Bleeker	Machinist S.S.			
+E	317	318-320	16a	J.	Nieman	Werkman.			
+E	325	326-329	18	K. ter	Steeg	Gev.bew.			
+E	334	335-337	18a	M.	Hoekstra	Gasfitter.			
+E	349	350-352	20	H.	Siebers	Magazijnkn.			
+E	359	360-363	20a	J.	Boon	Gem. Reiniger.			
+E	370	371-375	22	H. v. d.	Sluis	Zandblazer.			
+E		382-386	22	J. v. d.	Sluis	Meubelm.			
+E	395	396-398	22a	J.	Swaving	Sigarenm.			
+E	408	409-412	24	J.	Luining	Gem. Reiniger.			
+E	420	421-426	24a	R. S. de	Haas	Wisselw. S.S.			
+E	437	438-440	26	P.	Nieborg	Werkman.			
+E		448-450	26	T.	Nieborg				Wed.
+E	456	457-458	26a	J.	Galliard				
+E	465	466-468	28	J.	Meijer	Sigarenm.			
+E	477	478-481	28a	E.	Albers	Brugwerker N.S.			
+E		491-493	30	G.	Hogenbirk	Magazijnkn.			
+E	499	500-502	30a	W.	Busscher	Smid.			
+E	507	508-511	32	I.	Mark	Bankwerker S.S.			
+E	524	525-528	32a	J.	Kunst	Naaister.			Wed.
+E	536	537-539	34	J.	Postuma	Sigarenm.			
+E	547	548-551	36	J. F.	Smit	Werkman.			
+S	571-574	H. L. Wichersstraat (Verlengde)	Verlengde H.L. Wichersstraat
+L	581-585	bij de H. L. Wichersstraat.
+E	604	605-608,617	1¹		Kantoor Nanninga & Zn., Stoomhoutzagerij			org	
+E	624-626	627-630	1¹a	D.	Theilen	Chef Houtw.			
+S	650-652	H. W. Mesdagplein	H.W. Mesdagplein
+L	669-674,682-684	Ligt in 't midden van de H. W. Mesdagstraat.
+E		695-699	1	D.	Coster	Hoogl.			Prof. Dr.
+E	710	711-716,726-730,744	2	C. L. de	Vos tot Nederveen Cappel	C. I., Ing. Stadsbez.			
+@	2
+E	25	15-16,30	3	E.	Dommering	Bakkersart.			
+E		46-48	3	W.	Dommering				Mr.
+E	60	49-50	4	S.	Toxopéus				
+E	76	61-64	5	Js. de	Waard Kzn.				
+E		81-85,90	6	W. W. v. d.	Gang	Bedveerenfabrikant.			
+E		100-104,118	7	N. N. de	Mol Moncourt				Wed.
+E		131-136,145	8	G. W. v. d.	Pot	Hoogl.			Mr.
+E	156	150-151	9	S.	Simons				
+E	165	166-170,177-180,184	10		Dr. Med. Robert Hahn & Co.	Med. en Pharmac. Praeparaten.		org	
+E		194-195,207-210	10		Bioson Maatschappij	W. H. Meijer, Directeur.		org	
+E	223	219-222,229	11	J. J.	Granpré Molière				Wed.
+E	247	238-242,257-258	12	F.	Tijdens	Dir. Cons. Bur. v. T.B.C.-Bestrijding.			
+E	272	268-271,273-275	13	S.	Sybenga	Griffier Prov. Staten.			Mr. Dr.
+N	293	14
+N	299	15
+E	316	310-312	16	Joh.	Zuithoff	Architect.			
+E		321-323,333	16		Archit.-Bur. Huurman & Zuithoff			org	
+E		341-344,353	16		Huurman & Co.	Techn. Bureau.		org	
+E	369	364-368,381	17	G. F.	Rochat	Hoogl.			Prof. Dr.
+E		390-394	17	G. F.	Rochat	Med. Stud.			
+E	407	403-406	18	J. H.	Haykens	Arts.			
+E	419	415-418	19	M. M.	Duintjer				Wed.
+E	433	434-436	20	G.	Heikens	Wolkammer.			
+E	444	445-447	21	T.	Sijbolts				Mej.
+S	462-464	H. W. Mesdagstraat	H.W. Mesdagstraat
+L	474-476,488-490	Loopt van Melkweg tot Friesche Straatweg.
+E		518-523	1	C. de	Boer	Gross. in Rijw.			
+E	535	531-534,546	3	H. A.	Cremer— Hooghoudt				Wed.
+E	561	552-553	5	R.	Warner				
+E	562	563-566,580	5a	H.	Vos van Coevorden	Koopman.			
+E	586	587-592	7	M. v. d.	Reis	Arts.			Dr.
+E	599	600-603,609	7a	G.	Meima	Dir. Bijz. Kweekschool.			
+E	618	619-623	9	J. H. E.	Witte	Hand.reiz.			
+E		637-640	9	S.	Liemberg	Kant.b.			Mej.
+E		646-649	9	P.	Liemberg	Kant.b.			Mej.
+E	653	654-658	9a	G.	Wolf	H. e. S.			
+E	661	662-663	11	C.	Gaasbeek				
+E	685	686-689	11a	N. v.	Zanten				Wed.
+E	693	690-692,705-709	13	B.	Glazenburg	Leeraar M. U. L. O. School.			
+E	717	718-720	13a	W.	Alons	Leeraar.			
+E	731	732-733	15	W.	Reinders				
+E		739-743	15	H. v. d.	Kam				Mej.
+@	3
+E	17	18-20	15a	J.	Boer				Wed.
+E		31-35	15a	A. A.	Boer	Med. Student.			
+E	36	37-40	17	E.	Koerts				Mevr. Wed.
+E	51	52-54	17a	J.	Smith				Wed.
+E	65	66-71,86-89	19	H. A. v. d.	Munnik	fa. J. Houwink Hzn., Instr.			
+E	91	92-95	19a	G.	Folmer				Wed. Dr.
+E		109-113,119-120	19a	H. J.	Folmer	Ass. Natuurk. Lab.			Mej.
+E	126	127-130	21	E.	Jonker	Chef Boekh.			
+E	141	142-144	21a	E.	Bakker	Graanhand.			
+E	155	152-154	23	J.	Doff	Schilder.			
+E		162-164,175-176	23	H.	Bearda Bakker	Med. Stud.			
+E		181-183	23	P.	Veldkamp				Wed.
+E	189	190-193	25	J. T.	Bos				Wed.
+E	196	197-200	27	E. J. P.	Reinders				
+E	215	216-218	27a	F. M.	Rasker				
+E		230-233	27a	A. W.	Crebas	Drogist.			
+E	246	243-245	29	J. A.	Brongers				
+E	252	253-256,259-262	29a	H.	Geertsema	Handel in Olieën en Techn. art.			
+E	276	277-278	31	E.	Vroom				
+E	288	289-292	31a	P. van	Paassen	Arts.			
+E	300	301-304,313-315	33	C. v. d.	Graaf	Uitz. v. Diners.			
+N	324	33a
+E	330	331-332	35	Hs.	Adema				
+E	338	339-340	35a	A.	Luijendijk				
+E	345	346-348	37	R.	Lanjouw				Mevr.
+E	354	355-358	39	K. A.	Drijfhamer	Handelsr.			
+E	376	377-380,387-389	39a	P. W.	Broekstra	Heerenkleeding naar maat.			
+E	399	400-402,413-414	41		Hoofddepot Petr. M.pij. „de Automaat”			org	
+E	427	428-432,441-443	41a		Alb. Koster & Co.	Agent.-, Comm.- en Goederenhand.		org	
+E	451	452-455	43	J.	Hemmes Ezn.	Bakker.			
+E		459-461	43	B.	Horlings	Bankbeambte.			
+E	469	470-473	43a	W. E.	Corporaal	Musicus.			
+E	482	483-487	45	E. G. C.	Mesdag				Wed.
+E	494	495-498	47	H. G.	Zuidema				Wed.
+E	503	504-506	49	K.	Westerdijk				Wed.
+E	512	513-517,529-530	49¹	J. H. v. d.	Veen	Wijnh., Distillateur.			
+E		540-545	49¹	J. K. v.	Veen	Med. Stud.			
+E	554	555-560	51	A. K. v. d.	Kamp	Gross.			
+E	567	568-570	51a	N.	Bouwman				Wed.
+E	575	576-579,593	53	E. H.	Roggenkamp	Houtagent.			
+E	594	595-598	53a	R. H. C.	Karsses				
+E		610-613	53a	H.	Stigter	Med. Stud.			
+E		614-616	53a	J.	Ariëns	Winkelbed.			
+E	631	632-636	53¹	J. W. van	Lessen	Graanh.			
+E	641	642-645,659-660	53²	A. P.	Versluys	Ontvanger der Successierechten.			
+E		664-668	53²	D. C. te	Winkel				Mej.
+E	675	676-681,694	53³	J. M. N.	Kapteyn	Hoogleeraar.			Prof. Dr.
+E	700	701-704	55	A. A.	Rüeck				Wed.
+E		721-725	55	A. W. A.	Rüeck				Mej.
+E	734	735-738,745-747	55a	G. A.	Hopma	B.zn., Grossier in Kruideniersw.			

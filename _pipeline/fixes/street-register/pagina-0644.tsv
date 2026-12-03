@@ -1,0 +1,145 @@
+# Page 0644 (printed p. 640), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	200-739,739-1274,1274-1821
+X	1-14,572-579	page number, header, footer
+S		Driemolendrift	Driemolendrift
+@	1
+E	15	16-21,35	22		H. J. v. d. Kolk's Mandenmakerij			org	
+E	36	37-41	22a	J. v. d.	Veur	Wagenkn.			
+E	48	49-52	22¹	A. de	Boer				Wed.
+E	61	58-60	24	J.	Haverkamp	Arbeider.			
+E	69	65-68	26	B. de	Jager	Werkman.			
+E	81	77-80	28	H.	Albronda	Stoker Gasf.			
+E	93	90-92	30	J.	Goedhart	Werkman.			
+E	99	100-103	32	C. de	Jager	Blikslager.			
+E	109	110-113	34	A. de	Vries	Stoelm.			
+E	117	118-120	34¹	G.	Struber	Muzikant.			
+E	132-133	134-137	34²	L. P.	Edens	Loopknecht.			
+S	156-158	1e Drift (Spilsluizen)	Eerste Drift Spilsluizen
+L	167-169,174-176	Loopt van Hardewikerstraat tot Gr. Spilsluizen.
+E		190	1		Pakhuis			org	
+E	196	197-199	3	E.	Dijkstra–Bousema				Mej.
+E		201-205	3	W. J. J.	Deelman	Boekh.			
+E		212-214,220-221	3	A.	Dethmers	Med. Stud.			Mej.
+E		228-230	3	T.	Holthuis	Bouwkund.			
+E		236-239	3	B.	Hoving	Recl. Teek.			
+E	249	250-251,260	3a	Joh.	Dijkstra	Kunstschilder.			
+E	281	280	2		Pakhuis			org	
+E	290	291-294,303-305	4		Pakhuis N. V. Pasman's Slachterijen en Fabrieken			org	
+S	314-316	2de Drift (Spilsluizen)	Tweede Drift Spilsluizen
+L	325-330	Loopt van Hardewikerstraat tot Gr. Spilsluizen.
+E	343	342	3		Pakhuis			org	
+E	347	348-350	5	L.	Landeweer				Wed.
+E		359-364	5	A en S. H.	Iwema				
+E	382	378-381	2	J. v.	Doeselaar	Letterz.			
+E	387	388-390	4	J.	Alberts	Handelsreiziger.			
+S	403-406	1e Drift (Ged. Zuiderdiep)	1e Drift Ged. Zuiderdiep
+L	414-417,426-427	Loopt van Ged. Zuiderdiep tot Prinsenstraat.
+E		440-442	1	P.	Alsema	Caféhouder.			
+E	448	449-453	3-5		Pakhuis N. v. h. Noorden			org	
+E	457	458-461	5a	J.	Lemmens	Chef Zetterij.			
+E	465	466-469	7-7a	H. H.	Looman	Caféh.			
+E	470	471-472	9	H.	Venema				
+E	486	477-479,487	9¹	A.	Westerdiep	Witwerk Meubelm.			
+E	493	490-492	9²	T. M.	Leis				
+E	496	495	9³		Pakhuis			org	
+E	502	503-506	9⁴	G. ter	Steege				Wed.
+E	515	516	9⁵		Pakhuis			org	
+E	533	534	2		Wagenhuis			org	
+E	542	543-545	2a	Joh.	Schurink	Boekhouder.			
+E	554	555-558	2b	F. P.	Mulder	Boekhouder.			
+E		564-568	2b	F. P.	Mulder	Phil. Stud.			
+@	2
+E	23	24-27	4	L. de	Lange	Fotograaf.			
+E	28	29-31	4a	E.	Hulzebus	Lijkkistenfab.			
+E	42	43-45	4b	H.	Holtkamp	Beeldhouwer.			
+E	53	54-57	6	M. v. d.	Torn				
+S	73-76	2de Drift (Ged. Zuiderdiep)	2e Drift Ged. Zuiderdiep
+L	86-89,97-98	Loopt van Ged. Zuiderdiep tot Prinsenstraat.
+E		121-124	1	J. de	Vlieg	Werkman.			
+E	138	129-131	3	G.	Brinkman				Wed.
+E		143-145	5	A.	Mozes	Koopman.			
+E		153-155	7	H.	Woltman	Werkman.			
+E		160-162	9	J. Chr.	Hajee				
+E		177-180,184	2	B. A.	Haverkamp	Metaalbew.			
+E		191-192,200	4		Kant. Westervaarder	Brandstofh.		org	
+E	206	207-208,215	4a	A.	Westervaarder	Brandstofh.			
+E	222	223-224,231	4b	W.	Westervaarder	Brandstofh.			
+E	240	241-244	6	A. de	Haan				Mej.
+E	252	253-255	8	A.	Wolff	Sigarenmaker.			
+E	261	262-265	10	J. de	Vries				Wed.
+E	270	271-274	12	M. de	Vries	Koopman.			
+E	282	283-284	14	Y.	Faber				
+E	295	296-298	14a	P.	Pera	Kleermakerskn.			
+E	306	307-309,313	16	J. C.	Kappenburg	Limonadefabr.			
+E	317	318-320	16a	G.	Tersteeg	Tabaksbew.			
+S	336-339	3de Drift (Loopende Diep)	Derde Drift Lopendediep
+L	344-346,356-358	Loopt van Muurstraat tot Loopendediep Z.Z.
+E		375-377	1	K.	Haken	Monteur.			
+E		384,391-393	3		Schoenmakerij, R. J. Terpstra			org	
+E		398-402	5	J.	Frijling				Mevr. de Wed.
+E	418	419-421	2-4	H.	Helder	Werkman.			
+E		428-432	2-4	G. v. d.	Vaart	Werkman.			
+E		437-439,443	2-4	K. P.	Saunier	Pianostemmer.			
+S	462-464	5de Drift (Noorderhaven)	Vijfde Drift Noorderhaven
+L	474-476,480-482	Loopt van Vischhoek tot Noorderhaven Z.Z.
+E		494,497-498	1		Timmerwerkpl. J. Oosterhof			org	
+E	507	508-510	1a	J. P.	Beukema				
+E	517	518-520	3	A.	Reinders				Wed.
+E	526	527-530	3a	C. L. A.	Klop				
+E	538	539-541	2	H.	Bolhuis	Bar-Café.			
+E	550	551-553,569	4-4a	H.	Ahrens Jzn.	Zakkenverhuurder.			
+@	3
+S	22	Duikerstraat	Duikerstraat
+L	32-34,46-47	Loopt van Meeuwerderweg tot Winschoterdiep.
+E		62-64	1	H. J.	Bosma				
+E		70-72	3	J.	Vloedman				Wed.
+E	85	82-84	5	H.	Spieker				Wed.
+E		94-96	7	K.	Koers	Meubelbekl.			
+E	104	105-108,114-116	9	K.	Heiklaar	Kleerm. en Aanspreker en Assuradeur.			
+E	125	126-128	11	Jan	Heebels	Kruidenier.			
+E	139	140-142	13	H.	Smit	Schoenm.			
+E	146	147-152,159	15	M. en G. C.	Sinnecker	Fijnwasscherij.			Gez.
+E	166	163-165	17	F.	Hoeksema				Wed.
+E	170	171-173	19	H.	Drenth	Timmerman.			
+E		181-183	19	G.	Huizing	Werkman.			
+E	185	186-189	21	J. de	Jong	Koopman.			
+E		193-195	21	B.	Adema	Dienstman.			
+E		209-211	2	J.	Kerstholt	Schoenm.			
+E		216-219	4	J.	Postma	Naaister.			Mej.
+E		225-227	6	E.	Groen	Kleerm.			
+E	232	233-235	8	H.	Cremer	Werkm.			
+E	245	246-248	10	G.	Mulder	Schilderskn.			
+E	256	257-259	12	J.	Schuur				Wed.
+E	266	267-269	14	A.	Soeteveen				Wed.
+E	275	276-279	16	H. de	Jong				Wed.
+E	285	286-289	16a	W. G.	Schreuder				Wed.
+E	299	300-302	18-18a	R.	Laning	Handelsr.			
+E		310-312	18-18a	G.	Boer				Wed.
+S	321-324	Dwarsstraat (Lage der A)	Dwarsstraat
+L	331-335,340-341	Loopt van Lage der A tot Sledemennerstraat.
+E		351-355	1	P. A. H.	Rinket	Musicus.			
+E	365	366-369	1a	G. S.	Voet	Kellner.			
+E	370	371-374,383	3	J.	Hoekstra	Agent Stoomwasscherij.			
+E	385	386	5		Bergplaats			org	
+E	394	395-397	5a	T.	Minde	Voerman.			
+E	407	408-409	7	J.	Nienhuis				
+E	413	410-412	9	D.	Hippe	Voeger.			
+E	425	422-424	11	S.	Hofstee	Werkman.			
+E	436	433-435	13	J.	Veenstra	Werkman.			
+E	447	444-446	4	H.	Weide Lzn.				
+E		454-456	4	J.	Beulakker	Magazijnkn.			
+S	473	Dijkstraat	Dijkstraat
+L	483-485,488-489	Loopt van Meeuwerderweg tot Winschoterdiep.
+E		499-501	1	H.	Siemelink	Kruidenier.			
+E	514	511-513	3	J.	Marrink	Steendrukker.			
+E	521	522-525,531-532	5	A.	Koetze	Kellner en Lingerie Confect.			
+E		535-537	7	J.	Tilstra	Metselaar.			
+E	549	546-548	9	J.	Bakema	Meter-weger.			
+E	559	560-563,570-571	11	E. te	Velde	Loodgieter en Gasfitter.			

@@ -1,0 +1,166 @@
+# Page 0721 (printed p. 717), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	58-586,586-1110,1110-1686
+X	1-14,670-677	page number, header, footer
+S		Moddermanlaan (Mr. S. M. S.)	Mr. S. M. S. Moddermanlaan
+@	1
+E	22	23-25	3a	G. C.	Boggemann				
+E	33	34-36	5	H.	Wolters	Landbouwer.			
+E		44-47	7	F. van der	Ploeg				
+E	62	59-61,67-68	9	E.	Stuivinga	Kruideniersw. Comest. enz.			
+E	78	79-83	9a	E. L.	Venema	Off. Inf.			
+E		104-107,116	2	G.	Heres Diddens	Dir. Kantoorboekenfabr.			
+E	125	126-127,137-139	2a	R.	Berkenbosch	Koffie en Theeh.			
+E		148-152,161	4	K., S. en L.	Hemmes				Dames
+E	172	169-171	6	F.	Benjamins				Wed.
+E	183	181-182	8	G.	Bauwer				
+E	195	192-194	10	J.	Gockel	rokkenfabr.			
+N	213	14
+N	222	16
+E	232	233-238,244	18	P. N. U.	Harting	Hoogl.			Prof. Dr.
+N	253	20
+N	262	22
+N	272	24
+N	283	26
+E	288	289-291,299-301	40		N.V. Helper Zwembad en Warmte centrale			org	
+E	309	310-312	40a	J.	Hummel	Machinist.			
+E	321	322-324	40b	H.	Theuns	Badmeester.			
+S	342	Moeskersgang	Moeskersgang
+L	350-352,361-362	Loopt van Kostersgang naar Radebinnensingel.
+E	381	376-378	3	D. de	Wit				
+E	394	388-390	5	M.	Bartels	Werkm.			
+E	412	404-406	7	J.	Risten				Wed.
+E		413-416	7	F. de	Vries	Werkman.			
+E	430	423-425	9	R.	Berends	Werkman.			
+E	434	435-437,445	11		Wagenmakerij van M. Oosterhuis			org	
+E	452	453-454,463-464	11a		Confectie-atelier van G. Prummel			org	
+E	471	472	13		Bergpl			org	
+E	478	479-482	15		Pakhuis van G. Prummel			org	
+E	491	492-494	17	R.	Bos				Wed.
+E		506-508	2	J.	Regendorp				Wed.
+E	521	522	4-6		Bergplaats			org	
+E	538	528-531	8	G.	Hoving	Vischh.			Wed.
+E	547	540-542	10	E.	Stuivenberg	Werkman.			
+E	552	553-555	12	H.	Boerema	Werkman.			
+E	561	562-564	14	K.	Kol	Voerman.			
+E	573	574-577	16	J.	Kraak Sr.	Werkman.			
+E	587	588-590	18	E.	Hilberdink	Electr.			
+S	612	Moesstraat	Moesstraat
+L	626-629,641-642	Loopt van N. Boteringestraat naar Winsumerstraatweg.
+E		653-656,664	1	J.	Caspers	Caféhouder en Pikeur.			
+@	2
+E	19	20-21,30-32	3-3a	Chr.	Magermans	Huissch. en Winkelier.			
+E	40	41-43	5	A.	Edens				Wed.
+E	48	49-54	5a	A. v. d.	Tuin	Opz. Teek.			
+E	73	74-77	7a	E. de	Haan	Magazijnkn.			
+E		88-91	9	A. J.	Rose	Barbier.			
+E	103	97-102	11	D. L. v. d.	Tuin	Werkm.			
+E	115	112-114	13	J.	Schat	Mach.zetter.			
+E	124	121-123	13¹	J.	Wels	Mag.bed.			
+E	136	128-131	15	M.	Rozie Jr.	Steendrukker.			
+E	147	140-142	17	S.	Meijer	Steendr.kn.			
+E	160	155-158,167	23	J. de	Goede J.zn.	Brandstoffenhandel.			
+E	180	177-179	25	J.	Leverman				Wed.
+E	187	188-190	25¹	R.	Hoeksema	Schoenm.kn.			
+E	203	200-202	27	J.	Westerhoff	Koemelker.			
+E	212	209-211	29	C.	Groen	Timmerman.			
+E	218	219-221	31	K.	Smid	Broodbakker.			
+E	231	227-230	33	L.	Bouman	In Voederart.			
+E	243	239-242	35	W. J.	Heins	Tuinman.			
+E	252	248-251	37	B. J.	Westerhoff				Wed.
+E	261	257-259	39	J.	Wijgerts	Kruidenier.			
+E	271	267-270	39¹	A. H.	Middel	Waschinr.			
+E		280-282	39¹	H.	Nicolaas	Hellingkn.			
+E	287	285-286	41	J.	Oomkes				
+E		292-295	41	J.	Oomkes Jr.	Koemelker.			
+E	305	306-308	41a	H.	Pomp	Handelsreiz.			
+E	317	318-320	43	J.	Beringer	Sigarenmag.			
+E	327	328-330	43a	H. C.	Gümmel				
+E	341	336-340,344-345	45	J.	Perdok	Lood en Zinkw. en Electr.			
+E	353	354-356	45a	J.	Olling	Kleerm.			
+E		363-365	45a	J.	Groenewold	Timmerm.			
+E	375	372-374	47	J.	Goed	Schilder.			
+E	382	383-387	47a	R.	Douwes	Cond. El. Tr.			
+E	395	396-399	49	W. J.	Wubbolt	Bierhandel.			
+E	407	408-411	49a	C. Th.	Hake	Timmerm.kn.			
+E		420-422	49a	E.	Mulder				Wed.
+E	433	431-432	51	A.	Niewold				
+E	441	442-444	53	L.	Lubbers	Vleeschh.			
+E	449	450-451	53a	J.	Laverman				
+E	458	459-462,467-468	55	H. v. d.	Donk	Overwegwachter S.S.			
+E	473	474-476	57¹	L.	Tiessens	Werkman.			
+E	486	487-490	57²	P. D.	Hofman				Wed.
+E	501	498-500,505	57	E.	Edens	Koemelkerij.			Wed.
+E	513	514-517	59	B. J.	Huisman	Zadelm.kn.			
+E	527	524-526	61	J.	Mennes	Moesker.			
+E	539	535-537	63	P.	Vos				Wed.
+E	551	548-550	65		Gebr. Meidenga	Koem.		org	
+E	560	557-559	67	R.	Modderman	Timmerm.kn.			
+E	572	569-571	69	A.	Schutter	Koemelker.			
+E	586	584-585	71	T.	Pentinga				
+E	600	597-599	73	L.	Pentinga	Koemelker.			
+E	607	604-606	75	P.	Bolhuis	Sigarenmaker.			
+E	616	613-615	77	H.	Klouwen	Mag.kn.			
+E	625	621-624	79	F. ten	Brink	Tabaksbew.			
+E		637-640	79	O. de	Wolff				Wed.
+E	649	646-648	81	H.	Veen	Stucad.kn.			
+E	657	658-659	83	E.	Kiers				
+E	665	666-669	85	H. de	Jonge				Wed.
+@	3
+E	15	16-18	93	D.	Mennes				Wed.
+E	26	27-29	95	J.	Everts				Mej.
+E		37-39	95	H.	Wolthuis	Broodl.			
+E	55	56-58	97	G.	Mennes	Arbeider.			
+E	63	64-66	97¹	L.	Huizinga	Moesker.			
+E	69	70-72	99	H.	Mennes	Melkventer.			
+E	84	85-87	101	E. W.	Veenekamp				
+E	92	93-96	103	R. W.	Verstok	Tab.bew.			
+E	108	109-111	105	Chr.	Hollander	Tabaksbew.			
+E	117	118-120	107	H.	Oldenhuis	Letterzetter.			
+E	132	133-135	109	H.	Raspe	Letterzetter.			
+E	143	144-146	111	J.	Smallenbroek	Drukker.			
+E	159	153-154	113	W.	Bergsma				
+E	168	162-166	115	J. v. d.	Schaaf	Timmerm.kn.			
+E	176	173-175	117	M.	Wielenga	Werkman.			
+E	191	184-186	119	B.	Untied	Timmermanskn.			
+E	196	197-199	121	H.	Wit	Melkventer.			
+E	204	205-208	123	B. E.	Huberts	Pakhuiskn.			
+E	214	215-217	125	H.	Goudberg				Wed.
+E	223	224-226	127	J.	Numan	Koemelker.			
+E		245-247	2		Bureau van politie			org	
+E	260	254-256	4	S.	Siersema	Suikerw.			
+E	263	264-266	6	Th.	Vennix	Mechaniker.			
+E	279	273-278,284	8	H. F. v. d.	Horst	R.-K. Priester.			
+E		296-298	8	G.	Engelen	Kapelaan.			
+E		302-304	8	J.	Deperink	Kapelaan.			
+E	313	314-316,325-326	10		Roomsch-Katholieke Kerk het H. Hart			org	
+E	331	332-335,343	12	C. J. van	Huffelen	Chauffeur.			
+E		346-349	12	G. van	Huffelen				Wed.
+E	357	358-360	12a	J.	Eikelboom	Onderw.			
+E	366	367-371,379-380	14-14a	S. v. d.	Veen	Wagenm. en Smederij.			
+E	391	392-393	16		R.K. Gezellenhuis			org	
+E		400-403	16	J. C.	Aben	Huismeester.			
+E		417-419	16	Th.	Montfroy	Huism.			
+E		426-429	16	K. de	Haan	Journalist.			
+E		438-440	16	J. G.	Rossing				
+E	446	447-448	18		R.K. Vereenigingsgebouw			org	
+E	457	455-456,465-466	20		Zusters Franciscanessen (R.K. Pleegzusters)			org	
+E	477	469-470	22	Leo	Holthaus				
+E	485	483-484,495-497	24		Brandstoffenmagazijn van J. de Goede			org	
+E	504	502-503	26		Meubelfabr. Zigterman			org	
+E	509	510-512	28	R.	Vos	Bierhandel.			
+E	523	518-520,532-534	30	G.	Berghuis	Uurwerken, Goud en Zilver.			
+E	543	544-546,556	30a	D.	Nienhuis Jzn.	Machinerieën.			
+E	565	566-568	32	A.	Nolle	Kapper.			
+E	578	579-583	32a	J. H. J.	Dekkers	Goederenkl.			
+E	591	592-596,601-603	34	R. de	Boer	Apoth. en Drogist. en Sig.mag.			
+E	608	609-611	34a	J.	Muntendam				Wed.
+E	617	618-620	36	P.	Laning	Vleeschh.			
+E	630	631-636,643-645,650-652	36a	H. J.	Redeker	Insp. v. d. „nieuwe Eerste Nederlandsche” Ongev. Verz.			
+E	660	661-663	38	P. J.	Bos				

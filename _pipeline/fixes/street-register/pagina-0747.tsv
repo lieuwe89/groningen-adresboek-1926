@@ -1,0 +1,166 @@
+# Page 0747 (printed p. 743), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	96-630,630-1159,1159-1720
+X	1-14,735-742	page number, header, footer
+S		Petrus Hendriksz.straat	Petrus Hendrikszstraat
+@	1
+E	26	27-29,37-39	66a	B.	Mulder	Ambachts-Onderwijzer Doofst. Inst.			
+E	49	50-53	68	M. van	Engen	Boekh.			
+E	63	64-69,79	68a	K. M. R.	Veldman				Wed. Ds.
+E		81-84,90-92	68a	R.	Veldman Kzn.	Advocaat en Procureur.			Mr.
+E	110	102-105,116	70	L. v. d.	Wijk	Rijks-Architect.			
+E	125	126-129,138-140	70a	M.	Balkema	Adj. Comm. b. d. Rijksbel.			
+E	148	149-151	72	H.	Bakker	Chef-Bakker.			
+E	160	161-164,175	72a	J.	Agterbos	Handelsinf.- Bureau.			
+E	183	184-186	74	P.	Andringa	Onderwijzer.			
+E	193	194-196,204	74a	S.	Braaksma	Klerk Gasfabriek.			
+E	215	216-219	76	J. W.	Bos	Assuradeur.			
+E	225	226-229	76a	W.	Duiker Jr.	Handelsr.			
+E	238	239-241,252-253	78	J. M.	Duinker	Leeraar Zeevaartsch.			
+E	259	260-263,271-273	78a	L.	Sijtsma	Comm. tit. Post en Tel.			
+E	286	283-285	80	H. G.	Mekel				
+E		295-298	80	J.	Mekel	Biol. Stud.			
+E	306	307-310	80a	J. v.	Bruggen				Wed.
+E		321-324	80a	T. v.	Bruggen	Handelsr.			
+E		331-334,340	80a	M. v.	Bruggen	Modiste.			Mej.
+S	357-358	Piet Heinstraat	Piet Heinstraat
+L	365-367	Loopt vanaf Hoornschedijk.
+E		386-388	1	A.	Perdok	Bakker.			
+E	399	400-404	1a	H.	Kok	Leer. Mach. N.S.			
+E		414-417	1a	K.	Alma	Kantoorbed.			Mej.
+E	424	425-427	3	J.	Engelsman	Zeekapt.			
+E	438	439-442	3a	H. J.	Barrée	Handelsr.			
+E	453	454-457,463	5	Tj. v. d.	Molen	Baggerwerker.			
+E	472	473-476	5a	M.	Liedermooij	Ambt. S.S.			
+E	489	490-492	5¹	J.	Koopman	Zeekapt.			
+E	502	503-507	5¹a	L. W. C.	Tinkelenberg	Redact.			
+E	519	516-518	7	J.	Wolthekker				Wed.
+E	528	529-531	7a	P. van	Dijk				
+E		543-548	7a	Ch. H. v.	Dijk	Med. Stud.			
+E	556	557-559	9	R.	Duit	Boekhouder.			
+E	570	571-573	9a	J.	Kruidering				Wed.
+E		583-586,594	9a	E. F. J.	Kruidering	Onderwijzer.			
+E	607	603-606,615	11	L. K. van	Duinen	Handelsreiziger.			
+E	620	621-623	11a	R.	Kokmeijer	Monteur.			
+E	635	636-639,643	13	J.	Zwanepol	1e Werkman N.S.			
+E	653	654-658,668-669	13a	H. J. van der	Vlis	Bankwerker N.S.			
+E	675	676-678	15	J.	Land	Portier.			
+E	688	689-691	15a	J.	Dijkema	Bediende.			
+E	702	699-701	17	R.	Pik				Wed.
+E		705-708	17	A.	Pik	Kantoorbed.			Mej.
+E	718	719-722	17a	N. J.	Huisman	Monteur.			
+E		732-734	17a	J. N.	Huisman				
+@	2
+E	21	22-25	19	Herm. de	Vries	Handelsr.			
+E	32	33-36	19a	J. H.	Boiten	Vertegenw.			
+E	54	40-42	21	M.	Kolstein	Handelsreiz.			
+E	58	59-61	21a	H.	Steendam	Handelsr.			
+E	74	75-78,85	23	L. M.	Strengholt Jzn.	Handelsagent.			
+E	93	94-97	23a	H. J.	Valk				Wed.
+E	106	107-109	25	J.	Wanders	Timm.-Aann.			
+E	117	118-120	25a	H.	Themmen	Raadsdienaar.			
+E	133	130-132	27	R.	Elzinga				Wed.
+E	141	142-143	27a	W.	Tonkens				
+E	152	153-155	29	B.	Datema	Kantoorbed.			
+E	165	166-170	29a	J. H.	Sikkens	Wagenm. S.S.			
+E		176-179	29a	A.	Overzet	Ladingm. N.S.			
+E	187	188-192	31	J. v. d.	Zee	Kantoorbed.			
+E	197	198-201	31a	J. v. d.	Veen				
+E	205	206-210	33	J. E.	Reinders	Ambt. Secr.			
+E	220	221-223	33a	K.	Hoving	Boekdrukker.			
+E		230-233	33a	A.	Hoving	Onderw.			Mej.
+E		242-245,254	33a	B. R.	Hoving Kzn.	Boekdrukker.			
+E	267	264-266	35	H.	Arkes	Kellner.			
+E	274	275-278	35a	L. G.	Post	Magaz.meester.			
+E		287-289	35a	J.	Spits	Beambt. N.S.			
+E	299	300-302	37	E.	Vennema	Handelsr.			
+E	311	312-315	37a	F. W.	Dirker	Handelsreiz.			
+E		325-326,335	37a	H.	Swierenga	Bank-beambte.			
+E	343	341-342	39	K.	Staghouwer				
+E	348	349-351,359-360	39a	H.	Zweers	Amanuensis Midd. Landb.school.			
+E	374	368-373,380-382	41	J.	Dijksma	Chef N.V. A. J. ten Hope's Handels-Mij.			
+E	389	390-394	41a	J. van	Duinen Jzn.	Boekh.			
+E	405	406-409	43	J. E.	Vos	Rijksklerk.			
+E	418	419-422	43a	R. A.	Hof	Timm.-Aann.			
+E	428	429-432	45	H.	Beekman	Kapt. Hunzeb.			
+E	443	444-448,458	45a	A. v. d.	Meulen	Instrumentmaker.			
+E	464	465-468	47	N. L.	Aikema	Bediende.			
+E	477	478-483	47a	J. L. B. M.	Dronrijp	Onderw.			
+E	497	493-496	49	P. J.	Huising	Handelsr.			
+E	508	509-511	49a	H.	Stuivenberg				Wed.
+E		520-522	49a	H.	Hettema	Bediende.			
+E	535	532-534,549-550	51	J.	Jouwersma	Hoofd-Control. Suikerfabr.			
+E	560	561-565	51a	J. v.	Meel	Opz. Suikerfab.			
+E	574	575-577,587-588	53	R.	Bijsterveld Jr.	Schrijver N.S.			
+E	595	596-599	53a	G. O.	Post	Magaz.bed.			
+E	608	609-610,616	55	K.	Boersma	Groentenventer.			
+E	625	626-629	55a	J.	Posthumus	Cond. Post.			
+E		640-641	55a	J.	Huizinga				
+E	648	644-647	57	K. de	Groot	Timmerm.kn.			
+E	659	660-664,670	57a	J.	Geertsema	Comm. b. d. Bel.			
+E	679	680-683	59	M.	Roege	Comm. Bel.			
+E	693	694-698,703-704	59a	G. J. v. d.	Wall	Stationschef N.T.M.			
+E	723	724-729	61	P. G.	Ike	Leerl. Mach. N.S.			
+@	3
+E	15	16-20,30-31	61a	H.	Folkerts	Opz. b. d. Veeartsenijkund. dienst.			
+E	48	43-47	63	J. v. d.	Molen	Aannemer.			
+E	62	55-57	65	H.	Andriessen				Mej.
+E		70-73,80	65	J. J.	Andriessen	Techn. Ambt.			
+E		86-89	65	M.	Wolfs	Kant.bed.			Mej.
+E	101	98-100	67	H.	Cohen	Veehandelaar.			
+E	115	111-114	69	M.	Dijkema	In Aardew.			
+E	124	121-123	71	J.	Medema	Handelsreiz.			
+E	137	134-136	73	H.	Pot	Aannemer.			
+E	147	144-146	75	K.	Leeksma	Controleur.			
+E	159	156-158	77	J.	Haan	Kleerm.			
+E	174	171-173	79	E.	Zijlstra	Handelsreiz.			
+E	180	181-182	81	D.	Roelfs				
+E		202-203	2		„Wichers" Manufact.mag			org	
+E	211	212-214,224	2a	J.	Wichers	Manufacturen.			Wed.
+E		234-237	2a	K.	Bullema	Ass. Post.			
+E		246-251	2a	S. v. d.	Weert	Boekh.			Mej.
+E		255-258	4	A.	Lindner	Mont. Telegr.			
+E	268	269-270	4a	E.	Hijlkema				
+E		279-282	6	E.	Roggen	Teeken. Rijkstel.			
+E	290	291-294	6a	A.	Koster	Dir. Lakfabr.			
+E	305	303-304	8	E.	Stienstra				
+E	316	317-320	8a	J.	Daams	Leer. R. H. B. S.			
+E	327	328-330	10	J.	Ruuls				Wed.
+E	336	337-339	10a	J.	Brouwer				Wed.
+E	344	345-347	12	H.	Kuipers				Wed.
+E	352	353-356	12a	L.	Steen	Hoofdcond. N.S.			
+E	361	362-364	14	C.	Rensema	Brievenbest.			
+E	375	376-379	14a	W.	Jansen H.zn.	Lakst.			
+E	385	383-384	16	A.	Pot				
+E	395	396-398	16a	J.	Koopmans	Zeekapit.			
+E	410	411-413,423	18	A.	Kalsbeek	Kruideniersw.			Wed.
+E	433	434-437	18a	J.	Bulthuis	Comm. Bel.			
+E	449	450-452	20	G.	Bos	Timmerman.			
+E	459	460-462	20a	M. R.	Evenhuis				
+E		469-471	20a	M.	Evenhuis				Mej.
+E	488	484-487	22	A. J.	Kuiper	Vertegenw.			
+E	498	499-501	22a	M.	Richters	Controleur.			
+E	512	513-515	24	M.	Siertsema				Wed.
+E	523	524-527	24a	H. E.	Stok	Loodgieter.			
+E	536	537-542	26	K. de	Vries	Ll. Mach. SS.			
+E	551	552-555	26a	Joh.	Schipper	Cond. SS.			
+E	569	566-568	28	S.	Meijer	Schoenmaker.			
+E	578	579-582	28a	S. P. A.	Jelsma				
+E	593	589-592	30	B. v. d.	Heide				
+E	600	601-602	30a	S.	Brouwer				
+E		611-614	30a	G.	Mulder	Comm. Post.			
+E	624	617-619	32	K.	Buining	Schipper.			
+E	630	631-634,642	32a	B.	Lonsain	Comm. Rijks-archief.			
+E	649	650-652	34	R.	Sikkema	Winkelbed.			
+E	665	666-667	34a	K.	Bouwes				
+E	671	672-674	36	J. G.	Pulle				
+E	684	685-687	36a	D. A.	Doewes				
+N	692	38
+E	709	710-712	38a	J.	Ritsema				Wed.
+E	713	714-717,730-731	40	S.	Poppema	Opz. Teeke-naar N.S.			

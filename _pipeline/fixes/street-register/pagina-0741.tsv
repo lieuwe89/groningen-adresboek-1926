@@ -1,0 +1,165 @@
+# Page 0741 (printed p. 737), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	72-610,610-1138,1138-1703
+X	1-14,676-684	page number, header, footer
+S		Padangstraat	Padangstraat
+@	1
+E	16	17-19	52a	R.	Vonk	Werkman.			
+E	26	27-29	54	W.	Stuivenberg	Kleerm.			
+E	36	37-38	54a	E.	Steenhuis				
+E	44	45-47	56	R.	Hageman				Wed.
+E	53	54-56	56a	G.	Bosscher	Lakstoker.			
+E	66	67-71	58	Joh. v. d.	Torn	Brievenb.			
+E	76	77-80	58a	H. J.	Vos	Sigarenhand.			
+E	87	88-90	60	K.	Frij	Bankw.			
+E	97	98-102	60a	W.	Almeloo	Agent v. Pol.			
+E	110	111-113	62	D. H.	Jonker				
+E	123	124-127,136-138	62a	L. J. H.	Brand	Chef-Instr.mak. Phys. Lab.			
+E	145	146-148	64	J.	Stuurwold	Kleermaker.			
+E	159	160-163	64a	M. J.	Plantinius				Wed.
+E	170	171-175	66	L. B. v.	Dijk				Wed.
+E	186	187-190,200	66a	J. M.	Brouwer	Contr. Rijksverz.bank.			
+E	205	206-210	66b	H. v. d.	Wijk	Onderw.			
+S	236	Paddepoel	Paddepoel
+L	246-247	Einde Moesstraat.
+E	270	271-273	1b	K.	Buist	Koemelker.			
+E		282-284	1b	J.	Evers	Koemelker.			
+E	294	295-297	1c	O.	Hoeksema	Koemelker.			
+E	309	306-308	2	J.	Nienhuis	Koemelker.			
+E	318	319-321	3	H.	Wit	Koemelker.			
+E		326-328	3	P.	Hillebrink	Melkventer.			
+E	339	332-334	4	S.	Schuitema	Koemelker.			
+E	344	341-343	5	S.	Lanting	Koemelker.			
+E	356	353-355	6	K.	Nienhuis	Koemelker.			
+E	363	364-366	7	G.	Edens	Koemelker.			
+E	371	372-374	8	E.	Hoeksema	Koemelker.			
+E	379	380-383	9	J. v.	Dijken	Koemelker.			
+E	392	393-395	10	T.	Havinga	Koemelker.			
+E	405	406-408	11	Jac.	Nienhuis	Koemelker.			
+S	431	Papengang	Papengang
+L	441-443,454-455	Loopt van Oosterstraat tot Peperstraat.
+E		471-473	1	P.	Stevens	Werkman.			
+E	477	478	3		Pakhuis			org	
+E	484	485-486	5	B.	Swint				
+E		495-496	5	H.	Poortman				
+E		502-504	7		Holthuis	Dameskl.			Gez.
+E		509-511	7	F. J.	Holthuis				
+E	524	525-529,538-539	2a	D. W.	Dijk	Onderw. in Handwerken.			Mej.
+E		548-552,563-564	2a	F. G.	Dik	Onderw. in Handwerken.			Mej.
+E		574-577,583-584	2a	F. C.	Korst	Leerares Piano.			Mej.
+E	602	595-597	4		Verschure's Marg.fabr.depôt			org	
+E	607	603-606	6		Wortelboer en Co. Grossiers			org	
+E	618	614-617,629	8		Werkpl. van S. Nijholt, Timmerman			org	
+E	637	638-641	10		Fabr. v. W. Kortrijk			org	
+E	647	648-652,663-665	12	J. N.	Polak	Manufact. Confect. en Gros.		org	Fa.
+@	2
+S	15	Papiermolen	Papiermolen
+L	33-35,42-43	Loopt van Heereweg tot Hoornschediep.
+E		61-63	1	G.	Pikkert	Werkman.			
+E		73-75	2	A. N.	Struik				
+E		84-86	3	B.	Feeringa	Moesker.			
+E		94-96	4	A.	Hendriks	Werkman.			
+E	109	106-108	5	C.	Hoogakker	Turfventer.			
+E	122	119-121	6	M.	Luiken	Werkman.			
+E		131-133	7	W.	Kruisinga	Werkman.			
+E	144	140-143	8	J. H.	Reinders	Handelsr.			
+E	158	155-157	9	J.	Bakker	Werkman.			
+E	165	166-169	10	F.	Onnes	Werkvr.			Wed.
+E	185	181-184	11	A. v.	Diepen	Moesker.			
+E	193	194-196	12	W.	Havinga	Werkman.			
+E	201	202-204	13	N.	Mennes	Moesker.			
+E	214	215-216	14	G.	Luiken				
+E	225	222-224	15	W.	Nijboer	Stadsreiniger.			
+E	231	232-235	16	S. de	Brok	Tabaksbew.			
+E	245	242-244	17	H.	Groenboom	Stadsreinig.			
+E	252	253-256	18	R. J.	Nolle	Hellingkn.			
+E	262	263-265	19	H.	Nijboer	Werkman.			
+E	274	275-277	20	H.	Ploeg	Werkman.			
+E	289	285-288	21	J. W.	Kiesenbrink	Werkm.			
+E	302	298-301	22	T. K.	Ploeg	Werkman.			
+E	310	311-314	23	J. de	Jong	Stoelmaker.			
+E	322	323-325	24	G.	Dijkman	Werkman.			
+E	329	330-331	25	K.	Veen				
+E	335	336-338	26-28	J.	Linschoten	Metselaar.			
+E	348	345-347	27	J.	Elzinga	Loopkn.			
+E	360	357-359	29	H.	Louwers	Werkman.			
+E	367	368-370	30	L.	Huis	Werkman.			
+E	378	375-377	31	K.	Ploeg	Werkman.			
+E	388	389-391	32	E.	Wijgerts	Koemelker.			
+E	401	402-404	33	K.	Drent	Werkman.			
+E	412	409-411	34	H.	Por	Stadsreiniger.			
+E	416	417-419	35	R.	Brink	Koopman.			
+E	421	422-425	36	K. J.	Kuipers	Groentenh.			
+E	436	437-440	37	J. M.	Elzer				Wed.
+E	453	450-452	38	M.	Liewes	Werkman.			
+E	460	461-463	39	E.	Plaat	Werkman.			
+E	467	468-470	40	S.	Jager	Moesker.			
+S	483	Parallelweg	Parallelweg
+L	492-494,500-501	Loopt van Moesstraat tot Noorderstationsplein.
+E		512-515,520	1	H.	Klein Hzn.	Fouragehandelaar.			
+E		530-532,545-547	1	A.	Zijlstra	Hoofdred. N. Prov. Cour.			
+E	553	554-557	1a	M. P.	Janssen				Wed.
+E		565-568,582	1a	Gé M.	Janssen	Kantoorbed.			Mej.
+E	591	592-594	1b	L.	Alons	Expediteur.			
+E		598-600	2	Jacob	Last	Caféhouder.			
+E	608	609-611	2a	D.	Sipsma	Werkman.			
+E	619	620-625	3	C. W. F.	Olthuis	Bekl.kn.			
+E	630	631-633	4	L.	Sikkema	Houtbewerk.			
+E		642-644	4	H.	Sikkema	Houtbewerk.			
+E	653	654-656	5	E. van	Dijken				
+E	666	667-670	6	M.	Sluiter	Pension.			Mej.
+@	3
+E	20	21-25	6a	H. v. d.	Veen	Lakstoker.			
+E		30-32	7		Vos	Moeskers.			Fam.
+E	41	39-40	8	G.	Reining				
+E		48-52	9	v. d.	Werff	Modisten.			Gez.
+E	60	57-59	10	B.	Westerhoff				Wed.
+E	72	64-65,81-83	11	F.	Talens	Glas en Loodzetter.			
+E	91	92-93,103-105	11a	A.	Gramsbergen	Insp. Ongevallen Verz.			
+E	118	114-117	12	D.	Bouman	Mach. IJsfabr.			
+E	128	129-130	12a	J.	Boekema				
+E	139	134-135	13	T.	Obma				
+E	149	150-154,164	14	J. R.	Wijgerts	Koemelkster.			Wed.
+E	176	177-180,191-192	14²	Z.	Minholst	Koffie en Thee.			Mej.
+E	197	198-199,211-213	15		Brandstoffenpakhuis van J. de Goede			org	
+E	217	218-221	15a	P.	Broersma	Ploegb. N.S.			
+E	226	227-230	16	J. de	Goede	Brandstoffenh.			
+E	237	238-241	16a	E. F. de	Vries				
+E	251	248-250	17	H.	Mulder	Winkelier.			
+E	257	258-261	17a	J. de	Vries	Kleermaker.			
+E	266	267-269	18	J.	Scheerhoorn				Wed.
+E	278	279-281	18a	P.	Bakker	Timmermanskn.			
+E	290	291-293	19	S.	Koopman	Werkman.			
+E	303	304-305	19a	H.	Zijlman				
+E	315	316-317	20	G.	Kapma				
+S	340	Parklaan	Parklaan
+L	349-352,361-362	Loopt van Heereweg (Viaduct) tot Oosterweg.
+E		384-387	1	Th.	Brümmer	Arts.			Dr.
+E		396-400,413	2	F. J.	Detmers	in Bakkerswaren.			
+E	420	414-415	3	Chr.	Niekus				
+E	430	426-429,432-435	4	H. J.	Goslinga	Hoofd-Insp. Fr. Gron. Hypt.bank.			
+E	444	445-449	5	W. A. v.	Zuilen	Aannemer.			
+E	456	457-459,464-466	6	Joh.	Straatman	Heerenmodeart. en gros.			
+E	474	475-476	6a	J.	Smook				
+E	479	480-482	7	A. S.	Tischauser				
+E	487	488-491	8	L. B.	Nanninga				Mej.
+E	497	498-499	8a	Th.	Keyzer				
+E	505	506-508	9	A.	Klaassens	Kantoorbed.			
+E		516-519	9	W. J.	Balfoort				Wed.
+E	521	522-523	9a		Bol				Dames
+E	533	534-537	10	J. L.	Martinus	Meubelfabr.			
+E	540	541-544	10a	W. R.	Timmer	Graanh.			
+E	558	559-562	11	A. A. H.	Cremer				
+E	569	570-573	11a	H. J.	Hardenberg				Wed.
+E	578	579-581	12	J. C.	Olthoff				
+E		585-590,601	12	M. J.	Wolthers	Ref. t. Secretarie.			Mr.
+E		612-613	12	H.	Hazekamp				
+E		626-628	12	G.	Puister				Wed.
+E		634-636,645-646	12	J. A.	Hoeksema	Med. Stud.			
+E	657	658-662,671-675	13	J. T. H.	Siemelink	Grooth. in Woll. en Zijden Stoffen			

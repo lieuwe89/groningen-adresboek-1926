@@ -1,0 +1,148 @@
+# Page 0616 (printed p. 612), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	244-774,774-1304,1304-1851
+X	1-14,684-691	page number, header, footer
+S		Appelstraat (Groote)	Grote Appelstraat
+@	1
+E	15	16-18	4a	J.	Tillema	Monteur.			
+E	28	29-32,37-38	6	G. J.	Oosterwijk	Mag.kn. en Timmerman.			
+E	41	42-44	6a	W.	Kuipers	Meubelm.kn.			
+E	55	56-59	8	G. J.	Benniks	Meub.m.kn.			
+E	70	71-75	8a	K. bij de	Leij	Meubelm.kn.			
+E	81	82-84	10	A.	Benniks	Mandenm.			
+E	94	95-98,107-109	10a	A. v. d.	Grijspaarde	Werkm. N. S.			
+E	113	114-117,120-123,128	12	F. K.	Tulp	Timmerman, Aannemer en Mach. Houtbewerking.			
+E	138	139-142	14	M. R.	Zadel	Bekleeder.			
+E	147	148-151	16	C.	Sluiter	Werkvr.			Wed.
+E	161	162-167,171	18	J. L. G.	Lutmer	Agent v. Politie.			
+E	182	183-185	18a	C.	Niessen	Kleermak.			
+E	190	191-193	20	K.	Veger	Fijnwasscherij.			
+E	198	199-201	20a	H.	Lackroy	Bioscoopbed.			
+E		208-210	20a	H.	Balkema				Wed.
+E	230	223-227	22	S. v. d.	Woude	Werkm.			
+E	236	237-239	22a	W.	Kamps	Timmerm.kn.			
+E	257	247-250	24	W. J.	Miljoen				Wed.
+E		267-269	24	G.	Oldenburg	Banketbak.			
+E	271	272-275	24a	C.	Kappenburg	Gem. Timm.			
+E	289	290-294,298-299	26	J. v. d.	Boom	Werkman N. S.			
+E	311	308-310	28	D.	Tel	Werkman.			
+E	317	318-321	30	A. R.	Thiessens	Tab.bew.			
+E	330	327-329	32	D.	Olthoff	Timmerm.kn.			
+E	341	337-340	34	H. van	Ippen	Ververskn.			
+E	351	348-350	36	J.	Sloot	Timmerm.kn.			
+E	360	357-359	38	I.	Stokroos	Metaalslijper.			
+E	366	362-365	40	J. B.	Hemmes	Meubelm.kn.			
+E	370	371-373	42	F.	Wagenaar	Werkman.			
+E	384	385-386	42a	P.	Pijl				
+E	392	393-395	42¹	J.	Wielenga	Werkman.			
+E	400	401-404	42²	J.	Gorter	Waschvrouw			Mej.
+E	415	416-419	42³		Eerste Gron. Mach. Tapijtr			org	
+E	427	428-430	44	M.	Rennes	Caféh.			
+E	440	441-445	44a	H. v. d.	Kamp	Rijwielm.			
+S	458-459	Appelstraat (Kleine)	Kleine Appelstraat
+L	474-477,481-484	Loopt van N. Boteringestraat tot N. Kijk-in-'t Jatstraat.
+E		498-499	1	H.	Vels				
+E	508	505-507	3	J.	Range				Mej.
+E	519	520-522	5	C.	Sprenkeling	Kleerm.kn			
+E	524	531-533	7	E.	Dusseljee	Vleeschh.			
+E	537	538-541	9	E. H.	Poelman	Boekh.			
+E	552	549-551	11	K.	Croes	Werkman.			
+E	557	558-560	13	H.	Haijkens	Bekleeder.			
+E	574	564-568	15	J. v. d.	Meer	Arbeider.			
+E	583	575-578	17	J.	Pathuis	Werkvr.			Mej.
+E	588	589-591	19	D.	Range	Petr.-venter.			
+E	614	611-613	2	R.	Kuilman	Schoenm.			
+E	630	627-629	4	J.	Hoving				Wed.
+E	639	633-636	6	S. A.	Galis	Graveur.			
+E	654	650-653	8	M.	Kampen	Modiste.			Mej.
+E	662	663-665	10	H.	Lemstra	Werkman.			
+E	681	678-680	12	J.	Huizenga	Agenturen.			
+@	2
+E	19	20-23,33	12a	H.	Broesder	Dames- en Heerenkleermaker.			
+E	39	40	14		Pakhuis			org	
+E	45	46-49	14a	J.	Bol	Adj. Comm.			
+E	60	61-64	16	P. J.	Kramer	Loopkn.			
+E	76	66-69	18	M. P.	Mulder	Agenturen.			
+E	85	86-88	20	A.	Mulder	Werkman.			
+E	99	100-102	22	J.	Rijkens	Winkelbed.			
+S	119	Asingastraat	Asingastraat
+L	129-131,136-137	Loopt van Bedumerweg tot Bedumerstraat.
+E	156	157-160	1	R. W.	Groenman				Wed.
+E	172	173-177,186-187	3-3a		Werkpl. der Mij. tot verb. v. woningtoest			org	
+E		189	3-3a		Bibliotheek			org	
+E	202	203-204	5	A.	Brongers—Eikenberg				
+E		211-216,228-229,240-243	7		Kantoor der Mij. tot verb. v. woningtoestanden, geopend Maand. 6-8, Woensd. 10-12			org	
+E	251	252-256	7a	J. S. de	Vries				Wed.
+E		262-266	7a	A. de	Vries	Modiste.			Mej.
+E	284	285-288,300	2	H. W.	Braamhorst	Petr.- Venter.			
+E	312	313-315	2a	A.	Kraak	Letterzetter.			
+S	336	Astraat	Astraat
+L	345-347,355-356	Loopt van Brugstraat tot Westersingel.
+E	377	374-376,387-389,399	1	M.	Heikens	Wolkammerij, Weverij en Gebreide Goederen.			
+E	411	412-414	1a	M.	Heikens				Wed.
+E		420-422	1a	J.	Heikens	Wolkammer.			
+E	436	437-439,448	3	Adolf	Oostmeijer	Sigarenmagazijn.			
+E	453	454-457,465	5	H.	Reker	Schoenenmag. en Schoenm.			
+E	478	466-469,480	7	M. v.	Amerongen	Pettenfabrikant.			
+E	485	486-488	7a	J.	Hofman	Handelsr.			
+E	494	495-497	9	J.	Guibal	Banketbakker.			
+E	509	510-514	11	B. G. P.	Holleboom	Manufact.			
+E		515-518	11	H. C.	Holleboom				Wed.
+E	525	526-530,542	13-15	J. Th. W.	Hinrichs	Manufacturen.			Gebr.
+E		545-548	13-15	Th. H.	Hinrichs	Manufact.			
+E	553	554-556,569-573,584-587	17	J.	Klamer	Mandenmaker, Tapijten, enz., Fa. F. F. H. v. d. Kolk.			
+E		592-594	17	A.	Klamer				Mej.
+E	599	600-601	17a	J.	Juursma				
+E		608-610	17a	T.	Juursma				Mej.
+E	622	623-626,637-638	19-19a	K.	Briek (firma J. Klamer)	Kruidenier.			
+E		646-649	19-19a	A.	Heikens	Winkelj.			Mej.
+E		666-669	19-19a	J. H.	Wertien	Winkelbed.			
+E	674	675-677	21-21a	J.	Jeronimus	Kopersl.			
+@	3
+E	27	24-26	23	K.	Wieringa	Vleeschhouwer			
+E		34-36	23	J.	Siepersma	Slagersbed.			
+E	54	50-53,65	2	Simon de	Wit	Kruidenierswaren.			
+E		77-80	2	J. H.	Goor	Winkelchef.			
+E	89	90-93,103-106	2a	W. J.	Veenhuizen	Hoofdred. Prov. Gron. Courant.			
+E		110-112,118	2a	Marthy	Veenhuizen	Zangleerares.			Mej.
+E	124	125-127	2b	C.	Franke				Mej.
+E		132-135	2b	B.	Hofstee	Onderw.			Mej.
+E		143-146	2b	M.	Terpstra	Ond.w.			Mej.
+E		152-155,168-170	4	L. W.	Fischer	Witte goederen, Parapl. enz.			
+E		178-181,188	6		Gebr. Leutscher	Vleeschhouwer.		org	Firma
+E		194-197	6	I. J.	Leutscher	Vleeschh.			
+E		205-207	6	A.	Huizinga	Slagersbed.			
+E		217-222	6	W. v. d.	Veen	Huish.ster.			
+E		231-235,244-246	8		van Ewijck en Zn	In Huish. Artikelen.		org	Firma
+E		258-261,270	8	P. van	Ewijck	Onderwijzeres.			Mej.
+E	283	276-282,295-297	10	J. Th. v. d.	Linden v. Sprankhuizen	Kol. Waren.		org	Fa.
+E		301-307,316	10	E. W. v. d.	Linden v. Sprankhuizen				
+E		322-326	10		Dames A. en A. Rijkens				
+E	335	331-334,342-344	12	E.	Drewes Jr.	Comestibles Kaas en Kruideniersw.			
+E	352	353-354,361	14		Magazijn „West-End"	Galanterieën.		org	
+E	367	368-369	14a	H.	Groenveld				
+E	378	379-383,390-391,396-398	16		Gebr. Abeln	Mag. de Kroon, Werkm.-Confect., Manuf. en Gem. Goederen.		org	
+E		405-410	16	W. J. Op den	Akker	Dir.			
+E	423	424-426	18	T.	Krings—Jager				Mevr.
+E		431-435,446-447	18	C. H.	Weijl	Advoc. en Procureur.			Mr.
+E		449-452	18	J.	Salverda	Med. Stud.			
+E		460-464	18	B. E.	Krings	Onderw.			Mej.
+E	470	471-473,479	20-20a	A.	Fagginger Auer	Apotheker.			
+E	493	489-492	22	H.	Knol Bruins				Wed.
+E	500	501-504	24	R.	Swijgman Bzn.	Slager.			
+S	523	Atjehstraat	Atjehstraat
+L	534-536,543-544	Loopt van Padangstraat tot Billitonstraat.
+E		561-563	1	S.	Wiersema	Procuratieh.			
+E	579	580-582	1a	J.	Prummel	Klerk.			
+E	595	596-598	3	P.	Martens	Schilder.			
+E	602	603-607	3a	H.	Zuidema	Werkman Electr. Bedrijf.			
+E	615	616-621,631-632	5	J. C. v. d.	Spiegel	Agent van Politie.			
+E	640	641-645	5a	J. L. v.	Voorst	Handelsr.			
+E	655	656-661,670-673	7	J. S. v. d.	Heide	Besteller van Gend en Loos.			
+X	682-683	IS EEN GOED ADRES
