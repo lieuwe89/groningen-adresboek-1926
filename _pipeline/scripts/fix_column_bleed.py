@@ -3,7 +3,9 @@
 1926: drop words that do not belong to an entry (a line from a neighbouring
 column, a stray word elsewhere on the page) out of its id lists and boxes, in
 the page JSONs and in SQLite, without re-running the LLM or re-aligning
-(re-aligning from llm_raw would undo later JSON fixes). Idempotent.
+(re-aligning from llm_raw would undo later JSON fixes). Then moves an entry whose
+words do not spell its name to the one place on the page that does (reanchor.py).
+Idempotent: run until a run changes nothing (a fixed entry can free a place).
 
 shortcut: drop_far_lines runs here on the exported JSON, not in pipeline/align.py;
 hook it in there (next to drop_other_column_words) when the alignment stage is re-run.
@@ -26,8 +28,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
-from columns import BODY_TYPE, NAME_COLUMN_WINDOW, drop_far_lines, drop_lines_of_others  # noqa: E402
-from reanchor import names_match, pick, split_ids  # noqa: E402
+from columns import AD_TYPE, BLOWN_UP, BODY_TYPE, NAME_COLUMN_WINDOW, _name_in_capitals, drop_far_lines, drop_lines_of_others  # noqa: E402
+from reanchor import names_match, pick, rows_of, split_ids  # noqa: E402
 
 ID_TO_BBOX = {"word_ids": "entry_bbox", "name_word_ids": "name_bbox", "address_word_ids": "address_bbox"}
 
@@ -37,12 +39,13 @@ def jdumps(value) -> str | None:
     return None if value is None else json.dumps(value, ensure_ascii=False)
 
 
-def bbox(ids: list[str], words: dict, line_y: dict) -> list[int] | None:
-    """Same as align.resolve_bbox_for_word_ids: x from the words, y snapped to their lines."""
+def bbox(ids: list[str], words: dict, line_y: dict | None) -> list[int] | None:
+    """Same as align.resolve_bbox_for_word_ids: x from the words, y snapped to their lines.
+    line_y None: y from the words too (an OCR line may hold two printed rows)."""
     ws = [words[w] for w in ids if w in words]
     if not ws:
         return None
-    lines = [line_y[w["line_id"]] for w in ws]
+    lines = [line_y[w["line_id"]] if line_y else w["bbox"][1::2] for w in ws]
     return [min(w["bbox"][0] for w in ws), min(y[0] for y in lines),
             max(w["bbox"][2] for w in ws), max(y[1] for y in lines)]
 
@@ -85,34 +88,43 @@ def fix_page(page: dict, fields: list[dict] | None = None) -> list[tuple[int, di
         # it drops continuation lines (an OCR line across two columns starts in the wrong one).
         drop_far_lines(entry, words, width, word_height, NAME_COLUMN_WINDOW if section == "name_register" else None)
     moved = set()
-    if section != "institutional":  # shortcut: tables need a row rule, not a name search; add one when institutional boxes are fixed
-        # street register: OCR lines run over two columns there, so old words would drag the neighbour in
-        moved = reanchor_page(entries, words, word_height, fields or [{}] * len(entries), section != "street_register")
+    # street register: OCR lines run over two columns; institutional: ids shifted by a few words.
+    # Old words there would drag the neighbour in.
+    moved = reanchor_page(entries, words, word_height, fields or [{}] * len(entries),
+                          section not in ("street_register", "institutional"), section == "institutional")
     height = page["dimensions"]["height"]
-    for idx in moved:  # a found place must not give a box the size check flags (a line id holding a stray word)
-        b = bbox(entries[idx]["word_ids"], words, line_y)
+    for idx in moved:  # a found place must not give a box the size check flags
+        b = bbox(entries[idx]["word_ids"], words, None)
         if b and (b[3] - b[1] > 0.05 * height or b[2] - b[0] > (0.4 if section == "street_register" else 0.55) * width):
             entries[idx].update({f: list(olds[idx][f]) for f in ID_TO_BBOX})
     for idx, (entry, old) in enumerate(zip(entries, olds)):
         changed_fields = [f for f in ID_TO_BBOX if (entry.get(f) or []) != old[f]]
         for f in changed_fields:
-            entry[ID_TO_BBOX[f]] = bbox(entry[f], words, line_y)
+            entry[ID_TO_BBOX[f]] = bbox(entry[f], words, None if idx in moved else line_y)
         if changed_fields:
             changed.append((idx, entry, old))
     return changed
 
 
-def reanchor_page(entries: list[dict], words: dict, word_height: float, fields: list[dict], merge_old: bool) -> set[int]:
+def reanchor_page(entries: list[dict], words: dict, word_height: float, fields: list[dict], merge_old: bool,
+                  institutional: bool = False) -> set[int]:
     """Move entries whose words do not spell their name to the one place on the page that does.
     Returns the indexes moved."""
     shown = [{**e, **f} for e, f in zip(entries, fields)]
     ok = [names_match(e, words) for e in shown]
+    # A box over five lines or more ran over its neighbours: it is wrong even when it holds the name,
+    # and must not keep their words from them.
+    def blown_up(e: dict) -> bool:
+        ws = [words[w] for w in e.get("word_ids") or [] if w in words]
+        return (len({w["line_id"] for w in ws}) >= BLOWN_UP and not _name_in_capitals(e)
+                and all(w["bbox"][3] - w["bbox"][1] <= AD_TYPE * word_height for w in ws))  # an advertisement is big
+    # institutional: a paragraph (a board, a charity's purpose) is rightly five lines or more
+    blown = [blown_up(e) and not institutional for e in shown]
+    ok = [False if b and good else good for good, b in zip(ok, blown)]
     taken = {w for e, good in zip(entries, ok) if good is not False for w in e.get("word_ids") or []}
-    lines: dict[str, list[dict]] = {}
-    for w in words.values():
-        lines.setdefault(w["line_id"], []).append(w)
-    rows = [sorted(line, key=lambda w: w["bbox"][0]) for line in lines.values()]
-    picks = {i: pick(e, rows, word_height, taken, merge_old) for i, (e, good) in enumerate(zip(shown, ok)) if good is False}
+    rows = rows_of(words, word_height)
+    picks = {i: pick(e, rows, word_height, taken, merge_old and not blown[i])
+             for i, (e, good) in enumerate(zip(shown, ok)) if good is False}
     claims: dict[str, int] = {}
     for got in picks.values():
         for w in got or []:
@@ -120,6 +132,8 @@ def reanchor_page(entries: list[dict], words: dict, word_height: float, fields: 
     moved = set()
     for i, got in picks.items():
         if not got or any(claims[w] > 1 for w in got):  # two entries want the same words: neither gets them
+            continue
+        if not names_match({**shown[i], "word_ids": got}, words):  # a firm name found by one of its words only
             continue
         entries[i]["word_ids"] = got
         entries[i]["name_word_ids"], entries[i]["address_word_ids"] = split_ids(shown[i], got, words)

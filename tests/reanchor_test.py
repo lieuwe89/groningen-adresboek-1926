@@ -57,6 +57,27 @@ class NamesMatchTest(unittest.TestCase):
         self.assertTrue(reanchor.names_match(entry("Maar", number="19", word_ids=ids(lines, 0, 0, 1, 2, 3)), words))
         self.assertFalse(reanchor.names_match(entry("Maar", number="21", word_ids=ids(lines, 0, 0, 1, 2, 3)), words))
 
+    def test_namesake_line_with_another_number_fails(self):
+        words, lines = page((100, [(100, "Dijk"), (150, "(K."), (190, "v.),"), (230, "Javalaan"), (330, "22a.")]))
+        self.assertFalse(reanchor.names_match(entry("Dijk", "K. v.", "23a", word_ids=ids(lines, 0, 0, 1, 2, 3, 4)), words))
+        self.assertTrue(reanchor.names_match(entry("Dijk", "K. v.", "22a", word_ids=ids(lines, 0, 0, 1, 2, 3, 4)), words))
+
+    def test_mangled_surname_with_own_initials_and_number(self):
+        words, lines = page(
+            (100, [(100, "Inlens"), (170, "(G.),"), (220, "Werkman,"), (320, "Oosterweg"), (430, "132.")]),
+            (120, [(100, "Jager"), (170, "(P.),"), (220, "Smid,"), (320, "Kerkstraat"), (430, "5.")]),
+        )
+        jullens = entry("Jullens", "G.", "132", "Werkman", "Oosterweg", word_ids=ids(lines, 0, 0, 1, 2, 3, 4))
+        self.assertTrue(reanchor.names_match(jullens, words))
+        jullens["word_ids"] = ids(lines, 1, 0, 1, 2, 3, 4)
+        self.assertFalse(reanchor.names_match(jullens, words))
+        self.assertEqual(reanchor.pick(jullens, lines, H, set()), ids(lines, 0, 0, 1, 2, 3, 4))
+
+    def test_namesake_with_other_initials_fails(self):
+        words, lines = page((100, [(100, "Hasselt"), (190, "(S."), (230, "van)")]))
+        self.assertFalse(reanchor.names_match(entry("Hasselt", "H. van", word_ids=ids(lines, 0, 0, 1, 2)), words))
+        self.assertTrue(reanchor.names_match(entry("Hasselt", "S.", word_ids=ids(lines, 0, 0, 1, 2)), words))
+
     def test_no_long_name_word(self):
         self.assertIsNone(reanchor.names_match(entry("Bos"), {}))
 
@@ -79,6 +100,25 @@ class PickTest(unittest.TestCase):
     def test_surname_alone_is_too_little(self):
         words, lines = page((100, [(100, "Bakker"), (170, "(Q.)")]))
         self.assertIsNone(reanchor.pick(entry("Bakker", "P."), lines, H, set()))
+
+    def test_unique_surname_without_initials(self):
+        # page 0828: occupation entries with the initials left out of the reading
+        words, lines = page((100, [(100, "Doornkamp"), (210, "(J.)")]), (120, [(100, "Doornbos"), (210, "(E.)")]))
+        self.assertEqual(reanchor.pick(entry("Doornkamp"), lines, H, set()), ids(lines, 0, 0, 1))
+
+    def test_initials_in_brackets_break_a_tie(self):
+        words, lines = page((100, [(100, "Benthem"), (190, "(H.)")]), (120, [(100, "Benthem"), (190, "(H."), (230, "H.)")]))
+        self.assertEqual(reanchor.pick(entry("Benthem", "H. H."), lines, H, set()), ids(lines, 1, 0, 1, 2))
+        self.assertEqual(reanchor.pick(entry("Benthem", "H."), lines, H, set()), ids(lines, 0, 0, 1))
+
+    def test_namesake_anchors_on_its_own_line(self):
+        # page 0223: "Dijk" printed once, the namesakes below open with their initials
+        words, lines = page(
+            (100, [(100, "Dijk"), (150, "(A."), (190, "v.),"), (230, "Werkman,"), (330, "Kerkstraat"), (440, "4.")]),
+            (117, [(120, "(K."), (160, "v.),"), (200, "Smid,"), (260, "Kerkstraat"), (370, "8.")]),
+        )
+        dijk = entry("Dijk", "K. v.", "8", "Smid", "Kerkstraat")
+        self.assertEqual(reanchor.pick(dijk, lines, H, set()), ids(lines, 1, 0, 1, 2, 3, 4))
 
     def test_indented_continuation_joins_next_entry_does_not(self):
         words, lines = page(
@@ -103,6 +143,25 @@ class PickTest(unittest.TestCase):
         hopma = entry("Hopma Bzn.", "G. A.", "55a", "Grossier", "Mesdagstraat",
                       word_ids=ids(lines, 0, 1, 2, 3, 4) + ids(lines, 1, 0, 1) + ids(lines, 2, 0, 1, 2))
         self.assertEqual(reanchor.pick(hopma, lines, H, set()), sorted(words))
+
+    def test_two_printed_rows_under_one_line_id(self):
+        words, _ = page((100, [(100, "Smit"), (150, "(B.),"), (200, "Werkman,"), (300, "Westerbinnensingel"), (500, "37.")]),
+                        (120, [(100, "Smit"), (150, "(B.),"), (200, "Trambest.,"), (300, "Hermanstr."), (420, "37.")]))
+        for w in words.values():
+            w["line_id"] = "l_0"
+        rows = reanchor.rows_of(words, H)
+        self.assertEqual([[w["text"] for w in r][2] for r in rows], ["Werkman,", "Trambest.,"])
+        smit = entry("Smit", "B.", "37", "Trambest.", "Hermanstr.")
+        self.assertEqual(reanchor.pick(smit, rows, H, set()), [w["id"] for w in rows[1]])
+
+    def test_surname_again_starts_the_next_entry(self):
+        # page 0494: OCR gave two printed rows one line and spread the words over it
+        words, lines = page((100, [(100, "Smit"), (150, "(B.),"), (200, "Werkman,"), (300, "Westerbinnensingel"),
+                                   (500, "37."), (540, "Smit"), (590, "(B.),"), (640, "Trambest.,"), (740, "Hermanstr."), (860, "37.")]))
+        werkman = entry("Smit", "B.", "37", "Werkman", "Westerbinnensingel")
+        trambest = entry("Smit", "B.", "37", "Trambest.", "Hermanstr.")
+        self.assertEqual(reanchor.pick(werkman, lines, H, set()), ids(lines, 0, 0, 1, 2, 3, 4))
+        self.assertEqual(reanchor.pick(trambest, lines, H, set()), ids(lines, 0, 5, 6, 7, 8, 9))
 
     def test_split_ids(self):
         words, lines = STREET
