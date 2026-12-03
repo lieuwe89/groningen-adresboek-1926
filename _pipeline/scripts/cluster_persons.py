@@ -9,7 +9,8 @@ log = logging.getLogger("cluster_persons")
 # "Wed. F." in the initials and "F." with name_prefix "Wed." are one person:
 # the extraction puts the title in either field.
 _TITLE = r"\b(?:wed|mej|mevr|gez|dr|mr|ds|prof|jhr|ir|drs)\b\.?"
-_LEADING_TITLE = re.compile(rf"\s*({_TITLE})\s+", re.I)
+# A space after the title, or none after its period ("Mej.J.A.M.").
+_LEADING_TITLE = re.compile(rf"\s*({_TITLE})(?:\s+|(?<=\.))", re.I)
 
 
 def norm(s):

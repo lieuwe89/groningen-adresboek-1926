@@ -2,6 +2,26 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.31.3] — 2026-12-02
+
+### Fixed
+- Deploy: the image pull on the VPS gets up to five tries (was two), 15 seconds apart. ghcr.io over IPv6 reset the connection twice in a row on v0.31.1, which left 1854 a version behind.
+
+## [0.31.2] — 2026-12-02
+
+### Fixed
+- 1926: a title without a space after its period ("Mej.J.A.M.") is recognised as a title too. Four entries got it moved to the prefix: Mej. J.A.M. Admiraal (three times) and Mej. T. de Groot.
+
+## [0.31.1] — 2026-12-02
+
+### Fixed
+- Deploy: the 1926 and 1854 jobs run one after the other (`max-parallel: 1`). Side by side on one host, the pull of one job broke on the pull or prune of the other ("failed to extract layer ... no such file or directory"), which left 1854 a version behind.
+
+## [0.31.0] — 2026-12-02
+
+### Changed
+- 1926: a title stands in the name prefix, not in the initials. The extraction wrote "Wed. J." in the initials of 2,278 entries; they now read initials "J." with prefix "Wed." (Weduwe), as most entries already did. A title joins the titles the prefix has, before a tussenvoegsel ("Wed. Dr.", "Mej. v. d."), and is written out from a fixed list (Mr. is Meester). 1,772 persons lost the doubled title in their name ("Wed. G. Weduwe Ronner" is "G. Weduwe Ronner"). `_pipeline/scripts/move_titles.py` does it on a live DB and `build_db.py` on a rebuild; the page JSON stays as extracted.
+
 ## [0.30.12] — 2026-12-02
 
 ### Changed
