@@ -152,8 +152,10 @@ SECTION_MAP = [
     (116, 117, "institutional", "institutional.txt"),  # Sport
     (118, 118, "institutional", "institutional.txt"),  # Bezienswaardigheden
     (119, 603, "name_register", "name_register.txt"),  # Alphabetisch Naamregister
-    (604, 799, "street_register", "street_register.txt"),  # Straten, Pleinen, Grachten
-    (800, 999, "occupation_register", "occupation_register.txt"),  # Beroepen en bedrijven
+    # The street register ends on scan 0803 (printed p. 799): this far into the book the scans run 4 ahead of
+    # the printed pages, not SCAN_TO_PAGE_OFFSET, so the boundary is 801 here.
+    (604, 801, "street_register", "street_register.txt"),  # Straten, Pleinen, Grachten
+    (802, 999, "occupation_register", "occupation_register.txt"),  # Beroepen en bedrijven
 ]
 
 

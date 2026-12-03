@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.35.1] — 2026-12-03
+
+### Fixed
+- 1926 pipeline: `config.SECTION_MAP` ended the street register two scans early (the scans run 4 ahead of the printed pages there, the map assumed 2), which is why scans 0802-0803 were extracted as occupation pages. The boundary now lies after scan 0803. The live data was already right since 0.35.0.
+
 ## [0.35.0] — 2026-12-03
 
 ### Changed

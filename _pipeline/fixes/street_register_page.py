@@ -404,7 +404,7 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
     persons = {r["person_id"] for r in current if r["person_id"]}
     pands = {r["pand_id"] for r in current if r["pand_id"]} | {r["pand_id"] for r in rows if r["pand_id"]}
     # Scans 0802-0803 are the last two pages of the street register; the first run filed them under the
-    # occupation register (config.STREET_REGISTER_SCANS).
+    # occupation register (config.SECTION_MAP had the boundary two pages early).
     moved = key == "streets" and page.get("section") != "street_register"
     with conn:
         if moved:
