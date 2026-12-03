@@ -1,0 +1,168 @@
+# Page 0674 (printed p. 670), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	170-711,711-1236,1236-1805
+X	1-14,740-749	page number, header, footer
+S		Heereweg	Hereweg
+@	1
+E	15	16-18	97	Fr.	Klein	Caféh.			
+E	27	28-30	97¹	H.	Hoeksema				Wed.
+E	38	39-41	97²	F.	Jansen	Schilder.			
+E	50	51-53	97a	A.	Rijkholt	Kleermaker.			
+E	65	64	101		Infanteriekazerne			org	
+E		73-76	101	H. de	Vries	Adj.-Adm.			
+E		91-93,98-99	101	J. G.	Osterman	Adj.-Onderoff. Inf.			
+E		107-111	101	P. C.	Wessels	Serg. Inf.			
+E	121	122-124,134-136	101¹		Politie Troepen, Afd. Assen en Groningen			org	
+E	145	142-144	103		Bureau der Genie			org	
+E	154	155-156	105		Militair Kleedingmagazijn			org	
+E	162	163	107		Nachtleger-Magazijn			org	
+E	171	172-173,178	109		Bureau Geneesk. Militairendienst			org	
+E	187	188-190	111	G.	Meter	Serg.-Maj.			
+E	198	199-201	111a	J.	Luinge	Serg.-Maj.			
+E	207	208-210,222	113	E.	Feldmeijer	Serg.-Majoor Schrijver.			
+E	228	229-231	113a	H.	Smid	Serg.-Maj.			
+E	240	241-244,257	115	J.	Sikkes	Adm. Kleedingmagazijn.			
+E	268	269-272	117	G. J.	Kanaar	Serg.-Maj.			
+E	276	277-280	117a	J.	Osinga	Serg. Maj.			
+E	286	287-290,296-297	119	W. v. 't	Zet	Serg.-Maj. Instr.			
+E	305	306-308	119a	F.	Brongers	Onder-Off.			
+E	319	320-324	121	J. van	Esch	Fourier Inf.			
+E	333	334-339	121a	J. J. ten	Camp	Serg. Maj.			
+E		364-366	2	J. J.	Tonckens				
+E	377	378-380	2a	W. F.	Hildebrand				
+E	389	390-391	4	Johs.	Imelman				
+E	396	397-399	4a	D.	Mulder				Wed.
+E	417	409-412	6	M. en P.	Servaas				
+E	432	422-424	8	L. P.	Dijkema				
+E	437	438-441,454	8a	Hillegonda A. D.	Scholtens				Mej.
+E	463	464-465	10		Dames Haan				
+E	468	472-473	12		Dames Bosscher				
+E		483-485,494-495,502-504	12	Doct.a. D.	Oterdoom— Tiemersma	Leerares Eng. M. O.			
+E	514	510-513	14	S. B.	Nathans	Arts.			
+E	525	526-528	16	W.	Tijms	Aannemer.			
+E	535	536-537,547-548	16a	J.	Bouman	Dir. Kistenfabr.			
+E	559	560-562	18	A.	Goldsmid	Veehandel.			
+E	574	575-578	18a	D. van	Dijken	Handelsag.			
+E	591	592-595,606-608	20	A.	Falkenburg	Rep. van Pors. en Antiquiteiten.			
+E	619	620-623	22	J. K.	Smit	Dir.			
+E		632-636,645-646	22		Kant. N.V. v/h. Fa. K. Smit, Fouragehandel			org	
+E	657	658-659,667-669	24	H.	Korenhoff	Electr. Techn. Bureau.			
+E		682-685,696	24	A. de	Rook	Telegrafiste.			Mej.
+E	703	704-706	24¹	J.	Benes	Slager.			
+E		707-710	24a	H. de	Boer	Accountant.			
+E	733	727-729	26	O.	Eerelman	Kunstschilder.			
+@	2
+E	19	20-23,31-32	28	R. G.	Bebingh	Sigar.mag en Schilder			
+E	42	43-45	28a	A.	Borger				Wed.
+E	54	55-57	30	J.	Naber	Banketbakker.			
+E	66	67-68	30a	M.	Köller				
+E		77-81	30a	G. E. van	Legelo				Mej.
+E	87	88-90,100-104	32		N.V. Eerste Noord-Nederl Automob.Mij, v/h. D. Bakker			org	
+E	112	113-116	32a	D.	Bakker	Direct. Auto-Mij			
+E	125	126-129	34	H.	Prins	Hotelhoudst			Wed.
+E	137	138-140	34a	E.	Koens				Wed.
+E		146-149	34a	T.	Koens	Onderw.			Mej.
+N	157	36
+E	164	165-167,174	36a	J. F.	Tekelenburg	Coupeur.			
+E	179	180-183	36¹	H. A.	Broek	Monteur.			
+E	191	192-193	38	W.	Wiardi				
+E	202	203-205	38¹	H.	Postema	Monteur.			
+E	211	212-214	38a	H.	Penon	Ingenieur.			
+E	218	219-221,232-234	40	J. J.	Beckeringh	Drogisterij en Sig.mag.			
+E	245	246-248	40a	J. C.	Müller				
+E	256	252-255	42	H.	Hijlkema Jr.	Grossier.			
+E	262	263-266	42a	F.	Behrens	Dir. Handelsv.			
+E		281-282	42a		Dames Behrens				
+E	294	291-293	44	R. H.	Boerma				
+E	298	299-301	44a		Busch Keizer				Ds.
+E	312	309-311	46	H.	Vos	Moesker.			
+U	325-330	48||M. en J.||Dames Vos||P|48 Dames M. en J. Vos.
+E	340	341-343	50	W.	Kruizinga	Stadsreiniger.			
+E	348	349-352	52	J. van	Rooy	Metselaar.			
+E	355	356-358	54	S.	Mennes	Groentehandel.			
+E	367	368-371,381-383	56	G.	Vos	Dameskleeding naar Maat.			Mej.
+E	385	386-388	58	L.	Bieze	Rijwielmaker.			
+E	400	401-403	60	A.	Dalmolen				Mej.
+E	413	414-416	62	E.	Pleiter				Wed.
+E	425	426-431,442-444	64	F. J.	Bolt	Dir. Gron. Hyp. Bank. voor Ned.			
+E	447	448-453	66	J. W. v. d.	Meer	Graanh.			
+E	460	461-462	66a	R.	Koops				
+E		469-471	66a	A.	Koops				Mej.
+E	477	478-482	68	G. J. v. d.	Molen				
+E	491	492-493	68a	M.	Edzes				
+E	508	505-507,515-518,529	70		Toonkamers van Moderne Grafwerken van Witte en Zonen			org	
+E		538-540	70	B. S.	Witte				
+E		549-552	70	J. E.	Wiersma	Szn.			
+E	568	563-567	72	A. H. W.	Hellemans	Ingen.			
+E	579	580-584	74	F. en A.	Bos				Gez.
+E	596	597-599	74¹	H.	Bos	Moesker.			
+E	618	609-612,624-626	76	O.	Veenstra	Direct. Bijk. Nat. Levensv. Bank.			
+E	637	638-640	78	F.	Wolda	Groentenv.			
+E	650	647-649	80	B.	Thaben				Wed.
+E	663	660-662	80¹	D.	Jeronimus	Moesker.			
+E	681	670-674	82	J.	Carels & Zn	Café-Rest.		org	
+E	686	687-690,697	82a	B.	Spoelstra	Schilder en Decorateur.			
+E		711-713	82a	P.	Spoelstra				Wed.
+E	721	719-720	84	H.	Holsbergen				
+E	734	730-732	86	E.	Tonkes				Wed.
+@	3
+E	24	25-26	88	H.	Wiersema				
+E	33	34-37	90	E. J.	Goukes				Mej.
+E	46	47-49	92	L.	Kwant	Schilder.			
+E	58	59-63	92a	G.	Doedens	Ll. Mach. SS.			
+E	69	70-72	94	P.	Pieters	Cichoreifabr.			
+E	86	82-85	96	J. N.	Kruizinga				Wed.
+E		94-97,105-106	96	J. H. J.	Kruizinga	Med. Student.			
+E	117	118-120	98	K. K.	Wijk				
+E	130	131-133,141	100	H.	Evenhuis Wzn.	Vleeschh.			
+E	150	151-153	100a	C.	Bijlenga				Mevr.
+E	158	159-161	102	J.	Hofstra	Sigarenmag.			
+E	168	169-170,175-177	102a	B.	Homan	Chef Rest.wagen N.S.			
+E	184	185-186	104	K.	Bouwman				
+E	194	195-197,206	104a	H. H.	Huitsingh-Siccama	Fouragehandel.			
+E	215	216-217	104¹		Paardenstallen Schuiling			org	
+E	223	224-227	104²	H. van	Heuvelen	Stalkn.			
+E	235	236-239	106	J. A.	Schuiling				Wed.
+E		249-251	106	G.	Schuiling				Mej.
+E		258-261	106	H. J.	Schuiling	Paardenh.			
+E	267	273-275	108	A.	Dijk				Gez.
+E		283-285,295	108	G.	Helmes	Huisjuffrouw.			Mej.
+E	302	303-304	110	V.	Repelius				
+E	313	314-318,331-332	112	J. J. C.	Gaymans	Inspecteur Rijks Belasting.			
+E		344-347,353-354	112	H. C.	Gaymans	Med. Stud.			Mej.
+E	359	360-363	114	W.	Beening				Mevr. Wed.
+E	372	373-376	116	R. J.	Kahrel	Theehandel.			
+N	384	118
+E	392	393-395	120		De Groninger Automobielenz			org	
+E	404	405-408	120a	L.	Luurs	Instruct. Fongers.			
+E	418	419-421	122		De Gron. Autogarage			org	
+E	433	434-436	122a	G.	Klamer	Chauffeur.			
+E	445	446	124		Watertoren			org	
+E	455	456-459	126	W.	Beekman	Dir. Gev.			
+E	467	466	128		Straf-Gevangenis			org	
+E	474	475-476	128¹		Bureau Infanterie			org	
+E	486	487-490	128⁴	J. de	Ridder	Kapt.			
+E	496	497-501,509	128⁵	F. A. J. L.	Beudt	Luitenant-Kolonel.			
+E	519	520-524	130	J. v.	Heffen	Adj.-Dir. Gev.			
+E	530	531-534	132	J.	Been	Brig. Gev.			
+E	541	542-546	134	B. v.	Broekhuizen	Maj. Gev.			
+E	553	554-558	136	J. D.	Kamphuis	Gev. Bew.			
+E	569	570-573	138	I.	Taillie	Hoofd Bew.			
+E	585	586-590	140	R. van	Goinga	Gev. Bew.			
+E	600	601-605	142	L. van	Dijk	Gev. Bew.			
+E	613	614-617	144	B.	Baptist	Gev. Bew.			
+E	627	628-631	146	J.	Hulzebos	Gev. Bew.			
+E	641	642-644	148		Huis van Bewaring			org	
+E	651	652-656,664-666	150	E. J.	Jeltes	Adj. Dir. v. d. Arb.			
+E	675	676-680	152	J. D.	Wicherts	Gev. Bew.			
+E	691	692-695	154	H.	Helmens	Bode Gevang.			
+E	698	699-702	156	H.	Stokla	Gev. Bew.			
+E	714	715-718	158	H.	Lambeek	Gev. Bew.			
+E	726	722-725	160	S.	Hoks	Gev. Bew.			
+E	739	735-738	162	G.	Lunshof	Gev. Bew.			

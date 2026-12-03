@@ -1,0 +1,159 @@
+# Page 0786 (printed p. 782), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	244-788,788-1308,1308-1903
+X	1-14,487-515	page number, header, footer
+S		Vischmarkt	Vismarkt
+@	1
+E	20	21-24	26	J. D.	Brongers	Melksalon.			
+E		29-31,37	26	M.	Schuurman	Buffetjuffr.			Mej.
+E		38-41	26	A.	Smidt	Buffetjuffr.			Mej.
+E	47	48-50	26a	S. X.	Schortinghuis				
+E		60-63	26a	R. H.	Nieweg				Mej.
+E	65	66-69,75	28	J.	Houwink Hzn.	Instrumentm.		org	Fa.
+E		81-85	28	H. H. v. d.	Munnik				
+E	88	89-92,97-99	28a	H.	Bulder	Leeraar Gem. H. B. S.			
+E		104-106,110	28a	G.	Graatsma	Onderwijzeres.			Mej.
+E	118	114-117	30	F. G.	Nagel	Kruidenier.			
+E	126	122-125,130	32	B.	Cohen (Fa. Prummel)	Vleeschh.			
+E	134	135-138	34		Van Gend & Loos			org	
+E	143	144-147,151-153	34a	B.	Louwerens	Direct. v. Gend en Loos.			
+E	160	157-159	36	H.	Kramer	Restaurateur.			
+E	167	164-166,170-171	38		Rentjes	Depôt Fa. Palthe.		org	Firma
+E	182	178-181,187-188	40		Ass. Mij. „De Nederlanden" van 1845			org	
+E		191-193,198-201	40		Levensverz. Maatsch. van „de Nederlanden" v. 1845			org	
+E		205-206,210-211	40		„Fatum" Ongevallenverzekering Maatschappij			org	
+E		217-220,226-229	40		„Labor" Bedrijfv. Mij. van „de Nederlanden" v. 1845			org	
+E		232-236	40	G. B.	Fortuyn	Direct.			Mr.
+E	241	242-244,250	40a	P.	Duursema	Koffiekelder.			Wed.
+E	258	255-257,261	42	B.	Noordhoff	Vrouwenarts.			Drs.
+E	265	266-268	44	C.	Ploeger	Effectenh.			
+E	275	276-278	46	A.	Bekkering				Wed.
+E	284	280-283,289-291	48	H. H.	Meijering	(Firmant Bos en Meijering).			
+E	296	297-300	50-50a	H. J.	Kerstholt	Melksalon.			
+E		305-308	50-50a	N. J. G.	Kerstholt				
+E		313-318	50-50a	F. van 't	Oever	Med. Stud.			
+E		325-330	50-50a	A. v. d.	Werf	Med. Stud.			
+E		335-337	50-50a	J.	Coeneman				Wed.
+E	346	342-345	52	H. J.	Maas	Dansleeraar.			
+E		349-352	52	H. I. von	Santen				
+E	360	359	54		Incasso-Bank			org	
+E		364-366,371-372	54		Administ. kantoor voor Gemeenschapp. Fondsen			org	
+E	378	379-384,389-391	54a	H. L. van	Vierssen Trip				Mevr. Wed. Jhr. Mr.
+E		393-398	54a	O. B. v.	Vierssen Trip				Jhr.
+E	403	404-409	56	J. van	Dam & Zoon			org	Firma
+E		415-419	56	W. A. v.	Dam	Kassier.			
+S	429	Visscherstraat	Visserstraat
+L	436-440,446-449	Loopt van O. Kijk-in-'t Jatstr. tot Hooge der A.
+E	459	460-464	1a	T. en Y.	Hartmans				Dames
+E	470	471-473,478-480	3	E.	Stuurwold	Rijwielhandel en Rep.inrichting.			
+@	2
+E	15	16-19	5-5a	A. R.	Scheringa	Poelier.			
+E	25	26-28	7	D.	Wempe	Stucadoorskn.			
+E	32	33-36	7a	M. E.	Schwitters				Wed.
+E		42-46	7a	J.	Wever	Agent v. Pol.			
+E	51	52-54	7b	P.	Hofstede				Wed.
+E	55	56-59,64	9a	S.	Telkamp	Leder en Fourniturenhandel.			
+E	74	70-73	11	J. C.	Mulder	Timmerm.kn.			
+E	76-77	78-80	11¹	K.	Landstra	Schilderskn.			
+E	93	86-87	13		Het Latteringe-Gasthuis			org	
+E		94-96	13	M.	Hake				Wed.
+E		100-103	13	H. ten	Berge				Wed.
+E		107-109	13	B.	Tilman				Wed.
+E		111-113	13	A.	Boelens				Mej.
+E		119-121	13	A.	Doesburg				Mej.
+E		127-129	13	J.	Nibbelke				Mej.
+E		131-133	13	H.	Kloosterhuis				Mej.
+E		139-142	13	B. ten	Brink				Mej.
+E		148-150	13	L.	Feddema				Wed.
+E		154-156	13	G.	Fokkelman				Mej.
+E		161-163	13	A.	Kromme				Mej.
+E		168-169	13		Postma				Wed.
+E	177	172-176	15	H. J. J.	Rinket	Muziekh.			
+E	183	184-186,189-190	17	H.	Groenier	Likeurstoker en Bitterfabr.			
+E	197	194-196	19	W.	Westerhuis	Kleerm.			
+E		202-204	19	B.	Kampen				Wed.
+E		207-209	19	P	Runai	Monteur.			
+E	216	212-215	21	H. J.	Walker	Timmerm.			
+E	221	222-225,230-231	23	R.	Meijer	Spiegel en Lijstenfabr., Kunsthandel.			
+E	237	238-240	23a	A.	Rijpma	Meubelm.			
+E	249	245-248	25	H. G.	Walstra	Schilder.			
+E	251	252-254,259-260	27	J.	Knijpenga	Behangerij en Tapijtenmagazijn.			
+E	262	263-264	27a	J.	Knijpenga				
+E	269	270-274,279	29	A. J. J. v.	Wolde	Cartonnagefabr.			
+E		285-288	29	L. v.	Wolde	Winkelbed.			
+E		292-295	29	G. v.	Wolde	Goudsm.kn.			
+E	301	302-304	31	J. J.	Krieger				
+E	309	310-312	33	P.	Kolle	Schoenmaker.			
+E	319	320-324	35	A. M. W.	Sissingh				Mej.
+E	331	332-334	37	H.	Emmelot	Verlakker.			
+E		338-341,347-348	37	C. H.	Emmelot	Part. Verpleegster.			Mej.
+E	358	353-357,361-363	39	H. G.	Albronda	Bureau v. Handelsinform. en Assur.			
+E	367	368-370	39a	J.	Zondag	Architect.			
+E	377	373-376	41	P.	Themmen Czn.	Schilder.			
+E	388	385-387	41¹	H.	Mekkering	Timmerm.			
+N	392	41²
+E	399	400-402	41³	J. G.	Hollander				
+E	414	410-413	41⁴	T. v. d.	Molen	Kleerm.			
+E	423	420-422	43	J.	Bultje	Kruidenier.			
+E	424	425-428	43a	D. J.	Langerhuizen				Wed.
+E	435	430-434	45	A. A. B.	Becherer	Makel.			
+E	441	442-445	45a	J. J.	Mekel	Behanger.			
+E	455	450-454	47	J.	Kraak	Hoofd e. School.			
+E	458	456-457	49		Lagere School			org	
+E	469	465-468	51	C. J.	Hooghuis	Kruidenier.			
+E	474	475-477	51a	A.	Plas	Handelsreiziger.			
+E	481	482-486	55	A.	Lutz	Stoff. en Bekl.			
+@	3
+E	519	516-518	57	J.	Tekelenburg				Wed.
+E		520-523	57		Tekelenburg	Part. Verpleegsters.			Gez.
+E	524	525-528	59	J. B.	Ketelaar				Mej.
+E		529-532	59	J. H.	Ketelaar				Mej.
+E		533-535	59	C.	Wijtenaar				Wed.
+E	536	537-538	61	H.	Busscher				
+E	539	540-542	63	G.	Kooistra	Kleermaker.			
+E	543	544-546	63a	W.	Westenbrink	Schoenmaker.			
+E	547	548-551	4	H. de	Groot				Wed.
+E	552	553-555	6	S.	Bos	Caféhouder.			
+E	560	556-559,561	8	H.	Brand	Kaas- en Fruithal.			
+E	562	563-568	8a	J. H.	Westhoff	Groenten- en Aardappelh.			
+E	569	570-572	10	E.	Prins	Handelsr.			
+E	573	574-575	10a	J.	Huitsing				
+E	576	577-584	12-14	W.	Alberts Azn.	Houtbew. Mach. Rep. inricht.			
+E		585-589	12-14	N. de	Haas	Stud.			Mej.
+E		590-594	12-14	A. O.	Wolthuis	Techn. Agenturen.			
+E		595-597	12-14	H.	Kraijer	Aanspreker.			
+E	598	599-601	16	P.	Witlox	Kleerm.			
+E	602	603-605	18	B.	Kuiken	Werkman.			
+E	606	607-609	20	N.	Boekholt	Werkman.			
+E		610-612	20	H.	Boekholt	Opticien.			
+E	613	614-621	22	F. H. v.	Glansbeek	Wasch- en Strijkinrichting.			Wed.
+E		622-624	22	J. v.	Glansbeek				
+E	625	626-630	24	P. F. A.	Wuijster	Werkm.			
+E	631	632-636	24a	C. M. J. de	Wit				
+E		637-639	24a	F.	Roelfsema	Meesterkn.			
+E	640	641-644	24b		Meubelwerkplaats van D. Schuuring			org	
+E	648	645-647	26	T.	Dijkhuis	Bakker.			
+E	649	650-653	28		Erven J. Verschuir	Boekb.		org	
+E	654	655-661	30	L. L.	Noordhof	Meubelm. en in Comestibles.			
+E	662	663-667	30a	J. J. de	Jonge				Wed.
+E		668-672	30a	N. de	Jonge	Coupeuse.			Mej.
+E		673-677	30a	H. B.	Wansink	Med. Stud.			
+E	678	679-682	32	J. G.	Meiners	Meubelm.			
+E		683-686	32	B.	Braxhoofden	Kramvrouwenverpl.			Mej.
+E	687	688	32¹		Pakhuis			org	
+E	689	690-693	32a	H. v.	Haren	Winkelbed.			
+E		694-697	32a	J. v.	Haren	Klerk.			
+E		698-703	32a	J. A. van	Haren	Onderwijzeres.			Mej.
+E	704	705-710	34	R. S. v. d.	Veen	Vleeschh.			
+E	711	712-718	34a		Dames C. J. en E. Veen	Pension.			
+E		719-723	34a	R. S.	Dantuma	Phil. Stud.			
+E		724-727	34a	B. Th.	Tjabbes	Stud.			
+E	728	729-739	36	S. v. d.	Zee Lzn.	Bouwk., Expert, Agent Vereen. „De Bouwvakken".			
+E		740-745	36	H. J. v. d.	Zee				Mej.
+E	746	747-749	38	J.	Ottens	Groentenhandel.			

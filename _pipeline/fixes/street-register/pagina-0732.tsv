@@ -1,0 +1,171 @@
+# Page 0732 (printed p. 728), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	169-707,707-1231,1231-1805
+X	1-14,737-746	page number, header, footer
+S		Noorderstationstraat	Noorderstationsstraat
+@	1
+E	15	16-19	30¹	A. van	Hemmen				Wed.
+E		28-32	30¹	M. v.	Hemmen	Verpl.			Mej.
+E	38	39-43	32	E. v. d.	Veen				Wed.
+E	53	54-58	32a	A. W.	Poort	Onderw.			Mej.
+E		62-66	32a	W. C.	Poort	Leerares.			Mej.
+E	73	74-76	34	P.	Reinders				Wed.
+E	85	86-90	34a	J. F.	Havekotte	Luitn. Inf.			
+E	102	103-105	36	J.	Groeneveld				Wed.
+E	118	119-121,137-139	36a	M.	Wiersum	Import-Export Zaaiz. en Pootgoed.			
+E		141-143	36a	T.	Knol				Mej.
+E	158	159-163,174	38	H. D. v. d.	Laan	Lunchroom.			
+E	181	182-184	38a	A.	Versluys	Werktuigk.			
+E	192	187-190	40	J.	Schuiringa J.zn.				Wed.
+E	199	200-204	40a	H.	Rutgers	Em. Pred.			Ds.
+E		212-216	40a	A. J.	Rutgers	Onderw.es.			Mej.
+E		220-223	40a	C. E.	Rutgers				Mej.
+E		227-230	40a	T.	Harkema	Ond.w.			Mej.
+E	242	243-245	40b	A.	Reijenga				Wed.
+E	253	254-256	42	M.	Hooglugt-Brans				Wed.
+E	269	270-273,284-286	42a	S.	Gorter	Leerares a. d. Kweekschool.			Mej.
+E		296-299	42a	M.	Gorter	Kant.bed.			Mej.
+E		306-309,319-321	42a	M.	Alderts	Leerares a. d. Kweekschool.			Mej.
+E		331-335	42a	E. H.	Alderts	Ond.w.			Mej.
+E	343	344-346	44	H.	Elema				Wed.
+E	356	357-359	46	Egb.	Reitsma	Architect.			
+E	367	368-369	48	Ch.	Schoffelmeer				
+E	379	380-384,393	50	W. v. d.	Elst	Direct. Ambachtsschool.			
+E	403	404-405,411-412	52	G.	Roelfzema	Leeraar Amb.school.			
+E		425-427,436	52	A.	Roelfzema	Onderwijzeres.			Mej.
+E		446-448	52	G.	Roelfzema				Mej.
+E		457-459,470	52	N.	Roelfzema	Kantoorbed.			Mej.
+E	479	480-483	54	J. H.	Timmer	C.-Ing.			
+E	497	492-496,507-509	56		N. Hindriks & Zn	Electr. Steendr. en Cartonnagefab.		org	
+E		518-519	56	H.	Hindriks				
+E	526	527-530	58	W. L.	Huiser	Fijnwassch.			
+E	537	538	58a		Sigarenopslagplaats			org	
+E	551	547-550,561	60		Pakh. v. Abresch en Louwerens			org	
+E	570	571	60a		Werkplaats			org	
+E	580	581-583,594	62-64		Mach. Smederij „de Volharding”			org	
+E	603	604-606,615	64a		Sinot en Klaassens	Vulcaniseerinricht.		org	
+E	630	625-629,639-641	66		Gebr. H. & L. Weert	Grossiers Luxe Artikelen.		org	
+E	647	648	68		Meubelmakerswerkplaats			org	
+E	653	654-659	70	J. W.	Braam	H. e. Sch.			
+E	665	666-668,681	70a	H. van	Leeuwen	Agenturen.			
+E		682-685	70a	A.	Bergsma	Med. Stud.			
+E		696-701	70a	J. v. d.	Berg	Med. Stud.			
+E	710	711-714	72	W.	Brons	Cand. Not.			
+E	723	724-728	72a	E. H.	Paap	Kapt. Scheepv.			
+@	2
+E	20	21-23,33-34	74	J.	Modderaar	Grossier Kol. waren.			
+E	47	48-51,59-61	74a	J. H.	Engelhardt	Leer. Midd. Landb.sch.			Ing.
+E	69	67-68	76	J.	Goudberg				
+E	77	78-80	76a	B.	Kok Dijkema				
+E	95	91-94	78	H. C.	Bazuin	Account.			
+E	106	107-112,122-123	78a	P.	Feitsma	fa. Kroes & Co., Centr. Verwarming.			
+E	130	128-129,144-148,154-157	80		Hotel-Café Restaurant „Frascati Noord", J. E. J. Albers v.h. H. Niehoff			org	
+S	186	Oliemulderstraat	Oliemulderstraat
+L	193-195,206-207	Loopt van Oosterweg tot Meeuwerderweg.
+E		232-234	1	H.	Buurlage	Schoenm.			
+E	246	239-241	3	F.	Engels	Werkman.			
+E	252	257-259	5	L.	Bolhuis	Stoelmaker.			
+E	260	266-268	7	J.	Holvast	Werkman.			
+E	274	280-283	9	M.	Beekhuis	Werkm. S.S.			
+E	287	288-289	11	E.	Wallenga				
+E	302	304-305	13	A.	Haven				
+E	315	316-318	15	W.	Jager	Werkman.			
+E	330	326-329	17	A. Th.	Vloedman	Metsel.			
+E	342	339-341	19	H.	Oldenzeel	Loodgieter.			
+E	355	351-353	21	J.	Almoes	Werkman.			
+E	360	364-366	23	A.	Bindewaldt	Schoenm.			
+E	377	370-373	25	A. van	Dam	Letterzetter.			
+E	385	390-392	27	B.	Harms				Mej.
+E	399	400-402	29	W.	Schaap	Werkman.			
+E	406	407-409	31	W.	Lubbers				Wed.
+E	419	420-423	33	P. H.	Everaarts	Gasfitter.			
+E	434	428-430	35	J.	Oostema	Loopknecht.			
+E	437	441-444	37	G.	Wallinga	Gem. Rein.			
+E	455	449-451	39	A.	Kallenkoot				Mej.
+E	469	460-463	41	A. F.	Durville	Grondw.			
+E	478	475-476	43	M.	Vellenga				
+E	488	489-491	45	A.	Wijnand	Schilder.			
+E	498	504-506	47	L.	Scheltens	Werkman.			
+E	511	512-514,523-525	49	J. P.	Noorbergen	Sigarenm. en Koopman.			
+E	536	531-533	51		Openbare Lagere School			org	
+E	542	543-545	53	J.	Bezema	Werkman.			
+E	557	558-560	55	H.	Kruisinga	Werkman.			
+E	566	567-569	57	L.	Kok	Smidsknecht.			
+E	576	577-579	59	IJ.	Bolhuis	Stoelmaker.			
+E	584	591-593	61	E.	Plas	Groentenhandel.			
+E	595	599-602	63	J. J.	Hartman				Wed.
+E	614	607-609	65	J.	Korenhof				Wed.
+E	624	616-620	67	D. v. d.	Sluis	Besteller.			
+E	634	635-637	69	J.	Bandsma	Voermanskn.			
+E	642	644-646	71	J.	Slijver				Wed.
+E	649	650-652	73	R.	Cornelis	Werkman.			
+E	660	662-664	75	H.	Vos	Werkman.			
+E	669	670-672	77	G.	Hilboesen				Wed.
+E	677	678-680	79	T.	Bolhuis	Werkman.			
+E	689	686-688	81	J.	Bierling	Stadsreiniger.			
+E	702	703-706	83	J. B.	Schut	Werkman.			
+E	715	716-718	85	H.	Rumph	Werkman.			
+E	729	730-732	87	G.	Smit	Tabaksbew.			
+@	3
+E	27	24-26	89	G.	Orsel	Koopman.			
+E		35-37	89	S.	Achterop				Wed.
+E	52	44-46	91	J.	Groeneveld	Stadsreiniger.			
+E		70-72	2	J.	Doesburg	Timmerm.			
+E	84	81-83	4	J.	Speelman	Werkman.			
+E	101	96-100	6	J.	Zuithoff	Hoofd e. School.			
+E	113	114-117	6¹	J. J.	Eskes	Onderwijzer.			
+E		124-127	6¹	Tj. de	Boer				Wed.
+E	140	131-136	8		Bijz. School voor Chr. L. O			org	
+E	149	150-153	10	G. H.	Koopmans	Werkman.			
+E	164	165-168	12	G. S.	Schipper	Werkman.			
+E	169	170-173	14	M. de	Vries	Venter.			
+E	185	175-180,191	16	J. A. v. d.	Veer	Spiegel makerskn.			
+E	205	196-198	18	A.	Pierrie	Werkman.			
+E	211	208-210	20	G.	Beekman	Werkman.			
+E		217-219	20	A.	Ernens				Wed.
+E	231	224-226	22	J.	Prieshof	Werkman.			
+E	235	236-238	22¹	D.	Jansen	Koopman.			
+E	247	248-251	22a	W. J.	Bosveld	Schilder.			
+E	261	262-265	22b	J. v.	Zon	Sigarenmaker.			
+E	275	276-279	24	B. van de	Dijk				
+E	290	291-295	24a	G. van de	Dijk	Groentenh.			
+E	303	300-301	26	J.	Klaassens				
+E		310-314	26	E. v. d.	Molen				Wed.
+E	322	323-325	28	J.	Dolderman	Gasfitter.			
+E	338	336-337	30	B.	Bergsma				
+E	354	347-350	32	G. J.	Fransen				Wed.
+E		361-363	32	P.	Fransen	Kantoorbed.			
+E	378	374-376	34	F.	Schulz	Timmerman.			
+E	389	386-388	36	J.	Bouwman	Werkman.			
+E	394	395-398,410	38	W.	Dijkman	Winkelier en Tapper.			
+E	424	413-418	40	J.	Dijkstra	in Fruit en Visch.			
+E	435	431-433	42	L.	Bakema	Werkman.			
+E	445	438-440	44	N.	Busscher	Stoelmatter.			
+E	456	452-454	46	L.	Koopman	Tuinier.			
+E	464	465-468	48	N. B.	Siccama				Wed.
+E	477	471-474	50	K. de	Hoop	Brandstoffenh.			
+E	484	485-487	50¹	J.	Minses	Werkman.			
+E	499-500	501-503	50²	H.	Minses	Werkman.			
+E	510	515-517	52	J.	Roerig	Petroleumv.			
+E		520-522	52	G.	Hendriks				Wed.
+E		534-535	52	J.	Tiescheffer				
+E	546	539-541	54	J.	Schults	Werkman.			
+E	552	553-556	56	D. J.	Barendse	Schilder.			
+E	562	563-565	58	G.	Bieuwinga				Mej.
+E	572	573-575	60	J.	Alting	Voeger.			
+E	585	586-590	62	E. v. d.	Molen	Kleerm.			
+E	598	596-597	64	A.	Koopmans				
+E	610	611-613,621-623	64a	T. W.	Postema	Timmerm. en Metselaar.			
+E	638	631-633,643	66	S. M.	Knorringa	Veehandelaar.			
+S	661	Oliemulderswegje	Oliemuldersweg
+L	673-676	Loopt vanaf Buiten Damsterd.
+E	690	691-695	1	J.	Riemersma	Maj. v. Pol.			
+E	707	708-709	2	F.	Bosman				
+E	719	720-722	3	J.	Boonstra	Metselaar.			
+E	733	734-736	4	G.	Dikboom				Wed.

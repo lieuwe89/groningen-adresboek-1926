@@ -1,0 +1,150 @@
+# Page 0769 (printed p. 765), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	56-591,591-1122,1122-1679
+X	1-14,731-738	page number, header, footer
+S		Speijkstraat. (Van)	Van Speykstraat
+@	1
+E	26	27-30	5	H. E.	Tattje	Schipper.			
+E	33	34-36,39	5a	H.	Groeneveld—Meijer				Mevr.
+E		48-52,63-66	7	M. J. C.	Büchli	Direct. Handelsmij. v.h. E. Potjer.			
+E	77	78-83,88-92	7a	W. C. D. van der	Velde	Leeraar Chr. H. B. S.			
+E	108	105-106	9	G.	Nienhuis				
+E	111	112-117	9a	J. A.	Bult	Em. Pred.			Ds.
+E	126	127-130,132-135	11	F. H.	Hoving	Vertegenw. N.V. Ned. Huistelef. Mij.			
+E	145	146-150	11a	A. W. H.	Frölich	Klerk.			
+E	164	165-168	13	J. A.	Boll	Handelsreiz.			
+E		172-175	13	O.	Uffen	Med. Stud.			
+E	181	182-185	13a	R.	Post	Opz. N.S.			
+E	212	207-211	15	J.	Wiersma	Ass. R. Bel.			
+E	224	225-226	15a		Heerema				Dames
+N	233	17
+E	243	244-245,252-256	17a	J.	Glaudé	Dir. N.V. v/h. K. Smit.			
+E	265	266-267	19	H.	Schaap				
+E	277	278-281	19a	J. H.	Jonas	Landmeter.			
+E	293	294-298	21	Jac. de	Haan	Adj. Opz.			
+E	303	304-306	21a	J.	Seubring	Boekhouder.			
+E	320	317-319,329-331	23	D. W.	Bluemink	Onderw. Doofst. Inst.			
+E		339-342	23	L.	Stoltz	Med. Stud.			
+E		350-352	23	D.	Veen	Stud.			
+E	353	354-357,372-373	23a	J. H.	Ammermann	Bankwerker N.S.			
+E	379	380-383	25	Kl. de	Boer	Handelsr.			
+E	390	391-392,395-398	25a	J.	Woltjer	Dir. Patersw. Tram Mij.			
+E	408	409-411	27	C.	Hilvering	Procuratieh.			
+E	418	419-420	27a	E.	Nabring				
+E	427	428-429	29	S.	Rienks				
+E	439	440-443	29a	R. S.	Schortinghuis				Wed.
+E		453-457	29a	H. C.	Hoek	Verpl.			Mej.
+E	467	468-470	31	C.	Iest	Onderwijzer.			
+E	475	476-479,489	31a	E.	Albronda	Dames en Heerenkleerm.			
+E		500-502,508	31a	T.	Berghuis	Winkeljuffr.			Mej.
+E	522	523-525	33	F.	Labree	Installeur.			
+E	532	533-535	33a	J.	Buisman	Schipper.			
+E	548	549-552	35	W. K.	Kuyters	Agenturen.			
+E	557	558-562	35a	H.	Boerhave	Ambt. N. S.			
+E	577	578-581	2	M. H	Nieveld	Musicus.			
+E	591	592-595	2a	J.	Lula	Comm. N.S.			
+E		604-606	2a	J.	Spaak				Wed.
+E	617	618-620	4	P. F.	Bastiaans				
+E	626	627-629	4a	M.	Vermeulen				Mej.
+E		644-646	4a	J.	Vermeulen				Wed.
+E	653	654-657	6	E. E.	Nijholt	Kruidenier.			
+E		664-666,671-673	6	E.	Nijholt Ezn.	Electr. Tech. Bur.			
+E	676	677-680	6a	A. D.	Evenhuis	Arch.			
+E	687	688-691	8	A. van	Oosten	Boekh.			
+E	699	700-703	8a	H. J.	Diephuis	Leeraar.			
+E	704	705-708	10	H.	Kerstens	Opz. Suikerf.			
+E	718	719-723,725	10a	A. G. v.	Doren	Ads. Boekhouder.			
+@	2
+E	15	16-20,37	12	P. G. v.	Rijsbergen	Opz. Suikerfabr.			
+E	40	41-44	12a	H. v.	Speijbroek	Electr.			
+E	53	54-57	14	H.	Houwing	Chef Suikerf.			
+E	67	68-71,84	14a	J. v.	Rijsbergen	Chef Suikerfabriek.			
+E		93-97	14a	C. van der	Noebellen				Mej.
+E	101	102-104,118-120	16	J.	Pronk	Dir. Aann. Transp. Mij.			
+E	121	122-125,136	16a	E.	Reinders	Granen en Fourages.			
+E	141	142-144	18	G. J.	Helder				
+E	154	155-158	18a	J. T. J.	Wilhelmi				
+E		169-171	18a	D. F.	Wilhelmi				
+E	186	187-192,203-206	20	P. A. van	Luyt	Arts Gen. dienst b/d. Arb. Insp.			
+E	213	214-219,227-228	20a	H. R. van den	Brink	Chef Mach. Ziekenhuis.			
+E	237	234-236	22	H.	Rijkens				Mej.
+E		246-251,262	22	A. en F. P.	Bouman	Onderwijzeressen.			Dames
+E	268	269-272	22a	G. van	Goeverden	Admin.			
+E	287	288-291	24	B.	Fikkers	Coup.			Mej.
+E	299	300-301	24a	R.	Brandsma				
+E	313	307-311	26	A.	Jager	Chef Comm. SS.			
+E	321	322-326	26a	L.	Kopp	Aman. Path. Lab.			
+E	332	333-336	26b	P.	Dermois	Klerk S.S.			
+E		343-345	26b	G.	Dermois				Mej.
+E	358	359-361	28	J.	Westra	Boekhouder.			
+E	366	367-369	28a	J. H.	Hoogland				
+S	384-385	Spilsluizen (NZ.)	Spilsluizen
+L	399-402,406-407	Loopt van N. Ebbingestraat tot Ossenmarkt.
+E		421-425,430-433	1	S. S.	Meihuizen H. Wzn.	Import, Agent Kol.waren.			
+E	444	445-450,458-462,471	3	J J. de	Vries	Arts, alleen v. Mond- en Tandheelkunde.			Dr.
+E	480	481-486	5	F. R. M. Th.	Gouverne	Not			
+E	495	490-494	7	R. de	Waard	Arts.			Dr.
+E		503-507	7	D. J. de	Waard	Arts.			
+E		511-515,526-530	7	J. S. de	Waard	Leerares Eng. M. O. B.			Mej.
+E		536-541,553-555	7		Kant. Mr. S. K. de Waard, Adv. en Proc			org	
+E	563	564-566	9	H. A.	Klein				
+E	571	572-575	9a	M.	IJpes	Costuumsch.			Mej.
+E		582-586	9a	C. J.	Marwitz	Onderw.			Mej.
+E	596	597-600	11	D.	Kramer	Arts.			Dr.
+E	607	608-610	13	H.	Visser				Wed.
+E	621	622-625	13a	H. J.	Noosten	Arts.			
+E	634	635-638	15	G.	Meijering L.zn.				Wed.
+E	647	648-650	15a	A.	Heckman				Mej.
+E	658	659-660	17	G.	Elings				
+S	674-675	Groote Spilsluizen	Spilsluizen
+L	681-684,692-694	Loopt van O. Ebbingestraat tot O. Boteringestraat.
+E	709	710-713,724	2		Kantoren N.V. de Nieuwe Marg.fabr			org	
+E	729	730	4		Pakhuis			org	
+@	3
+E	21	22-25	6	J.	Wolters J.Lzn.	Kuiper.			
+E	38	31-32,45-47	8	K.	Holwerda	Kachels en Koperslager.			
+E	58	59-62	8a	F. v. d.	Span				
+E	72	73-76	10	W.	Hazelaar	Ambt. N.S.			
+E		85-87,98-100,107	10		Monsterkamer Fa. Gebr. Lipkcke, Ver. Silberw.fabr. Berlin			org	
+E		109-110,131	10		Kant. Pasman's Slachterijen			org	
+E		137-140,151-153	10	J. L.	Wigboldus	Adv. en Procureur.			Mr.
+E		159-163	10	J J.	Beijer	Biol. Stud.			
+E	180	176-179,193-196	12		Drukkerij van Firma Dijkhuizen en van Zanten			org	
+E	197	198-202,220-223	12a	J. J. B.	Polée	Accountant en Leeraar M.O. Boekh.			
+E	229	230-232	14	M.	Mennen	Magazijnkn.			
+E	238	239-242	16	W. P. de	Hoog				
+E		257-261,263-264	16		De Hoog en Smit	Electro-Technisch Bureau.		org	Firma
+E	273	274-276	18	H.	Witters	Boekhouder.			
+E	292	282-286,302	20	J.	Evenhuis	Eier-, Boter- en Kaashandel.			
+E	312	314-316	22	R.	Zeeff	Aannemer.			
+E		327-328,337-338	22		Verkoopbur. der Excelsior Stofzuigers			org	
+E	346	347-349	24	W.	Groeneveld	Arts.			
+E	362	363-365	26	P.	Venhuis				Wed.
+E		370-371	26	J.	Nienhuis				
+E		374-378	26	W. G.	Venhuis	Med. Stud.			
+E	386	387-389,393-394	26a	H. A.	Reddingius	Em. Predikant.			
+E	403	404-405	28	Julius	Aptroot				
+E	412	413-417,426	28a	J. de	Vries	Comm. Prov. Griffie.			
+E		434-438,451-452	28a	M. F. de	Vries	Ambt. Prov. Griffie.			
+E	463	464-466,472-474	28b		Rijwielrep.inr. en Rijwielhandel W. Aalders			org	
+E	488	487,496-499	30		Modevakschool, Dir. P. J. Numan			org	
+E		509-510,516-521,531	30		Bijkantoor Levensverz.mij. „Arnhem", Dir. L. J. A. J. Nieland			org	
+E	542	543-547,556	30a	L. J. A. J.	Nieland	Assuradeur.			
+E		567-570,576	30a	L. W.	Nieland	Math. Candidaat.			
+E	590	587-589	32	H.	Wieringa Dzn.				
+E		601-603	32	W.	Reilingh				Wed.
+E		611-616	32	A. R. v. d.	Berg				Mej.
+E		630-633	32	C. v.	Essen				Mej.
+E		639-643,651-652	32	L. v.	Essen	Leerares Industrie School.			Mej.
+E		661-663	32	G.	Kuilman	Kinderw.mag.			
+E	667	668-670	32a		Schoenmakerij Joh. Bok			org	
+S	685-686	Spoorstraat (1e)	Eerste Spoorstraat
+L	695-698	Loopt vanaf Friesche Straatw.
+E	714	715-717	1	J.	Berends	Paardenknecht.			
+E		726-728	3	E.	Kamstra	Werkman.			

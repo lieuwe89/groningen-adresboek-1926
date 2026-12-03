@@ -1,0 +1,146 @@
+# Page 0677 (printed p. 673), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	77-623,623-1141,1141-1710
+X	1-14,716-726	page number, header, footer
+S		Heereweg (Verlengde)	Verlengde Hereweg
+@	1
+E	26	27-32,41-43	142	D. R. de	Marees v. Swinderen	Rechter.			Jhr. Mr.
+E	51	50	144		Bergplaats			org	
+E	66	62-65	146	H. de	Boer	Koemelker.			
+E	70	71-72,77-78	148	A.	Brugmans	Villa „Hilghehorn".			
+E	81	82-85	150	A. J.	Jutting	Paardenh.			
+E	93	86-88,98-101	152		Dresseer en Rijmanege van A. J. Jutting			org	
+E	114	115-117	154	G.	Hoving	Tuinman.			
+E	119	124-126	156	H.	Kamphuis	Werkm.			
+E		139-143	156	J. v. d.	Werf	Melkventer.			
+E	154	155-157,163	158	L.	Edens	Brandstoffenhandelaar.			
+E	177	178-179	160	J.	Wallinga				
+E	189	185-188	162	W. J.	Veldhuis	Moesker.			
+N	200	164
+E	208	209-212,223	164¹	L. R.	Wentholt	„Klein Hilghestede".			
+E	232	233-235,241-243	164²	J.	Koster	Scheepsbouwmeester. Villa „Vesta".			
+E	261	258-260	166	J.	Kwant	Koemelker.			
+E		269-273,278	166	A. H. J. de	Groot	Bloemkwekerij.			
+E	290	286-289,299-300	168	W. A.	Scholten	Fabrikant, Villa „Sonnevanck".			
+E	312	313-315,320-321	170	C.	Luikinga	Villa „Sara Anna".			
+E	334	335-337	172	E. P.	Boukema				
+E	348	345-347,356-357	174	H.	Veendorp	Villa „Bella Vista".			
+E	368	369-371	176	K.	Meijboom	Loopkn.			
+E		379-381	176	H.	Wories	Moesker.			
+E	391	392-393	178		Auto Garage			org	
+E	398	399-402,416-419	180		Theetuin en Restaur. „De Kamp", dir. F. Kohl			org	
+S	430	Heesterpoort	Heesterpoort
+L	448-450	Loopt vanaf Zaagmulderswegje.
+E		459-461	1	G.	Lenstra	Magazijnkn.			
+E	474	471-473	3	K.	Elzinga	Groentekoopm.			
+E	484	485-487	5	H.	Kijlstra	Slagersknecht.			
+E		494-496	7	H.	Jonkman	Werkman.			
+E	507	508-510	9	H.	Lommert	Werkman.			
+E	518	519-521	11	Chr.	Greiner	Voermansk.			
+E	543	540-542	2	A.	Pleizier	Werkman.			
+E	554	551-553	4	M.	Rozema	Kruideniersw.			
+E	566	567-569	6	J.	Haumersen	Werkman.			
+E	572	573-575	8	J.	Por	Werkman.			
+E	584	585-589	10	P. J. v.	Ginkel	Kolendr.SS.			
+E	597	598-603,612	12	F. de	Jong	Fitter a. d. Gasfabriek.			
+E	626	619-621	14	K.	Tiel				Wed.
+E	632	633-635	16	J.	Luining	Werkman.			
+E	643	649-652	18	D. de	Jonge	Tabaksbew.			
+S	661-662	Helper Brink	Helper Brink
+L	669-672,684-685	Loopt van Verl. Heereweg tot Coendersweg.
+E		702-709	1	D. J. Th. v. d.	Hoorn	Ambtenaar N.S.			
+@	2
+E		20-25	1	Th. C. v. d.	Hoorn				Wed.
+E	37	38-40,44-45	1a	F. W.	Boulonois	Ambtenaar N.S.			
+E	52	53-57,67-69	1b	J. J.	Honig Czn.	Comm. b/d. Prov. Watersetaat.			
+E		73-76,79-80	3	A. J.	Wolters	Onderw. Doofst. Instituut.			
+E		89-92	3	J.	Siemelink	Boekh.			Mej.
+E	94	95-97	3a	J.	Hiddingh				Mej.
+E	108	109-113	5	C. A.	Zwart	Electr. Techn.			
+E	120	121-123	5a	J.	Geertsema				Wed.
+E	138	133-137,149-153,162	7	E. J. H. van	Beusichem	Tech. Ambt. b. d. Arbeids Inspectie.			
+E	170	171-173	7a	H.	Dooyes	Coupeur.			
+E		180-184	9	C. A.	Crebas				Mevr. Wed.
+E	195	196-199	9a	R. G.	Drost	Arts.			
+E		205-207,217-219	11	J. S.	Kloppenburg	Chef Comm. N.S.			
+E		224-227	11	A. K.	Kloppenburg				Mej.
+E	236	237-240,248-252	11a	A. van	Deursen	Leeraar H. B. S. en Gymnasium.			
+E	267	262-266,274	13	K. v. d.	Laan	Bouwk. Opzichter.			
+E	279	280-283	13a	J. E.	Wilkens	Handelsag.			
+E		291-294	13a	D. J.	Voorsmit				Wed.
+E	301	302-306,317-318	15	A. H. v. d.	Weel	Leeraar H.B.S.			
+E	325	326-329	15a	E. van	Dijk	Onderwijzer.			
+E	338	339-342,349-351	17	J. Th. van	Lodensteyn	El. Techn. Opz.			
+E	358	359-362,372-374	17a	H.	Heidinga	Leer. Chr. H. B. S.			
+E	382	383-386,394	19	P. G.	Meijers	Rijkslandbouwconsulent.			
+E	403	404-410	19a	J. H. ter	Hoor	H. e. Sch.			
+E	420	421-424,431-432	21	K. v. d.	Laan	Ambt. Telegr.			
+E	444	445-447	21a	M. W.	Abresch				
+E		451-454	21a	J.	Evenhuis	Huisjuf.			Mej.
+E	462	467-470	23	B. H.	Brouwer	Administ.			
+E	475	476-479,493	23a	J. P.	Borgesius—Hemmes				Wed.
+E	501	502-506,516-517	25	I. H. van	Weering	Ond. Doofst. Inst.			
+E	522	523-527	25a	J. S. de	Roos	Ingenieur.			
+E	535	536-539	25b	F.	Boermans	Ambt. N.S.			
+E	544	545-547	27	T.	Tonkens	Architect.			
+E	555	556-560,571	27a	E. en M.	Ludelingh	Onderwijzeressen.			Dames
+E		576-578	27a	W.	Schaaf	Winkelbed.			
+E	591	592-596,607-610	29	J. J. H. van	Egmond	Rijks-Acc., Hfd. v. Dienst.			
+E	615	616-618	29a	G. H.	Geertsema				
+E	627	628-630,636-638	29b	J. T.	Albronda	Bureau-Chef Rijks Bel.			
+E	655	653-654	31	B.	Feltkamp				
+E		656-659,663	31	J. C.	Tukker	Bureauchef Stadsbezittingen.			
+E	673	674-677	31a	J. B.	Dijkstra	Theehand.			
+E	686	687-691,693-697	33	M. A. H.	Oldendorp	Chef de Bur. b. d. Arb.Insp.			
+E		714-715	33	J.	Oldendorp				
+@	3
+E	15	16-19	33a	H. J.	Timmer	Onderw.			
+E	33	34-36	33b	A.	Roose	Boekhouder.			
+E	46	47-49	35	H.	Oetler	Boekhouder.			
+E	58	59-61	35a	W.	Meijwes	Procuratieh.			
+E	102	103-107,118	2	H. W. J.	Kloppenborg	Rechter.			Mr.
+E	132	127-131	4	J. van	Hille	Ing. N.S.			
+E	144	145-148	6	H. W.	Jansen	Expediteur.			
+E	158	159-161	6a	R.	Scheffer	Procuratieh.			
+E	164	165-169,174-176	6b	J. F.	Tekelenburg	Lid Fa. Tekelenburg en Deuling.			
+E	194	190-193	8	R.	Treep Jr.	Vertegenw.			
+E	201	202-204	8a	P.	Visser				Wed.
+E	213	214-216,220-222	10	J.	Mac Pherson	Serg. Maj. Schrijver.			
+E	228	229-231	10a	M.	Stiekel	Maréch.			
+E	244	245-247	12	B.	Akkerman	Wachtm.			
+E	253	254-257,268	12a	M. T. v.	Beukering	Majoor.			
+E	277	275-276,284-285	14	G.	Wielart	Opperwachtm. Hoefsmid.			
+E		295-298	14	C. v.	Loenhout				Mej.
+E	316	307-311	16	J. de	Vries	Brig. Comm.			
+E	319	322-324	18		Kazerne Kon. Marech			org	
+E	330	331-333	20		Bureau Divisie Comm			org	
+E		343-344	20		Bureau Administrateur			org	
+E	352	353-355	22	J.	Lemmens	Marech.			
+E	363	364-367	24	B. W.	Cremer	Wachtm.			
+E	375	376-378	24a	K.	Timmer	Wachtm.			
+E	390	387-389	26	A.	Pieters	Adjudant.			
+E		395-397	26	J.	Blöte				Wed.
+E	411	412-415	26a	J. H.	Jansen	Wachtm.			
+E	425	426-429,433-437	28	W. E.	Pleysier	Techn. Ambt. b. d. Prov. Waterst.			
+E	438	439-443,455-458	28a	B. v.	Halteren	Leeraar R. H. B. S.			Dr.
+E	463	464-466	30	T.	Huitenga	Klerk.			
+E		480-483	30	T.	Huitenga	Onderw.			Mej.
+E	488	489-492	30a	J.	Rietema	Contr. Gr.bel.			
+E	497	498-500	32	S. C.	Timmer				
+E	511	512-515,528-529	34	F.	Piekema	Distr. Comm. Kon. Maréch.			
+E	530	531-534,548-550	36	C. J.	Plaat	Comm. Post en Tel.			
+E	565	561-564,570	38	Kor	Kuiler	Dir. Harm. Orkest.			
+E	583	579-582,590	40	J.	Winkel	Ingenieur der Telegrafie.			
+E	611	604-606,613-614	42	P.	Barentz	Bedrijfsleider. Elec. Bedrijf.			
+E	631	622-625,639-642	44	J. F.	Fijnvandraat	Adj. Insp. Post en Tel.			
+E	644	645-648	46	P.	Prins C.zn.				Ir.
+N	660	46a
+E	664	665-668	48	H. J.	Sikkema	Procurat.h.			
+E	678	679-683,692	48a	W. A.	Pull	Ing. Prov. Waterstaat.			
+E	698	699-701,710-713	50		Gem. Hoogere Burgerschool met 5-j. cursus			org	

@@ -1,0 +1,136 @@
+# Page 0634 (printed p. 630), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	232-776,776-1311,1311-1844
+X	1-14,648-657	page number, header, footer
+S		De Brink	De Brink
+@	1
+E	19	20-23	18-19	J. R.	Evenhuis	Fourageh.			
+E	32	33-36	19a	N. H.	Hemmes	Houthandel.			
+E	49	42-43	20	M.	Boekholt				
+E	60	61-65	20a	H. J.	Heikens	Ambt. S.S.			
+E	66	67-71	21	S. C.	Scherpbier	Ambt. S.S.			
+E	79	80-82	21a	R. T.	Janssen				
+E	96	97-100,109	22	J.	Oosterheert	Hoofd der Leerschool.			
+E	118	119-123,125	22a	S. K.	Freye	Secret. Kinderopvoeding.			Mej.
+S	145	Broerstraat	Broerstraat
+L	158-161,170-173	Loopt van O. Boteringestraat tot O. Kijk-in-'t Jatstraat.
+E		188-191	1	M.	Tak	Pedel Rijksuniv.			
+E		198-201,208-211,223	3		Werkplaats N.V. Piano en Orgelhandel v.h. H. P. Steenhuis			org	
+E	230	231	5		Academiegebouw			org	
+E	236	237-239	5a	W.	Blankenstein	Conc.			
+E	254	248-249	7		Sterrekundig Laboratorium			org	
+E	269	261-263,272	9		Bact. Laboratorium voor Hygiëne			org	
+E	288	280-282	11	T.	Rodermond				Wed.
+E	303	296-299	2		Magazijnen J. B. Wolters			org	
+E	315	313-314	4		R.K. Kerk			org	
+E	329	327-328	6	A.	Janssen				
+S	344-346	Brouwersgang (Schuitend. O.Z.)	Schuitend. O.Z. Brouwersgang
+L	354-356	Loopt vanaf Schuitendiep.
+E	377	378-380	72¹	G.	Tiescheffer	Boekb.			
+E	385	386-388	72²	E.	Koopmans	Werkman.			
+E	401	398-400	72³	G.	Tholen	Timmerm.kn.			
+E	411	412	72⁴		Pakhuis			org	
+E	419	420	72⁵		Werkpl			org	
+S	439	Brouwerstraat	Brouwerstraat
+L	451-454,463-465	Loopt van N. Ebbingestraat tot Ged. Boterdiep.
+E		478-482,494-495	1	R. J. v.	Calker	Margarine en Vetwaren.			
+E	503	504-507	2a	A. W.	Mulder				Wed.
+E		514-517	2a	A. de	Breet	Kantoorbed.			
+E		525-527	2a	J. de	Breet				
+E		532-536	2a	R. G.	Westers	Stud.			Mej.
+N	550	4
+E	551	552-555,562	6		Magazijn van J. Hofman, Orgelhandel			org	
+S	579	Brugstraat	Brugstraat
+L	588-591,599-600	Loopt van A-Kerkhof N.Z. tot A-straat.
+E	609	604-608,619	1		Hanekamp en Flint	in Tapijten.		org	Fa.
+E	626	627-628	1a	H.	Flint				
+E	636	637-639	3	Louis	Barnstijn	Sigarenm.			
+@	2
+E	29	15-18,30-31	5	T. G.	Martens	In Dameshandw.			Mej.
+E		44-46	5	G.	Martens	Bierhandel.			
+E		56-59,72-74	7		N.V. Kleedingm. v/h. L. de Vries Hzn.			org	
+E	89	90-95	7a	J. v.	Aken de Waard				Wed.
+E		104-108	7a	P. de	Waard	Jur. Stud.			
+E		114-117,124	7a	M. van	Giffen	Onderwijzeres.			Mej.
+E		126-130	7a	N.	Stam	Litt. Stud.			Mej.
+E		134-137	7a	J. F. de	Jager				
+E		142-144	7a	E.	Reinders				Mej.
+E		149-153	7a	A. N.	Duintjer	Jur. Stud.			
+E	166	162-165,175	9	H.	Veltman	Muziek en Muziekinstrumentenh.			
+E	180	181-184	9a	Adolf v. d.	Berg				
+E		192-193,202-206	9a		N.V. Handelsmaatsch. Uffen & v. d. Berg			org	
+E	221	212-216,227-228	11		Filiaal Viersen & Co.	Apoth. en Drogisterij.		org	
+E		240-244	11	J. T. F.	Walthaus	Filiaalh.			
+E		250-253	11	L.	Jansonius	Assistente.			Mej.
+E	264	265-268,273-275	11a	F. A.	Schmitz	Heerenkleeding naar Maat.			
+E		276-279,289-290	11a	S. H.	Schmitz	Phil. Stud.			Mej.
+E		300-302,304-307	11a	H.	Doornbosch	Leer. M. O. Boekh.			Mej.
+E	321	322-326	13	S. W. de	Vries	Vischh.			
+E	330	331-333	13a	H.	Nienhuis				Mej.
+E	335	340-343,350-352,362-366	15		N.V. Handel en Industriemaatschappij v/h. Jüncker en Co.	Gross. in Rijw.		org	
+E	371	372-376,384	15a	J. J. van	Pellecom	Adv. Belastingzaken.			
+E	394	395-397,407-410	17		Filiaal N.V. Tabaksindustrie v/h. Gebr. Philips			org	
+E		416-418	17	W.	Boelema	Filiaalh.			
+E	426	427-430,435-437	17a		Gebr. v. d. Griendt	Heerenkleeding en Stoffen.		org	
+E	445	446-450,461	17b	F. H.	Nolle	Aardappel- en Groentenhandel.			
+E	469	470-473,477	19	G.	Talens Bzn.	Heerenmodeart.		org	Fa.
+E		488-492,496-499	19	P. E.	Tameling	Lid der Fa. G. Talens Bzn.			
+E	508	509-513,523-524	21	W. R.	Tiddens	Gebreide en Witte Goederen.			
+E	528	529-531	21a	G.	Vogt				Wed.
+E		539-546	21a	G. J. B.	Vogt	Zie Vogt en Co.			
+E	558	559-561,563-565	23		N.V. Gron. Caoutchouchandel S. Heijn			org	
+E	571	572-573	23a	R.	Boerema				
+E		580-583	23a	P.	Onnes	Jur. Stud.			
+E	585	586-587,597-598	25		Jacobs' Kantoor-Boekh. en Drukkerij			org	
+E	601	602-603	25a	Aug.	Jacobs				
+E	610	611-613	27	L.	Mulder	Rijwielenh.			
+E	620	621-624	27a	Herm. v.	Geuns	Darmenh.			
+E	629	630-632,640-642	29	L.	Rijkens	Horlogerie, Goud en Zilver.			
+@	3
+E	24	25-28	29a	J. de	Booys				Wed.
+E		37-41,47-48	29a	A. J. de	Booys	Gem. Ambt.			Mej.
+E		50-55,75-78	29a	IJ. v. d.	Wal	Apoth. Ass. Rijks Univer.			Mej. Dr.
+E	88	83-87,101-103	31	H. M. v.	Oosten	Tapijten, Bedden, enz.			Wed.
+E	110	111-113	31a	M.	Smitz	Amanuensis.			
+E		131-133	2		Gebrs. Meijer	Kleermakers.		org	
+E	138	139-141	2a	J.	Meijer	Kleermaker.			
+E	148	146-147	4		Reisbureau Lindeman			org	
+E	154	155-157	4a	R.	Faber	Koffiehandelaar.			
+E	174	167-169	6		Kantoor Nat. Bankvereen			org	
+E	176	177-179,185-187	8		Gron. Mantelfabriek van C. B. Reinhart			org	
+E		194-197,207	8		Kant. N.V. Vereen. Gron. Scheepsbouwwerven			org	
+E	222	217-220	10	W.	Walrecht	in rijwielen.			
+E	229	224-226	12	C.	Lettinga	Redacteur.			
+E	235	232-234	14	F.	Wierema	Vleeschh.			
+E	245	246-247	14a	B.	Mulder				
+E		255-260,270-271	14a	W. B. J.	Aberson	Adv. en Procureur.			Mr.
+E	283	284-287,291	16	M. F. W.	Reeder	Bloemenmagazijn.			
+E		292-295,308-312	16	G.	Meursing Reinders	Leerares Meisjes H. B. S.			Mej.
+E	316	317-320,334	18	E.	Stienstra	Aardappel- en Groentenhandel.			
+E	336	337-339	18a	H.	Blokbergen				Wed.
+E	353	347-349	20	G.	Tiddens	Sigarenmag.			
+E	357	358-361	22		André Krüger & Co.			org	
+E		367-370,381-383	22	H.	Krüger	Grossier in Rijwielen en Onderd.			
+E	393	389-392	24	A.	Veldman	Landb.machines.			
+E	406	402-405,413-415	26		Woldring & Idema	Likeurst. Wijnh. en Distilleerderij.		org	
+E	421	422-425	26a	L. J.	Neut	Coupeur.			
+E	438	431-434	28	H. J.	Pot	Hoedenmagazijn.			
+E	444	440-443	30		Ebeling & Witte	IJzerwaren.		org	
+E		455-460	30	P. E. J.	Kempen	In IJzerw.			
+E	462	466-468,474-476	32		Firma Koos Waterborg	Dekkleeden en Touww.		org	
+E	483	484-487,493	32a	H.	Waterborg	Firma Koos Waterborg.			
+E	500	501-502	32b		Bureau Arbeidsinspectie			org	
+E	518	519-522	32¹	R. de	Vries	Onderwijzer.			
+S	537-538	Bruine Ruiterstraat	Bruine Ruiterstraat
+L	547-549,556-557	Loopt van Heerestraat tot Pelsterstraat.
+E	566	567-570	1		Drukkerij van G. Maas			org	
+E	574	575-578,584	3a	L. M.	Bos—Rijkens				Mevr. Wed.
+E	592	593-596	5-5a-5b	F. A.	Bakker	Caféh.			
+E	614	615-618,625	2	F. F.	Hazelhoff	Zenuwarts.			Dr.
+E	633	634-635,643-647	4		Kantoor Limonadefabr. en Bierh. van B. L. Boelema			org	

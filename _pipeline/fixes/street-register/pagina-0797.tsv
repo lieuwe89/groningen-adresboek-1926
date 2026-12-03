@@ -1,0 +1,159 @@
+# Page 0797 (printed p. 793), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	88-612,612-1142,1142-1710
+X	1-14,664-671	page number, header, footer
+S		Winschoterkade	Winschoterkade
+@	1
+E		22-25	3a	D. de	Ruiter				Wed.
+E		32-35	3a	H. W. P.	Heijs				
+E	40	41-44	4	H. de	Vries	Klerk.			
+E	55	56-59	4a	N. H.	Wijnstok	Havenm.			
+E	66	63-65,76	5		N.V. Winschoter Exped. Onderneming			org	
+E	86	87-89	5a	G.	Zoutman	Expediteur.			
+E	96	97-99,104	6		Kant. Noord Nederlandsch Kunstmesthandel			org	
+E		117-121,125	6	J. de	Vries	Huisbew. en Sigarenm.			
+E		126-128	7	S.	Goslinski	Veehandelaar.			
+E	146	133-136	8	P. J.	Mulder	Zakkenverh.			
+E	153	154-157,164-166	8a	P. van	Heukelem	Direct. N.V. Voerw. Winschoterdiep.			
+E	180	181-183	9	P.	Hommema	Burgerhôtel.			
+E		191-193	9	S.	Hommema	Chauffeur.			
+E	194	195-197	10-10a	S.	Fresz	Vleeschh.			
+E		212-215	10-10a	G. L.	Nijland	Slagerskn.			
+E	224	221-223	11	Joh.	Bruggema	Rijwielh.			
+E	229	230-233	12		N.V. Tabaksfabr. J. Gruno			org	
+E	238	235-237,244-245	13		Kantoor N.V. Tabaksfabr. J. Gruno			org	
+E	259	260-263	13a	F. K.	Koops				Wed.
+E		268-272,283	13a	M. J.	Koops	Apoth. Ass.			Mej.
+E	287	288-291	14-14a	Ph. van	Dam	Veeh.			
+E	297	298-300	15	T.	Brouwer	Procuratieh.			
+E	307	308-310	16	E.	Kuiper	Handelsag.			
+E	318	319-321	17	H. J.	Oostinjer				
+E		332-335	17	M.	Vos	Huisjuffr.			Mej.
+E	346	347-351	18	J. H.	Ike Jr.	Manufact.			
+E	363	364-366	18a	A.	Schreuder Jr.				
+S	384	Winsumerstraatweg	Winsumerstraatweg
+L	397-399,408-409	Loopt van Moesstraat naar Winsum.
+E		427-429	1	D.	Mennes	Koemelker.			
+E	435	436-439,449	2	L.	Simons	Opz. Israël. Begraafplaats.			
+S	459	Wipstraat	Wipstraat
+L	466-469,478-480	Loopt van N. Ebbingestraat tot Ged. Boterdiep.
+E	498	491-493	3	F.	Stinissen	Loodgieter.			
+E	504	505-507	3a	L.	Kappinga				Wed.
+E		514-516,520	3a	M.	Kappinga	Modiste.			Mej.
+E		532-535,546	3a	A. H.	Schreuder— Kappinga				Wed.
+E		553-555,566-568	3a	H.	Kruize	Teekenaar b. d. Laagsp.netten.			
+E	581	573-575	5	E.	Eimers	Boekbinder.			
+E	591	587-590	7	J. K.	Dekens	Timmerfabr.			
+E	595	596-599	7a	J. H.	Lücken	Stucadoor.			
+E	610	606-609,615-616	9	G. P.	Ningen	Timmerm. en Aannemer.			
+E	622	623-625	9a	H. H.	Ningen				
+E	633	634-637	13	I. van	Calker	Tuinier.			
+E		645-648	13	J. H.	Meijer	Werkman.			
+@	2
+E		15-18	2	L. W.	Röben	Kleermaker.			
+E	26	27-31,39	4	W. J.	Pruis	Aardappel- en Groentenhand.			
+E	48	49-54,60-62	6	P. & A. van	Wolde	1e Gron. Cartonnagefabr.		org	Fa.
+E	72	73-75,81-85,94-95,105-106	8		Werkplaats Alb. Suiding, Schilder en Firma H. C. Nanninga, Mandenfabriek, Kinderwagens, enz			org	
+E	113	114-116	10a	G.	Giel				Mej.
+E		122-124,132	10a	H.	Broekman	Onderwijzeres.			Mej.
+E		143-145	10a	D.	Ozinga	Onderw.			
+E	149	150-152,167-170	10-12		Drukkerij en Bureau N. Prov. Gr. Crt			org	
+E	176	177-179	12a	J.	Haan				Wed.
+E	184	185-187	14	B.	Stiensma				Mej.
+E	198	199-201	14a	A.	Hilwerda	Schilder.			
+E	207	208-211,216	16	G.	Bos Dzn.	Wagenmaker.			
+S	234	Witlattensteeg	Witlattensteeg
+L	246-248,252-253	Loopt van Oosterweg tot Middenstraat.
+E		274-277	1	de	Groot	Werkvrouw.			Wed.
+E		284-286,296	3	O.	Hoeksema	in Scheerartikelen.			
+E	303	304-306	5	H.	Bakker	Werkman.			
+E		314-317	7	J. J.	Bosgra				Wed.
+E	331	327-330	9	F. de	Vries				Wed.
+E	341	342-345	11	T. H.	Martens	Werkman.			
+E	362	357-361	13	H. v. d.	Wal	Pakhuiskn.			
+E	373	368-372	15	A. v. de	Veer	Tabaksbew.			
+E	379	380-383	17	J. de	Vries	Grondwerker.			
+E	391	388-390	19	W.	Lindeman	Ploegbaas.			
+E	401	402-404	21	H.	Mast	Werkman.			
+E	413	410-412	23	T.	Menses				Wed.
+E	419	420-422	23	T.	Menses	Loopknecht.			
+E	431	432-434	25	W.	Ringnalda	Glazenw.			
+E	445	446-448	27	J.	Korenbrander	Smid.			
+E	451	452-454	29	G.	Lukken	Koopman.			
+E	455	456-458	31	J.	Kamstra	Werkman.			
+E	462	463-465	33	L.	Sijtsema	Werkman.			
+E	477	473-476	35	M.	Wallinga	Gem. Rein.			
+E	483	484-486	37	B.	Bilder	Werkman.			
+E	490	487-489	39	J.	Scholte	Werkman.			
+E	503	499-502	41	J. P.	Clermonts	Werkman.			
+E	517	511-513	43	J.	Schuitema	Werkman.			
+E	524	521-523	45	L.	Brink	Sigarenm.			
+E	536	529-531	47		Eisses	Werkvr.			Wed.
+E	545	541-544	49	D.	Kram	Losse Werkm.			
+E	556	549-552	51	J. A.	Bolhuis	Werkman.			
+E	561	562-565	53	F.	Rangé	Werkvr.			Wed.
+E	576	577-580	55	P.	Kok	Werkvr.			Wed.
+E	603	600-602	2	R.	Rudolphie	Houtstekkn.			
+E	614	611-613	4	R.	Scholte	Werkman.			
+E	621	617-620	6	J. G.	Röling	Werkman.			
+E	632	626-628	8	T.	Roseveld	Werkman.			
+E	641	642-644	10	H.	Ottenhoff	Schilder.			
+E	652	653-655	12	H.	Cohen	Koopman.			
+E	656	657-659	14	G.	Krottje	Werkm.			
+@	3
+S	19-21	Witte de Withstraat	Witte de Withstraat
+L	36-38,45-47	Loopt van Hoornschedijk tot Abel Tasmanplein.
+E		67-71	1		Mag. R. Stokvis & Zonen			org	
+E	80	77-79	3	J.	Heikens	Wissellooper.			
+E	90	91-93	3a	B.	Dijkstra	Brievenbest.			
+E	103	100-102	5	J.	Nannen	Werkman.			
+E	107	108-112	5a	J. W.	Oonk	Ass. Post.			
+E	129	130-131	2		Apost. Kerk			org	
+E	137	138-142,147-148	2a	Joh. v. d.	Waals	Leeraar Apost. Gem.			
+E	158	159-163	4		Autogarage v. J. de Vries			org	
+E	171	172-175	4a	K. C.	Hokkelman	Slijper.			
+E	188	189-190	4¹	G.	Oosterhof				
+E	202	203-205	4¹a	H.	Smits	Zeeman.			
+N	206	4²
+E	217	218-220	4²a	B.	Sterk	Assuradeur.			
+E	225	226-228	6		Openb. Lagere School			org	
+E	243	239-242	8	A.	Venema	Rangeerd. S.S.			
+E	249	250-251	8a		Hasselman				Wed.
+E	254	255-258	8b	H.	Noteboom	Mach. N.S.			
+E	273	264-267	10	P.	Rogaar	Vuurwerker SS.			
+E	278	279-282	10a	E.	Luppes	Bankw. S.S.			
+E	292	293-295,301-302	12	H.	Delies	Voorman Poetser SS.			
+E		311-313	12	A.	Wagenborg				Wed.
+E	322	323-326	12a	D.	Zwart	Rangeerder SS.			
+E	336	337-340	14	L.	Balt	Lampenist SS.			
+E	352	353-356,367	14a	A. de	Ruiter	Stationskruier.			
+E	374	375-378	14b	P.	Teune	Beambt. SS.			
+E		385-387	14b	G.	Erens				Wed.
+E	400	392-396	16	T. v. d.	Veen	Boekh.			
+E	405	406-407	16a	G	Dijkstra				
+E	414	415-418	16b	E.	Roede	Wagenm. SS.			
+E	430	423-426	18	M.	Portheine	Mach. N.S.			
+E	440	441-444,450	18a	G.	Beukers	Monteur Rijks-Telegrafie.			
+S	460-461	Ypenmolendrift	Ypenmolendrift
+L	470-472,481-482	Loopt van Prinsenstraat tot Heerebinnensingel.
+E		494-497	1	H. B.	Buurlage	Werkman.			
+E	508	509-510	1a	J.	Smit				
+E		518-519	1a	T.	Kooistra				
+E	528	525-527	3	H.	Nieuwzwaag	Werkm.			
+E	537	538-540	3a	H.	Bulthuis				Wed.
+E	548	547	5		Bergplaats			org	
+E	557	558-560	5a	G.	Bulthuis	Werkman.			
+E	572	569-571	7	W.	Rap	Schoenmaker.			
+E	586	582-585	9	P. de	Haan	Werkman.			
+E	592	593-594	9¹	J.	Jager				
+E		604-605	9¹	A.	Jager				
+E		629-631	2	H.	Hollander	Stoelmatter.			
+E	638	639-640	2a		Sikkema				Wed.
+E		649-651	2a	H.	Ligthart	Witwerker.			
+E	660	661-663	4	G.	Bekkering	Werkman.			

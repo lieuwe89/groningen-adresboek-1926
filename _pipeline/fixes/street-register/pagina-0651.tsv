@@ -1,0 +1,131 @@
+# Page 0651 (printed p. 647), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	80-599,599-1133,1133-1704
+X	1-14,660-667	page number, header, footer
+S		Eemskanaal (Zuidzijde)	Eemskanaal
+@	1
+E	15	16-18	7	G.	Heymans				Prof.
+E		29-32,41	7	J. van	Binnendijk	Leerares.			Mej.
+E	49	45-48	9	J. de	Zwaan				Prof.
+E	60	61-64	11	D. v.	Houten	Houthandelaar.			
+E	75	76-78,85	13	M.	Holleman	Kunstschilder.			
+E		93-95	13	F.	Hofman	Lijstenmaker.			
+E	100	101-102	15	W.	Kunst				
+E	114	115-117	17	M.	Staal	Werfbaas.			
+E	124	125-126,135-137	19		N.V. „Houthandel" v.h. W. Kunst			org	
+E	147	148-150	21	N.	Pinto	Veeh.			
+S	160-161	Eendrachtskade (Noordzijde)	Eendrachtskade
+L	168-170,179-180	Loopt van Westerhaven tot Hoendiep.
+E		187-189,200-203	1		N.V. Gron. Verffabriek v/h. E. H. Cordes			org	
+E		216-218	1	P.	Swieter	Directeur			
+E	227	228-231	1a	E. H.	Cordes	Agenturen.			
+E	240	241-244	7-7a	E. H.	Kok	Agenturen.			
+E	255	251-254,265	9	M. J.	Zuidhof Swart	Caféh.			
+E		272-275	9	R. J.	Flik				Wed.
+E	286	287-290	9a	S. C.	Helder				Mej.
+E		298-300	9a	B.	Bos				Mej.
+E		309-312	9a	R.	Tromp	Onderw.			Mej.
+E	322	323-326,332-333	11		Gebr. Catz	In Kolonialew. en Bakkersartikelen.		org	
+E	336	337-339	11a	H.	Bolhuis	Procuratieh.			
+E	347	348-349,358-359	13-15		Stoomvetsmelterij Firma J. Heikens			org	
+E	366	367-371,373	13a	Jan H.	Heikens	Imp. van Vetwaren.			
+E	383	384-386,392-395,399	17		Kantoor Sleepdienst „Het Noorden"	Gen.-Ag. B. J. Top.		org	
+E		408-413,420-421	17		Kant. N.V. B. J. Top & Mulder	Vrachtdienst.		org	
+E	432	433-437,445	17a	P. K.	Woldijk	Graan- en Meelhandel.			
+E		454-458,469-471	19		Kant. en Pakh. v. Fa. Dethmers & Co. Bakkersw			org	
+E	484	478-483,491-492	23		Kant. Fa. S. v. d. Meer	in Bouwmaterialen.		org	
+N	501	23a
+E	504	505-507,518-519	25-25a	A.	Corporaal	Vert. Stoommeelfabr. „Holland".			
+E	524	525-527	27		Pakhuis J. Andriessen			org	
+E	531	532-534,540-541	27a	J.	Andriessen	Vetwaren en Eierhandel.			
+E		551-553	27a	W.	Visser	Handelsr.			
+E	561	562-565,570	29		Bureels en Pakhuis Lemmerboot			org	
+E	576	577-581	29a	J. J. de	Grijs	Walbaas.			
+S	593-594	Eendrachtskade Z.Z	Eendrachtskade
+L	604-606,609-611	Loopt van Hoornschedijk tot Abel Tasmanplein.
+E	629	623-628	2		R. S. Stokvis & Zn., L.t.d			org	
+E		643,650-652	2		Borgesius Anthraciet en Kolenhandel			org	
+@	2
+E		19-22,33-36,42-43	2		Kantoor Boon & Rowaan, Granen, Zaden, Meel, Ass. en Agenten			org	
+E	50	51-54,65-68	4		Kantoor en Pakhuis Firma Boonstra en Hoekstra, Kaash			org	
+E	79	80-83,86-88,96-97	6		Kantoor en Magazijnen N.V. Technische Handelsm. v/h. Jan Mulder			org	
+E		103-106,118-121	8		Kantoor en Pakhuis N.V. Edzes & Co., Graanh			org	
+E	127	128-130,138-139	10		N.V. Handelsmij Nieboer en Lindenbergh			org	
+S	162	Emmaplein	Emmaplein
+L	171-174,181-182	Loopt van U. Emmiussingel. tot Praediniussingel.
+E		195-199,208-215	1	B. ten	Bruggen Cate	Secr. v. h. Coll. v. Curat. R. Un.			Mr.
+E	223	224-226,237-239	2	A.	Kelderman	Directeur. Bijkantoor Levensverz. Mij.			
+E	248	249-250	2a	M.	Prins				
+E		260-264	2a	A. M.	Spruyt	Ond.w.			Mej.
+E		269-271	3	M.	Hofman				Mej.
+E	282	283-285	3a	H. B.	Heddema				
+E	292	293-297	4	J. H. ter	Spill				Dr.
+E	303	304-308	5	F. A.	Kooy	Chirurg.			Dr.
+E		318-321	6	W.	Hooites Meursing	Fabr.			
+S	340	Emmasingel	Emmasingel
+L	350-352,360-361	Loopt van Stationsplein tot Hoornschediep.
+E		374-377,387-388	1	B.	Albers	Hotel Café Rest. Frascati.			
+E		396-397,400-401	2		N.V. Sigarettenfabr. Th. Niemeijer			org	
+E		414-416	2	P.	Hofman	Handelsr.			
+E	422	423-426,438-442	3		Kantoor en Bergplaats van F. Onnes & Zn., Wijnhandel			org	
+E	446	447-450	3a	A.	Onnes Fzn.	Wijnh.			
+E	464	459-463,472-475,485	4	J. N.	Voorsmit	Dir. N.V. W. A. Scholten's Aardappelmeelfabriek.			
+E		493-495,502	4	Joh. D.	Voorsmit	Agenturen.			
+E	508	509-513	5	H. W. v. d.	Laan				
+E	520	521-523	5a	H. J.	Roessingh				
+E	528	529-530	6		Prov. Keuringsdienst			org	
+E		535-538	6	H. F.	Schut	Concierge.			
+E	546	542-545	7	D. J.	Buwalda	Handelsr.			
+E		554-558,566-569	8	J.	Vos v. Coevorden	Handel in huiden en vellen.			
+E		571-575	8	R.	Vos v. Coevorden				Mej.
+E	585	582-584	9	J.	Gispen	Predikant.			
+E	589	590-592	10	H. A.	Crol				
+E		599-603,608	10	T. J.	Hellings	Huisjuffrouw.			Mej.
+E	612	613-616	10a	W. L.	Zuidema	Koopman.			
+E	633	634-642	11		N. V. voorheen Switters & Terpstra, Steenh. en Graanh			org	
+E	653	654-656	11a	L.	Groenendal	Steenh.			
+@	3
+E	23	24-28,37-40,44	12	J. W.	Terpstra	Dir. N.V. vh. Switters & Terpstra, Steenh.			
+E	59	55-58,69-74,84	13	V.	Kessener	Dir. Handelsvennootsch. v/h. J. B. T. F. Feldbrugge.			
+E		89-92	13	A.	Kessener				Mevr. Wed.
+E		98-99	13	R.	Kessener				
+E	107	108-113,122-123	14	F. J. J.	Buytendijk	Hoogleeraar.			Prof. Dr.
+E	134	131-133	15	E.	Edzes	Graanh.			
+E	140	141-146,151-155	16	A. M. J. v. d.	Heiden	Ontv. der Reg. en Dom.			
+E		156-159	16	P.	Bos	Huisjuffrouw.			Mej.
+E	163	164-167	17	M.	Kats Jr.	Manufact.			
+E	175	176-178	17a	S.	Hartog	Magazijnchef.			
+E	186	183-185	18	J. de	Jonge				
+E		190-194	18	H. E. de	Jonge	Stud.			
+E		204-207	18	J. de	Jonge				Wed.
+E	219	220-222	18a	P.	Mees				Wed.
+E		232-236,245-247	18a	E. L.	Mees	Leer. Sten. en Mach.schrijven.			Mej.
+E	259	256-258	19	M. T.	Tonkes				
+E		266-268	19	G.	Stevens				Mej.
+E	276	277-281,291	19a	M. J. v.	Zweeden	Muziekleerares.			Mej.
+E		301-302	19a		Wieringa				Mevr.
+E	317	313-316	20	H. J.	Kremer	Machinefabr.			
+E	327	328-331,334-335	20a	D. W.	Rommel	Leeraar Gem. H.B.S.			
+E	346	341-345	21	R. A. ten	Have	Graanhandel.			
+E	353	354-357,362-365,372	22		Bureau van den Ingenieur der Tractie Ned. Spoorwegen			org	
+E	382	378-381,389-391,398	23	Th. H. J.	Binnendijk	Techn. Ambtenaar Rijks-Waterstaat,.			
+E	402	403-407,417-419	23a	G. A. J.	Boogaard	Bureauchef Rijks Waterstaat.			
+E	427	428-431,443-444	24-24a		Loods van Van Gend & Loos			org	
+E		451-453	24-24a	R.	Teunissen	Stalbaas.			
+E	465	466-468,476-477	25-25a	B. H.	Klapdoor	In Suikerwerken.			
+E	486	487-490	26	C. A.	Gockinga				Mej.
+E	500	496-499,503	27	A. W.	Niemeijer	Tabaksfabrikant.			
+E	517	514-516	28	F.	Falke	Tricotagefabr.			
+S	539	Emmastraat	Emmastraat
+L	547-550,559-560	Loopt van Verl. Heereweg tot Coendersweg.
+E	586	587-588	1a	M.	Reitsma				
+E	595	596-598,607	3	Joh.	Heikens Azn.	Coiffeur.			
+E	617	618-622,630-632	5	W. L. v.	Muylwijk	Kol. waren, Comest., Vleeschw.			
+E		644-649	5	C. W. J.	Bruens	Luit. Inf.			
+E	657	658-659	7	J.	Servaas				

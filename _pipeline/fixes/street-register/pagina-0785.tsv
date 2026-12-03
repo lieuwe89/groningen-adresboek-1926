@@ -1,0 +1,150 @@
+# Page 0785 (printed p. 781), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	72-601,601-1137,1137-1701
+X	1-14,676-683	page number, header, footer
+S		Violetsteeg	Violetsteeg
+@	1
+E	27	19-21	25	R.	Galliard	Werkman.			
+E	31	32-35	27	K. de	Vries	Werkman.			
+E	50	47-49	29	H.	Spanjer	Werkman.			
+E	52	58-62	33		Sigarenfabriek van Ph. J. Wolters			org	
+E	77	76,89-90	35		Lijstenmakerswerkpl. H. Hoekzema			org	
+E	96	93-95	37	B.	Koster				Mej.
+E	102	103-106	37a	J. van	Ingen				Wed.
+E	113	114-116	39	G.	Pietens				Wed.
+E	119	120-123	39a	G. van	Dijken				Wed.
+E		137-139	2	J.	Linthorst				Wed.
+E	143	144-146	4	W.	Huizenga				Wed.
+E	155	151-154	6	I. Ten	Berge				Wed.
+E	164	161-163	8	J.	Visser				Wed.
+E		174-177,184	8		Gasthuis voor de Werkende Stand			org	
+E	192	193-195	8¹	W.	Bakker				Wed.
+E	201	202-206	8²	H. en A.	Houwer				Gez.
+E	211	212-214	8³	D.	Meijer				Mej.
+E	228	225-227	8⁴	J.	Westenbrink				Mej.
+E	233	234-236	8⁵	W.	Stuivenberg				Wed.
+E	246	247-249	8⁶	P.	Hiemstra				Wed.
+E	259	260-262	10	J.	Split				Wed.
+E	274	271-273	12	A.	Timmer				Mej.
+E	279	280-282	14	S.	Albronda	Tapper.			
+E	294	295-298	16	J. B.	Davids	Werkman.			
+E	312	307-311	18	H. v. d.	Veen	Granietsch.			
+E	319	316-318	20	J.	Pieters	Werkman.			
+E	329	330-333	22	J. van	Linschoten	Werkm.			
+E	344	341-343	24	A.	Davids	Grondwerker.			
+E	353	354-358	26	E. v. d.	Tuin	Voerm.kn.			
+E	366	367-369	28	H.	Meier	Werkman.			
+E	377	378-380	30	P.	Delicaat	Werkman.			
+E	389	390-392	32	H.	Beerda	Werkman.			
+E	401	402-404	34	H.	Huizinga	Werkman.			
+E	415	412-414	36	W.	Bouwman	Werkman.			
+E	417	424-426	38	R.	Bosma				Wed.
+E	427	428-430	40	A.	Dijkstra	Werkm.			
+E	443	444-446	42	R.	Heidstra	Voerm.kn.			
+E	457	450-452	44	E.	Drillenburg	Voerm.kn.			
+E	465	466-468	46	K.	Gazendam	Werkman.			
+E	470	471-472	48	J.	Harkema				
+E	487	481-483	50	J.	Elzer	Schoenmakerskn.			
+E	492	493-495	52	J.	Tebbens				Wed.
+E	510	503-506	54	G. S.	Bousema				Wed.
+E	521	518-520	56	D.	Anjewierden	Werkm.			
+E		535-537	56	L.	Spanjer	Werkman.			
+E	541	542-545	58	P. ten	Hove	Arbeider.			
+S	565	Vischhoek	Vishoek
+L	568-570,577-580	Loopt van Visscherstraat tot 5e Drift, Noorderhaven.
+E		600	1		Pakhuis			org	
+E	611	612-614	1a	F.	Reitsema	Werkman.			
+E	627	623-626	3	T. de	Wilde	Werkm.			
+E	634	635-637	5	H.	Helmens				Wed.
+E		646-650	7	K. v. d.	Borg	Voerm.kn.			
+E	658	659-661	11	B.	Hamstra	Voerm.kn.			
+@	2
+E	15	16-18	4	F.	Mulder	Voermanskn.			
+E	36	37-40	6	J. C.	Nolle				Wed.
+E	51	44-46,53	8	T.	Broesder	Machinebreister.			Mej.
+E	64	65-68	10	H. v. d.	Horst				
+E	69	70-72	10a	Y.	Prange	Letterz.			
+E	88	85-87	12	H.	Bolhuis	Caféhouder.			
+S	107	Vischmarkt	Vismarkt
+E		124-127	1		Ville de Paris, Damesconf			org	
+E	140	132-135,141-142	3	J. W.	Hommes	In Tricotages.		org	Fa.
+E		147-150	3	W. A.	Schreuder				Wed.
+E	156	157-160	5	P. H.	Crone			org	Fa.
+E		169-173	5	H. A. J.	Velder	Goudsmid.			
+E		179-183,191	5	H. J. M.	Pieters	Huisjuffrouw.			Mej.
+E	197	198-200	5a	J.	Mössinger				Wed.
+E		208-210	7	T.	Grave	Ontsmetter.			
+E		220-224,232	7	A. H. de	Vries	Kantoormeubelenfabr.			
+E	245	241-244	9		Pakhuis Ville de Paris			org	
+E	258	255-257	11		Gebr. Gerzon's Modemag			org	
+E	270	266-269	13		Ville de Paris, Dames-Conf			org	
+E		277-278	13	M.	Cohen				
+E	288	289-293,303-306,315	15		Meddens & Zoon	Kleedingmag. The West End Comp.		org	Fa.
+E		325-328	15	J. G. B.	Meddens				
+E	336	337-340,349-351,363-365	17-19	S.	Ferwerda	Manufacturen en Modeartikelen v.h. J. Juchter.		org	Fa.
+E		370-374,388	17-19	G.	Ferwerda	zie Firma S. Ferwerda.			
+E	393	394-396,409-411	21-21a		Gebr. Martinus, Meubelfabrikant en Tapijten			org	
+E	418	419-423	23	K. L.	Noording	Boekh.		org	Fa.
+E		431-434	23	J. G.	Noording	Boekhand.			
+E		438-441	23	K. L.	Noording	Leesinricht.			
+E	456	453-455,458-462	25		Filiaal Hollandsche Sig.-fabr. v/h. D. Zijlstra Jzn.			org	
+E		473-476	25	L. J.	Gubbels	Filiaalh.			
+E	491	484-486	27		Grand Bazar Français			org	
+E		496-499	27		Couvreur & Tanchette			org	Fa.
+E		507-509	27	C.	Tanchette	Koopman.			
+E	522	514-517,531-534	29	E.	Wigboldus Szn.	IJzerwaren en Huish. art.		org	Firma
+E		538-540	29	J.	Wigboldus	IJzerhand.			
+E		548-551	29	J. M.	Wigboldus				Mej.
+E	557	558-560,566	31	J.	Paanakker	Schoenhandel.		org	Firma
+E		571-573	31	C.	Paanakker				Wed.
+E		581-585	31	C. G. J.	Paanakker Jr.				
+E		590-593	31	H. J. van	Deurzen				
+E		601-604	31	G. v.	Sandwijk	Houtagent.			
+E	622	615-619,628-629	33	P. de	Gruijter & Zn	Grutterswaren, enz.		org	
+E	638	639-642,651	35	Ernest	Jansen	Heeren- en Kinderkleedingmagazijn.		org	
+E	662	663-667	35a	R. B. G.	Meddens				Wed.
+E		671-674	35a	A. M.	Meddens				Mej.
+@	3
+E	22	23-26,28-30	37		Maison Chic (H. Levitus)	Dames- en Meisjesconf.		org	
+E		41-43	37	F.	Engers	Modes.			
+E	54	55-57,63	37a	Jac.	Bosman H.zn.	IJzerhandelaar.			
+E	73	74-75	39		Geldersche Credietvereen			org	
+E	78	79-84,91-92	39a	E. K. J. de	Sitter	Dir. Geldersche Credietvereen.			
+E	97	98-101	39b	H. J.	Halbertsma				Mej.
+E	108	109-112,117-118	41	R. J.	Hopma	Café-Rest. „de Kroon”.			
+E	128	129-131,136	43-45		Bos & Meijering	Kleedingmag.		org	
+E		165-168,178	2	J. A.	Wreesman	Heeren Mode-Artikelen.			
+E	185	186-190,196	2a	M.	Koppius	Adv. en Procureur.			Mr.
+N	207	4
+E	215	216-219,229-231	6		D. Reenders en Co.	Chocolade en Suikerw.		org	
+E		237-240	6	H.	Ruben	Winkelj.			Mej.
+E	250	251-254	6a	Th. de	Boer	Handelsr.			
+E		263-265	6a	A.	Scheuermann				Mej.
+E		275-276	6a	A.	Scheuermann				
+E	287	283-286	8	J. W.	Balli	Schoorsteenv.			
+E		299-302,313-314	8	G. J. ten	Veldhuis	Litt. Stud.			
+E	324	320-323,334-335	10		Vogt & Co.	Modeart. En gros.		org	
+E	352	345-348	12	J. H.	Boss	Comestibles.			
+E		359-362	12	T. G.	Jansen			org	Fa.
+E		375-376,381-387	12		Mineraalwaterfabriek van J. H. Boss, Fa. T. P. Vos			org	
+E	397	398-400	12a	S.	Dallinga				Wed.
+E		405-408,416	12a	C. H.	Bange	Huisjuffr.			Mej.
+E	435	436-437,442	14-14a	L.	Martinus	Meubelmagazijn.			
+E		447-449	14-14a	B. van	Houten				
+E	469	463-464	16		Openbare Leeszaal			org	
+E		477-480,488-490	16	J. S.	Dermois	Concierge-Beambte Openb. Leeszaal.			
+E		500-502	16	R.	Scheeringa	Schoenm.			
+E	513	511-512	18		Waalsche Kerk			org	
+E	526	523-525,527-530,546-547	20		Toonzaal Fa. Kuipers, Visscher en Co.	Kantoormeubelen enz.		org	
+E	552	553-556,561-564,567	20a		N.V. Handelsmij. v.h. Boas en Glaser	Electr. Ornam. Engros.		org	
+E		574-576	20a	A.	Grit	Handelsr.			
+E	586	587-589	22	H.	Folgering	Modes.			
+E	599	594-598,605-610,620-621	24	P.	Mees Lzn., (Firmanten L. Mees Pzn. & G. Jeltsema)	Huishoudel. Artikelen.		org	Fa.
+E	630	631-633	24a	B.	Uffen Jr.				
+E		643-645,652-657,668-670,675	24a		Kantoor N.V. Handelsmij. Uffen & v. d. Berg	Fourages, Aardappelen en Groentenexport.		org	

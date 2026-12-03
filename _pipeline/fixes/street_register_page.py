@@ -101,7 +101,7 @@ def norm(s) -> str:
 
 def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
     sys.path.insert(0, str(HERE.parent))
-    from match_addresses import normalise_street, parse_book_address
+    from match_addresses import HISTORICAL_RENAMES, normalise_street, parse_book_address
     from apply_admin_fixes import entry_fingerprint, searchable_text, twin_location
     from build_db import normalize_address
 
@@ -150,6 +150,16 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
             "ORDER BY e.pand_id IS NOT NULL", (stem,))}
         page_ids = {f"{stem}:{i}" for i in range(400)}
 
+        def in_street(street: dict, matched: str | None, lat: float, lng: float) -> bool:
+            """A point without a pand counts only when the geocoder named this street, in town: its fuzzy match
+            put the Nieuweweg in the Nieuwe Blekerstraat, the Sluisstraat in Zuidbroek, and 180 entries on the
+            town's centre ("Gemeente Groningen")."""
+            if not (53.17 < lat < 53.27 and 6.48 < lng < 6.65):
+                return False
+            want = normalise_street(street["near"] or street["street_name_expanded"])
+            got = normalise_street(re.sub(r"\s+\d\S*$", "", (matched or "").split(",")[0]))
+            return bool(got) and (got.startswith(want) or want.startswith(got) or got == HISTORICAL_RENAMES.get(want))
+
         def location(street: dict, address_full: str) -> dict:
             n = normalize_address(address_full)
             if n in old and old[n]["pand_id"]:  # the address was on the page already, on a pand: keep it there
@@ -164,13 +174,13 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
                 twin = twin_location(db, address_full, page_ids)
                 if twin:
                     return twin
-            if n in old and old[n]["lat"]:  # no pand to be had: the point it had
-                return {c: old[n][c] for c in LOC}
+            if n in old and old[n]["lat"] and in_street(street, old[n]["geocode_matched"], old[n]["lat"], old[n]["lng"]):
+                return {c: old[n][c] for c in LOC}  # no pand to be had: the point it had
             # shortcut: no pand known, so one point for the whole street, flagged uncertain.
-            row = db.execute(
+            row = next((r for r in db.execute(
                 "SELECT lat, lng, geocode_matched FROM entries WHERE address_street_expanded = ? "
-                "AND geocode_type = 'weg' AND lat IS NOT NULL GROUP BY 1, 2 ORDER BY count(*) DESC LIMIT 1",
-                (street["near"] or street["street_name_expanded"],)).fetchone()
+                "AND geocode_type = 'weg' AND lat IS NOT NULL GROUP BY 1, 2 ORDER BY count(*) DESC",
+                (street["near"] or street["street_name_expanded"],)) if in_street(street, r[2], r[0], r[1])), None)
             return {"lat": row and row[0], "lng": row and row[1], "geocode_score": None,
                     "geocode_type": "weg" if row else None, "geocode_matched": row and row[2],
                     "geocode_flags": '["uncertain"]', "pand_id": None}
@@ -194,10 +204,13 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
                 e["uid"] = f"{stem}:{len(rows):04d}"
                 used += e["word_ids"]
                 loc = location(s, e["address_full"])
-                if loc["pand_id"] and loc["geocode_type"] != "adres" and loc["pand_id"] in have:
+                if loc["pand_id"] in have:
                     # The pand came from another entry at this address, whose own point may be a street or
-                    # town centre: the middle of the pand is where the entry is.
-                    loc["lat"], loc["lng"] = have[loc["pand_id"]]
+                    # town centre, or an address elsewhere ("Friesestraatweg 62" lay in Hoogezand): the
+                    # middle of the pand is where the entry is.
+                    lat, lng = have[loc["pand_id"]]
+                    if loc["geocode_type"] != "adres" or not loc["lat"] or abs(loc["lat"] - lat) > 0.001 or abs(loc["lng"] - lng) > 0.0015:
+                        loc["lat"], loc["lng"] = lat, lng
                 rows.append({**e, **loc})
                 block["entries"].append(e)
             blocks.append(block)

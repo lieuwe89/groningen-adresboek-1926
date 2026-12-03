@@ -1,0 +1,149 @@
+# Page 0733 (printed p. 729), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	95-615,615-1145,1145-1710
+X	1-14,645-652	page number, header, footer
+S		Oliemulderswegje	Oliemuldersweg
+@	1
+E	27	24-26	5	J.	Klaassens	Sigarenm.			
+E	31	32-33	6	J.	Smid				
+E	43	45-47	7	T.	Ottema				Wed.
+E	58	56-57,69	8	H.	Poortman	Timmermanskn.			
+E	79	76-78	9	H.	Udo	Werkman.			
+E	92	89-91	10	J.	Hamminga	Werkman.			
+E	99	100-101	11	H.	Vlieger				
+E	112	107-110,122	12	J. v.	Dijken	Kunststeenbewerker.			
+E	134	131-133	13	F.	Buringa	Werkman.			
+E	146	142-145	14	H. J.	Mulder	Tabaksbew.			
+S	164	Ooftstraat	Ooftstraat
+L	172-174	Loopt vanaf Fruitstraat.
+E		192-195	1	H. H.	Walthaus	Kleerm.			
+E	202	203-205	3	Reinier	Schreuder	Kantoorbed.			
+E	216	207-210	5	J. H.	Klapdoor	Schoenm.			
+E		218-222	7	W. J. H.	Feyen	Kleerm.			
+E		229-230	7	J.	Huizinga				
+E	237	233-236	9	D.	Roffel	Werkm. N.S.			
+E	244	240-243	11	A. R.	Untied	Mag.bed.			
+E	255	251-254	13	D. A.	Dirks	Steenh.			
+E		277-281	2	J. H. R.	Timmer				Wed.
+E	295	287-290	4	P.	Tros	Werkm. N.S.			
+E	303	300-302	6	J.	Elderkamp	Musicus.			
+E	308	309-312	8	S. H.	Stel	Tailleur.			
+E	318	319-322,328-329	10	W. R. H.	Maassen	Comm. N.S.			
+E	343	338-342,353	12	A. v. d.	Hoek	Sergeant-Tamboer.			
+E	361	362-364	14	W.	Grol				Wed.
+S	384-385	Oosterhaven (Zuidzijde)	Oosterhaven
+L	395-398,403-405	Loopt van De Brink tot Eemskanaal Z.Z.
+E		418-420,430	1		Filiaal N.V. Utrechtsche Asphaltfabr			org	
+E	439	440-442	1a	H.	Smidt	Filiaalhouder.			
+E	451	452-454	2	Jac.	Smit	Scheepsbouwer.			
+E	467	468-473,486-487	2a	G. W. P. v. d.	Plaats	Leeraar H.B.S.			
+E	490	491-496	3	F.	Dijksterhuis	Directeur Handels- en Landb.bank.			
+E	498	499-502	3a	J. J.	Woldendorp	Leeraar.			
+E	511	512-514	4	H.	Mulder	Lederhandel.			
+E	521	522-525	4a	J. v. d.	Meulen				
+E		530-532	5	R.	Meihuizen	Houtagent.			
+E		540-543	5	G. M.	Noordhof				Mej.
+E	551	552-557,564-566	5a	J. K. A. de	Liefde	Hoofdambt. Openb. Armenzorg.			
+E	575	576-579	6	H. M.	Damhof	Fabr.			
+E	589	590-594,602-603	6a	T. S. van	Klooster	Direc. Albino Maatschappij.			
+E	608	609-611,619-621	7	G. C.	Limborgh—Meyer	Steen en Aardew.fabr.			
+E		633-635,642-644	7		N.V. Gron. Steenfabriek, Steen- & Aardew.fabriek			org	
+@	2
+E		15-18	8	J.	Bennema Kzn.	Houtagent,			
+E		29-30	8	H.	Scheltens				
+E	44	39-42	9	H. v.	Diepen	Scheepsb.			
+E		53-55	9	M.	Homan				Wed.
+E	68	59-62	10	A. v.	Dam	Confectionnair.			
+E	75	71-74	11	Henri van	Dam	Confect.			
+E	88	84-87,98	12	J.	Hudig	Dir. Landbouw Proefstation.			
+E	111	103-106	13	J. H.	Stork				Dr.
+E	121	117-120	14	S. A.	Woldringh	IJzerh.			
+E	130	126-129,139-140	15	A. J.	Welman	Techn. Ambt. Stoomw.			
+E	153	154-156	15a	W.	Graafhuis	Koffieh.			
+E		161-163	15a	E.	Graafhuis	Agenturen.			
+E	168	169-170	16	W.	Mulder				
+E	176	177-182	16a	A. S. v. d.	Veen	Houthand.			
+E	191	186-190	17	H. v.	Bruggen				Mevr. Wed.
+E	196	197-201	17a	v. d.	Reijden	Maj. Inf.			
+S	217	Oosterhavenstraat	Oosterhavenstraat
+L	225-228,231-232	Loopt van Binnen Damsterdiep tot Oosterkade.
+E		248-250	1	K.	Frima				Wed.
+E		260-263	1	F. S.	Huisman				Wed.
+E		268-271	1	H.	Wristers	In Agenturen.			
+E	286	282-285	3	K. v.	Langen	Werkm.			
+E	299	296-298	5	K.	Toxopëus				Wed.
+E		305-307	5	Th.	Tingen	Musicus.			
+E		316-317	7	W.	Brouwer				
+E		324-327	7	M.	Beukema	Naaister.			Mej.
+E		334-337	9	A.	Keizer	Wegw. N.S.			
+E	352	349-351	11	H.	Wilkens				Wed.
+E	360	355-359	13	J. H.	Sievers Jr.	Handelsr.			
+E	371	369-370	15	J.	Weges				
+E	379	374-378	17	G. en H.	Kwint				Gez.
+E	390	386-389	19	E. H.	Dijk	Rijwielverh.			
+E		399-401,406-407	19	H.	Doddema	Rijwielbewaarder N.S.			
+E	413	410-412	21	A.	Wierman	Winkelbed.			
+E	424	421-423	23	J.	Roemers	Houtbew.			
+E	431	432-434	23a	M.	Kremer				Wed.
+E	448	443-447,455-458	25		Filiaal N.V. Glas- en Kristalhandel v.h. J. Heinz			org	
+E	477	474-476	27	J.	Theodorie	Schoenm.			
+E	482	483-485	27a	H.	Toorenbeek				Wed.
+E		507-510	2	P. J.	Miljoen				Wed.
+E		515-518	4	D. R.	Wijngaard	Wissell.			
+E	533	526-529	6	J. A.	Huiser				Wed.
+E		537-539	8	H.	Marcus	Kalverhandel.			
+E	550	548-549	10	D.	Oosterhof				
+E	563	561-562	12	G.	Linker				
+E	580	571-574	14	W.	Mulder Ezn.	Barbier.			
+E	588	586-587	16	J.	Luinstra				
+E		599-601	16	B.	Sevinga	Assurantiën.			
+E	612	605-607	18	L.	Meijer	Zakkenverh.			
+E	622	616-618	20		Tehuis voor Dakloozen			org	
+E		626-632,639-641	20	P. v. d.	Borg	Vader in 't Tehuis voor Dakloozen.			
+@	3
+E	19	20-23,28	22		Kantoor H. Wristers, in Bakkersartikelen			org	
+E	34	35-38	22a	G. de	Groot	Kleerm.			
+E	48	49-52	24		Pakh. van F. Bakker			org	
+E	63	64-67,70	24a	H.	Bakker Fzn.	Zakkenverhuurder.			
+E	80	81-83	26a	K.	Julsing	Pakhuiskn.			
+E	93	94-97,102	28		Pakhuis F. Bakker	Zakkenverhuurder.		org	
+E	113	114-116	28a	H.	Grijze	Zakkenverh.kn.			
+E		123-125	28a	J.	Kooij	Timmerm.kn.			
+E	141	135-138	30		Pakhuis van F. Bakker			org	
+E	147	148-152	30a	J.	Knip	Ag. v. Politie.			
+E		157-160	30a	P. H.	Canninga	Boekb.			
+E	171	165-167,175	32	E.	Pannenborg	Scheikundige.			Dr.
+E		183-185	32	K.	Dost	Schoenmaker.			
+S	206	Oosterkade	Oosterkade
+L	211-215,223-224	Loopt van Voorm. Kl. Poortje tot Damsterkade.
+E		238-239	1		Kantoor Korenmeters			org	
+E	245	246-247,256-259	1¹		Noord-Ned. Cargadoors- en Agent. Mij. („Cargo")			org	
+E	264	265-267	2		Pakh. Elevator Maatsch			org	
+E	272	273-276,291-294,304	3-5		N.V. Veem- en Factorsbedrijf, Directeur E. M. Wiersema			org	
+E		313-315,323	3-5		Algem. Verz. Mij. Providentia			org	
+E	333	330-332	6		Pakh. Elevator Maatsch			org	
+E	348	344-347,354	7		Pakhuis van Boeke en Huidekoper			org	
+E	368	365-367,372-373	8		Kantoor Peterson & Hauchmann	Expediteurs.		org	
+E		380-383,391-394,402	9		Kantoor en Pakhuis Sluis en Groot	Zaadteelt en Zaadhandel.		org	
+E	409	408	10		Achterdeur			org	
+E	417	414-416	11	H.	Klok	Handelsr.			
+E	425	426-429,435-438	11a	J.	Holtkamp Hzn.	Insp. ongev. verz. mij. „Fatum".			
+E	449	450	12		Garage			org	
+E	459	460-466	12a	E. P.	Flik	Ambt. R. v. A.			
+E	478	479-481,488-489	13		N.V. Houthandel v/h. R. Penon			org	
+S	497	Oostersingel	Oostersingel
+L	503-506,519-520	Loopt van Binnen Damsterdiep tot Bloemsingel.
+E		534-536	1	K. R.	Evenhuis				
+E	544	545-547	3	L.	Dijkstra				Wed.
+E		558-560	3	F.	Hoekstra	Onderw.			
+E	567	568-570	3a	J.	Robaard				Wed.
+E	581	582-585	5		Werkpl. rijtuigf. H. Brukker			org	
+E		595-598,604	5	B.	Koch	Piano's en Orgels.			
+E	613	614-615,623-625	5a		Praktikantenhuis Med. Afd. Prof. Nijhoff			org	
+E		636-638	5a	R.	Bruinsma	Pakh.kn.			

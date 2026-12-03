@@ -1,0 +1,170 @@
+# Page 0631 (printed p. 627), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	77-602,602-1128,1128-1696
+X	1-14,717-724	page number, header, footer
+S		Boteringestraat (Nieuwe)	Nieuwe Boteringestraat
+@	1
+E	23	15-18	45	T.	Brouwer	Pension.			Mej.
+E		28-29	45	H.	Brouwer				
+E		38-41	45	T.	Jager	Med. Stud.			
+E		47-52	45	A. S. v.	Rijs	Theol. Stud.			
+E	68	69-70	47		Doopsgez. Gasthuis			org	
+E	74	75-78	47¹	D. J.	Dijk				Wed.
+E	87	88-90	47²	I.	Oortman				Mej.
+E	100	104-105	47³	H.	Heuning				
+E	110	111-113,124	47⁴	A.	Kamphuis—Vredevoogd				Mej.
+E	130	131-133	47⁵	T.	Abbring	Boekb.			
+E	137	138-140	47⁶	J.	Heeringa				Mej.
+E	145	146-148	47⁷	N.	Wertien				Wed.
+E	159	160-162	47⁸	M.	Feenstra				Mej.
+E	171	172-174	47⁹	B. v.	Heuveln				
+E	182	183-184	47¹⁰	M.	Wieringa				
+E	190	191-194	47¹¹	J. de	Groot				Wed.
+E		199-201	47¹¹	W. de	Groot				
+E		207-209	47¹¹	H.	Zaadstra	Kantoorbed.			
+E	218	219-221	47¹²	H. de	Goed				
+E	232-233	234-236	47¹³	E.	Zuidema				Mej.
+E		239-242	47¹³	B. de	Groot				Mej.
+E	252	253-255	47¹⁴	H.	Klunder				Wed.
+E	262	263-264	47¹⁵	F.	Vennema				
+E	274	275-277	49	G.	Witsenboer	Zadelmaker.			
+E	284	285-287	49a	J.	Koster				Mej.
+E		297-299	49a	J. L.	Schierbeek				
+E		305-307	49a	Tj.	Sevenster				Mej.
+E	317	318-319	51	J.	Kroon				
+E		328-332	51	D.	Kroon	El. Techn. Bur.			
+E	341	342-344	53	A.	Suiding	Handelsreiz.			
+E	353	354-356,362-363	53a	A.	Dalmolen	Behanger en Stoffeerder.			
+E		372-375	53a	D. Th.	Dalmolen				Wed.
+E	386	387-389	53¹	L.	Scheltens	Bloemistkn.			
+E	397-398	399-402	53²	H. de	Hes				Mej.
+E	413	414-416	53³	E.	Beukema	Loodg.			
+E	422	423-427	55	J.	Ulot	Opz. Gem. Tuinen.			
+E		435-437	55	L.	Waterman	Werkman.			
+E	443	444-447,453	55a	G.	Geuken	Bloemist b/d. Gemeente.			
+E	465	466-468	57	H.	Brink	Sigarenmag.			
+E	474	475-479,488-489	59	W. P.	Struik Jr.	Electr. Techn. Bur.			
+E	499	500-503	59a	W. P.	Struik	Timmerm.			
+E	515	516-519	61	F. I.	Vogt	Koopman.			
+E	523	524-529,536-538,546-547	61a	E. v. d.	Berg	Leer. M.O. Boekhouden en Beambte Ned. Bank.			
+E	554	555-557,566-569,575-578,586-588	63		Verkoopkantoor, N.V. Deventer Koek en Suikerwerk.fabr. Voorheen J. P. Coelingh en Zonen			org	
+E	597	598-603	65	G. H.	Kalt	Rijwielh. en Smid.			
+E	611	612-614	67	B.	Scharft	Looper.			
+E	625	626-628	67a	H.	Spanjer				Wed.
+E	636	637-640,648-650	69-71	J.	Bijholt	Gross. Verfw., Vensterglas enz.		org	Fa.
+E	658	659-660	69a	J.	Bijholt				
+E	675	676-678	73	Ch.	Wolthers	Kleermaker.			
+E		683-687	73	A. G. H.	Wolthers				Mej.
+E		702-703	73	J.	Geest				
+E		709-713	73	H. v. d.	Veen				Mej.
+@	2
+E	19	20-22	75	H.	Smit	Notarisklerk.			
+E		30-32	75	G.	Nijland				Mej.
+E	42	43-45	75a	J. de	Jonge				
+E		53-55	75a	J.	Heler	Huisjuffr.			
+E	63	64-67	77	J. B.	Litmaath	Winkelier.			
+E	79	80-82	77a	J.	Modderman	Timmerm.			
+E		96-99	77a	K. H.	Smit				Mej.
+E	106	107-109	79	J.	Maas	Behanger.			
+E	114	115-117	81	G. K.	Frik				
+E	120	121-123,134-135	81a	J. G.	Jilderda	Comm. Prov.huis.			
+N	141	83
+E	149	150-153	85	J. H.	Pot	Caféhouder.			
+E	163	164-166	87	F.	Bos	Kleermakerskn.			
+E		175-177	87	K.	Lanting	Timmerman.			
+E	217	213-216	2	C. de	Boer—Beukema				
+E		227-231,238	2	A. J. de	Boer	Onderwijzeres.			Mej.
+E	251	248-250	4	G.	Niemeijer				Mej.
+E	261	258-260	6	J.	Eppes	Schoenmagazijn.			
+E		265-268,278-280	8	A. G.	Kijlstra	Goud, Zilver enz. Engros.			
+E	292	293-296	10	W. J. ter	Schouw				
+N	300	12
+E	316	313-315	14	J.	Deen	Magazijnmeester.			
+E		324-327	14	M. J.	Lubbers				Mej.
+E	337	338-340	16	P.	Diderich	Kleerm.			
+E	348	349-352,357	18	Joh.	Diderich	Groente- en Fruithandel.			
+E	368	369-371	18a	A.	Kreiken				Wed.
+E	376	377-380,390-391	20	R.	Brouwer	Smid en Kachelmagazijn.		org	Firma
+E		403-407,421	22	S. A. E.	Bruske	Coupeuse.			Mej.
+E		433-434	22	J.	Boelmans				
+E		441-442,448-449	22		Kantoor Tijdschrift „Het Noorden”			org	
+E	454	455-459,469	24	J.	Bolt	Advocaat en Procureur.			Dr.
+E	484	485-487	26	T. van	Slochteren				
+E	490	491-494	26a	A.	Sweer	Modiste.			Mej.
+E		504-506	26a	N.	Sweer				Mej.
+E		511-514,530	26a	J. J.	Sleifer	Agentesse.			Wed.
+E	542	543-545	28	B.	Oving				Wed.
+E		551-553	28	B.	Oving Jr.				
+E	558	559-560	30	H.	Sijbes				
+E	570	571-573	30a	T.	Folmer				Mej.
+E	579	580-582	32	F.	Reitsma	Agenturen,			
+E		594-596	32	P.	Veenstra	Bouwkund.			
+E	604	605-607	32a	G.	Winterwerp				Mej.
+E		621-624	32a	Ph. F.	Winterwerp	Klerk.			
+E	629	630-631	34	H.	Plenter				
+E	641	642-644	34a	H.	Huizinga	Onderw.			
+E	651	652-653	36	F.	Laméris				
+E	661	662-665	38	B. W.	Damsté				Mej.
+E	679	680-682	40	R.	Havinga	Vleeschh.			
+E	688	689-692	42	H.	Walles Jr.	Coiffeur.			
+E	696	697-699	44	T.	Rozema	Timmerm.			
+E	714	715-716	46	A.	Klunder				
+@	3
+E	24	25-27	48	B.	Rodenburg				Mej.
+E		33-37,46	48	Joh. J. v. d.	Werff	Handelsreiziger.			
+E	62	56-61,71-73	50		J. K. v. Leeuwen & Zn	Koffiebranderij en Theeh.		org	
+E	86	83-85	52	A. N.	Kahrel				
+E	91	92-95	54	E. W.	Tiemersma	Leeraar.			
+E		101-103,118-119	54	G.	Tiemersma	Med. Docts. Arts.			
+E	125	126-129,136	56		M. en A. Pieters	Manufacturen.		org	
+E	142	143-144	56a	L.	Brommet				
+E	158	154-157	58	G. B.	Wilmink				Wed.
+E	167	168-170	60	W.	Roerig	Schoenenmag			
+E	178	179-181	60¹	W.	Julsing	Likeurst.			
+E	185-186	187-189	60²	L.	Lanting	Pakhuiskn.			
+E	195	196-198	62	Th.	Somers	Vleeschh.			
+E	202	203-206	64	J. G.	Meinders				Wed.
+E		210-212	64	G.	Bierman	Kleerm.kn.			
+E	226	222-225,237	66	D.	Bakker	Koffie en Theehandel.			
+E	243	244-247,256-257	66a	Th. G. W.	Hofstra	Ambt. Secr.			
+E	269	270-273,281-283	68	K. v.	Dijk	Timmerm, Metselaar en Lijkkistenmag.			
+E	288	289-291	68a	Jac.	Jetses	Magazijnm.			
+E		301-304	68a	J.	Sybrandy	Med. Stud.			
+E	308	309-312	70	J. C.	Biebericher	Banketb.			
+E		320-323	70	H. te	Bos				Mej.
+E	333	334-336	70a	C. J.	Biebericher				
+E		345-347	70a	E.	Folmer				Mej.
+E	358	359-361	72	J.	Bouwers	Leeraar.			
+E		364-367	72	S. G. J.	Bouwers				
+E		381-385	72	H. J.	Bouwers	Theol. St.			
+E	392	393-396	74	R. A.	Schilderman				Wed.
+E	408	409-412	74a	W. J.	Hofman				Wed.
+E	417	418-420	76	D.	Kuhlman	Musicus.			
+E		428-432	76	D. F. W.	Kuhlman				Wed.
+E	438	439-440	76a	P.	Olthoff				
+E		450-452	76a	O.	Scherpbier				Wed.
+E	460	461-464	78	N. ten	Brink	Kruiden.			
+E	470	471-473	80	H.	Hamming	Koemelker.			
+E	480	481-483	82	M. O.	Veenstra				
+E	495	496-498	84	J.	Boerema	Onderw.			
+E	507	508-510	84a	B.	Posthumus	Onderwijzer.			
+E	520	521-522	86	G.	Meinders				
+E	531	532-535,539-541	86¹		Rep.inr. voor Orgels en Piano's Corn. Kok			org	
+E		548-550	86¹	O.	Clevering	Kleerm.			
+E		561-565,574	86¹	K. v. d.	Spoel	Rijw.rep.- inrichting.			
+E		583-585,589-593	86¹		Koffiebr. en Theehandel Fa. D. Bakker & Co.			org	
+E	608	609-610	88	J.	Kuipers				
+E	615	616-620	88a		Dames J. en W. Tuntler				
+E	635	632-634	90	Alex	Wijngaard	Lithograaf.			
+E	645	646-647	92a	B.	Venema				
+E	654	655-657	92b	H. H.	Alting				
+E	666	667-669	94		Pakh. W. Miedendorp			org	
+E	670	671-674,693-695	96	Wed. W.	Miedendorp	Kolon. en Bakkersw.		org	Fa.
+E		700-701	96	W.	Miedendorp				
+E	704	705-708	98	F.	Theijssen Szn.	Slager.			

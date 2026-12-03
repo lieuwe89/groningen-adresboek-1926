@@ -1,0 +1,172 @@
+# Page 0774 (printed p. 770), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	226-758,758-1307,1307-1875
+X	1-22,730-739	page number, header, footer
+S		Sumatralaan	Sumatralaan
+@	1
+E	26	27-29	30a	L. M.	Zuidema				
+E		36-38	30a	M.	Zuidema	Kantoorbed.			
+E	51	43-44,61-63	32	M.	Dijstelberge	Leeraar Nijverh. Onderw.			
+E	75	76-79	32a	G. H.	Smalbil	Handelsr.			
+E	92	93-96	34	J.	Scholtens	Adj. Comm.			
+N	101	34a
+S	120-121	Van Sijsenplaats	Van Sijsenplaats
+L	135-137,145-147	Loopt van Meeuwerderweg tot Van Sijsenstraat.
+E		167-169	1	J.	Groen	Timmerman.			
+E	176	177-180	1a	C. J.	Mijdendorp	Mach.			
+E		189-193	1a	J. d.	Vries	Poetser N.S.			
+E	201	202-205	3	E. H.	Welbergen	Kuiper.			
+E	212	213-214	3a	Th.	Zervaas				
+E		223-227	3a	W. J. van der	Sant				
+E	234	235-237	5	R.	Hof	Loopkn.			
+E	246	247-248	5a	G.	Dijksterhuis				
+E	258	259-262,274-275	7	T. v. d.	Zweep	Poetser SS.			
+E	285	286-289	7a	R.	Huisman	Schilder S.S.			
+E	307	308-310	2	F.	Dijk	Letterzetter.			
+E	320	321-324	2a	J. M.	Kraij	Timmerman.			
+E	337	334-336	4	R.	Breedveld	Stucadoor.			
+E	347	348-351	4a	R. v.	Laan	Kleermaker.			
+E	361	362-365,375	6	D.	Monningh	Beh. en Stoff.			
+E		386-387	6	C.	Bus				
+S	402-403	Van Sijsenstraat	Van Sijsenstraat
+L	411-414,427-428	Loopt van Joachim Altinghstr. tot Meeuwerderbaan.
+E		448-450	1	G.	Feenstra	Handelsr.			
+E	455	456-458	1a	P.	Drijfhout	Meubelm.			
+E		469-471	1a	F.	Drijfhout				Wed.
+E		472-474	3	J.	Feenstra	Leesbiblioth.			
+E	489	490-493	3a	K. de	Vries	Bankw.			
+E	510	499-501	5	A.	Swaving	Sigarenm.			
+E	514	515-517	5a	E.	Lammerts	Kleerm.			
+E	529	530-532	7	P.	Buiter	Instrumentmaker.			
+E	535	536-538	7a	J.	Stoter	Houtbew.			
+E	549	550-552	9	A.	Blauw	Groentenh.			
+E	557	558-560	9a	J.	Bosscher	Bakkerskn.			
+E	568	569-571	11	G.	Mulder	Muziekh.			
+E	575	576-578	11a	J.	Uchtman	Timmerman.			
+E	589	590-592	13	J.	Streur	Fabrieksarb.			
+E	602	603-605	13a	C.	Kollen	Kleermaker.			
+E	615	616-619,628-629	15	A.	Feenstra	Manufact. en Gemaakte Goederen.			
+E	641	642-644	15a	J.	Visser	Meubelmaker.			
+E	652	653-656,661	17	H. v. d.	Grijspaarde	Hulpfitter.			
+E	666	667-671	17a	D. van	Velzen	Gem. Rein.			
+E		679-681	17a	J.	Bos				Mej.
+E	682	683-684	19	H.	Vrieling				
+E	694	695-697	19a	R.	Scholma	Likeurstokerskn.			
+E	712	713-718	21	L. R. v. d.	Veen	Timmermanskn.			
+@	2
+E	23	24-25,35	21a	G.	Bergman	Timmermanskn.			
+E	45	46-50	23	J. B. de	Wolf	Loopkn.			
+E	57	58-60	23a	K.	Deen	Schilderskn.			
+E	80	81-82	25	S.	Sporrel				
+E	83	84-87	25a	H. M.	Velleman	Werkm.			
+E	102	103-111	27	F. J. de	Wolf	Aanl. Gas- en Waterl., Loodg.			
+E	116	117-119	27a	J.	Dijkstra	Timmerm.kn.			
+E	126	127-130	29	K.	Kramer	Kruiden.w.			Wed.
+E	138	139-141	29a	L.	Boelens	Metselaar.			
+E	148	149-152	31	H. P.	Bronsema	Boekh.			
+E	160	161-166	31a	J. J. v.	Wilgen	Tel Werkm.			
+E	171	172-175	33	F.	Klaassens	Werkm. N.S.			
+E	181	182-184	33a	P.	Breedland				Wed.
+E	194	195-196,211	35	C.	Stienstra	Horlogemaker.			
+E	219	220-222	35a	P.	Hamminga	Werkman.			
+E		232-233	37	J.	Langedijk				
+E	238	239-241	37a	F.	Veldthuis	Kleerm.			
+E	249	250-253	39	N. H.	Bolt	Bakkerskn.			
+E	263	264-266	39a	A.	Zaagman	Kant.bed.			
+E	281	282-284	41	L.	Koekoek	Groentenh.			
+E	290	291-293	41a	J.	Blaauw	Kleermaker.			
+E	302	303-306	43	J. de	Vries	Werkman.			
+E	311	312-316	43a	H. J. ten	Berge	Werkman.			
+E	325	326-328	45	P.	Zichter	Schilder.			
+E	343	344-346	45a	L.	Kamphuis				Wed.
+E	352	353-355	47	H.	Melinga	Tabaksbew.			
+E	366	367-371	47a	J.	Kuipers	Agent v. Pol.			
+E	381	382-385,392	49	A.	Venema	Schilder en Kruideniersw.			
+E	401	393-395	51	J.	Heikens	Kruideniersw.			
+E	404	405-409	51a	J. v. d.	Burch				Wed.
+E		418-422	51a	M. v. d.	Burch	Kleerm.			
+E	429	430-432	53	H.	Ossentjuk	Schilderskn.			
+E	437	438-440	53a	M.	Doedens	Kleermaker.			
+E	441	442-444	55	B.	Dubois	Winkelbed.			
+E	459	460-463	55a	H.	Hebbes	Mach. N.S.			
+E	465	466-468	57	T.	Stek				Wed.
+E		481-484	57	J. v.	Tongeren	Mag.bed.			
+E	494	495-498	57a	A.	Drenth	Machinist S.S.			
+E	504	505-509,518-519	59	H. v. d.	Wal	Onder Mach. N.S.			
+E	523	524-527	59a	K. J. de	Jong				
+E		539-541	59a	G. H.	Houttuin				
+E	546	547-548,561-563	61	M.	Jansen	Leerl. Mach. N.S.			
+E	572	573-574	61a	J.	Edens				
+E	581	582-584	63	A.	Veenhoven	Schoenm.			
+E	593	594-597	63a	J. W.	Pegman				Wed.
+E	606	607-609	65		Bakkerij de Pionier			org	
+E	620	621-622,630-633	65a		Sigarenfabriek van E. Meijer en Zn			org	
+E	634	635-637	67	K.	Rauwerda	Barbier.			
+E	647	648-651	67a	A. P.	Boekhoudt	Timmerm.			
+E	693	685-687	2	J.	Plas	Schoenmaker.			
+E	706	698-700	4	R.	Stavinga	Schoenm.			
+E	708	709-711	4a	H.	Bruins	Kleermaker.			
+E	719	720-725	6	K. L. v. d.	Kleij	Bakker.			
+@	3
+E	30	31-34	6a	A. van	Hemmen	Melkv.			
+E	39	40-42	8	J.	Kuipers	Lijstenmaker.			
+E	52	53-56	8a	A. v.	Ringh				Wed.
+E	64	65-69	10	E. v. d.	Veen	Kantoorbed.			
+E	70	71-74	12	F. W.	Wiardi	Stoker.			
+E	88	89-91	14	D.	Visser	Werkman.			
+E	97	98-100	14a	F.	Visser	Korenmeter.			
+E	112	113-115	16	D.	Hagenauw				Wed.
+E	122	123-125	16a	G.	Busman	Brievenbest.			
+E	131	132-134	18	J.	Deen	Boekh.			
+E	142	143-144	18a	O.	Doornbos				
+E	153	154-159	20	J. H. C.	Meijer	Werkman N.S.			
+N	170	20a
+E	185	186-188	22	J.	Nieman	Winkelier.			
+E	197	198-200	22a	L.	Steenkamp				Mej.
+E	206	207-210	24	A.	Algera	Manufact.			Mej.
+E	215	216-218	26	M.	Wieringa	Schilder.			
+E	228	229-231	26a	J.	Timmer	Timmerman.			
+E	242	243-245	26b	E.	Sipsma	Magazijnkn.			
+E	254	255-257	28	R.	Masson	Werkman.			
+E	267	268-273	28a	M. v. d.	Veen	Werkvr.			Wed.
+E	276	277-280	28b	K. J.	Haantjes	Lijstenm.			
+E	294	295-297	30	G.	Jelijs	Werkman.			
+E	298	299-301	30a	C.	Folkerts	Werkman.			
+E		317-319	30a	H.	Kleermonds	Voerman.			
+E	329	330-333	30b	L. D.	Cohen	Koopman.			
+E	338	339-342	32	F.	Terpstra	Groentenh.			Wed.
+E	356	357-360	32a	P. de	Jong	Slijper.			
+E		372-374	32a	J. de	Jong				
+E	376	377-380	32b	E. van	Bergen	Loopkn.			
+E	388	389-391	34	A.	Doesburg	Bakker.			
+E	396	397-400,410	34a	M.	Heemstra	Dir. Glasfabriek.			
+E		415-417	34a	H.	Visser				Wed.
+E	423	424-426	36	K.	Niemeijer	Bloemkw.			
+E	433	434-436	36a	H.	Dijk	Handelsreiziger.			
+E		445-447	36a	K.	Glas	Loopkn.			
+E	451	452-454,464	38	W.	Thedinga	Meubel-Schilderskn.			
+E	475	476-480	38a	C. L. J.	Leber	Werkman.			
+E		485-488	38a	S. J. B.	Blokker				
+E		502-503	38a	J.	Dallinga				
+E		511-513	38a	H.	Nissing	Loopkn.			
+E	528	520-522,533-534	40	B.	Blaauw	Leerl. Mach. N.S.			
+E	542	543-545	40a	J.	Heijs	Kantoorbediende.			
+E	553	554-556	42	W.	Warners	Werkman.			
+E	564	565-567,579-580	42a	E.	Lutmers	Monteur Rijks Telegr.			
+E	585	586-588	44	H.	Dunning	Aannemer.			
+E	598	599-601	44a	H.	Deursen	Handelsr.			
+E	610	611-614	46	J. v.	Diepen	Metaalbew.			
+E	623	624-627	46a	H.	Derks	Werkman N.S.			
+E	638	639-640,645-646	48	J.	Reitsema	Hoofdcond. N.S.			
+E	657	658-660	48a	E.	Strating	Sigarenm.			
+E	662	663-665	50	J.	Goudberg	Bakker.			
+E	672	673-678	50a	J. W. v.	Booma	Beamb. Gev.			
+E	688	689-692	52	E. N.	Madiol	Schilder.			
+E	701	702-705,707	52a	E. de	Boer Kleveringa				Mej.
+E		726-729	52a	Joh. L.	Madiol	Schilder.			

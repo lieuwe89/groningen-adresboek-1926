@@ -1,0 +1,149 @@
+# Page 0650 (printed p. 646), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	225-748,748-1279,1279-1843
+X	1-14,640-646	page number, header, footer
+S		Ebbingestraat (Oude)	Oude Ebbingestraat
+@	1
+E	15	16-18	72-74	S.	Bennema	IJzerh.			
+E	31	28-30	76	G.	Bottema	Banketb.			
+E	46	39-42	78	A. H.	Schortinghuis	Drogist.			
+E		54-57,62	78	G. M.	Reintjes	Kraamvr.verpleegster.			Mej.
+E	76	69-71	80	W.	Roerdink	Schoenenmag.			
+E		77-80	80	A. C.	Ubbens				Mej.
+E	94	86-90,102-103	82		Gebr. A. en A. Boelens	In Manufacturen.		org	
+E		105-106	82	A.	Boelens				
+E		109-111	82	E.	Walstra				Wed.
+E	119	120-124,140-142	82a	T.	Bakker	Acc. en Leer. M. O. Handelswetenschapp.			
+E	147	143-146,157-159	84	A. L.	Boddé	Tricotages, Witte Goederen, enz.			
+E	166	164-165,175	86		Kantoor „National" Kasregister			org	
+E		184-187	86	C. Chr.	Hund	Monteur.			
+E	195	196-199	86a	K.	Voet	Gebr. Meubelen.			
+S	212	Eeldersingel	Eeldersingel
+L	232-234,242-243	Loopt van Hoornschediep tot Hoornschedijk.
+E		258-262	1	J. de	Grijs	Melkv.			Wed.
+E	271	272-274,284	3	W.	Grijpsma	Kapt. Lemmerboot.			
+E	299	295-298,311-312	5	D. v. d.	Werf	Kapt. Lemmerboot.			
+E	318	316-317	7	B.	Hummel				
+E	326	327-330	9	A. v.	Maanen	Kleerm.kn.			
+E	344	341-343	11	J.	Munstra				Wed.
+E	354	355-357	13	S.	Dijkhuizen				Wed.
+E	368	369-371	2		N. V. Transport-Maatsch			org	
+E	377	378-382,385-386	2a	C. P. van	Bokkum	Dir. Transport. Maatsch.			
+E	394	395-398	4	J.	Leemborg	Ploegb. N.S.			
+E		405-408,413-415	4	H. M.	Leemborg	Kruid.w., Comest. en Vleeschw.			
+E	423	424-426	4a	A.	Ensing	Handelsr.			
+E	433	434-436	6	W.	Pama	Bakker.			
+E	447	448-450	6a	J.	Stots				Wed.
+E		461-463	8	J.	Pesman	Sigarenmagazijn.			
+E		473-475,484-485	8	R. C.	Brouwer	Gem. Ambt.			
+E	488	489-492	8a	P.	Mulder	Agent Lev.verz.			
+E		504-506	8a	J.	Hems	Boekhouder.			
+E	510	511-515,520-521	10	J. v. d.	Ploeg	Groenten en Fruith.			
+E	527	528-532,542	10a	J. H.	Koch	Dames- en Heerenkleermaker.			
+E	547	548-550	12	J.	Boerema	Manuf.			
+E	552	553-555	12a	H.	Krüse	Scheepsbevr.			
+E		563-567,575-577,580	12a		Kant. van Krüse en Koops, Scheepsbevr. en Agent Sleepdienst			org	
+E		586-589	12a	A. W.	Leurs	Koetsier.			
+E	591	592-595	14	I. H.	Smit	Tuinier.			
+E	605	606-610	14a	J. A. van	Dam	Koopman.			
+E	629	630-633	16	S.	Jaarsma	Sigarenhandel.			Wed.
+@	2
+E	19	20-23	16a	H. B.	Wildevuur	Huissch.			
+E	32	33-35	18	S.	Groen	Loonslager.			
+E		43-45	18	R.	Kanninga	Onderw.			
+E	48	49-53	18a	J. L.	Schaap	Machinist S.S.			
+E		63-65	18a	J.	Rensema				Wed.
+E	72	73-75,81-83	20	G.	Hof	Kruideniersw., Timmerman en Aann.			
+E	91	92-93	20a	H.	Schurink				
+E	104	98-101,107-108	22	J.	Looijinga	In sigaren en galanteriën.			
+E	112	113-115	24	R.	Hazenberg	Timmerm.			
+E	129	125-128,134	26	A.	Jagersma	Handelsr. en Klompenhandelaar.			
+E	156	148-152,160	28	J.	Bolt	Brood-, en Banketbakker.			
+E	167	168-171	30	R. v.	Deest	Caféhouder.			
+E	176	177-179,188-190	32-32a	B.	Oeseburg	Kruideniersw. en Scheepsvictual.			
+E	200	201-203,206	34	G.	Stobbe	Filiaalh. Albino-Maatsch.			
+E	218	219-223	36	L. H.	Nijkamp	Ambt. N.S.			
+E	224	225-227,238-241	36a	A.	Mansens	Firma E. R. Deves, Olieh.			
+E	250	244-246	38	S.	Fellinger	Vleeschh.			
+E	257	254-256	40		Jansen	Manufacturen.			Gez.
+E	263	264-266	42	Berns. de	Jong				
+E		279-283	42	E. de	Jong	Onderw.			Mej.
+E	290	291-294	42a	D. de	Jong	Onderwijzer.			
+E	305	306-310,314-315	44	Ch. H.	Thiescheffer	in Wollen Garens.			
+E		322-324	44	G. P.	Lameijer				
+E	336	337-340	44a	F. de	Vries	Boekhouder.			
+E		351-353	44a	B.	Albronda	Bankw.			
+E	363	364-366	46-48	A.	Lanfers	Machinerieën.			
+S	376	Eelderstraat	Eelderstraat
+L	387-389,399-400	Loopt van Eeldersingel tot Hoornschedijk.
+E	417	418-421	1a	R. van	Deest	Caféh.			
+E	429	430-432	3		Bergplaats J. Bolt			org	
+E	441	442-445	3a	T. J.	Bode	Voerman.			
+E		454-456	3a	S.	Mulder				Wed.
+E		464-467	5		Pakhuis J. Bolt			org	
+E	476	477-479	5a	W.	Datema	Pakhuisknecht.			
+E		486-487	5a	W.	Nooitgedacht				
+E	497	498-500	7	G.	Bode	Kleermakerskn.			
+E	509	507-508	9	P.	Zwaneveld				
+E		516-519	9	M.	Jonker	In Brandst.			
+E	526	524-525	11	K.	Brons				
+E	537	533-536	13	J. J.	Schrandt	Manufact.			
+E	543	544-546,551	15	L.	Dussel	Timmerman-Aannemer.			
+E	562	559-561	17	Th.	Eikenaar	Smidskn.			
+E	572	573-574	19	G.	Tuil				
+E	596	597-599	2	H.	Woltman	Kapper.			
+E	611	612-614	2a	J.	Leegendal	Klerk.			
+E	624	625-628,634	4	W. de	Bruine	Agentschap Waschinrichting.			
+@	3
+E	24	25-27	6	J.	Pathuis				Wed.
+E	38	36-37,47	8	J.	Drijfhamer	Sigarenmagazijn.			
+E	58	59-61	8a	J.	Bult				Wed.
+E		66-68	8a	F.	Meijer	Smidsknecht.			
+S	84-85	Eemskanaal (Noordzijde)	Eemskanaal
+L	95-97	Loopt vanaf Damstersingel.
+E	116	117-118	2	J.	Kuipers				
+E	130	131-133	4	M.	Benes	Brugwachter.			
+E	135	136-139,153-155	6-6a	A. T.	Lever	Scheeps-Victualiën en Kolonialew.			
+E	161	162-163	8	M.	Sijtsema				
+E	172	173-174	8a	R.	Meijer				
+E	180	181-183	10	J.	Heethuis	Klerk.			
+E	191	192-194,204-205	10a	J.	Witkop	Onderw. handw.			Mej.
+E	207	208-211	12	R. J.	Smit	Machinist.			
+E	213	214-217	12a	J. de	Lange	Boekhouder.			
+E	228	229-231	14	H. K.	Dost				
+E	235	236-237	14a	M.	Breedveld				
+E		247-249,251-253	14a	F.	Breedveld	Leer. M. T. Sch.			
+E	267	268-270	16	J. R.	Kruijer				
+E	275	276-278	16a	W.	Vrucht	Commies.			
+E	285	286-289	18	H.	Polko	Mach. SS.			
+E	300	301-304,313	18a	G. J.	Wunderink	Chef Houth.			
+E	325	319-321	20	J.	Kok	Schipper.			
+E	331	332-335	22	J. de	Wilde	Boekhouder.			
+E	345	346-350	24	Ch. v. d.	Veen				Wed.
+E		358-362,367	24	B. v. d.	Veen Ch.zn.	Steenfabrikant.			
+E		372-375,383-384	24		Erven J. Koning Uilkens	Steenfabrikante.		org	Fa.
+E	393	390-392	26	E.	Smidt	Aannemer.			
+E		401-404	26	E.	Pot	Huisjuffr.			Mej.
+E	409	410-412	28	W.	Ham	Meesterknecht.			
+N	416	30
+E	422	427-428	32		Laboratorium Oliefabr			org	
+E	437	438-440	34	H.	Drentje	Fabrieksarb.			
+E	446	451-453	36	R.	Bootsma	Werkman.			
+E	457	458-460	38	A.	Meijer	Werkman.			
+E	472	468-471	40	A. de	Vries	Werkman.			
+E	480	481-483	42	Js.	Meerveld	Werkman.			
+E	496	493-495	44	A.	Mekkering	Werkman.			
+E	501	502-503	46		Noord-Ned. Oliefabriek			org	
+S	522-523	Eemskanaal (Zuidzijde)	Eemskanaal
+L	538-541	Loopt vanaf Oosterhaven Z.Z.
+E		556-558,568-571,578-579	1		Laborat. v. Microbiologie en Afd. Plantkunde	Rijkslandb. Proefstation.		org	
+E	581	582-585,590	3	L.	Polak Daniels	Hoogleeraar.			Prof.
+E		600-604	3	A.	Polak Daniels	Med. St.			
+E	615	616-623,635-639	5	D. de	Vries Lam	Leider v/h. Kunstnijverheid Ond. v/d. G. M. T. S.			
+X	647-649	IS EEN GOED ADRES

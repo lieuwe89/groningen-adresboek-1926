@@ -1,0 +1,166 @@
+# Page 0694 (printed p. 690), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	225-759,759-1295,1295-1854
+X	1-14,749-758	page number, header, footer
+S		Jozef Israëlsstraat	Jozef Israëlsstraat
+@	1
+E	25	19-23	67	J. v.	Ham	Onderw.			Mej.
+E		33-36	67	B. v.	Ham				Wed.
+E		47-50	67	A. v.	Ham				Mej.
+E	58	59-61,70-71	67a	G. W.	Houwink	Dir. Cartonnagefabr.			
+E	76	77-79	69	J.	Dijkhuizen	Handelsr.			
+E	85	86-89	69a	J. P.	Mantjes	Banketb.			
+E	110	107-109	71	J.	Potjer	Zeekapitein.			
+E	114	115-118	71a	J. E.	Meyer				Wed.
+E	130	131-134	73	B. den	Ouden	Teekenaar.			
+E	141	142-146	73a	J. D.	Flik Rzn.	Handelsag.			
+E		162-167	73a	R. J.	Flik en Zn	Agent.			
+E		178-181,186	73a	W. A.	Oppentocht	Verpleegster.			Mej.
+E	195	196-197	75	F.	Postma				
+E	207	208-210	75a	J.	Plet				Wed.
+E		221-224,231-233	75a	A. W.	Cramer Jr.	Techn. Ambt. N.S.			
+E	243	244-247	77	B. de	Boer				Wed.
+E		254-258	77	J. R. de	Boer	Boekhouder.			
+E	269	270-271	77a	S.	Nijdam				
+E	276	277-279	79	W.	Wolzak	Kantoorbed.			
+E	288	289-291	79a	J.	Stel	Lederhand.			
+E	298	299-304	81-81a	M. J. en H.	Klein				Gez.
+E		312-315	81-81a	R. R.	Rose	Musicus.			
+E		322-325,334-336	81-81a	B.	Gasau	Leer. Eng. M.O. en Handelscorr.			
+E	345	346-348	83	J.	Ritsema	Handelsreiz.			
+E	358	359-364,370-372	83a	J. H. v. d.	Veen	Leeraar. Rijks-Kweeksch. v. Onderw.			
+E	383	380-382	85	A.	Boiten	Houthandel.			
+E	393	394-395	85a	A.	Bulthuis				
+E		405-407	85a	W.	Theissen	Stud.			
+E	416	412-415	87	P.	Jager	Controleur SS.			
+E	427	428-433	87a	A. en J.	Stol	Modisten.			Gez.
+E		438-441	87a	D.	Mulder	Theol. Stud.			
+E	455	452-454	89	F.	Hoogstraal	Handelsr.			
+E	461	462-465	89a	S.	Vromen Azn.	Handelsr.			
+E	477	473-476,484-485	91	A.	Koster	Aannemer en Hand. Bouwmat.			
+E	491	492-495,500-503	91a	W.	Behrens	zie Handelsvenn. v/h. H. Behrens.			
+E	511	512-516	93	J. A. C.	Meijer	Muziekl.			
+E	526	527-529	93a	L.	Hakvoort	Account.			
+E	540	541-544	95	J. C.	Hijszeler	Handelsr.			
+E	553	554-557	95a	J. L.	Brinckman	Musicus.			
+E		563-568	95a	G. L. v.	Dorssen	Ph. Stud.			
+E	582	578-581,596-597	97	Johs. J. v.	Schuylenburg	Insp. Volksgez.			
+E	601	602-605	99	J. C.	Rentjes	Boekh.			
+E	616	617-622,628-632	99a	J. de	Roo	Lid der fa. N.V. v.h. Mennens & Co.			
+E	645	642-644	101	G.	Breidsneider				Mej.
+E	655	656-658	101a	J.	Maris	Assurantiën.			
+E	667	668-670	103	J. M.	Medema				
+E	681	682-684	103a	J.	Durville	Smid,			
+E		691-693	103a	M.	Durville				Mej.
+E		704-708,715	103a	Emil	Gruno	Leeraar M. O. Engelsch.			
+E	729	730-733,747-748	2	G. J. L.	Wortelboer	in Agenturen.			
+@	2
+N	24	2a
+E	26	27-31	4	I. v. d.	Reis	Handelsr.			
+E		37-41,51-54	4	S. v. d.	Reis-Wolffers	in Hoeden en Pelterijen.			Mevr.
+E	62	63-65	4a	F. H.	Sterenborg				
+E		72-75	4a	F.	Vollgraff	Jur. Stud.			
+E		90-92	4a	H.	Blume	Slagersbed.			
+E	97	98-100	6-6a	J.	Eppinga	Rijwielh.			
+E		111-113	6-6a	A.	Eppinga				Wed.
+E		126-129	6-6a	J. v.	Konijnenburg				Mej.
+E	147	148-151	8-8a	L. v.	Calcar	Kruidenier.			
+E	158	159-161	10	H.	Luikinga				Wed.
+E	173	174-177	10a	M.	Hamming	Ond.w.			Mej.
+E		183-185	10a	J.	Pleiter	Magazijnbed.			
+E	191	192-194	12	D.	Vos				Mej.
+E	202	203-206	12a	C. J.	Cleveringa				Wed.
+E	220	216-219,229-230	14	A.	Frank	Grossier in Huishoudelijke artikelen.			
+E		238-242	14	A. L. van	Minden				Wed.
+E	250	251-253	14a	K.	Schwartz	Procurat.h.			
+E	268	265-267,280-281	16	A.	Boersema	in granen.		org	Firma
+E		285-287	16	R. H.	Boersema				
+E	295	296-297	16a		Dames Doewes				
+E	307	308-311	18	T. de	Vries				Wed.
+E		317-321	18	H. de	Vries	Costum.			Mej.
+E		330-333	18	G. de	Vries				Mej.
+E		342-344	18	H.	Hofman				Mej.
+E	353	354-357,369	18a	J.	Boerhave	Adj. Inspect. Scheepv.			
+E		377-379	18a	B. H.	Kolk				
+E	388	389-392	20	C. J.	Manders				Wed.
+E	401	402-404	20a	B.	Smit	Kellner.			
+E		409-411	20a	K.B.	Smit	Kellner.			
+E	426	423-425,437	22	G.	Dirkzwager	Directeur Automaat.			
+E	447	448-451,460	22a	F. E. J.	Struivenberg	Oberkellner.			
+E	469	470-472	24	A.	Goudsmit	Behangselp.			
+E		479-483,490	24	N.	Goudsmit	lid Fa. A. Goudsmit.			
+E		497-499,508-510	24	M.	Goudsmit	Grooth. Pakpapier en Bindtouw.			
+E	525	522-524	26	R.	Woldring	Wijnh.			
+E	539	533-538	28	I. B.	Cohen	Hoogl.			Prof. Mr.
+E	552	549-551	30	Th.	Levie	Kleedingfabr.			
+E	562	560-561	32	J.	Okkens				
+E	573	574-577	34	J.	Kijlstra	Hyp. Bew.			
+E	591	592-595,600	36	N. W.	Bergsma	Handelsreiziger.			
+E	610	611-615,627	36a	R. C. de	Haas—Koetser				Mevr.
+E		637-641	36a	A. de	Haas	Leer. Stenogr.			
+E	650	651-654	38	D. v.	Baaren	Procuratieh.			
+E	663	664-666	38a	H.	Ritzema				Wed.
+E		675-679	38a	G.	Ritzema	Cand. Not.			Mr.
+E	687	688-690	40	S. v.	Heukelem				
+E	698	699-703,714	40a	D. J.	Hissink	Dir. Rijkslandb.proefstation.			Dr.
+E	720	721-723,728	42	H.	Stukkien Mulder	Handelsagent.			
+E	734	735-737	42a	A.	Jellema				Wed.
+E		739-743	42a	L. J.	Cazemier	Theol. St.			
+@	3
+E		15-18,32	42a	O. S.	Cazemier	Theol. Student.			
+E	42	43-46	44	G. J.	Ponten	Muziekl.			
+E	55	56-57	44a		Rijkens				Mevr.
+E	69	66-68	46	H.	Buffinga				Wed.
+E	80	81-84,93-96	46a	D. W.	Bosscher	Rijksontv. Dir. Bel. en Acc.			
+E	101	102-106	48	B. J.	Top	Agent Sleepd.			
+E	119	120-125	48a	E. v. d.	Tuin	Pension.			Mej.
+E		135-140	48a	L. K. v. d.	Tuin				Mej.
+E		152-157	48a	D. J. v. d.	Tuin				Wed.
+E		168-172,182	48a	N. van	Hoorn	Ads. Post.			Mej.
+E		187-190	48a	M.	Loopstra	Ond.w.			Mej.
+E		198-201	48a	J.	Leeuwrike	Acc. Bel.			
+E	211	212-215	50	A. C.	Durville	Onderw.			
+E	225	226-228	50a	Max	Herz	Handelsagent.			
+E	237	234-236,248-249	52	T.	Maris	Comm. Prov. Griffie.			
+E	259	260-264	52a	Dames M. en A.	Smit				
+E		272-275	52a	H.	Knol	Med. Stud.			
+E		282-284	52a	A.	Veenstra	Stud.			
+E		292-294	52a	W.	Biggnel	Fotograaf.			
+E		305-306	52a	J.	Riemeijer				
+N	316	54
+E	326	327-329	54a	J.	Meijer				Mej.
+E		337-341	54a	E. L.	Maagh Meijer				Mej.
+E	349	350-352	56	T.	Hoving				Wed.
+E		365-368	56	Z.	Hoving	Onderw.			Mej.
+E	373	374-376	56a	G.	Plantinga				Mej.
+E		384-387	56a	J.	Meyering	Stud.			Mej.
+E		396-400,408	56a	J. A. D.	Priester	Studente.			Mej.
+E		417-422	56a	J. W. A.	Mulder	Stud.			Mej.
+E	434	435-436	58	J.	Tamsma				
+E	442	443-446	58a	D. S.	Huizenga				Wed.
+E		456-459	58a	G.	Wieringa	Onderw.			Mej.
+E		466-468,478	58a	H.	Oosterveld	Analyste.			Mej.
+E		486-489	58a	F.	Frerichs	Verpl.			Mej.
+N	496	60
+E	504	505-507	60a	J.	Mensinga				Wed.
+E	521	517-520,530-532	62	J. R.	Zijlstra	Vertegenw. Lever's Zeep Mij.			
+E	545	546-548,558-559	62a	Joh. van	Kernebeek	Tram Cond.			
+E		569-572	62a	J.	Stuutje	Baker.			Mej.
+E	583	584-590,598-599	64	C. Th. v.	Eck v. d. Sluis	Comm. N.S.			
+E	606	607-609	64a	Joh.	Siebers	Oliehand.			
+E	623	624-626	66	J.	Oudenhoorn	Tailleur.			
+E	633	634-636	66a	H.	Streuper	Accountant.			
+E	646	647-649	68	A.	Manders				Wed.
+E	659	660-662	68a	S.	Lettinck	Boekh.			
+E	680	671-674	70	J.	Schuring	Ambt. N.S.			
+E		685-686	70	Tj.	Folkers				
+E	694	695-697	72	I.	Kleima				Wed.
+E	709	710-713	72a	W. F.	Schröder	Boekh.			
+E	716	717-719,724-727,738	74	Tj.	Donkerbroek	Heerenkleeding naar Maat en Agenturen.			
+E	744	745-746	74a		Ruiter—Wildeboer				Mej.

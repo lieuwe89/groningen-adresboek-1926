@@ -1,0 +1,159 @@
+# Page 0770 (printed p. 766), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	238-766,766-1291,1291-1870
+X	1-18,666-675	page number, header, footer
+S		Spoorstraat (1e)	Eerste Spoorstraat
+@	1
+E	22	19-21	5	J.	Tepper				Wed.
+E	36	29-31	7	W.	Meijer	Melkventer.			
+E	48	40-43	9	D. P.	Teune	Smidsknecht.			
+E	51	55-57	11	R.	Scheeringa	Schoenm.kn.			
+E	59	60-62	13	Th.	Ritskes	Kleerm.kn.			
+E	69	70-72	15	H.	Krol	Kruidenier.			
+E	81	82-84	17	H.	Smit	Loopknecht.			
+E	93	90-92	19	P.	Meijer	Schoenmakerskn.			
+E	105	106-108	21	J.	Wibbens	Werkman.			
+E	117	119-122	23	J. P.	Heemstra	Kleerm.			
+E	130	136-139	25	B. de	Jong	Werkman.			
+E	145	146-149	27	L. v.	Dijk	Hellingkn.			
+E	157	158-160	29	P.	Rademaker	Rijtuigm.			
+E	172	173-175	31	H.	Kragt	Schilderskn.			
+E	187	183-186	33	K. J.	Balsters				Wed.
+E	194	191-193	35	D.	Roffel	Werkman.			
+E	195	196-198	37	D.	Mulder				Wed.
+E		204-206	37	H.	Mulder	Werkman.			
+E	219	215-218	39	J. de	Vries	Koopman.			
+E		230-233	2	W. de	Vink	Betonwerken.			
+E	243	240-242	4	J.	Hamming	Werkman.			
+E	256	253-255	6	G.	Dikkema	Werkman.			
+E	268	261-263	8	K.	Kuipers	Timmermanskn.			
+E	274	275-277	10	H.	Kuipers	Bakkerskn.			
+E	292	289-291	12	R.	Hoekstra	Grutterskn.			
+E	306	303-305,314-316	14	J. W.	Velsen	Leerl. Mach. N.S.			
+E	321	322-324	16	D.	Huizinga	Werkman.			
+E	335	336-339,348-349	18	G.	Hoekstra	in Groenten en Fruit.			
+E	360	354-356	20	J.	Roorda	Scheepstimmerm			
+E	365	369-371	22	O.	Akkerman	Buffetchef.			
+E	373	374-376	24	J.	Boek	Pakhuisknecht.			
+E	382	383-385	26	R.	Laning	Werkman.			
+E	387	388-390	28	A.	Mannes	Melkventer.			
+E	395	396-398	30	W.	Dijkstra	Smidsknecht.			
+E	405	406-409	32	J. A.	Efdé	Steenhouwerskn.			
+E	413	414-416	34	M.	Hazenberg	Timmerm.kn.			
+E	428	424-427	36	P. W.	Wieringa	Electr.			
+E	437	438-440	38	H.	Beuving	Werkman.			
+E	446	447-449	40	J.	Klevering	Werkman.			
+E	460	461-463	42	K.	Rozenberg	Houtst.kn.			
+E		472-474	42	E.	Oostema				Wed.
+E	486	483-485	44	J.	Soesbeek	Werkm.			
+E	495	492-494	46	P.	Velthuis	Rijwielherst.			
+E	507	505-506	48		Maatsch. „Petrolifère"			org	
+S	522-523	Spoorstraat (2e)	Tweede Spoorstraat
+L	532-535,540-542	Loopt van Friesche Straatweg tot 1ste Spoorstraat.
+E	551	552-556	1		Pakhuis v. T. v. Slochteren			org	
+E	561	562-566	1a	T. v. d.	Heide	Voerm.kn.			
+E		574-576	1a	G.	Kuipers	Werkm.			
+E	584	585-589	3		Pakhuis v. T. v. Slochteren			org	
+E	595	596-598	3a	L.	Witlox				Wed.
+E		599-602	5		Werkpl. T. v. Slochteren			org	
+E	615	616-618	5a	I.	Snip	Wagenkn.			
+E		629-633	7		Pakhuis v. T. v. Slochteren			org	
+E	634	635-637	7a	W.	Stienstra	Scheepstimm.			
+E	649	650-653	9		Pakhuis van T. Stol			org	
+E	659	660-662	9a	K.	Sekema	Smidskn.			
+@	2
+E	28	23-26	11		Pakhuis van T. Stol			org	
+E	32	33-35	11a	K.	Postema	Werkman.			
+E	44	45-47	13	E.	Nieboer	Werkman.			
+E	58	52-54	15	B.	Tuinman	Opperman.			
+E	63	64-67	17	J. H.	Smeenk	Boekhouder.			
+E	73	74-76	19	G.	Aikema	Werkman.			
+E		85-87	19	A.	Holthof				Wed.
+E	94	95-97	21	I.	Schultz	Boekh.			
+E	109	110-114	23	A. H. W.	Sweres	Mach.			
+E	118	123-125	25	J.	Balsters	Smidskn.			
+E	140	131-135	27	K. v. d.	Tuin	Werkman.			
+E	150	151-154	29	K. van	Slochteren	Meub.m.			
+E	161	162-164	31	J.	Krol	Timmerm.kn.			
+E		176-178	31	H.	Krol	Letterz.			
+E	202	199-201	2	R.	Bakema				Mej.
+E	210	207-209	4	J.	Meiring	Meubelm.kn.			
+E	220	221-224,227-229,234-235	6-6b		Pakh. en fabr. Kunststeenfabriek G. Martinus & Zoon			org	
+E	244	245-247,257-260	6a		Meubelmagaz. en fabriek van G. de Vries			org	
+E	269	270-273	8	C. H.	Fokkelman	Kleerm.			
+E	283	280-282	10	P.	Heemstra	Kleerm.kn.			
+E	293	294-296	12	G.	Groenewoud	Werkman.			
+E	310	307-309	14	R.	Hummel	Werkman.			
+E	317	318-320	16	H.	Postema	Werkman.			
+E	331	328-330	18	M.	Waslander	Werkman.			
+E	340	341-343	20	J.	Fopma	Werkman.			
+E	350	351-353	22	G.	Aikema	Wagenkn.			
+E	361	362-364	24	A.	Spaak	Broodventer.			
+S	386	Stalstraatje	Stalstraat
+L	391-394,399-400	Loopt van O. Boteringestraat tot Roodeweeshuisstraat.
+E		417-421	1	G. H.	Boer	Piano Leeraar.			
+E		429-432	1	L.	Hoekstra	Naaister.			Mej.
+E		441-443,450-453	3		Chocol. en Suikerw.mag. Fa. Oosterveld & Visscher			org	
+E	467	464-466	5	B.	Burmann Sr.				
+E		475-477	7	G.	Gort	Huisbew.			
+E		487-490	9		Pakhuis Brugmans & Co.			org	
+E	496	497-499,508-510	9a		Kuipers-Visscher en Co.	Kantoormeub. en Schrijfm.		org	
+E	518	515-517	11	K.	Rozema				Wed.
+E	524	525-527	13	E.	Janssen				Wed.
+N	557	2
+E	570	567-569	4		Bierhandel G. Martens			org	
+E		571-573,577	6		Gebr. Hoitsema	Boekdr.		org	
+E	590	580-583,591	8		Nikkelfabr. v. A. S. Oostmeijer			org	
+E		603-606	8	H. C.	Smit	Plisseerinr.			
+E	619	607-611,620-622	10	H.	Croon en Zn	Manufact. Confect. engros.		org	Firma
+E		643-645	10	Jos.	Neve	Stereotype-inr.			
+E	646	647-648,663-664	12	L.	Brommet	Tricotage engros.			
+@	3
+S	27	Stationsplein	Stationsplein
+L	37-39,49-50	Loopt van Emmasingel tot Station.
+E		68	1		Station			org	
+E	77	78-80,88-89	1a	J. F.	Muller	Stationschef N.S.			
+E	98	99-104,115-116	1b	J. J. C. v. d.	Velden	Adj. Stationschef.			
+E	126	127-129	1c		Kantoor Ned. Spoorw			org	
+E	141	142-144,155-156	1d	W.	Panman	Restaurateur. Stationsgebouw N.S.			
+E	165	166-171	1c	M. J. v.	Huizen	Opz. N.S.			
+E	179	180-182	2		Postkantoor voor station			org	
+E	190	188-189	3	H.	Bolhuis				
+S	203	Stationstraat	Stationsstraat
+L	211-214,225-226	Loopt van Ged. Zuiderdiep tot Emmaplein.
+E		236-239	1	H. de	Boer	Hôtelhouder.			
+E	248	249-252	1a	L. T.	Kuin	Magazijnm.			
+E	264	265-267,278-279	3	H.	Marcus	Veehandelaar en Exportslager.			
+E	284	285-288	5	D. K.	Teenstra				Wed.
+E	297	298-302	7		Erven H. B. Kisch	Hotelhoud.		org	
+E		311-313	7	A.	Kisch	Handelsagent.			
+E		325-327	7	B.	Kisch	Handelsagent.			
+E		332-334	7	H.	Mulder	Kellner.			
+E		344-347	7	A. P.	Dousma	Kellner.			
+E		357-359	7	L.	Kisch	Tailleur.			
+E	372	366-368	9	H.	Sanders	Notaris.			
+E	377	378-381	11	A. E.	Klinke				Mej.
+E	401	402-404	2	J. Ch.	Thiele				
+E	410	411-412,422-423	4	Bernard	Cohen	In Bedveeren.			
+E		433-436,444-445	4		Kantoor N.V. Ned. IJzer- en Metaalhandel			org	
+E		454-459,468-471	4	H. W. M. J.	Rade-maker	Adv. en Proc.			Mr.
+E	482	478-481,491	6		Homan—Vos				Mevr. Wed. Dr.
+E	504	500-503	8	T. J.	Steur	Handelsreiziger			
+E	514	511-513,519-521	10	Tj. L.	Dijksterhuis	Med. Drs. Arts.			
+E		528-531	10	G.	Binnerts	Leerares.			Mej.
+E	539	536-538	12		Geref. Kerk B			org	
+E		543-545	12	L.	Schreuder	Koster.			
+E	546	547-550,558-560	14	L.	Venema	Insp. Regist. en Cand. Notaris.			
+S	578-579	Stationsweg (Voorm.)	Stationsweg
+L	592-594	Loopt vanaf Heerew. (Viaduct).
+E		612-614	1	B.	Westhoff	Hotel-Rest.			
+E	623	624-628	2	H. de	Groot	Mach. N.S.			
+E	638	639-642	2a	R.	Bakker	Ambt. N.S.			
+E	654	655-658	3	H.	Blouw	Sergt. Inf.			
+N	665	3a

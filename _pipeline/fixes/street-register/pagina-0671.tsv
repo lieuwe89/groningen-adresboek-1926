@@ -1,0 +1,149 @@
+# Page 0671 (printed p. 667), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	109-633,633-1160,1160-1728
+X	1-14,687-695	page number, header, footer
+S		Heereplein	Hereplein
+@	1
+E	20	15-19	9	F. W. L. de	Beaufort				
+E	23	24-28	10	J. J.	Beukema				Wed. Dr.
+E		37-41	10	H. L. v.	Rensen				Mej.
+E	47	48-51	11	W. P.	Hoogland	Mondarts.			
+E	57	58-61,69	11a	G. M.	Doornbos				Mevr. Wed.
+E	76	77-80	12	A. A.	Welt				Mej.
+E	90	91-92	13	H.	Jonxis				
+E	100	101-104	14	H. D.	Ebbens				Wed.
+E	108	109-113	15	A. W.	Crebas				Mevr. Wed.
+E		123-125	15	A.	Beukema				Mej.
+E	131	132-135	16	P.	Mees Hzn				Wed.
+E	144	145-147	16a	W.	Penaat	Lakfabr.			
+E	160	154-159	17	J. A. v. d.	Ploeg	Accountant.			
+E	168	169-171,182-188,200	17a		Accountantskantoor v. N. de Kramer en J. A. v. d. Ploeg			org	
+E		205-208,218-221,224-227,237-238	17a		Kantoren der N.V. Sprenger's Steen-, Buizen- en Pannenfabriek v. h. Onnes & Co.			org	
+S	258	Heerepoortenmolendrift	Herepoortenmolendrift
+L	265-267,269-270	Loopt van Raamstraat tot Zuiderbinnensingel.
+E		276-278	1	K.	Hemmes	Werkman.			
+E		281-284	1	K.	Hemmes Sr.	Werkman.			
+E		290-292	1		Gasthuis Werkende Stand			org	
+E	300	301-302	1¹	L.	Noordhuis				
+E	313	314-316	1²	J.	Pesman				Wed.
+E	322	327-329	1³	S. de	Loor				
+E	333	339-341	1⁴	J.	Plat				Wed.
+E		345-347	1⁵	D.	Akkerman				Wed.
+E		356-357,368	1⁶	M.	Minkema				
+E		369-370	1⁷	J.	Monningh				
+E	376	377-378	1⁸	J.	Kuil				
+E	388	389-392	1⁹	J. V.	Meffert				Wed.
+E	395	396-398	1¹⁰	A.	Reiziger				Wed.
+E	407	408-409	1¹¹	G.	Hilbrink				
+E	414	415-418	1¹²	G. van	Sloten				Wed.
+E	431	428-430	3	R.	Turksma	Werkman.			
+E	436	437-440	5	B.	Brekker	Hfd. Contr.			
+E		449-451	5	H.	Bolt	Werkman.			
+E	463	464-467	5¹	P. J.	Tammes	Stoker.			
+E	473	474-476	5²	R.	Oltman				Wed.
+E	486	487-489	5³	R.	Bolt	Werkman.			
+E	498	499-501	5⁴	B.	Bekkering	Werkman.			
+E	510	507-509	7	F.	Lindeman	Rietw.			
+E	526	527-530	9	H. v.	Dam	Koopman.			
+E	539	536-538	11	Th.	Poelman	Stucad.			
+E	545	546-548	13	J.	Bloema	Loopknecht.			
+E		564-566	2	E.	Stuivenberg	Werkman.			
+E	580	576-579	4	S. v.	Kammen	Werkman.			
+E	596	593-595	6	N.	Postema	Glassnijder.			
+E	605	601-604	8	P. J.	Siebers	Kleerm.			
+E	614	615-618,626-629	10		Herstelpl. v. Motoren en Rijwielen v. W. Meijering			org	
+E	643	644-647	10a	U. W.	Maas	Werkman.			
+E	657	658-661	12	H. A.	Burrie	Koetsier.			
+E	668	669-671	14	H.	Reinders	Winkelbed.			
+E		678-680	14	J.	Reinders	Electr.			
+@	2
+S	21	Heeresingel	Heresingel
+L	29-31,42-44	Loopt van Heereplein tot Verl. Oosterstraat.
+E		52-56,68	1	J. W. P.	Fransen	Chirurg.			Dr.
+E	74	70-73	3	H.	Mees P.zn.				Wed.
+E		86-88	3	L.	Schlamielg				Mej.
+E		97-99,106-107	3		N.V. Ikebé, Grooth. wollen stoffen			org	
+E	118	119-122,127-130	5	D. J.	Jonkhoff	Oor-, Neus- en Keelarts.			Dr.
+E	139	140-143,152-153	5a	M.	Damhof	Dir. N.V. Gron. A.meelfabr.			
+E	162	163-167	7	J.	Smith	Dir. Amst. Bank.			
+E	172	178-181	9	J. G.	Adriani	IJzerhandel.			
+E	194	195-199	11	J. C.	Jansen				Mevr. Wed.
+E		202-204	11	H.	Medema				Wed.
+E	213	214-217	13	R. P.	Cleveringa	Rechter.			
+N	222	15
+E	231	233-236	17	K.	Gaaikema	In Effecten.			
+E	243	244-246	19	J. F.	Kasteleijn				
+E		252-257,262-264	19		A. G. Groeneveld & Co.	Agent. en Commissieh.		org	Firma
+E	293	294-295	2	W.	Rubertus				
+E		303-306	2	A. J.	Rubertus				Mr.
+E	309	310-312	2a	Hs.	Pijttersen				Wed.
+E	330	331-332	4	J.	Barkmeijer				
+E	334	335-338	4a	J. J.	Leima				Wed.
+E	348	349-350	6	W.	Jansen				
+E	358	359-362	8	S. H.	Scheepstra	Huidarts.			
+E	371	372-374	10	H. S.	Meihuizen				
+E	383	379-382,394	12	B. M.	Liefstingh	Oogarts.			Dr.
+E	399	400-402,410-412	14		Directie der Belasting, Invoer. en Acc			org	
+E		424-427,432-434	14	S.	Walles	Concierge en Cond. El. Tr.			
+E	441	442-445	16	A. H.	Nauta				Mej.
+E	452	453-457	18-18a	J. H. R.	Bruce	Tailleur.			
+E		468-471	18-18a		Bruce & Co			org	Fa.
+E	479	477-478	20	H.	Hommes				
+E		490-494	20	J. B. F.	Koopmann				Dr.
+E	505	502-504	22	A.	Levie				Wed.
+E		511-514	22	M.	Levie	Advocaat.			Mr.
+E	520	521-525,540	22a	J. S.	Wind	Agent der Rijksverzekeringsbank.			
+E	549	550-551	24	H.	Stikker				
+E	563	555-559	26	H. E.	Grol	Gross. Manufact.			
+E	571	572-575,581-583	28-28a	A. A.	Boonacker	Oor-, Neus- en Keelarts.			
+E	587	588-592	30	H. E.	Oving	Fabrikant.			Mr.
+E	610	606-609	32	J. L.	Loot	Handelsagent.			
+E	619	620-622	34	J.	Duursema				Ds.
+E	630	631-636	34a	H.	Frima	Adv. en Proc.			Mr.
+E	648	649-653,662-666,672-674	34b		Kantoor van Mr. H. Frima en Mr. H. J. Buwalda, Advocaten en Procureurs			org	
+E	681	682-685	36	B. W.	Siemens				Dr.
+@	3
+S	22	Heerestraat	Herestraat
+L	32-36,45-46	Loopt van Tusschen 2 Markten tot Heereplein.
+E		62-67	1	B. J. R.	Meddens	Tapijten.		org	Fa.
+N	75	1a
+E	89	81-85	3	R. J.	Raven	Café Restaur.			
+E		93-96,105	5	E.	Prijt	Chocolade en Suikerwerken.			
+E		114-117,126	7	K. T.	Meier	Schoenenmagazijn.		org	Firma
+E		136-138	7	J. G.	Meier				
+E		148-151,161	9	A. H.	Becker	Instrumentmaker.		org	Firma
+E	173	174-177	9a	T. I.	Dröge	Manufact.			
+E	193	189-192,201	11	G. W.	Coppers	Corsettenmagazijn.		org	Firma
+E		209-212,223	11	H. C.	Willemse	Directrice.			Mej.
+E	232	228-230	13		Groenhoff	Kinderw.		org	Firma
+E		239-242	13	H. P.	Vink	Muziekhandel.			
+E	251	247-250,259-261,268	15		Maison Goldsmith, W. Velleman	Pelterijen Groothandel.		org	
+E	271	272-275,279-280	17	H. I.	Witte	Jaegergoederen en Lingerie.			
+E	285	286-289	17a	A.	La Gro				Mej.
+E	296	297-299,307-308	19	M.	Hekman	Heerenkleeding en Modemagazijn.			
+E	321	317-320	21	J.	Groenewold Hz	Bloemist.			
+E	323	324-326,342-344	23	G.	Melles	Dames-, Heeren- en Kinderkleeding.			
+E		351-355	23	L. v. d.	Tuin	Concierge.			
+E	363	364-367,375	25	Jan	Oostenrijk	Dames- en Kinderkleeding.			
+E	384	385-387,393	27-29	J.	Mössinger	Instrumentmaker.		org	Fa.
+E	403	404-406,413	29a	C. J.	Mössinger	Instrumentmaker.			
+E	419	420-423,435	31		Au bon Marché	Heeren-Modeartikelen.		org	
+E		446-448	31	M.	Boer				Mej.
+E	458	459-462,472	31a	J. C.	Oosterheert—Prummel				Mej.
+E	480	481-485,495-497,506	33	C. en H.	Hoyer	Stoomververij en Chem. Wasscherij.		org	
+E		515-519	33	C. W. G.	Mieremet				Dr.
+E	531	532-535	35	J. H.	Heijen	Kapper.			
+E	544	541-543,552-554	37		Gebr. Bartels	Mantelmag. „De Leeuw.”		org	Fa.
+E		560-562	37	A.	Bartels				Wed.
+E	567	568-570,584-586	39	W.	Wolthers	Piano- en Muziekhandel.		org	Firma
+E	597	598-600	39a	Joh.	Büning	Agenturen.			
+E		611-613,623-625	39a	W.	Mulder	Leer. mod. talen.			Mej.
+E	637	638-642	41	C. J. B.	Kloosterhuis				Wed.
+E		654-656,667	41	J.	Kloosterhuis	Coupeuse.			Mej.
+E		675-677,686	41	R.	Kloosterhuis	Zangleerares.			Mej.

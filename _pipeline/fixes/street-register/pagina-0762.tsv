@@ -1,0 +1,157 @@
+# Page 0762 (printed p. 758), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	202-733,733-1262,1262-1832
+X	1-16,684-693	page number, header, footer
+S		De Savornin Lohmanlaan	De Savornin Lohmanlaan
+@	1
+E	17	18-20	8	R.	Huizing	Telegrafist.			
+E	29	30-33	8a	J.	Haccou	Bureel Ambt.			
+E	42	43-47	10	H. J.	Legger Jr.	Vert.w.			
+E	58	59-63	10a	N. W. v.	Doesburgh				Wed.
+E	72	73-75	12	W.	Beck				Wed.
+E		84-88	12	C. W.	Beck	Onderw.			Mej.
+E	99	100-103	12a	S. van	Randwijk				Mevr.
+E		108-110	12a	G.	Troelstra				Mej.
+E	119	120-124,129-130	12b	K.	Arkema	Acc. en Leer. M.O. Handelsw.			
+E	140	141-143	14	W.	Meijer	Magazijnbed.			
+E	151	152-154	14a	D.	Steenhuis	IJsfabrikant.			
+E	164	165-167	16	G. de	Groot				
+E	174	175-178,184-186	16a	S.	Lofvers	Inspect. Alg. Friesche Levensver. Mij.			
+S	203-205	De Savornin Lohmanplein	De Savornin Lohmanplein
+L	220-224	Loopt vanaf De Sav. Lohm.laan.
+E		248-250,258	1	G.	Kuiper	Leeraar Zeevaartschool.			
+E	263	264-268,272-274	1a	D. J.	Burger	Adj. Inspect. v. d. Arbeid.			
+E		279-285,290-291	1a	C. C. J. W. v.	Nooten	Leer. Gymn.			Mej.
+E	300	301-304,311-312	1b	C. G.	Postma	Onderw. Doofst. Instituut.			
+E	316	317-319	2	M.	Dijkhuis	Ingenieur.			
+E	328	329-332	2a	S. C.	Siman	Boekh.			
+E		338-341	2a	C.	Meijer	Onderw.es.			Mej.
+E	350	351-354	2b	C. de	Ronde	Procuratieh.			
+E		361-363,369	3	H.	Molenaar J.zn.	Koopman.			
+E		379-381	3	J.	Jansma				Mevr.
+E	392	393-397	3a	S. P.	Prior Jr.	Vert.			
+E	402	403-405,414-416	3b	H.	Bakker	Hoofd-Comm. Post en Tel			
+E	424	425-427,437-440,449-451	4	W. D.	Coninck-Liefsting	Dir. v/h. Bijk. Levensverz. Mij. „De Nederlanden”.			
+E	459	460-462	4a	A. H.	Smith				
+E	470	471-473	4b	J.	Broek				Ir.
+E	483	484-487,497-498	5	A. J.	Brunsveld Keiser	in Granen.			
+E	507	508-510	5a	P.	Enuma	Onderw.			
+E	520	521-524,529-530	5b	A.	Bronkema	Anal. Rijks Landb.proefstation.			Mej.
+E		538-541,550-551	5b	A.	Stouten	Analiste Prov. Keuringsdienst.			Mej.
+E		560-563	5b	Y. de	Jong				Wed.
+E	570	571-573,577-579	6	W. J.	Reiningh	Controleur Compt. N.S.			
+E	588	589-591,596-598	6a	P. H.	Pestman	Adj. Insp. Rijksbel.			
+E	606	607-611,618	6b	S. A. v.	Oven	Leeraar Zeevaartschool.			
+E		628-631	7	J. L.	Bos				Mej.
+E		635-638,648	7	J.	Mossel	Hoofd Meisjesschool.			Mej.
+E	651	652-655	7a	H.	Mijsberg	Kapt. Inf.			
+E	659	660-664,682-683	7b	T. v. d.	Meulen	Comm. Prov. Waterstaat.			
+@	2
+E		21-24	7b	W.	Annema	Phil. Stud.			
+E	38	39-41	8	H.	Keuning	Koopman.			
+E	48	49-52	8a	R.	Koops	Dir. Kistenfabr.			
+E	64	65-69,76-79	8b	J.	Evenhuis	Insp. der Dir. Bel., Inv.recht en Acc.			
+E	90	91-94	9	A.	Bosker	Leeraar M.O.			
+E	104	105-107,111-114	9a	P. van	Luyk	Leeraar W. L. Gymn.			
+E	125	126-128,134-135	9b	P.	Eibergen	Leeraar Gem. H.B.S.			
+E	144	145-147,155-157	10	J. J.	Tonckens	Comm. v. Pol.			
+E	168	169-170	10a	J.	Bikbergen				
+E	179	180-183	10b	H. R. 't	Hoen				
+E	192	193-194	11	S.	Tillema				
+E	195	196-199,201	11a	Julius P. de	Vries	Agenturen.			
+E	206	207-213,228-229	11b	C. J. en J. M. C. van	Bergen				Dames
+E	230	231-233	12	J.	Wijbrandi K.zn.				
+E	237	238-241	12a	B. W.	Drenth				Mevr.
+E	251	252-256,259	12b	J. v. d.	Baan	Leeraar Meisjesburgerschool.			
+S	286	Schoolholm	Schoolholm
+L	292-295,305-307	Loopt van A-Kerkhof Z.Z. tot Ged. Zuiderdiep.
+E	320	321-323,333-335	1		Gron. Eff. Kantoor Maten & Co.			org	
+E	342	343-345	1a	P.	Wolff	Boekhouder.			
+E	355	356-359,364-365	3-3a		S. Wigboldus v.h. P. Wigboldus	Slagerart.		org	
+E		370-371	5		Roomsch-Kath. School			org	
+E		382-385	7	J. J.	Hollevoet	Caféh.			
+E		398-400	9	S.	Oldenzeel	Werkman.			
+E	406	407-410	9a	S. v.	Gelder	Boekbinder.			
+E	420	421-423	11	A.	Israëls	Koopman.			
+E	428	429-433	11a	A. J.	Hesse	Agentesse.			Mej.
+E	441	442-445	11b	G. A.	Saunier				Mej.
+E	452	453-455	13	H.	Schenkel	Kleermaker.			
+E	463	464-466	13a	W.	Schenkel	Timmerm.			
+E	474	475-479	15	B. W. van	Dam	Koopm.			
+E		488-491	15		Gebr. v. Dam	Meubelbekl.		org	Fa.
+E	502	503-506	15a	Jac.	Grit Azn.	Amanuens.			
+E	511	512-517,525-526	19	J. L.	Dekens	Gross. in Chocol. en Suikerw.			
+E	531	532-534	19a	M.	Eissens	Handelsr.			
+E	542	543-546	21		Magazijn v. Gebr. Dekens			org	
+E	552	553-555	23		Openb. Lagere School			org	
+E	569	564-566	25	J.	Olieslagers	Schoenmaker.			
+N	574	27
+E	580	581-584	27a	A.	Bolt	Bodenbest.			Mej.
+E		592-593	27a	R.	Verwij				
+E		599-601	27a	J.	Zandt	Mag.kn.			
+E	612	613	27¹		Werkplaats			org	
+E	619-622	623-624,632	27¹a-27³	E.	Assenberg	Schoenm.kn.			
+E	642-643	644-646	27²	B.	Lindeman	Stoelmatter.			
+E	656	657-658	27⁴	J.	Plaat				
+E	665	666-669	29	S. v.	Dam	Koopman.			
+E		675-676	29	T.	Weening				
+@	3
+E	28	25-27	31	H.	Wielenga	Duivenhand.			
+E	34	35-37	31a	L.	Damhof				Wed.
+E	53	54-57	33		Pakhuis v. F. Scherpenhuizen			org	
+E	70	71	37		Pakhuis			org	
+E	80	81-83	39	H	Zuidema	Werkman			
+E	89	95-98	41	A. R.	Bos	Bakker.			
+E	115	116-118	2	S.	Onstee				Wed.
+E		131-133	2	S.	Onstee	Meubelmaker.			
+E	136	137-139	4	P.	Pieterson	Schoenmaker.			
+E	148	149-150	6	G.	Rademaker				
+E	158	159-163,171-173	6a	P. v. d.	Werf	Bouwk. Timmerm. en Metselaar.			
+E		187-191,200	6a	E. v. d.	Werf	Onderwijzeres.			Mej.
+N	202	8
+E	214	215-219	8a	J.	Texer	Hoofd e. school.			
+E	225	226-227	10		Bijzondere School			org	
+E	234	235-236	12	J.	Veldmeijer				
+E	242	243-247,257	12a	M. F. van der	Schans	Onderwijzer.			
+E		260-262	12a	J.	Leutscher	Onderw.			
+E		269-271	12a	J.	Leutscher	Onderwijzer.			
+E	275	276-278,287-289	14		Drukkerij „Modern" van Weessies & Vrieze			org	
+E	296	297-299	14¹	A.	Blok				Wed.
+E	308	309-310	16	T.	Hoeksema				
+E		313-315	16	J.	Wolters				Wed.
+E	324	325-327,336-337	18		Schoenenmag. Engros van E. Noordhoff			org	
+E	349	346-348,360	20	H.	Boddeveld	Groentenhandelaar.			Wed.
+E		366-368	20	L.	Koenen	Werkman.			
+E	372	373-378	22	J. A. v.	Dam	Huiden, Wol.			
+E	386	387-391,401	24-26	H. S.	Mozes	Vader Israël. Gesticht.			
+E		411-413	24-26	A.	Frank				Wed.
+E		417-419	24-26	M.	Adelsbergen				Wed.
+E		434-436	24-26	F.	Bollegraaf				Wed.
+E		446-448	24-26	E.	Benninga				Mej.
+E		456-458	24-26	K.	Berkelo				Wed.
+E		467-469	24-26	Ph. van	Gelder				
+E		480-482	24-26	R.	Auerhaan				Mej.
+E		492-496	24-26	A. v. d.	Zijl				Wed.
+E		499-501	24-26	B. de	Vries				
+E		518-519	24-26	S.	Maagdenburg				
+E		527-528	24-26	E.	Berkelo				
+E		535-537	24-26	H.	Carneel				Wed.
+E		547-549	24-26	B.	Nathans				Mej.
+E		556-559	24-26	E. van	Hasselt				Wed.
+E		567-568	24-26	E	Löwenstein				
+E		575-576	24-26	C.	Klein				
+E		585-587	24-26	H.	Nijstad				Wed.
+E		594-595	24-26	H.	Odewald				
+E	605	602-604	28	S.	Levy	Zakkensorteerd.			
+E	617	614-616	30	van	Dam				Gez.
+E		625-627,633-634	30	A.	Roosenboom	Zakken en Touwhandel.			
+E	647	639-641	32	E.	Birza	Wagenmaker.			
+E	649	650	34		Bergplaats			org	
+E	670	671-674	34a	S.	Berkelo	In Parapluies.			
+E	677	678-681	36	D. de	Veer	Kruidenier.			

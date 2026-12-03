@@ -1,0 +1,161 @@
+# Page 0685 (printed p. 681), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	78-606,606-1136,1136-1713
+X	1-14,715-722	page number, header, footer
+S		Hoornschedijk	Hoornsedijk
+@	1
+X	184	J.
+E	25	26-30	36	G. P. de	Vries	Caféh.			
+E	37	38-40	36a	J.	Alt	Tabaksbew.			
+E	51-52	53-55	36¹	H.	Hoiting				Wed.
+E	66	67-69	36²	K.	Hoiting	Werkman.			
+E	75	76-78,88-91	38		Karnemelk-Inrichting v. d. Bond. v. d. Melkhandel			org	
+E	101	102-104	40	T.	Reitsma	Koemelker.			
+E	105	106-108	40¹	J.	Steenhuizen	Werkman.			
+E	122-123	124-125	40²	G.	Holthuis				
+E	138	126-130,143-146,157	42		B. Reining en H. Weersing	in Afbraak en Brandstoffen.		org	Fa.
+E		162-163	42	B.	Reining				
+E		172-173	42	H.	Weersing				
+E	174	175-177	42a	S.	Blaak				Wed.
+E	178	179-182	44	K.	Gorter	Werkman N.S.			
+E	188	190-191	44a	W.	Schripsema	Bankw.			
+E		215-217	44a	J.	Smit				Wed.
+E	220	221-223	46	M.	Faber	Loopknecht.			
+E	231	228-230	48	J.	Legger	Werkman.			
+E	238	239-242	50	W. W.	Dussel				Wed.
+E	254	255-258	52	R. H.	Elenga	Letterzetter.			
+E	267	268-270	54	J.	Bakker	Werkman			
+E	275	276-278	56	P.	Hoeke	Loopknecht.			
+E	289	286-288	58	E.	Zandstra	Timmerm.			
+E	299	300-302	60	E.	Groote	Ketelmaker.			
+E	314	315-317	62	W.	Schreuder	Schoenm.			
+E	329	330-332	64	M.	Klooster	Koemelker.			
+E	337	338-342	66	Jac. v. d.	Mei	Vleeschh.			
+E	349-350	351-353	66¹	J.	Strating	Werkman.			
+E	366	367-369	66a	W.	Lesterhuis	Werkman.			
+E	371	372-377,389-392	68		Gebr. K. H. en R. Beekman	Electr. Tech. Bur.		org	
+E	397	398-400,405-406	70	C. C.	Meekers	Werkm. N.S.			
+E	415	416-419	70a	K. van	Esveld	Sigarenm.			
+E	428	429-431	72	T.	Bodde	Kuiperskn.			
+E	437	438-440	72a	R.	Jansen	Timmerm.kn.			
+E		450-452	72a	M.	Bemsterboer	Chauffeur.			
+E	457	458-461	74	H.	Hoekzema	Koem.st.			Wed.
+E	472	473-477,488-490	76		Kunststeenh. A. M. D. G. Witte en Zonen			org	
+E	496	497-500,508-512	78		Kantoor Ned. Electr. Lakfabr. N. E. L. F			org	
+E	523	524-526	80	G.	Raytz	Keldermeester.			
+E	534	535-538	80a	W.	Veen Mzn.	Meubelm.			
+E	547	548-550	82	H.	Hamming	Melkventer.			
+E	556	557-560	82a	B. K.	Bruin	Tabaksbew.			
+E	568	569-572	82b	Joh. v.	Wijk	Timmerm.kn.			
+E	579	580-584	84	H. L. van	Hemmen				Wed.
+E		589-592	84	B. van	Dijk				Mej.
+E	600	601-604	86	A. J.	Tissing	Kassiersbed.			
+E	607	608-610	88	J.	Bouwkamp	Timmerman.			
+E	616	617-619	90	B.	Hoff	Timmerm.kn.			
+E	628	625-627	92	R.	Reitsma	Veehouder.			
+E	638	639-641	94	H.	Freutel	Machinist.			
+E	647	648-650	96-98		Magazijn en Fabriek			org	
+E		654-656,663-666,678	96-98		N.V.Marg.f. „Groningen"v/h. Hendriks, Brongers & Bos	Kantoor.		org	
+E	694	695-697	100	A.	IJpma	Koemelker.			
+E	701	702-704	102	S.	Kloek				Wed.
+E	705	706-709	102¹	G.	Ibershof	Sergt. Inf.			
+@	2
+X	189	W.
+E	22	23-24,31-32	102¹a	M.	Dekker	Analist R.L.P.S.			
+E	46	47-50	102¹b	H. P.	Vlieg	Schilder.			
+E	60	61-65	102²	C.	Blees	Opz. Mach. N.S.			
+E	79	80-83	102²a	L.	Kampion	Ladingm. N.S.			
+E		92-96	102²a	J. de	Vries	Comm. N.S.			
+E	109	110-112,120	102³		Filiaal „de „Toekomst”	Kruideniersw.		org	
+E		131-133	102³	A.	Voorsmit	filiaalh.			
+E	147-148	149-153	102³a	G. J.	Hoekstra	Ambt. Gem.			
+E		160-161	102³a	A.	Wiggenraad				
+E		164-167	102³a	P. J.	Wiggenraad	Kant.b.			
+E	183		102⁴	H.	Cohen	Vleeschh.			
+E		185-187	102⁴a	J.	Bakker	Ambt. Bel.			
+E	192	193-197	102⁵	P. J.	Gejas	Mach. N.S.			
+E	211	212-214,218	102⁵a	H.	Dijkema	Magazijnm. Gem.-werken.			
+E	232	233-236,243-244	102⁶	J. v. d.	Laan	Wagenm. N.S.			
+E	249	250-253	102⁶a	H.	Koops	Ass. N.S.			
+E	262	263-266	102⁷	G.	Werkema	Mach. N.S.			
+E	279	280-282	102⁷a	P.	Noordhuis	Mag.-chef.			
+E	290	291-294	102⁷b	B.	Visscher	Mach. N.S.			
+E	303	304-307	102⁸	J.	Libbinga	Klerk N.S.			
+E	318	319-324	102⁸a	G. H.	Kool	Hfd. Cond. N.S.			
+E	343	344-346,354-355	102⁹	W. P.	Selis	Hfd.cond. N.S.			
+E	356	357-361	102⁹a	P.	Topp	Ond. Mach. N.S.			
+E	378	379-384	102⁹b	S. J. A.	Bouwma	Bouwk. teekenaar.			
+E	401	402-404,412-413	102¹⁰	J. H.	Fennema	Bureel-ambt. N.S.			
+E	420	421-424	102¹⁰a	A.	Nicola	Timmerm. N.S.			
+E	433	434-436,445-446	102¹¹	H. J.	Dijksma	Hfd.-cond. N.S.			
+E	453	454-456,466-467	102¹¹a	A. F.	Loonstra	Cond. Post.			
+E	478	479-481	102¹¹b	L.	Spekman	Bouwk.			
+E	491	492-495,506-507	102¹²	J. L. H.	Jansen	Monteur N.S.			
+E	518	519-522,531-532	102¹²a	C. J. H.	Lieve	Hfd.-cond. N.S.			
+E	542	543-546	102¹³	F.	Eggen	Ladingm. N.S.			
+E	551	552-555	102¹³a	W.	Visser	Mach. N.S.			
+E	563	564-567,576-578	102¹³b	L. v. d.	Molen	Ag. v. Pol.			
+E	585	586-588	102¹⁴	H.	Moorlag	Brandw.			
+E	597	598-599,605-606	102¹⁴a	H.	Hommes	Hfd.cond. N.S.			
+E	611	612-615	102¹⁵	G. J.	Naber	Magazijnm.			
+E	621	622-624	102¹⁵a	W.	Tholen	Mach.zetter.			
+E	629	630-634	102¹⁵b	B.	Bontekoe	Rech. v. Pol.			
+E	644	645-646,651-653	102¹⁶	A.	Sluiter	Leerl. Mach. N.S.			
+E	668	669-672	102¹⁶a	K.	Bosch	Klerk N.T.M.			
+E	679-680	667,681-685	102¹⁷	J. de	Vries	Comm. N.S.			
+E	687	688-689,698-700	102¹⁷a	G.	Sollaart	Gem. Techn. Ambt.			
+E	710	711-714	102¹⁸	J. D.	Roemers	Brandw.			
+@	3
+E	15	16-21	102¹⁸a	J. J. v.	Polen	Ambt. Secr.			
+E	33	34-36	104-106	H.	Ibelings	Aannemer.			
+E	41	42-45,56-59	106¹		Kantoor en gebouw Aannemers en Transp. Mij.			org	
+E	70-71	72-74	106²	J.	Hermse	Werkman.			
+E	84	85-87	106³	J.	Meijer	Kalkmaker.			
+E	97	98-100	108	H.	Heukers	Koemelker.			
+E	113	114-116	110	A.	Mulder				Wed.
+E	121	117-119	112	J.	Brink	Petr.-venter.			
+E	134	135-137	114	A.	Marrink	Pakhuiskn.			
+E	139	140-142	116	H.	Harzenvoort	Voerman.			
+E	154	155-156,158-159	118		Stoomhoutzaagm., Houth. en Zagerij			org	
+E	168	169-171	120	M.	Heidema	Timmerm.			
+E	198	199-201	122	H.	Heukers Sr.				
+E	202	203-205	122¹	J.	Boddeveld	Voerman.			
+E	206	207-209	124	W.	Bierling	Koemelker.			
+N	210	126
+N	219	128
+E	227	224-226,237	130	J.	Dertien	Caféhoudster.			Wed.
+E		245-248,259-261	130	T.	Koopman	Handel in Zand en Grint.			
+E	271	272-274	132	D.	Talsma	Werkman.			
+E	283	284-285	132¹	G.	Schuil				
+E	298	295-297	134	H.	Schuil	Timmerm.kn.			
+E	308	309-313	134¹	G. v. d.	Veen	Werkman.			
+E	325	326-328	134²	F.	Schuil	Timmerm.kn.			
+E	333	334-336,347-348	136		Scheepswerf N.V. Noord Nederl. Scheepswerven			org	
+E	362	363-365,370	138	A.	Meppelder	Scheepsbouwmeester.			
+E	385	386-388	140	N.	Gibcus	Werkman.			
+E	393	394-396	142	B.	Hindriks				Wed.
+E	411	407-410,414	144	P. H.	Kerstholt	Scheepsbouwmeester.			
+E	432	425-427	146	G.	Talsma	Hellingkn.			
+E	444	441-443	148	J.	Lanting	Hellingkn.			
+E		447-449	148	J.	Verver	Werkman.			
+E	462	463-465	150	A.	Kruizinga	Hellingkn.			
+E	468	469-471	152	J.	Talsma	Werkm.			
+E	482	483-487	154	K. v. d.	Veen	Veehouder.			
+E	501	502-505	156	J. W.	Woldring	Koemelker.			
+E	513	514-517	158	H. ten	Cate	Koemelker.			
+E	527	528-530	160	H.	Ellens	Landbouwer.			
+E	533	539-541	162	J.	Koers	Landbouw.kn.			
+S	561-562	Hopmansgang (Schuitendiep)	Hopmansgang
+L	573-575	Loopt vanaf Schuitendiep.
+E	593	594-596	64²	J.	Schuiling	Werkman.			
+S	620	Hornstraat	Hornstraat
+L	635-637,642-643	Loopt van Mauritsstraat tot Sophiastraat.
+E		657-662	1	R. v. d.	Veen	Werkman.			
+E	673	674-677	3	M.	Weidenaar	Werkvr.			Wed.
+E	686	690-693	5	H. H.	Oynhausen	Voerm.			

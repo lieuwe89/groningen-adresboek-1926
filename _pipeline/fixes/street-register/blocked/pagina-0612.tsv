@@ -1,0 +1,143 @@
+# Page 0612 (printed p. 608), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	258-789,789-1323,1323-1861
+X	1-14,679-688	page number, header, footer
+S		A-Kerkhof (N.Z.)	Akerkhof
+@	1
+E		18-21,26	7	Chr.	Niekus	Manufact. magazijn.		org	Fa.
+E		35-39	7	H. J. F.	Stockmann	Firm.			
+E	45	42-44,46	9	D.	Auping	Dameshoeden.		org	Fa.
+E		57-60	9	K. R.	Nijland				Mej.
+E	65	66-72,86	9a	D. P. M. en R. M.	Auping				
+E	88	89-91,99-102,107	11		N.V. Kleedingmagazijn P. S. Bakker	Dames- en Heerenkleeding.		org	
+E	114	115-118	11a	D. M.	Bakker	Directeur.			
+E	131	132-137,143	13	J. J. de	Jonge Jr.	Tapijten.		org	Fa.
+E	152	153-156,163-164	15	G. H.	Lammerts	Banketb. en Kok.			
+E	170	171-175,184-187	15a	C.	Meijer	Landb.k. b. d. dienst der Landb. Proefst.			
+E		197-201	15a	N. Ch.	Leyds	Med. Stud.			
+E	211	206-210,220-221	17	S.	Smeding Sz	(Firma van Wermeskerken) Apotheker.			
+E	227	228-230	19-19a	F.	Zwart	Melk-Salon.			
+E	239	240-241	19¹		Bureau Armenraad			org	
+E	251	252-254	19²	J.	Peters	Huisbew.			
+E	262	263-268,270-271	19³		Kant. v. Notaris C. C. C. Warmolts Mulder			org	
+E	282	283-286	21	H. B.	Carlier	Papierhandel.			
+E		292-296,310	21		Aarts & Co.	Kantoor- en Teekenbehoeften.		org	
+E	321	322-325	21a	A. N.	Smit	Graanh.			
+E	332	327-331,338-341	23	E.	Prijt	Fabr. van Chocolade, Suikerw. en Nougat.			
+E		350-353	23	M.	Kuiper	Huisjuffr.			Mej.
+E	360	361-364	25		Fil. Broodb. H. Tuinema			org	
+E		369-371	25	F.	Bartelds	Kantoorbed.			
+E	381	382-386	25a	C. J. C.	Rooda				Wed.
+E		400-404,406	25a	J. M. van	Oosten	Onderwijzeres.			Mej.
+E		414-417	25a	H. van	Oosten				Mej.
+E	424	425-428	27-27a	H. L.	Kramer	Beddenw.			
+E	436	437-440,448-450	29	P.	Postma	Winkel. in Choc. en Suikerw.			
+E	459	460-462	31	C.	Horn	Sigarenmag.			
+E	471	472-475	33-33a	Sj. H.	Brouwer	Caféh.			
+E	482	483-485	35	R.	Cleveringa	Banketbakker.			
+E		494-496	35	A.	Cleveringa				Mej.
+E	502	503-506	35a	J. van	Hoorn				Wed.
+E	510	511-512,524-525	37		Jacobs' Kantoor-Boekh. en Drukkerij			org	
+E		526-529,542	37	B.	Jacobs	Papiergroothandel.		org	Fa.
+E	547	548-551	37a	J. D.	Suringa				Wed.
+E		559-562	37a	J.	Suringa	Med. Doct's.			
+E	572	573-575,579-584	39-41		N.V. Holl. Manufacturenhandel v. d. Werff en Co.			org	
+E		591-596	39-41	G. v. d.	Werff	Firm. N.V.			
+E	611	612-614,619-621,633-635	43-43a-45-47		Gebr. Zwartsenberg	Mantels, Blouses, Japonnen en Rokken.		org	Fa.
+E		641-643	43-43a-45-47	K.	Hamminga	Concierge.			
+E	655	656-657	45a	W.	Zwartsenberg				
+E	658	659-663,674	49	C. R.	Rüding	(Fa. Bekkers) Goudsmid.			
+@	2
+S	16-17	A-Kerkhof (Z.Z.)	Akerkhof
+L	27-30,40-41	Loopt van Vischm. Z.Z. tot Brugstr.
+E	52	53	2		A-Kerk			org	
+E	61	62-64	2a	L.	Bos	Koster.			
+E	79	80-82	4	A.	Brommet	Caféhouder.			
+E		92	4		Beurs-Theater			org	
+E	94	95-98,108-110	6	D.	Veening	Fruit-, Groente- en Aardappelh.		org	Firma
+E		119-124,129-130	6	C. J. van	Heel	Groente- en Aardappel Export.			
+E	139	140-142,148	6a	W. F.	Schreuder	Boekhouder.			
+E	169	158-162,176-179,188	8		Titus Blom v.h. S. Weinberg	Sigarenmag. en Hengelsportartikelen.		org	
+E	193	194-196	8a	E.	Vredevoogd				Mej.
+E		212-214,222	8a	A.	Jongebloed	Onderwijzeres.			Mej.
+E		231-233	8a	L.	Snik	Kleermaker.			
+E	245	242-244,255	10	L.	Drielsma-Kiek	Hotelhoudster.			Mevr.
+E		260-261	10	L.	Drielsma				
+E	272	273-276,287	12		Handelsv. v.h. Jb. Norden	Confectionnairs.		org	
+E	297	298-304,311-312,326	14	J. L.	La Gro & Zn	Makelaar, Woning-Bureau, Assurantiekantoor.		org	Firma
+E		333-337	14	H. C.	La Gro	Makelaar.			
+E	345	346-349,354	16	G. J.	Gombert	Heerenkleedingmag.			
+E	365	366-368	16a	K.	Bleker	Expediteur.			
+E	378	379-380,387	18		Bijkantoor Westlandsche Hypotheekbank			org	
+E		392-395	18	J. C.	Bevelander	Directeur.			
+E	407	408-411	20	L.	Bouman	Arts.			Dr.
+E	418	419-423,430-431	22		Zusters v. Onze Lieve Vrouw van Amersfoort			org	
+E	432	433-435,451-455,457-458	24-24a		N.V. Handelsm. Acksen & Co.	Grooth. in Rijw. en onderd.		org	
+E	463	464-467	26	Th. W.	Draaisma	Kapper.			
+E		476-481,493	26	J. C. M.	Bok	Phil. Stud.			Mej.
+E	498	499-501	28	W.	Draaisma	Dienstman.			
+E		513-519	28	H. v. d.	Hamme	Biolog. Stud.			Mej.
+E		535-538,540-541	28	L. F.	Moens	Jur. Stud.			Mej.
+E	552	553-555,563	30		Bijkant. Ant. Jurgens	Margarinefabr.		org	
+E	568	569-571,577-578,590	30a	Tj.	Hernamt	Directeur Bijkantoor Jurgens' Margarinefabriek.			
+E	603	604-610,622	32	H. J. v. d.	Rijn	Metaalhandel.		org	Fa.
+E	628	623-627,640	32	S. H. v. d.	Rijn	Metaalhandel.			
+E		644-649	32	G. H. v. d.	Rijn	Doct's			
+E	664	665-666	34		Nationale Bankvereeniging			org	
+E	675	676-678	34a	H.	Klamer	Concierge.			
+@	3
+S	15	A-Kerkstraat	Akerkstraat
+L	22-25,31-34	Loopt van A-Kerkhof N.Z. tot Gr. Kr. Elleboog.
+E		47-51,54-56	1	J. F. ten	Berge	Manufacturen en gros.		org	Fa.
+E		73-78	1	H. J. G. J. ten	Berge				
+E	87	83-85,93	3	A.	Bonsema	Touwhandel Engros.			
+E	106	103-105	5	G.	Luytink	Kapper.			
+E		111-113	7	A.	Bonsema	Touwhandel.			
+E	128	125-127	9		Suikerw.fabr. E. Prijt			org	
+N	138	11
+E	144	145-147	13	F.	Kuipers	Werkman.			
+E	157	149-151	15	W.	Goldsweer	Werkman.			
+E	165	166-168	17	H.	Visser	Opperman.			
+E	180	181-183	17¹	D.	Vorstenberg				Wed.
+E	189	190-192	17²	W.	Lever	Chauffeur.			
+E	202	203-205	17³	J.	Lever				Wed.
+E	215	216-219	19	E.	Noordhof	Werkvr.			Mej.
+E	223	224-226	19a	R.	Suk				Mej.
+E	238	234-237	21	H.	Edens Jzn.	Kleermaker.			
+E	246	247-250	21a	B. L.	Untied	Kellner.			
+E	256	257-259,269	23-23a	J.	Dijk	Grossier Suikerwerken.			
+E	277	278-281	25	T. T.	Kamminga	Wissell.			
+E	288	289-291	25a	J.	Sinning	Aanspreker.			
+E	309	305-308	27	J. F.	Holscher				Wed.
+E	320	313-319	29	J. en A. v. d.	Werff				Dames
+E	342	343-344	2	C.	Horn				
+E	355	356-359	6-8	G. T.	Oldenborger	Caféh.			
+E	372	373-377	6a	J. v. d.	Haak	Brandweer.			
+E	388	389-391	8a	T.	Botjes				Mej.
+E	396	397-399,405	10	J.	Oosterveld	Winkelierster.			Mej.
+E		412-413,429	10	G.	Scholtens	Handelsreiziger.			
+E	441	442	12		Pakhuis			org	
+E	443	444-447,456	14	Joh. de	Noord Fzn.	Vleeschh.			
+E	468	469-470	14a	J.	Goudsmit				
+E		486-487	14a	M.	Kleef				
+E	488	489-492,497	16	H.	Heijkens	Papierhandel en Drukkerij.			
+E		507-509	16	H.	Tissink	Handelsreiz.			
+E	520	521-523	16a	H.	Heijkens Sr.				
+E	530	531-534,539	18	L.	Kollee	Instrum.mak. en Opticiën.			
+E	543	544-546	20	J.	Hoving	Café-Rest.			
+E		556-558	20	G.	Reints	Kleerm.kn.			
+E	564	565-567,576	22		Gasthuis „Het armhuiszitt. convent."			org	
+E	585	586-589	22¹	T. E.	Mekkes				Mej.
+E	597	598-602	22²	J. v. d.	Meulen				Wed.
+E	615	616-618	22³	G.	Houtgast				Wed.
+E	629	630-632	22⁴	A.	Ottens				Mej.
+E	636	637-639	22⁵	S.	Dijkman				Mej.
+E	650	651-654	22⁶	H. de	Wolde				Mej.
+E	667	668-669	22⁷		Vos				Wed.
+E	670	671-673	22⁸	H.	Schwartz				Wed.
