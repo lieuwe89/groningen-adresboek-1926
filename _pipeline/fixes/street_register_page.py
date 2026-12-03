@@ -9,9 +9,15 @@ Why: the extraction dropped columns, repeated blocks and filed entries under the
 wrong street or under the advertisement line above the page
 (_pipeline/scripts/rank_street_register.py measures it).
 
-stable_id is positional, so the entries of a page get a new meaning. That is only
-safe while nobody edited the page: apply skips a page that has an override, an
-edit or a flag on the target and prints STOP for it. Never force that.
+stable_id is positional, so the entries of a page get a new meaning. apply skips
+a page that has an override, an edit or a flag on the target and prints STOP for
+it, unless the page's .tsv says where every such hand edit goes: the row that
+takes it over (E row, last column: the old entry numbers) or a D row for an edit
+that no row takes over. The edit record, its date and its verified flag move to
+that row. The row keeps the reading: an edited value the reading does not agree
+with is left out of the record and "verified" is not carried. An edit made after
+the build, or a second apply after the entries moved, is a STOP again. Never
+force that.
 
   build:  street_register_page.py build <db.sqlite> <buildings.geojson> <json_dir> <page.tsv> [...]
           writes <page>.payload.json.gz next to each .tsv; prints the spread of each street's locations
@@ -66,12 +72,12 @@ def bbox(words: dict, ids: list[str], column: list[int]) -> list[int] | None:
 
 def read_tsv(path: Path) -> dict:
     """Street blocks in reading order; every entry knows its column and word ids. The file's format is in its head."""
-    page = {"stem": BOOK + re.search(r"(\d{4})\.tsv$", path.name).group(1), "streets": [], "skip": [], "columns": {}}
+    page = {"stem": BOOK + re.search(r"(\d{4})\.tsv$", path.name).group(1), "streets": [], "skip": [], "columns": {}, "dropped": []}
     col = 1
     for row in csv.reader(path.open(encoding="utf-8"), delimiter="\t", quoting=csv.QUOTE_NONE):
         if not row or row[0].startswith("#"):
             continue
-        row += [""] * 10  # editors drop trailing tabs
+        row += [""] * 11  # editors drop trailing tabs
         if row[0] == "!":
             page["columns"] = {i: [int(x) for x in c.split("-")] for i, c in enumerate(row[2].split(","), 1)}
         elif row[0] == "@":
@@ -82,13 +88,16 @@ def read_tsv(path: Path) -> dict:
                                     "col": col, "heading": word_ids(heading), "entries": []})
         elif row[0] in ("L", "N", "X"):  # words of no entry: subtitle, number without a resident, page furniture
             page["skip"] += word_ids(row[1])
+        elif row[0] == "D":  # hand edits on old entries that no row takes over: the entry was no line of the page
+            page["dropped"] += [int(n) for n in row[1].split(",")]
         elif row[0] == "E":
-            _, num, text, number, initials, name, occ, occ_exp, kind, prefix = row[:10]
+            _, num, text, number, initials, name, occ, occ_exp, kind, prefix, was = row[:11]
             page["streets"][-1]["entries"].append({
                 "col": col, "address_word_ids": word_ids(num), "name_word_ids": word_ids(text),
                 "address_number": number, "initials": initials or None, "name": name,
                 "occupation": occ or None, "occupation_expanded": occ_exp or None,
-                "entity_type": "organization" if kind == "org" else None, "name_prefix": prefix or None})
+                "entity_type": "organization" if kind == "org" else None, "name_prefix": prefix or None,
+                "was": [int(n) for n in was.split(",") if n]})
         else:  # U: OCR words the reading has no row for. Someone must look at the scan first.
             raise SystemExit(f"{path.name}: unresolved row {row[:3]}")
     return page
@@ -149,6 +158,10 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
             "SELECT e.* FROM entries e JOIN pages p ON p.id = e.page_id WHERE p.stem = ? "
             "ORDER BY e.pand_id IS NOT NULL", (stem,))}
         page_ids = {f"{stem}:{i}" for i in range(400)}
+        # An old entry a row takes its hand edit from, as it is now: apply stops when it changed since.
+        seen = {r[0]: {"index": r[0], "fingerprint": r[1], "edited_at": r[2]} for r in db.execute(
+            "SELECT e.entry_index, e.fingerprint, e.edited_at FROM entries e JOIN pages p ON p.id = e.page_id "
+            "WHERE p.stem = ?", (stem,))}
 
         def in_street(street: dict, matched: str | None, lat: float, lng: float) -> bool:
             """A point without a pand counts only when the geocoder named this street, in town: its fuzzy match
@@ -202,6 +215,7 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
                 e["searchable_text"] = searchable_text(e)
                 e["fingerprint"] = entry_fingerprint(e)
                 e["uid"] = f"{stem}:{len(rows):04d}"
+                e["was"] = [seen[n] for n in e["was"]]
                 used += e["word_ids"]
                 loc = location(s, e["address_full"])
                 if loc["pand_id"] in have:
@@ -224,6 +238,7 @@ def build(db_path: str, geojson_path: str, json_dir: str, *tsvs: str) -> None:
 
         pids = {r["pand_id"] for r in rows if r["pand_id"]}
         payload = {"stem": stem, "columns": page["columns"], "streets": blocks, "rows": rows,
+                   "dropped": [seen[n] for n in page["dropped"]],
                    "buildings": {p: building(p) for p in pids if p not in have}}  # the DB has the other panden
         out = tsv.with_name(tsv.name.replace(".tsv", ".payload.json.gz"))
         with gzip.GzipFile(out, "wb", mtime=0) as f:  # mtime 0: the same payload gives the same file
@@ -269,6 +284,34 @@ def person_for(conn: sqlite3.Connection, r: dict, page_id: int, before: dict) ->
          r["address_full"], r["pand_id"])).lastrowid
 
 
+def carry_fields(fields: dict, row: dict) -> tuple[dict, bool]:
+    """A hand edit on its new row: the edited fields the reading agrees with (in the reading's spelling), and
+    whether it agrees with all of them. A house number agrees when the reading only adds to it ("12" and "12¹"):
+    the old extraction dropped the inner numbers."""
+    flat = lambda v: "".join(c.lower() for c in str(v or "") if c.isalnum())
+    kept, agrees = {}, True
+    for k, v in fields.items():
+        if k == "address_full":  # follows street and number
+            continue
+        if k in ("notes", "phone"):  # the reading has no such column: the edit is the value
+            row[k] = kept[k] = v
+            continue
+        mine = row.get(k)
+        if k == "entity_type":
+            ok = (v or "person") == (mine or "person")
+        elif k == "address_number":
+            lead = re.match(r"\d*", str(v or "")).group()
+            ok = flat(mine).startswith(flat(v)) and re.match(r"\d*", str(mine or "")).group() == lead
+        elif k == "address_street":  # the admin often wrote the full name here; the reading keeps the heading as printed
+            ok = flat(v) in (flat(mine), flat(row.get("address_street_expanded")))
+        else:
+            ok = flat(v) == flat(mine)
+        if ok and k in row:
+            kept[k] = mine
+        agrees &= ok
+    return kept, agrees
+
+
 def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, payload: dict, json_backup: Path) -> str:
     """Replace one page in one transaction. Returns the line to print; starts with STOP when the page is left alone."""
     stem, rows = payload["stem"], payload["rows"]
@@ -282,11 +325,38 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
     if same(current) == same(rows):
         return f"page {stem}: already applied"
     ov = overrides_dir / f"{stem}.json"
-    touched = [r["stable_id"] for r in current
-               if r["edited_at"] or r["flag_verified"] or r["flag_needs_review"] or r["flag_bbox_unreliable"]]
-    if touched or (ov.exists() and json.loads(ov.read_text(encoding="utf-8"))):
+    old_ov = json.loads(ov.read_text(encoding="utf-8")) if ov.exists() else {}
+    by_index = {r["entry_index"]: r for r in current}
+    edited = {int(k.rsplit(":", 1)[1]) for k in old_ov} | {
+        r["entry_index"] for r in current
+        if r["edited_at"] or r["flag_verified"] or r["flag_needs_review"] or r["flag_bbox_unreliable"]}
+    # Where the page's .tsv sends each hand edit: old entry number -> new row, None for a D row.
+    moves = {w["index"]: None for w in payload.get("dropped") or []}
+    moves.update({w["index"]: i for i, r in enumerate(rows) for w in r.get("was") or []})
+    seen = [w for r in rows for w in r.get("was") or []] + (payload.get("dropped") or [])
+    stale = sorted(w["index"] for w in seen if w["index"] not in by_index or (
+        by_index[w["index"]]["fingerprint"], by_index[w["index"]]["edited_at"]) != (w["fingerprint"], w["edited_at"]))
+    left = sorted(edited - set(moves))
+    if left or stale:
         return (f"STOP page {stem}: someone edited this page; a rewrite would move their work to other entries. "
-                f"Edited or flagged in the DB: {touched}; overrides file: {ov if ov.exists() else 'none'}")
+                f"Edited entries the .tsv gives no row: {left}; changed since the .tsv was built: {stale}; "
+                f"overrides file: {ov if ov.exists() else 'none'}")
+    carried, unread = {}, 0  # new row -> its override record; edited fields the reading does not agree with
+    for n in sorted((n for n in moves if moves[n] is not None), key=lambda n: by_index[n]["edited_at"] or ""):
+        o, new = old_ov.get(f"{stem}:{n}", {}), rows[moves[n]]
+        kept, agrees = carry_fields(o.get("fields") or {}, new)
+        unread += len([k for k in o.get("fields") or {} if k != "address_full"]) - len(kept)
+        rec = carried.setdefault(moves[n], {"fields": {}, "flags": {}, "fingerprint": new["fingerprint"],
+                                            "carried_from": []})
+        rec["fields"].update(kept)
+        rec["carried_from"].append(f"{stem}:{n}")
+        rec["edited_at"] = by_index[n]["edited_at"] or o.get("edited_at")  # the latest edit of the row
+        if by_index[n]["flag_verified"] and agrees:
+            rec["flags"]["verified"] = True
+        if by_index[n]["flag_needs_review"]:
+            rec["flags"]["needs_review"] = True
+        if o.get("edit_history"):
+            rec.setdefault("edit_history", []).extend(o["edit_history"])
     known = {r[0] for r in conn.execute("SELECT pand_id FROM buildings")}
     lost = {r["pand_id"] for r in rows if r["pand_id"]} - known - set(payload["buildings"])
     if lost:
@@ -304,6 +374,8 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
 
     if not (json_backup / page_path.name).exists():
         shutil.copy2(page_path, json_backup / page_path.name)
+    if ov.exists() and not (json_backup / f"{stem}.overrides.json").exists():
+        shutil.copy2(ov, json_backup / f"{stem}.overrides.json")
     cols = [c[1] for c in conn.execute("PRAGMA table_info(entries)")]  # prod may lack a newer column
     before = {(norm(r["name"]), norm(r["initials"]), norm(r["address_number"])): r["person_id"]
               for r in current if r["person_id"]}
@@ -314,8 +386,10 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
                      (page_id,))
         conn.execute("DELETE FROM entries WHERE page_id = ?", (page_id,))
         for i, (r, e) in enumerate(zip(rows, boxes)):
+            rec = carried.get(i, {"flags": {}})
             r = {**r, "page_id": page_id, "entry_index": i, "stable_id": f"{stem}:{i}",
-                 "flag_verified": 0, "flag_needs_review": 0, "flag_bbox_unreliable": 0, "edited_at": None}
+                 "flag_verified": int("verified" in rec["flags"]), "flag_needs_review": int("needs_review" in rec["flags"]),
+                 "flag_bbox_unreliable": 0, "edited_at": rec.get("edited_at")}
             for k in ("entry_bbox", "name_bbox", "address_bbox", "word_ids", "name_word_ids", "address_word_ids"):
                 r[k] = None if e[k] is None else json.dumps(e[k], ensure_ascii=False)
             r["person_id"] = person_for(conn, r, page_id, before)
@@ -357,8 +431,18 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
     tmp = page_path.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(page, ensure_ascii=False, indent=2), encoding="utf-8")
     tmp.replace(page_path)
+    note = ""
+    if moves:  # the site lays the overrides file over the page by entry number
+        tmp = ov.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps({f"{stem}:{i}": carried[i] for i in sorted(carried)}, ensure_ascii=False, indent=2),
+                       encoding="utf-8")
+        tmp.replace(ov)
+        note = (f"; {len(moves)} hand edits: {sum(len(c['carried_from']) for c in carried.values())} moved to "
+                f"{len(carried)} entries ({sum('verified' in c['flags'] for c in carried.values())} verified), "
+                f"{unread} edited fields left to the reading, {sum(v is None for v in moves.values())} dropped")
     return (f"page {stem}: {len(current)} -> {len(rows)} entries, {sum(1 for r in rows if r['pand_id'])} linked, "
-            f"{len(persons - {None})} persons touched, {gone} empty persons removed, {len(pands)} buildings recounted")
+            f"{len(persons - {None})} persons touched, {gone} empty persons removed, {len(pands)} buildings recounted"
+            + note)
 
 
 def apply(db_path: str, json_dir: str, overrides_dir: str, tag: str, *payloads: str) -> None:

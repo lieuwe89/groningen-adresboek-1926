@@ -1,0 +1,144 @@
+# Page 0682 (printed p. 678), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	190-725,725-1256,1256-1827
+X	1-14,685-694	page number, header, footer
+S		Hoendiep	Hoendiep
+@	1
+E	15	16-18	59	D.	Kersaan	Voerman.
+E	29	30-32	61	H.	Hovenkamp	Werkman.
+S	45	Hoendiepskade	Hoendiepskade
+L	51-53,67-69	Loopt van Westerhaven tot Hoendiep Z.Z.
+E		83-85	1	H.	Minholts	Brugw.
+E	93	94-97	2a	P. J.	Raven	Bureauchef.
+E	107	108-109	2		Rozema				Wed.
+E		120-121	2	J.	Krythe
+E	127	128-131	3	C. v. d.	Wal
+E	139	140-142,153-154	3a	F.	Bregman	Vice-Consul Noorwegen, Handelsagent.
+E	161	162-164,170	4	H.	Oostinga	Timmerman-Aannemer.
+E		180-183	4	A.	Wieringa	Huisj.			Mej.
+E	190	191-193	5	A.	Dronrijp	Magazijnkn.
+E	197	198-201	5a	J. C.	Boetes				Wed.
+E		207-209	5a	S.	Noordhoff				Wed.
+E	220	216-219	6	U. J. v.	Lessen
+E	231	232-233	7	E.	IJpma
+E		237-239	8	J.	Groenman				Mej.
+E		242-245	8	H.	Hommes	Huisj.			Mej.
+E	252	253-255	9	G.	Benes				Wed.
+E		263-265	9	H. A.	Benes
+E	272	273-275,289	10	M. v.	Amerongen	Pettenfabrikant.
+E	291	292-294	10a	A.	Dwinger	Handelsagent.
+E	305	306-309	10b	K. H.	Holthuis	Architect
+E	320	321-323,335	11	H.	Zondervan	Leeraar R.H.B.S.
+E		338-341	11	R.	Zondervan	Phil. Stud.
+E	351	352-355	12	B. J.	Ploeger	Drukker.
+E		367-368,373-376	12		Drukkerij,,De Volharding" Fa. Ploeger en Bijlstra			org
+E	387	388-393,405	13	Dames R. A. en M. H.	Visser
+E	410	411-414	14	S. J.	Kuipers	Voerman.
+E	426	427-429	15	E.	Broekema	Koetsier.
+E	439	440-443	15a	W. E.	Salomons				Wed.
+E	452	449-451	16	J. van	Dingen
+E	459	460-462	17	G.	Lutgert	Werkman.
+E	480	471-474	18	K. W.	Hoekzema	Agenturen.
+E		486-489	18	W. de	Boer				Mej.
+E	497	498-500	19	W.	Poelstra	Bakkerskn.
+E	509	510-513	20	J. D.	Speckman	Stucad.
+E		525-527	20	A.	Bansma				Mej.
+E	543	538-542	21	I. v. d.	Wal	Suikerw.
+E	555	556-558	22	J.	Veenma				Wed.
+E	568	569-571	22a	H.	Meeske	Bakker.
+E	578	574-575	23	H.	Bruins
+E	587	588-591,599-602,612	24		Kantoor en Pakhuis van N.V. P. R. Roelfsema's Oliefabr			org
+E	620	621-628,630	25	Ch.	Roelfsema	Dir. N.V. P. R. Roelfsema's Oliefabriek.
+E	632	633-637,645-648	26		Kant. en Pakh. N.V. Meelfabr. der Nederl. Bakkerij			org
+E	660	656-659,666-669,684	27	C. W.	Ninteman	Agentschap Ned. Meelfabr. en Graanhandel.
+@	2
+E	19	20-23,33-34	28		Pakhuis W. S. Kuiper, In Kolonialewaren			org
+E	38	39-41	28a	De	Haan				Mevr.
+E	46	47-50	29		Pakhuis van T. Meijer			org
+E	54	55-57	29a	T.	Meijer	Graanhand.
+E	63	64-66,75-78	30		Mij. „De Consument". Detail-verk. v. Boter, enz			org
+E	86	87-89	30a	J.	Reijntjes				Wed.
+E	98	99-102,110-113,122	31		Kantoor en Pakhuis J. Andriessen, Vet- en eierenhandel			org
+E	133	132	32		Goederenloods			org
+E	143	144-148,155-158,165	32a	H. R.	Faber	Adj. Directeur Land en Stoomboot Maatschappij.
+E	171	172-175	32b	H. de	Koe				Mej.
+E		184-187	32b	A. M.	Brandts				Mej.
+S	210-211	Hoendiep Z.Z	Hoendiep
+L	227-230	Loopt vanaf Eendrachtskade ZZ.
+E		256-258	2	J.	Bruining	Hellingkn.
+E	266	267-268,276-277,284-288	4-6		Comm. vennootschap Scheepswerf, machinefabriek v/h. Botje, Ensing en Co.			org
+E	295	296-299	8	J. de	Wit	Werkmeester.
+E	310	311-314,324-325	10		Kant. firma Botje Ensing en Co.			org
+E	334	331-333	12	J.	Oosterbeek	Voerman.
+E	342	343-346,356-358	14		Houtstek firma Schrage en v. d. Goot			org
+E	363	364-366	16	J.	Tuininga	Meesterkn.
+E	377	378-381,394-396	18		Kant. Fa. Schrage en v. d. Goot			org
+E	401	402-404,415-419	20		Zagerij. Houthandel van Schrage en v. d. Goot			org
+E	430	431-435,444-445,453	22	J. v.	Doormaal	Dir. Coöp. Friesch-Gron. Beetwortel Suikerfabriek.
+E	463	464-466	24	H. van	Dijk
+E	475	476-479	26		Pakhuis A. N. Smit			org
+E	494	490-493	28	A. N.	Smit	Olieslager.
+E	501	502-503	30	H.	Wedema
+E	514	515-518	32	W. v.	Gils	Werkman.
+E	533	528-532	34	A. v.	Gaans Sr.	Werkman.
+E	544	545-548	36	H.	Jaspers	Nachtw. fabr.
+E	559	560-562,572-573	38		Coöp. Friesch-Gron. Beetwortel Suikerfabriek			org
+E	580	579	40		Kantoren			org
+E	594	592-593,603-604	42		Machinegebouw, Watersch. „De Verzekering.”			org
+E	607	608-611	44	R.	Veen	Mach. Stoomgem.
+S	629	Hulpwoningen	Hulpwoningen
+E		638-640		J.	Gelens	Machinist.
+E		649-652		D. van	Gaans	Werkman.
+E		661-665		A. v.	Gaans Jr.	Werkm.
+E		670-673		Jac. van	Tilborg	Werkm.
+E		676-679		M. van	Tilborg	Werkman.
+@	3
+S	24-28	Dr. C. Hofstede de Grootkade	Dr. C. Hofstede de Grootkade
+L	35-37,42-44	Loopt van Westersingel tot Friesche Straatweg.
+E		58-62	1	J. C. A.	Boers				Wed.	12
+E		70-74	1	C. R.	Boers	Onderw.			Mej.	13
+E		79-82	1	D. M.	Breukelaar				Mr.	14
+E		90-92	1	T.	Aldershoff				Wed.	15
+E	103	104-106	1a	W.	Swama				Wed.	16
+E	114	115-119,123-126	2	E. L. v. d.	Veen	Schilder b. d. Gem.				17
+E	134	135-138	2a	A. C.	Smit	Boekhouder.				18
+E		149-152	2a	K. H.	Huizinga				Wed.	19
+E	159	160	13		Zeevaartschool			org		20,124
+E	166	167-169	14	J. H.	Wolters					21
+E	179	176-178,188-189	15	D.	Alberts	Beambte Ned. Bank.				22,23
+E	194	195-196,202-206	16	D.	Veersema	Leeraar R. H. B. S.				24
+E	212	213-215	17	E.	Mulder	Verpleger.				25
+E	221	222-226	17a	D. van der	Zee	Ing.				26
+E	234	235-236,240-241	18-18c		Pakh. Coöp „De Toekomst."			org		27,126
+E	246	247-251	18a	J.	Nanninga	Hoofd e. sch.				28
+E	259	260-262,269-271	18b	H. G.	Groenhof	Hoofd e. sch.				29,125
+E	283	278-282,290	26	G. F.	Rasker	Exp. bur. „Veritas."
+E	300	301-304,315-319	27	H. C.	Germs	Leer. R. H. B. S.			Dr.	65
+E	326	327-330,336-337	28	P. A.	Okken	Leeraar Gymnasium.			Dr.	66
+E	347	348-350	29	P.	Wigboldus				Wed.	68
+E	359	360-362	29a	G.	Heslinga Oostinga					69
+E	369	370-372,382-386	30	J. H.	Eisses	Leer. G. H. B. S.				70
+E	397	398-400	31	B.	Loning	Onderw.				72
+E		406-409	31	A. B.	Korenstra				Wed.	73
+E	420	421-425,436-438,446-448	32	P. J. W.	Switters	Dir. N.V. Bouwmaterialen, v/h. Switters en Co.				74
+E	458	454-457,467-470	33	P. . van	Dorsser	Acc. b/d. Gem. Bel.				75
+E	481	482-485,495-496	34	H. J.	Bartelings jr	Dir. Zeevaartschool.				67,76
+E	504	505-508	35	E. v.	Veen	Bouwkundige.				77
+E	519	520-524	36	A.	Posthumus	H. e. Sch.				78
+E	534	535-537	37	G.	Piekema	Onderw.				80,83
+E	549	550-554	38	F.	Falkema	H. e. Sch.				82,85
+E	563	564-567,576-577	39	G. M.	Reijntjes	Leeraar R.H.B.S.			Dr.	86
+E	581	582-586	40	A.	Jongsma	Hoofd e. Sch.				87
+E	598	595-597,605-606	41	W. v.	Wettum	Leeraar R.H.B.S.				89
+E	619	613-618	42	H. v.	Dijk	Hoofd e. Sch.				90
+S	631	Hofstraat	Hofstraat
+L	641-644,653-655	Loopt van O. Ebbingestraat, tot St. Walburgstraat.
+E	674	675	3		Pakhuis			org
+E	680	681-683	3a	J.	Pels	Winkelbed.

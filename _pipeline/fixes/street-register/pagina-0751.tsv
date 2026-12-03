@@ -1,0 +1,157 @@
+# Page 0751 (printed p. 747), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	97-631,631-1155,1155-1723
+X	1-14,628-635	page number, header, footer
+S		Popkenstraat	Popkenstraat
+@	1
+E	25	22-24,36	2		Meubelm. werkpl. v. Benniks			org
+E		45-47	4	H.	Zumkehr	Fruitkoopman.
+E	59	56-58	6	J.	Amelsberg	Muzikant.
+E	71	68-70,77	8	H. de	Graaf	Dakpannenfabr.
+S	91	Poststraat	Poststraat
+L	103-106,112-113	Loopt van O. Boteringestraat tot Academieplein.
+E		124-127,142	1	M. E.	Lieftinck—Beekhuis				Wed.
+E		147-151	1	G. van de	Siepkamp				Mej.
+E	158	159-160,166	3-5		N.V. Noordhoff's Uitgevers-Maatschappij			org
+E		177-179	3-5	K.	Woltjer	Huisbew.	Huisbewaarder			9
+E		189-192	7	A.	Kwint	Ondw.es.			Mej.
+E		200-202	7	J.	Kwint				Mej.
+E		210-214,223-226	7		Hesse en Co.	Agenten in Hout, Granen en Assur.		org
+E	232	233-236,247	11		J. B. Wolters' Uitgevers-Maatschappij			org
+E	260	261-263,273	2	J.	Wind-Springelkamp				Wed.
+E		283-287,292	2	H. E.	Glas	Dames-Confectie.			Mej.
+E		305-307	2	K.	Everards	Steenhouwer.
+E	313	314-316,320-322	4		Stucad.werkpl. van Firma Geerdes en Co.			org
+E	323	324-327	4a	G. H.	Hesling	Stucadoor.
+E	336	337-339	6		Biol. Arch. Instituut			org
+E		345-349,354-357	8	A. J. van der	Nap	Kassier en in Effecten.
+E	368	369	10		Spaarkas			org
+E	378	379-381	10a	L.	Jansing	Koster.
+S	393	Pottebakkersrijge	Pottebakkersrijge
+L	407-409,414-415	Loopt van A-straat tot Westerkade.
+E	429	430-432	2	E.	Swabedissen	Banketb.
+E	436	437-439	3	J.	Stienstra	Groentenh.
+E	448-449	450-452,460	4-4a	H.	Timmer H.Tzn.	Vleeschh.
+E		469-471	4-4a	H.	Bakker	Slagersbed.
+E	482	478-480	5	H.	Pieters	Meubelmag.
+N	488	5a
+E	503	498-501	6	W. D.	Lüschen	Stucad.
+E	510	511-513	6a	J.	Wiersema	Schilder
+E	521	522-525	7		Werkpl. van A. Hensen			org
+E	534	535-538,546	7a	A.	Hensen	Rijtuig- en Autobekl.
+E		556-559,567	8		Hoofdagentsch. Z. Holl. Bierbrouwerij			org
+E	575	576-578,583-586	8a	J M.	Bakker	Hoofdagent Z. H. B.
+E	595	596-599	9	B.	Bolmeijer	Gem. Ambt.
+E	608	609-611,614	9a	H.	Bolmeijer	Modiste.			Mej.
+E	624	625-627	9¹	H.	Deekens	Smidskn.
+@	2
+E	21	17-19	10	J.	Bolmeijer	Barbier.
+E	35	30-33,42-44	11		Fokkinga & Wiersema	Koffie en Theehandel.		org	Fa.
+E		53-55	11	M.	Vriend				Mej.
+E		63-67	11	J. H. H.	Eggink				Mej.
+E	73	74-76	12	W.	Wolters	Kruidenier.
+E	83	81-82,88-90	13	W.	Wolthoorn	Café en Veerhuis.
+E	95	96-98	13a	T.	Jellema	Handelsr.
+E	108	109-111,115	14	G.	Wieringa	Dekkleeden.		org	Firma
+E	120	121-123,132-134	5-16	L.	Stienstra	Loodgieter, Gasfitter en Electricien.
+E	143	144-146,153-154	15a	S.	Stienstra	Timmerman en Aannemer.
+E	162	163-165	16a	J.	Stienstra				Wed.
+E	172	173-175	16¹		Werkplaats L. Stienstra			org
+E	180	181-183	16²		Werkplaats R. Bossina			org
+N	194	17
+E	203	204-206	17a	J.	Raker				Wed.
+E		215-218	17a	B.	Raker	Onderw.			Mej.
+E	231	228-230	18	J.	Holscher				Mej.
+E	240	241-245	18a	A. E. v. d.	Form
+E	252	248-251,255	19		Magaz. Mij. v. Laagspanningsnetten			org
+E	268	264-267,274-276,288	20	G. H.	Nijmeijer	Kruidenier, Comestibles, Vleeschw. en Electricien.
+E	298	294-297	21	R.	Bossina	Winkel., Verfw.
+S	317	Praediniussingel	Praediniussingel
+L	328-330,334-335	Loopt van Emmaplein tot Museumbrug.
+E		362-367,370-372,382	1	G. W. H. Baron van	Imhoff	Direct. A'damsche Bank.			Mr.
+E	386	387-388	3	R.	Doyes
+E	394	395-398	3a	F. D.	Bruins	Houtagent.
+E		401-406,413	3a	F. D.	Bruins & Co.	Houtagenten.		org	Fa.
+E		419-422	3a	E. M.	Bruins				Mej.
+E	425	426-428,435	5	Jurriën	Veldkamp	Suikerwerkenfabrikant.
+E	441	442-445	7	J.	Brouwer				Mevr. Wed.
+E	457	458-459	9	R.	Koppius
+E	463	464-468	9a	G. v.	Veen				Mevr. Wed.
+E	481	475-477	11	S. P.	Bolhuis
+E	485	486-487	11a		Boerma				Dames
+E	493	494-497	13	P.	Vogelenzang	Arts.			Dr.
+E	509	506-508	15	E.	Polak	Puddingfabr.
+E	520	518-519	17	E.	Kolk
+E	533	529-532	19	D. M. van	Assen
+E		542-545	19	E.	Lang	Huisjuffr.			Mej.
+E	555	551-554	21	S. J.	Rengers	Tandarts.
+E		565-566	21	E.	Rengers
+E		571-573	21	Jl.	Rengers				Mej.
+E	587	581-582	23		Praedinius Kliniek			org
+E		591-594	23	J.	Evenhuis	Direct.			Mej.
+E		603-607	23	M. de	Jong	Direct.			Mej.
+E		615-617	23	C.	Huisman				Zuster
+E		621-623	23	A.	Bolhuis				Zuster
+@	3
+X	416,440,453,502,526,539,547,560,588,600	23 FF 22 ** 25 39 59 21 23 33
+X	574	791 (noise)
+E	20	15-16	25	W.	Ubbens
+E	34	26-29	27	J.	Lindeboom				Prof. Dr.
+E	41	37-40	29	F. J.	Tjabbes				Mr.
+E	52	48-51	31	J. J.	Miedema				Ds.
+E		60-62,72	31	G.	Himminga— Wagenaar				Wed.
+E	80	78-79,84-87	33		Practijk-adres van A. A. Meijer, Huidarts			org
+E		92-94	33	A.	Sinning	Huisbew.
+E	107	99-102	35	A. A.	Meijer	Huidarts.
+N	114	37
+E	119	116-118	39	K. J.	Krijthe
+E		128-131	39	A.	Bekkers	Huisj.			Mej.
+E	135	136-141,152	39a	J. Simon van der	Aa	Hoogleeraar.			Mr.
+E	161	155-157	41	T.	Hoeksema	Tandarts.
+E	171	167-170,176	43	A. van	Veldhuizen	Hoogleeraar.			Dr.
+E	193	184-188	45	J. v. d.	Velde	Kinderarts.
+E		195-199,207-209	45	C. G. A. v. d.	Velde				Mevr. Wed.
+E	227	219-222	47	H. B.	Penterman				Wed.
+E		237-239,246	47	G.	Diepsmeer	Tandarts.			Mej.
+E		253-254	47	S.	Janssen
+E		256-259	47	J.	Nijhoff	Med. Stud.
+E		269-272	47	J.	Ellens	Tandarts.			Mej.
+E	277	278-282	49	J.	Kunst Kzn.	Dir. Lijstenfab
+E	293	289-291,299-304	51	Joh.	Kloosterhuis Joh.zn.	Vert. v/d. Fa. Sluis & Groot.
+E	308	309-312,318-319	53	J. J.	Swaagman Lzn.	Electro-Technisch Bureau.
+E	333	331-332	55	J.	Timmerman
+E	344	340-343	57	J. J.	Nieboer	Handelsag.
+E	353	350-352	59		Museum van Oudheden			org
+E		358-361	59	J. P.	Ningen	Concierge.
+E	373	374-377	2	S. de	Swaan	Koopman.
+E	383	384-385	4-6		Diaconessenh. Ziekenverpl			org
+E		389-392,399-400	4-6	H. G.	Tavenier	Plaatsverv. Directr.			Zuster
+E		410-412	4-6	M. E.	Balk				„
+E		417-418	4-6	G.	Hoekzema				„
+E		423-424	4-6	A.	Wold				„
+E		433-434	4-6	R.	Ploeg				„
+E		446-447	4-6	A.	Pepping				„
+E		454-456	4-6	A. de	Leeuw				„
+E		461-462	4-6	H.	Zeldenrust				„
+E		472-474	4-6	A.	Amelsbe rg				„
+E		483-484	4-6	F.	Fens				„
+E		489-492	4-6	J. van der	Horst				„
+E		504-505	4-6	M.	Huizenga				„
+E		514-517	4-6	A. G. ten	Hof				„
+E		527-528	4-6	F.	Noorman				„
+E		540-541	4-6	A.	Hoogeveen				„
+E		548-550	4-6	J. de	Wijk				„
+E		561-564	4-6	J. v. d.	Werf				„
+E		568-570	4-6	G. J.	Vonk				„
+E		579-580	4-6	G.	Wijnia				„
+E		589-590	4-6	H.	Ram				„
+E		601-602	4-6	F.	Hoff				„
+E		612-613	4-6	M.	Bijl				„
+E		618-620	4-6	A. ten	Hof				„

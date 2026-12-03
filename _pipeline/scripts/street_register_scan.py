@@ -402,7 +402,9 @@ def align(json_dir: str, work_dir: str, tsv_dir: str, db_path: str, csv_path: st
                  "# @  column (1-3)",
                  "# S  heading word ids \t heading as printed \t street_expanded \t street to borrow a street-level point from",
                  "# E  number word ids \t text word ids \t number \t initials \t name \t occupation \t "
-                 "occupation_expanded (empty = glossary) \t org \t name_prefix",
+                 "occupation_expanded (empty = glossary) \t org \t name_prefix \t old entry numbers whose hand edits "
+                 "this row takes over",
+                 "# D  old entry numbers \t why no row takes over their hand edits",
                  "# L  word ids \t the 'Loopt van ... tot ...' line under a heading",
                  "# N  word ids \t a house number printed without a resident",
                  "# X  word ids \t page header, footer, advertisement, OCR noise",
