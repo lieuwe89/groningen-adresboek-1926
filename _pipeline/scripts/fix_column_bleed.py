@@ -50,6 +50,18 @@ def bbox(ids: list[str], words: dict, line_y: dict | None) -> list[int] | None:
             max(w["bbox"][2] for w in ws), max(y[1] for y in lines)]
 
 
+def too_big(b: list[int] | None, section: str, width: int, height: int) -> bool:
+    """The size check: higher than 5% of the page, or wider than a column."""
+    return bool(b) and (b[3] - b[1] > 0.05 * height or b[2] - b[0] > (0.4 if section == "street_register" else 0.55) * width)
+
+
+def is_ad(entry: dict, words: dict, word_height: float) -> bool:
+    """An advertisement: name in capitals or type well over body size. Its box is rightly big."""
+    # half the words, not one: a timetable or a name row under a big heading has one big word too (pages 0033, 0040, 0224)
+    sizes = [words[w]["bbox"][3] - words[w]["bbox"][1] > AD_TYPE * word_height for w in entry.get("word_ids") or [] if w in words]
+    return _name_in_capitals(entry) or (bool(sizes) and 2 * sum(sizes) >= len(sizes))
+
+
 def page_entries(page: dict) -> list[dict]:
     """Same order as json_export._collect_entries_for_index -> stable_id."""
     section = page.get("section")
@@ -87,16 +99,28 @@ def fix_page(page: dict, fields: list[dict] | None = None) -> list[tuple[int, di
         # Not drop_other_column_words: it ran on 2026-11-28, and on pages read again since
         # it drops continuation lines (an OCR line across two columns starts in the wrong one).
         drop_far_lines(entry, words, width, word_height, NAME_COLUMN_WINDOW if section == "name_register" else None)
-    moved = set()
+    height = page["dimensions"]["height"]
+    fields = fields or [{}] * len(entries)
+    big = [too_big(bbox(e.get("word_ids") or [], words, line_y), section, width, height)
+           and not is_ad(e, words, word_height) for e in entries]
     # street register: OCR lines run over two columns; institutional: ids shifted by a few words.
     # Old words there would drag the neighbour in.
-    moved = reanchor_page(entries, words, word_height, fields or [{}] * len(entries),
-                          section not in ("street_register", "institutional"), section == "institutional")
-    height = page["dimensions"]["height"]
-    for idx in moved:  # a found place must not give a box the size check flags
-        b = bbox(entries[idx]["word_ids"], words, None)
-        if b and (b[3] - b[1] > 0.05 * height or b[2] - b[0] > (0.4 if section == "street_register" else 0.55) * width):
+    moved = reanchor_page(entries, words, word_height, fields,
+                          section not in ("street_register", "institutional"), section == "institutional", big)
+    for idx in list(moved):  # a found place must not give a box the size check flags
+        if too_big(bbox(entries[idx]["word_ids"], words, None), section, width, height):
             entries[idx].update({f: list(olds[idx][f]) for f in ID_TO_BBOX})
+            moved.discard(idx)
+    for idx, entry in enumerate(entries):  # oversized, on someone else's text, nowhere to go: no box beats a wrong one
+        if (idx not in moved and too_big(bbox(entry.get("word_ids") or [], words, line_y), section, width, height)
+                and not is_ad(entry, words, word_height) and names_match({**entry, **fields[idx]}, words) is False):
+            entry.update({f: [] for f in ID_TO_BBOX})
+    for idx in moved:  # words a moved entry took leave an oversized box (its own name kept) that also held them
+        took = set(entries[idx]["word_ids"])
+        for j, other in enumerate(entries):
+            if j != idx and big[j] and took & set(other.get("word_ids") or []):
+                for f in ID_TO_BBOX:
+                    other[f] = [w for w in other.get(f) or [] if w not in took]
     for idx, (entry, old) in enumerate(zip(entries, olds)):
         changed_fields = [f for f in ID_TO_BBOX if (entry.get(f) or []) != old[f]]
         for f in changed_fields:
@@ -107,7 +131,7 @@ def fix_page(page: dict, fields: list[dict] | None = None) -> list[tuple[int, di
 
 
 def reanchor_page(entries: list[dict], words: dict, word_height: float, fields: list[dict], merge_old: bool,
-                  institutional: bool = False) -> set[int]:
+                  institutional: bool = False, big: list[bool] | None = None) -> set[int]:
     """Move entries whose words do not spell their name to the one place on the page that does.
     Returns the indexes moved."""
     shown = [{**e, **f} for e, f in zip(entries, fields)]
@@ -116,14 +140,16 @@ def reanchor_page(entries: list[dict], words: dict, word_height: float, fields: 
     # and must not keep their words from them.
     def blown_up(e: dict) -> bool:
         ws = [words[w] for w in e.get("word_ids") or [] if w in words]
+        # all words, not half: an advert mixes type sizes, and half would shrink BURMANN's to one word
         return (len({w["line_id"] for w in ws}) >= BLOWN_UP and not _name_in_capitals(e)
                 and all(w["bbox"][3] - w["bbox"][1] <= AD_TYPE * word_height for w in ws))  # an advertisement is big
     # institutional: a paragraph (a board, a charity's purpose) is rightly five lines or more
     blown = [blown_up(e) and not institutional for e in shown]
     ok = [False if b and good else good for good, b in zip(ok, blown)]
-    taken = {w for e, good in zip(entries, ok) if good is not False for w in e.get("word_ids") or []}
+    big = big or [False] * len(entries)  # an oversized box holds no words: it ran over its neighbours
+    taken = {w for e, good, b in zip(entries, ok, big) if good is not False and not b for w in e.get("word_ids") or []}
     rows = rows_of(words, word_height)
-    picks = {i: pick(e, rows, word_height, taken, merge_old and not blown[i])
+    picks = {i: pick(e, rows, word_height, taken, merge_old and not blown[i] and not big[i])
              for i, (e, good) in enumerate(zip(shown, ok)) if good is False}
     claims: dict[str, int] = {}
     for got in picks.values():
