@@ -53,6 +53,16 @@ class PlaceTest(unittest.TestCase):
         self.assertEqual(got, [(650, 2, 300), (650, 1, 100), (650, 0, 700)])
 
 
+class ReadingTest(unittest.TestCase):
+    def test_entry_takes_the_heading_above_it(self):
+        text = ("# head\n!\tcolumns\t1-2\nS\t\tBleekerstraat (Nieuwe)\tNieuwe Blekerstraat\n@\t1\n"
+                "E\t24\t25-27\t11a\tC.\tPostema\tSchilder.\nN\t159\t19\nU\t1-2\tBoersma, Med.\n"
+                "S\t20\tBoumanstraat\nE\t\t3\t2\tJ. v. d.\tBerg\n")
+        self.assertEqual(list(fix.reading_rows(text)),
+                         [("postema", 11, ("Bleekerstraat (Nieuwe)", "Nieuwe Blekerstraat")),
+                          ("berg", 2, ("Boumanstraat", "Boumanstraat"))])
+
+
 class ApplyTest(unittest.TestCase):
     def test_guard_keeps_a_changed_entry(self):
         import json

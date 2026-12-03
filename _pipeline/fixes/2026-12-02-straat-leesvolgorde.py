@@ -17,6 +17,14 @@ the entries placed by their neighbours only (between two placed entries of one
 street) about 7% stood in another street on the scan. Those are written to the
 report as "flagged" and not changed.
 
+Since 2026-12-03 most pages are replaced by a scan reading
+(street_register_page.py); there the street is the scan's heading and stays, and
+an entry can only gain a pand. The pages that script must skip because somebody
+edited them have a reading too (street-register/blocked/pagina-NNNN.tsv). On
+those an entry takes the street of the one heading under which the reading has
+its surname at its house number; the name register is the fallback. A street an
+admin edited stays.
+
   build:  2026-12-02-straat-leesvolgorde.py build <db.sqlite> <buildings.geojson> <json_dir> <payload.json> <report.tsv>
           run against a copy of the DB you will apply to
   apply:  2026-12-02-straat-leesvolgorde.py apply <target.sqlite> <payload.json>
@@ -44,6 +52,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 BOOK = "1769_19525-1926_"
+TWIN = ("twin", "twin-multi", "twin+heading")  # classes of place() that are applied
+READINGS = HERE / "street-register" / "blocked"  # scan readings of the pages street_register_page.py must skip
 FIRST, LAST = 608, 801  # the register itself; 0606, 0607 and 0649 carry the section but are other pages
 GUARD = ("name", "address_street", "address_number", "edited_at", "pand_id")
 LOC = ("lat", "lng", "geocode_score", "geocode_type", "geocode_matched", "geocode_flags", "pand_id")
@@ -116,6 +126,18 @@ def reading_order(rows: list[dict], page: dict, num: int, heading_key=None) -> l
         if key and box:
             out.append({"pos": pos(box, 1), "heading": key})
     return out
+
+
+def reading_rows(text: str):
+    """(surname, house number, (heading, heading expanded)) per entry of a pagina-NNNN.tsv; its format is in its head.
+    Not street_register_page.read_tsv: that stops at a row nobody resolved yet (U), and those pages have them."""
+    heading = None
+    for row in csv.reader(text.splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE):
+        row += [""] * 6
+        if row[0] == "S":
+            heading = (row[2], row[3] or row[2])
+        elif row[0] == "E" and heading and number(row[3]) and surname(row[5]):
+            yield surname(row[5]), number(row[3])[0], heading
 
 
 def place(seq: list[dict], twins: dict) -> None:
@@ -192,6 +214,7 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
         return key if key in expanded else None  # a street of the name register; not the advertisement line
 
     seq, printed, scan_read = [], defaultdict(Counter), set()
+    scan = defaultdict(set)  # (stem, surname, house number) -> headings (printed, expanded) of a page not replaced yet
     for num in range(FIRST, LAST + 1):
         stem = f"{BOOK}{num:04d}"
         path = Path(json_dir) / f"{stem}.json"
@@ -203,6 +226,10 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
             if "_last_street_reading_order" in page:  # written by street_register_page.py: streets are the scan's headings
                 scan_read.add(stem)
             seq += reading_order(rows, page, num, heading_key)
+        tsv = READINGS / f"pagina-{num:04d}.tsv"
+        if stem not in scan_read and tsv.exists():
+            for sid, n, heading in reading_rows(tsv.read_text(encoding="utf-8")):
+                scan[(stem, sid, n)].add(heading)
         for r in rows:
             if r["pand_id"] and r["address_street"]:
                 printed[skey(r["address_street"], r["address_street_expanded"])][r["address_street"]] += 1
@@ -235,18 +262,28 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
         own = skey(r["address_street"], r["address_street_expanded"]) if r["address_street"] else ""
         state = "linked" if r["pand_id"] else ("no number" if not it["n"] else "street" if own else "no street")
         new, source = None, ""
-        if state in ("street", "no street") and key and cls in ("twin", "twin-multi", "twin+heading"):
+        heading = scan.get((r["stem"], surname(r["name"]), it["n"][0])) if state in ("street", "no street") else None
+        if heading and len(heading) == 1:
+            heading = next(iter(heading))
+            cls = "scan" if cls not in TWIN else "scan+twin" if key == skey(*heading) else "scan, twin differs"
+            key = skey(*heading)
+        else:
+            heading = None
+        if state in ("street", "no street") and key and (heading or cls in TWIN):
             if own and own != key and r["stem"] in scan_read:
                 cls = "street from the scan stays"  # e.g. heading Noorderbinnensingel, name register "Binnensingel"
-            elif own and own != key and family(own, key):
+            elif own and own != key and r["edited_at"]:
+                cls = "edited street stays"
+            elif not heading and own and own != key and family(own, key):
                 cls = "own-street-family"  # e.g. own Verlengde X, twin X: the entry's own street stays
-            elif not (expanded_streets(key) & bag_streets or ENDINGS.search(key) and sum(expanded[key].values()) >= 3):
+            elif not heading and not (expanded_streets(key) & bag_streets
+                                      or ENDINGS.search(key) and sum(expanded[key].values()) >= 3):
                 cls = "street name unclear"
             else:
-                street = expanded[key].most_common(1)[0][0]
+                street = heading[1] if heading else expanded[key].most_common(1)[0][0]
                 new = dict(r)
                 if own != key:
-                    new["address_street"] = printed[key].most_common(1)[0][0] if printed[key] else street
+                    new["address_street"] = heading[0] if heading else printed[key].most_common(1)[0][0] if printed[key] else street
                     new["address_street_expanded"] = street
                 new["address_full"] = f"{new['address_street_expanded'] or street} {r['address_number'].strip()}"
                 new["address_full_normalized"] = re.sub(r"\s+", " ", new["address_full"].lower()).strip()
@@ -272,6 +309,8 @@ def build(db_path: str, geojson_path: str, json_dir: str, payload_path: str, rep
                         buildings.setdefault(loc["pand_id"], building(loc["pand_id"]))
                 elif own == key:
                     new, cls = None, "street right, no pand"
+                else:  # the point it had belongs to the street it had
+                    new.update(dict.fromkeys(LOC[:5]))
                 if new:
                     new["searchable_text"] = searchable_text(new)
                     cols = [c for c in new if c != "stem" and new[c] != r[c]]
