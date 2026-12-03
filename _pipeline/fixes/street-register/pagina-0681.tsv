@@ -1,0 +1,154 @@
+# Page 0681 (printed p. 677), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	97-622,622-1146,1146-1727
+X	1-14,686-693	page number, header, footer
+S		Herman Colleniusstraat	Herman Colleniusstraat
+@	1
+E	26	22-25	8	R.	Borkhuis	Leerares.			Mej.
+E		32-34	8	M.	Borkhuis				Mej.
+E	47	44-46	40	G.	Hooghoudt	Brandst.h.			
+E		54-57,66	40	S. B.	Hooghoudt	Phil. Student.			
+E	81	75-80,90-91	42	P. J. H. C.	Herten	Distr. Comdt. Rijks-Veldw.			
+E	98	94-97	44	K. J.	Kalt				Wed.
+E	110	105-108	46	M. v.	Schouwen				Mevr.
+E	117	112-116	48	A. J.	Meihuizen v. Hullen				
+E	125	122-124	50	J.	Hendriks				Wed.
+E		133-136	50	H. S.	Hendriks				Mej.
+E	143	139-142	52	J. A.	Steenmeijer	Photogr.			
+E	156	151-155	54	I. C. van	Hoeve				Ds.
+E	169	164-168	56	L.	Mees Pzn.	Huish. Art.			
+E	181	177-180	58	R. E.	Wigboldus	Bouwmat.			
+N	189	60
+E	206	201-205	62	J. H.	Glas	in Granen.			
+E	218	213-217,226	64	I. H.	Gosses	Hoogleeraar.			Prof. Dr.
+E	238	233-237,246	66	J.	Kooper	Hoofd-Ing. b. d. Waterstaat.			
+E	260	256-259,268-271,281-282	68	L. J. van	Slogteren	Corresp. v. d. Levensverz. Mij. N.O.G.			
+E	298	293-297	70	J. G. ter	Laag				Mevr.
+E	308	304-307,319	72	T. L.	Mellema	Insp. Scheepvaart.			
+S	341-343	Hissink Janssenstraat (Jan)	Jan Hissink Janssenstraat
+L	352-356,363-365	Loopt van A. P. Fokkerstraat tot Gerbrand Bakkerstraat.
+E		378-380	1	A.	Visser	Groenteventer.			
+E	396	388-390	2	J.	Haan	Colporteur.			
+S	411	Hoekstraat	Hoekstraat
+L	424-428,436-437	Loopt van O. Kijk-in-'t Jatstraat tot Gasthuisstraatje.
+E		454-458	1		Werkpl. van Criens & Zn			org	
+E	473	474-477	3	H.	Raspe Jr.	Drukker.			
+E		486-490,499-501,509-510	7	J.	Landstra v.h. Jonkhoff	Schilders, Verfwaren, Vensterglas, enz.		org	Fa.
+E	520	521-524,534	7a	J. N. J.	Kostermans	Winkelbed.			
+E	547	546	9		Pakhuis			org	
+E	555	553-554,562-564	11		Electr. Meubelfabriek G. J. Barrée			org	
+E	579	576-578	13	G.	Poelman	Werkman.			
+E		587-589	13	H.	Huismans				Mej.
+E	600	601-606	15	B. F. v. d.	Heide	Loopkn.			
+E	613	614-616	19	G.	Boerma	Handelsr.			
+E	627	623-625	21	A.	Stinissen	Werkman.			
+E		635-637	21	W.	Lindeman	Werkman.			
+E	648	645-647	23	Th.	Weening	Caféhouder.			
+E	656	655	25		Pakhuis			org	
+E	670	667-669	27		Garage M. Stuivinga			org	
+E	677	678-682,685	29	M.	Koens	Leer. M. O. Boekhouden.			
+@	2
+E	21	20	31		Pakhuis			org	
+E	29	30-31,39-43	33		Meubelwerkpl. van Fa. Wed. S. E. Weinberg			org	
+E	52	53	35		Pakhuis			org	
+E	62	63-65	37	Chr.	Kestens	Kachelsmid.			
+E	74	71-73	39	G.	Hagenouw	Smidskn.			
+E	89	86-88	41	T.	Rozenberg	Stoomb.-Kap.			
+E	92	93	41¹		Pakhuis			org	
+E	109	99-104	43	J. J. v. d.	Molen	Timmerm.kn.			
+E	128	129-132	2	C. v.	Wolde	Huisschilder.			
+E	137	138	4		Pakhuis			org	
+E		148-150	6	J.	Weitering	Loodgieter.			
+E	160	161-163	6a	H.	Hoeksema	Meubelm.			
+E		174-176,186-188	8	L. van	Bolhuis	Timmerm. en Aann.			
+E	195	196-200,212	8a	L. J.	Rese	Behanger en Stoffeerder.			
+E	225	220-224,230-232,244-245	10	J.	Landstra v.h. Jonkhoff	Schilders, Verfwaren, Vensterglas, enz.		org	Fa.
+E	251	252-255	12	R. H.	Cazemier	Handelsr.			
+E	272	265-267	14	J.	Leidekker	Werkman.			
+E	283	277-280	14a	K. de	Haas				Wed.
+E	292	288-291	14¹	J. F.	Delgorge	Werkman.			
+E	300	301-303	14²	L.	Loonstra	Slagerskn.			
+E	318	315-317	16	H.	Dikboom	Werkman.			
+E	328	325-327	18	J.	Thie	Melkventer.			
+E	332	333-335	20	F.	Rozema	Loopkn.			
+E	348	344-347	22	J. W.	Schmidt	Bierh.kn.			
+E	357	358-360	22¹	J.	Huygens	Broodlooper.			
+E	371	366-369,374	24	H.	Deelman	Waschinrichting.			Wed.
+E	384	381-383	26	T.	Stronk	Voerman.			
+E		391-395	26	B. v. d.	Heide				Wed.
+E	405	402-404	28	O.	Folkers	Meubelmak.			
+E	407	408-410	28a	T.	Landman	Handelsr.			
+E	420	416-418,429-431	30	M.	Klune	Mineraalw.fabr., Likeurstokerij en Wijnh.			
+E	441	438-440	32	J.	Baalman	Werkman.			
+E	449	446-448	34	J.	Belle	Pakhuiskn.			
+E	459	460-462	34¹	R.	Luinge				Wed.
+E	468-469	470-472	34²	R.	Landstra	Werkm.			
+E	482	483-485	36	E.	Bosscher	Winkel.			
+E	494	495-497	38a	T.	Booisma	Voerm.kn.			
+E		506-508	38a	K.	Weber	Werkm.			
+E	525	515-519	40	H. v.	Laten	Werkvr.			Wed.
+E		530-533	40	E. van	Laten	Werkman.			
+E	545	540-544,552	44		Werkpl. van J. H. Vinkers, Meubelbekleeder			org	
+E	556	557-560	46	J. de	Wit	Werkman.			
+E	571	572-575	46a	H. de	Wit	Werkman.			
+E	582	583-586	46¹	J. de	Jong	Werkman.			
+E	596	597-599	46¹a	B.	Huizinga	Werkman.			
+E	617	610-612	48		Openbare Lagere School			org	
+E	626	619-622	50		Smederij v. E. Hagenouw			org	
+E		632-634	50	D.	Arends	Kleerm.kn.			
+E		642-644	50	G.	Wassing	Metselaar.			
+E	651	652-654	50a	D.	Hulsebos	Werkman.			
+E	663-664	665-666	50²	E.	Hagenouw				
+E		675-676,684	50²	J.	Koopmans	Groenteventer.			
+@	3
+E	15	16-19,27-28	52		N. V. Cartonnagefabr. v/h J. Groen			org	
+E	35	36-38	54	A.	Baving	Bierhalle.			
+E	48	49-51	54²	G.	Knapper	Werkman.			
+E	58	59-61	54³	P.	Smilde	Voermansknecht.			
+E	67	68-70	54a	H.	Beerda	Chauffeur.			
+E	82	83-85	56	D.	Stulp	Pakhuiskn.			
+S	111	Hoendiep	Hoendiep
+L	118-121,126-127	Loopt van Friesche Straatweg naar Hoogkerk.
+E	144	145-147,157-159	1	P.	Mensinga	Kruidenier, Gruttersw. en Gedistill.			
+E	170	171-173	1a	T.	Hagedoorn				Wed.
+E		182-185	1a	E. R. de	Vries				
+E	190	191-194	3		Pakhuis van P. Mensinga			org	
+E	207	208-211,219	5	J. van	Wijk	Scheepstimmermansknecht.			
+E	227	228-229	5a	K.	Ketel				
+E		239-243	5a	P. v. d.	Tuuk	Handelsr.			
+E	247	248-250	7	A.	Haan	Kleerm.kn.			
+E	261	262-264	7a	H.	Praamstra	Fabrieksarb.			
+E	273	274-276	9	J. A.	Bonninga				
+E	284	285-287,299	9a	P. J.	Kwant	Scheepstimmerm.kn.			
+E	309	310-314	11		N.V. J. Stoit Jr.	Fijnhouth.		org	
+E		320-324,329-331	11	K.	Ruzius	Dir. N. V. Stoit Jr., Fijnhouth.			
+E	336	337-340	13	J. v.	Zinderen	Groentenh.			
+E		349-351	13	P.	Timmermans	Handelsr.			
+E	370	361-362,372-373	15		Badhuis „Naäma" (F. Toren)			org	
+E		375-377,385-387	15	P. K.	Bronkema	Concierge en Bakkerskn.			
+E	397	398-401,406	15¹	J. v. d.	Riet	Suikerbakkerskn.			
+E	419	412-415,421-423	17	B. M. Th.	Brouwers	St.wasscherij „De Hoop".			
+E	432	433-435	19	J.	Brouwer	Werkman.			
+E	442	443-445	21	R.	Westerhof	Werkman.			
+E	450	451-453	23	K.	Pakes	Werkman.			
+E	463	464-467	25	J.	Lap	Werkvrouw.			Wed.
+E	481	478-480	27	J.	Lap	Werkman.			
+E	498	491-493	29	P.	Gorter	Koopman.			
+E	505	502-504	31	N.	Lubben	Werkman.			
+E	514	511-513	33	K.	Kamphuis	Wasscher.			
+E	529	526-528	35	K.	Reitsema	Werkman.			
+E	539	535-538	37	H. C.	Gazendam	Werkm.			
+E	551	548-550	39	J.	Wegeman	Wagenkn.			
+N	561	41
+E	570	565-569,580-581	43	M. D. van der	Ploeg	Wegwerker N.S.			
+E	590	591-595,607-609,618	45		Opslagplaats N. V. v.h. J. Groenhuis Jac.zn.	Kunstmeststoffen.		org	
+E	628	629-631	49	A.	Vijfschaft	Voermanskn.			
+E	638	639-641,649-650	51-53		Opslagpl. Firma J. Groenhuis Jac.zn.			org	
+E	657	658-662	55	D. v. d.	Molen	Grondw.			
+E	671	672-674,683	57		Bergplaats van Mees	Bouwmaterialen.		org	

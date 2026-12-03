@@ -1,0 +1,144 @@
+# Page 0672 (printed p. 668), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	233-768,768-1314,1314-1863
+X	1-14,680-689	page number, header, footer
+S		Heerestraat	Herestraat
+@	1
+X	430	-
+X	429,431	Kari Tode-Artik
+E	15	16-18,28-30	43	J.	Hiddema	Kantoor-, School- en Teekenbeh.			
+E	35	36-39	45	C. H.	Vroom	Manufacturen			
+E	45	46-49	45a	C. H.	Vroom	Koopman.			
+E	63	59-62,66	47		Maison Swarte	Dames- en Kinderkleedingmagazijn		org	
+E	80	77-79,86	49		Filiaal Sigarenm. Comp. Cadena			org	
+E		95-97	49	P.	Sikkema	Filiaalh.			
+E	100	101-104	51	E.	Doewes Azn.			org	Firma
+E		116-118,123-124	51	A.	Straatman	Hoedenmag. en Heerenmodeart.			
+E	135	136-140,147-148	53	P. van den	Brul	Heeren- en Kinderkleeding.			
+E	157	158-163,176-177	53a	H. N. en A. C. Ten	Horn				Dames
+E	188	189-191	53b	F.	Vegter	Bedrijfsl.			
+E	201	202-204	55a	J.	Zomerdijk	Bedrijfsl.			
+E	216	217-219,229	55-57		Peek en Cloppenburg	Heerenkleeding.		org	
+E	234	235-238	59	H. A.	Möhlmann	Manufact.			
+E		244-246,256	59		Möhlman & Ovelgönne	Manufacturen.		org	
+E	264	261-263,273	61		Maison J. Beenen	Lunchroom.		org	
+E	288	289-291	61a	L.	Lindeman				Wed.
+E		298-300	61a	A.	Molenaar	Kunstschild.			
+E		309-312	61a	B.	Holle	In Klokgarnit.			
+E		321-324	61a	H.	Hemmes	Med. Stud.			
+E		334-339	61a	J. M. v.	Voorn	Med. Stud.			
+E		344-347	61a	J.	Leegsma	Med. Stud.			
+E		356-357	61a	J.	Nieuwold	Bediende.			
+E	368	365-367,374-375	63	Ph.	Knorringa	Pelterijen en Dameshoeden.			
+N	380	63a
+E	390	391-393,404	65	J. J.	Woldring	Galanterieën.			
+E	419	410-413,425	67	J. H.	Bruins	Dames Mode-Artikelen.			
+E		439-441,451	67¹		Kantoor E. Saathof	Techniekwerken.		org	
+E		458-461,471-477	67¹		Kant. J. Wieringa	Comm. in Eff. en Adm. A. P. V.		org	
+E		485-487,492	67¹	A.	Alssema	Costuumschool.			Mej.
+E	503	504-506	67a	H. J.	Wieringa				
+E		514-516,523	67a	G.	Wierenga—Evenhuis				Wed.
+E		530-533	67a	H. M.	Wieringa				Zuster
+E	543	544-548	69-71	N. W. v.	Eelen	Modeart.			
+E	562	559-561	73	A.	Baulig	Café-Restaurant.			
+E	571	572-576,583-587	75	J.	Reints	Dames- en Heerenkapper, v/h. J. G. Kuhlman.			
+E	592	593-596,605-606	77		N.V. Tapijthandel v.h. L. A. Stoel			org	
+E	609	610-612	77¹		Gebr. Schäfers			org	Fa.
+E		617-621,627-629	77¹	J.	Vogt	Magaz. v. Galanterie Kramerijen, En gros.			
+E	638	639-641	77a	J.	Vogt	Koopman.			
+E	655	649-654	79	J. Ekh.	Bos	Fab. v. Vernissen			
+E		663-668	79		Van 't Oever & Bos			org	Firma
+E	674	675-676	79a	Ch.	Fijbes				
+@	2
+E	19	20-22,31	81	Anna	Thoonsen	Modes.			Mej.
+E		40-43	81	W.	Jonxis	Onderw.			Mej.
+E	50	51-54,64	81a	A.	Spier	Meubelm. en Beeldh.			
+E	67	68-71	83	E. de	Grave	Cichoreifabr.			
+E	81	82-84	85	R.	Smit	Sigarenmagazijn.			
+E	87	88-90,98	87	H.	Galesloot	Heeren-Modeartikelen.			
+E	110	105-109,119	89	S.	Kroon	Mag. v. Chocolaterie.			
+E	129	125-128,141-143	91	H. P.	Vink	Piano-, Orgel- en Muziekhandel.			
+E	149	150-153	91a	C. A. van	Keulen				
+E	164	165-169,178-181	93	M. J.	Becherer	N.V. Filippus' Fruit- en Groentenh.			
+E	192	193-194,205-209	93a	W.	Fiorani	Vert. der A. E. G.			
+E		220-222	93a	K.	Visser	Handelsagent.			
+E	232	230-231,239-241	95		Witte-Vogt	Modeartikelen, Garen en Band.			
+E	247	248-251,257-259	95a	S. J.	Boss	Hoofd-Comm. ter Prov. Griffie.			
+E	265	266-269	95b	A. J.	Loot				Mej.
+E	280	274-279,292	97		E. R. Wolfgram & Zn	Behangers-Stoffeerders.		org	Firma
+E		301-303	97	C. F.	Wolfgram				
+E	313	314-316	97a	E. R.	Wolfgram				
+E	325	326-329,340-341	99	S. S.	Blumenthal	Lederh. en Fournituren.			
+E	348	349-351	99a	A.	Cohen	Handelsagent.			
+E	358	359-363,369	101	Ten	Brink	Dames- en Kinderconfectie.		org	Fa.
+E	376	377-379	101a	N.	Magnus	Bedrijfsl.			
+E	385	386-388	103	Arie	Dallinga	Banketb.			
+E	394	395-399,405	105	P. de	Groof Jr.	Sigarenhandel.			Wed.
+E	415	416-418	105a	H.	Abeling				Wed.
+E		426-428	105a	B.	Abeling	Kleermaker			
+E		435-438	105a	R.	Hering	Tandarts.			
+E		448-450	105a	J.	Drenth	Arts.			
+E		454-457	105a	J.	Tukkerman	Med. Stud.			
+E		465-470	105a	C. P. H.	Teenstra	Med. St.			
+E	480	482-484,489-491	107	Joh.	Bus	Hollandsche Brood- en Banketbakkerij.			
+E	499	500-502	109	F.	Rinsma	Apotheker.			
+E		509-513,521-522	109	H. J. A.	Benes	Ass. Apoth.			Mej.
+E	526	527-529	111	P. J.	Vennema	Banketbakker.			
+E	538	539-542	111a	G.	Penon				Wed. Dr.
+E	558	555-557	113		Bloemhof	Sigarenh.		org	Firma
+E		568-570	113	G.	Wegman	Winkelchef.			
+E		580-582,591	113	K.	Pluister	Telefoniste.			Mej.
+E	601	602-604	113a	B.	Mees	Bierbrouwer.			
+E	630	631-633,642-643	2	Ph.	Knorringa	Pelterijen en Dameshoeden.			
+E	656	657-660,669	4		Wed. L. Bievrie	Schoenenmagazijn.		org	Firma
+E		677-678	4	L.	Beuvery				
+@	3
+E	23	24-27	6	A. L.	Bloem	Sigarenmag.			
+E		32-34,44	6	B.	Halls	Zangleerares.			Mevr.
+E		55-58,65	8	J. van	Loghum Slaterus	Sigarenmagazijn.			
+E	76	72-75,85	10		Maison Vogel	Mag. v. Luxe-Artikelen.		org	
+E	91	92-94,99	12-12a	G.	Jonkhoff	Heerenmodeart.			
+E	111	112-115,120-122	14	L. B.	Timmer	Modeartik., Pelterijen en Corsetten.			
+E	130	131-134	14a	B. B.	Reinhart				Wed.
+E		144-146	14a	Chr.	Reinhart				Mej.
+E		154-156	14a	J.	Meijer	Winkelchef.			
+E	175	170-174	16		Fil. Fa. C. Jamin	Banketb.		org	
+E		182-187	16	E. H. v. d.	Berg				Mej.
+E	195	196-200	16a	J. A.	Schutter	Oogarts.			Dr.
+E		210-215	16a	E. v.	Dijken	Best. Electr. Tr.			
+E	228	223-227,233	18		Wester & De Groot	Damesstoffen.		org	
+E		242-243	18	Gerhardus	Wester				
+E		252-255,260	18		Wester & De Groot	Damesconfectie.		org	
+E		270-272	18	T. de	Groot				
+E	287	281-286	20	J. W. de	Jager	Caféh.			Wed.
+E	293	294-297,304-308	22	B.	Dechesne	Dames Hoeden, en Gros en det.		org	Firma
+E	317	318-320	22a	H.	Ibelings	Kleerm.			
+E	330	331-333,342-343	24		N.V. J. Verhagen	Tapijten enz.		org	
+E		352-355,364	24	Jos. J. G.	Wortelboer	Bedrijfsl.			
+E	370	371-373	26	E.	Jansonius	Caféhouder.			
+E	384	381-383,389	28	Th.	Korsten	Corsettenmag.		org	Fa.
+E		400-403	28	Th.	Korsten				Mevr. Wed.
+E	414	406-409	30	H.	Banning	Toilet-art.			Wed.
+E	420	421-424,432-434	32		Centraal Apotheek Mej. D. M. A. Pagenkamp			org	
+E	447	442-446,452-453	34		N.V. v.h. J. en L. Folkeringa	Rijwielh.		org	
+E		462-464	34	L.	Folkeringa				Wed.
+E	481	478-479,488	36		Schoenenmag. Fa. Schlichting			org	
+E	498	493-497,507-508	38		N.V. H. en G. Schröder	Dames Mode-Artikelen.		org	
+E		517-520,524-525	40		Maison Vos	Huish. art., Borstelw. enz.		org	
+E	537	534-536	42	L.	Lorjé	Kantoorboekh.			
+E	549	550-554	42a	A. en J.	Stuut				Gez.
+E	563	564-567	42¹		Magaz. v. Jan Oostenrijk			org	
+E	577	578-579	44		Schoenenmagazijn „Bata”			org	
+E		588-590	44	J.	Blitz	Filiaalhouder.			
+E	600	597-599,607-608	46		Filiaal Gebr. Palthe	Stoomen, Verven.		org	
+E		613-616	46	J. C.	Hahn-Rentjes				Wed.
+E		622-626	46	A. G. J.	Hahn				Mej.
+E		634-637	46	F. C.	Rentjes				Mej.
+E	648	644-647,661-662	48	D. de	Jong	Pelterijen en Dameshoeden.			
+E	670	671-673,679	48a	F. J.	Beltrami	Schoorsteenveger.			

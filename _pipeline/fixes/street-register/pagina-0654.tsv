@@ -1,0 +1,168 @@
+# Page 0654 (printed p. 650), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	206-738,738-1273,1273-1831
+X	1-14,721-730	page number, header, footer
+S		Folkingestraat	Folkingestraat
+@	1
+E	19	20-22	21	Leo	Barnstijn	Sig.fabr.			
+E		28-30,38	21	A.	Barnstijn	Sigarenfabrikant.		org	Firma
+E	56	44-47	23	E. de	Swaan	Paardenslager.			
+E	57	58-60	23a	I.	Levit				Wed.
+E		64-66	23a	R.	Levit				Mej.
+E	69	70-74	25	F. I. de	Beer	Schoenenmag.			
+E	85	86-88,95-97	27	H. v.	Zanten	Visch, Fruit enz.			
+E	100	101-104,113-115	27a	Joz. v.	Gelder	Beëedigd Makelaar en Taxateur.			
+E	127	128-132	29	J. A. van	Dam	Modeart.			
+E	139	140-143	29a	M. de	Beer	Koopman.			
+E	153	154-156	31-31a	L.	Nieman	Caféhouder.			
+E	167	168-171,181	33	B.	Gosschalk	Vleeschh. en Veehandelaar.			
+E	195	196-198,202	35	S.	Bollegraaf	Kleedingmagazijn.			
+E	212	213-215	35a	L.	Timmermans	Pakh.kn.			
+E	227	228-230	37	Ph.	Odewald	Hotelier.			
+E		239-241	37	S.	Minco	Confectionnair.			
+E	250	251-252	39		Centrale Schippersbeurs			org	
+E	256	257-260,268-270	39a	D. H. v.	Maagdenburg	Musicus en Costumier.			
+E	273	274-277	41	I. L.	Nieweg	Vleeschh.			
+E	287	288-291	41a	L. de	Groot	Handelsr.			
+E	299	300-303	43	A. v.	Hasselt	Werkman.			
+E	307	308-310	45-45a	A.	Nieweg	Vleeschh.			
+E	317	318-320,331-333	47		Gron. IJzerhandel van G. R. Ike			org	
+E	343	344-347	47a	Ph. v.	Adelsbergen	Exp.sl.			
+E	353	354-356,363-364	49	L.	Meijer	Kruideniersw., Comest. enz.			
+E	372	373-375	49a	D.	Cohen	Handelsr.			
+E	383	384-387	51	L. van	Dam	Koopman.			
+E		398-401	51	N. v.	Coevorden	Sig.m.			
+E	414	415-417	53	J.	Muller	Koopman.			
+E	423	424-427	53a	S. van	Gelder	Veehandel.			
+E	437	438-441	55	H. van	Dam	Rijwielhandel.			
+E	451	452-455	57	I. van	Coevorden	Koopman.			
+E	460	461-463	57a	I.	Bloemendal				Wed.
+E		468-470	57a	J.	Nieweg				Wed.
+E	486	482-485,495	59	B.	Kets de Vries	Galanterieën.			
+E	500	501-505	59a	G. v. d.	Berg	Koopman.			
+E	515	516-520	61	J. J. de	Groot	Koopman.			
+E	526	527-530	63	J. v.	Dam	Koopman.			
+E	537	538-540	65	M.	Groen	Koopman.			
+E		563-568	2	J. v.	Dam & Zn	Kassiers.		org	
+E		577	2		Effectenkantoor			org	
+E	585	586-589	2a	R.	Kijlstra	Arts.			Dr.
+E	598	599-601	2b	M.	Spaak	Aardappelhandel.			
+E	622	610-612	4	H.	Hindriks	Kapper,			
+E	623	624-627	6	W.	Schut	Breiinricht.			Wed.
+E	634	635-637	6a	H.	Hendriks	Schilder.			
+E	646	647-650,660-662	8-8a	Ph.	Buttinger Lzn.	Begrafenisondern. en Sigarenh.			
+E		666-669	8-8a		Bestelhuis Ned. Tramw. Mij.			org	
+E		678-681,688	8-8a	R. W. A.	Buttinger	Uurwerkmaker.			
+E		698-701,709	8-8a	B.	Wijma	Apoth.- Adsistente.			Mej.
+@	2
+E	15	16-18	10	D.	Gietema	Vleeschh.			
+E	31	32-35,42-43	12	H. R.	Legger	Kruiden.w., Comest. enz.			
+E	48	49-52	12a		Gebr. de Groot	Tailleurs.		org	
+E	61	62-63,67	14-14a	B.	Stoppelman	Schoenwinkel.			
+E	75	76-78	16	L.	Kisch	Fruithandel.			
+E	89	90-92,98-99	18-18a	S.	Hoogstraal	Koek- en Banketbakker.			
+E	105	106-108	20	I.	West	Banketbakker.			
+E	116	117-121	20a	A. v.	Zanten	Werkvr.			Wed.
+E		133-135	20a	H.	Hooghuis	Borstelm.			
+E		144-146	20a	J.	Stokhorst	Werkman.			
+E	157	158-162,172-176,182-184	22		N.V. Fruit en Groenten In- en Export Mij. v.h. Jac. v. d. Berg			org	
+E	190	191-194	24	A. H.	Nieweg	Slager.			
+E	203	204-206	24a	B.	Simmeren	Handelsr.			
+E	216	217-221	26	Ph. J. v.	Gelder	Winkelier.			
+E	231	232-235	26a	S. de	Jongh	Koopman.			
+E	245	242-244	28	G.	Kuiper	Werkman.			
+E		253-255	28	H.	Messel	Werkman.			
+E	261	262-266	28a	K. de	Vries	Koopvr.			Wed.
+E		271-272	28a	S.	Levietes				
+E	281	282-286	30	M. v. d.	Wijk	Kleermaker.			
+E	294	295-298,304-306	32	L.	Huizinga	in Pluimveevoederart. en sproeimiddel.			
+E	314	315-316	34	S.	Bollegraaf				
+E	327	328-330	34a	M.	Levij	Handelsreiziger.			
+E	338	339-342,350-352	34¹		Sigarenfabr. van J. Kuilman en Co.			org	
+E	362	360-361	36		Israël. Leerschool			org	
+E	368	369-371	36¹	E.	Kollee				Wed.
+E	379	380-382	36²	K.	Bruining	Werkman.			
+E	393	394-397	36³	B. A.	Pieters	Kopergieter.			
+E	409	406-408	38	J.	Groeneveld	Koemelker.			
+E	419	420-422	38a	L.	Akman				Mej.
+E	432	433-436,446-449	40	F. v. d.	Leij	Boter, Kaas en Eieren.			
+E	456	457-459	40a	J.	Velleman	Handelsr.			
+E	479	471-473	42	A.	Marcus	Kippenkoopm.			
+E	480	481	44		Evangelisatiegebouw			org	
+E		491-494,506	44	H.	Mostert	Concierge.			Wed.
+E	510	511-514	46	I. de	Beer	Zakkenh.			
+E	532	533	46¹a		Pakhuis			org	
+E	544-545	546-548	46²	A.	Veldman	Loodgieter.			
+E	550-551	552-554	46³	A.	Schuring	Voermanskn.			
+E	569	570-573	46⁴	A.	Smid	Werkvrouw.			Wed.
+E	584	579-583,594-597	48	M. S. de	Groot	Vischhandel, Fruit en Groenten.			
+E	602	603-605	50	Marcus	Nieweg	Vleeschh.			
+E	613	614-617	50a	M. S. van	Zuiden	Schilder.			
+E	628-629	630	50²		Pakhuis			org	
+E	644	638-641,656	52	Ph.	Hildesheim	Brood- en Banketbakker.			
+E		657-659	52	I.	Hildesheim	Handelsag.			
+E		670-673	52	R.	Kossen	Winkeljuf.			Mej.
+E		684-686	52	J.	Arends				Mej.
+E	697	694-696	54	S.	Israël	Koopman.			
+E	702	703-706	56	H. A.	Kisch	Modeartikelen.			
+E	710	711-714	56a	A. S.	Meijer	Handelsagent.			
+@	3
+E	27	23-26,36-37	58	F.	Benninga	Aardappelh. en Kruideniersw.			Mej.
+E	39	40-41	60		Israëlitische Kerk			org	
+E	53	54-55	62	H.	Cohen				
+S	68	Frederiksplein	Frederiksplein
+L	79-84,93-94	Ligt in 't midden van de Verl. Frederikstraat.
+E		109-112	1	J. A.	Alderts	Bakker.			
+E	122	123-126	1a	J. D.	Wicherts	Gev.bew.			
+E		136-138	2	J.	Galliard	Kapper.			
+E	147	148-152	2a	E.	Hattuma	Ll. Mach. NS.			
+E	166	163-165	3	R.	Bouman	Leesbiblioth.			
+E	177	178-180	3a	A.	Prins	Zilversmid.			
+E	185	186-189,199-201	4	H. T.	Oosting	Boter, Eieren en Kaas.			
+E	211	207-210	5	L. H.	Dikboom	Winkelier.			
+E	222	223-226	5a	U. de	Jong	Timm.-Aann.			
+E		236-238	6	G.	Koning	Smid.			
+E		246-249	7	T. de	Vries	Vleeschh.			
+S	267	Frederikstraat	Frederikstraat
+L	278-280,292-293	Loopt van Oosterweg tot Meeuwerderweg.
+E		311-313	1	S.	Sikkens	Timmerm.			
+E	321	322-326	3	R. T. A.	Radersma	Boekh.			
+E	334	335-337	5	L.	Groenendal				Wed.
+E		348-349	7	B.	Nijdam				
+E		357-359	7	B.	Nijdam	Bloemist.			
+E		365-367	9	M.	Veenhuis	Winkelbed.			
+E		376-378	9	L.	Euverman	Chauffeur.			
+E	392	388-391	11	O. de	Wiljes	Meesterkn.			
+E	402	403-405	13	U. D.	Garrelds				
+E	418	410-413	15	F. van	Baarlen	Auto-Gar.			
+E	431	428-430	17	E.	Evenhuis	Onderw.			
+E	445	442-444	19	Joh.	Oostema	Boekh.			
+N	450	21
+E	464	465-467	23	E. H.	Bruins				
+E		474-478	23	A. M.	Bruins	Stud.			Mej.
+E	490	487-489	25	H.	Bandsma	Magazijnbed.			
+E	496	497-499,507-509	27	J. ten	Kampe	Leerl. Mach. N.S.			
+E	525	521-524	29	R. H.	Nip	Bedrijfsleider.			
+E	531	534-535	31	J.	Dijkhuis				
+E	536	541-543	33	G.	Eimers	Boekbinder.			
+E	549	555-558	35	R. R. de	Boer				
+E	559	560-562	37	J.	Wiersma	Timmerfabr.			
+E	578	574-576	39	T.	Pals Sr.				
+E		590-593	39	E.	Enting	Naaister.			Mej.
+E	609	606-608	41	D.	Meijer	Kleerm.			
+E	618	619-621	43	J. F.	Hebbes				
+E		631-633	43	H.	Hebbes	Onderwijzer.			
+E	645	642-643	45	P.	Schut				
+E	655	651-654	47	M. H.	Smits	Meubelstoff.			
+E		663-665	47	N.	Smits	Lijstenm.			
+E	674	675-677	49	J.	Noot	Winkelbed.			
+E	687	682-683	51	E.	Kin				
+E	689	690-693	53	J. v.	Duinen				Wed.
+E		707-708	53	H.	Sloot				
+E	715	716-720	55	R. B.	Eerens	Ads. Post.			

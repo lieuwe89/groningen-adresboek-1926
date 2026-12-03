@@ -1,0 +1,183 @@
+# Page 0623 (printed p. 619), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	58-574,574-1097,1097-1667
+X	1-14,799-805	page number, header, footer
+S		Bedumerweg	Bedumerweg
+@	1
+E	25	19-21	32	J.	Dam	Werkman.
+E	26	27-28	32a	F.	Holman
+E	40	41-43	33	A.	Beukema	Vleeschh.
+E	49	50-52	33a	H.	Stok	Boekdrukker.
+E		61-63	33a	P.	Bronsema	Stucad.kn.
+E	82	79-81	34	J.	Kooima	Werkman.
+E	92	93-95	34a	J.	Kuilman	Sigarenm.
+E	102	108-110	35	W.	Smit	Sigarenmag.
+E	117	118-120	35a	E.	Hut	Timmerman.
+E	133	138-141,152	36	H.	Pinto	Brood- en Banketbakker.
+E	160	162-165,174	37	M. ten	Hoove	Slijterij Halfweg.
+E	183	184-187,196	38	H.	Erenstein	Wolleng. & Borstelgoederen.
+E	210	206-209	39	H. R.	Heijerman	Magazijnm.
+E	215	216-218,227-228	40	J.	Leijdsman	Electr. Techn. Bur.
+E	239	236-238	41	P.	Eerkes	Schipper.
+E	250	251-255	42	H.	Blikslager	Best. El. Tr.
+E	267	268-272	43	H. v. d.	Laan				Wed.
+E	283	284-286,296-298,307-308	44	P.	Rozema	Naaimach., Gramophoons en toebeh., en Assuradeur.
+E	323	320-322	45	E.	Eppes	Schoenmag.
+E	332	333-335	46	R.	IJbema	Werkman.
+E	354	348-353	47	E. A. v. d.	Heide	Koopm.
+E	364	361-363	48	J.	Woltjer	Timmerm.kn.
+E	373	374-378	49	J. v. d.	Werff	Werkman.
+E	389	390-392	50	A.	Sluiter	Broodlooper.
+E	402	404-407	51	H. G.	Hulzebos				Wed.
+E	411	412-414	52	J.	Gorter	Heerenmodeart.
+E	423	424-427	53	J. J.	Vos	Bakkersknecht.
+E	442	439-441	54	M.	Ebels	Wissellooper.
+E	457	452-456	55	K. ten	Hove	Stoker Gasf.
+E	469	466-468	56	S.	Arends	Kleerm.kn.
+E	482	479-481	57	M.	Mennes	Rijwielhandel.
+E	492	493-496,505	58	I. v. d.	Grijspaarde	Schoenmaker.
+E	519	515-518,529	59	C. van	Weert	Chocol. Suikerw.
+E	541	538-540,553-555	60	J.	Fokkens	Werkman b. d. Tel.
+E	566	563-565	61	J.	Bos	Werkman.
+E		577-579	61	J.	Geerlings	Kleermaker.
+E	596	589-595,602	62	H. J. v. d.	Sluis	Agent v. Politie.
+E	614	610-613	63	M. J.	Elzer	Sigarenmaker.
+E	621	622-626	64	H.	Bos	Wagenbest. El. Tr.
+E	636	631-633	65	W.	Engberts	Werkman.
+E	648	645-647	66	J.	Pluis	Sigarenmaker.
+E	657	658-660	67	H.	Braaksma				Wed.
+E		661-663	67	T.	Braaksma	Werkman.
+E	678	679-681	68	H.	Hamminga	Werkman.
+E	687	688-692	68a	G. v. d.	Pers	Werkman.
+E	702	703-706	69	D. F.	Kolthof	Rijwielrep.
+E	718	719-722	69a	G. de	Bruin				Wed.
+E	734	731-733	70	K.	Meijer	Werkman.
+E	746	747-749	70a	A.	Deen	Schilderskn.
+E	756	757-759	71	K.	Afman	Handelsr.
+E	764	765-766	71a	G.	Hillebrands	Dameskleerm.
+E	772	773-776	72	J. G.	Jullens	Bankw.
+E	787	788-790	72a	S.	Korfage	Petr.-venter.
+@	2
+E	15	16-18	73	P.	Drok	Schilderskn.
+E	30	31-34	73a	J.	Zuidema	Secr. Best.bond.
+E	44	45-48	74	R. J.	Postma	Winkelier.
+E	54	55-58	75	F. A.	Hasselman	Handelsr.
+E	64	65-67	75a	E.	Reining	Kleerm.
+E	68	69-72	76	A. J.	Drewes	Aannemer.
+E	83	84-87	76a	G. J.	Baarslag	Handelsr.
+E	103	104-107	77	J. v.	Velzen	Bakkerskn.
+E	121	122-126	77	H. J. de	Vries	Kleermaker.
+E	134	135-137	78	Sj.	Dam	Werkman.
+E	147	148-151	78a	J. H.	Lammers	Behanger.
+E	161	157-159	79	W.	Bakker				Wed.
+E	170	171-173	79a	H.	Naaijer	Smidskn.
+E	179	180-182	80	J.	Kalk				Wed.
+E	188	189-191	80a	L.	Smith	Schilderskn.
+E	205	197-200	81	L. C.	Kamphuis	Meubelm.
+E	212	213-214	81a	J.	Scharmga
+E	226	219-222	82	L. G.	Strating	Pakhuiskn.
+E		233-235	82	B. L.	Strating					138
+E	240	241-244	82a	M. J.	Biemans	Steenh.
+E	266	262-265	83	E. L.	Cornelis	Broodl.
+E	273	274-277	83a	H. J.	Germers	Groentenv.
+E	295	291-294	84	H. v.	Dijken	Mag.kn.
+E	299	300-302	84a	S.	Postema	Timmerm.kn.
+E	319	309-313	85	R.	Doff	Best. El. Tr.
+E	328	329-331	85a	W.	Busscher	Passementw.
+E	336	337-341	86	G. A. de	Koning	Incasseerder.
+E	355	356-359	86a	S. E.	Lust	Smidskn.
+E	365	366-368	87	B.	Leijdsman	Meubelm.
+E	383	384-388	87a	G. J.	Drent	Ads. Pos.
+E	403	393-396,408-409	88	A. B.	Zuurman	Best. El. Tram.
+E	415	416-418	88a	J.	Geerlings	Loodg.kn.
+E	433	434-438	89	Joh. v. d.	Boom				Wed.
+E	448	449-451	89a	Corn.	Hazelhoff	Bankw.
+E	458	459-461	90	Chr.	Mol	Werkman.
+E	470	471-473	90a	G.	Smit	Boekbinderskn.
+E	491	483-486	91	W. H.	Fokkens	Boekbinder.
+E	497	498-500	91a	J.	Storm	Cartonnagewerker.
+E	506	507-510	92	A.	Amsing	Modiste.			Mej.
+E	520	521-524	92a	J. H.	Barkhuis	Werkman.
+E	530	531-533	93	W.	Bos	Drukker.
+E	542	543-547,556-557	93a	H.	Meijer	Lid Fa. Meijer en Wijma.
+E	567	568-572	94	J.	Snip	Agent v. Pol.
+E	580	581-585	94a	A. C. v.	Til	Loopknecht.
+E	598	599-601	95	E.	Kuizinga	Bakkerskn.
+E	606	607-609	95a	H.	Benninga	Opz.
+E	617	618-620	96	R.	Hof	Werkman.
+E	627	628-630	96a	B.	Bakema	Turfventer.
+E	637	638-640	97	H.	Evenhuis	Grossier.
+E	653	654-656,664	97a	D. B.	Kolk	Timmermanskn.
+E	673	674-677	98	S. de	Haan				Wed.
+E	693	694-696	98a	R.	Jansen	Timmerman.
+E	697	698-700	99	M.	Vleeschhouwer	Melkv.
+E	707	708-712	99a	Ph. A. J.	Arkes	Pakh.kn.
+E	727	728-730	100	R.	Landstra	Brugw.				117
+E	740	741-745	100a	J.	Evers	Maj. van Pol.
+E	751	752-755	101	C. J.	Bos	Handelsr.				119
+E	767	768-770	101a	F.	Molenaar	Wissellooper
+E	777	778-781	102	D.	Hes	Smid SS.				121
+E	791	792-794	102a	H.	Röling	Stucadoor.
+@	3
+E	22	23-24,29	103	G.	Hazelhoff	Meubelmakerskn.				123
+E	35	36-39,53	103a	E. van der	Molen	Timmermanskn.
+E	59	60	103¹		Politieposthuis			org		125
+E	73	74-78	104	H. S. J.	Damen	Werkman.				126
+E	88	89-91	104a	E.	Feringa	Brievenbest.
+E	96	97-101	105	N. v. d.	Velde	Boekb.				128
+E	111	112-116	105a	J. A. v.	Dam	Koopm.
+E	127	128-132	106	P.	Haitsma	Agent v. Pol.				73
+E	142	143-146	106a	W. J.	Gerrits	Smid.
+E	153	154-156	107	H.	Caspers	Meubelmaker.				131
+E	166	167-169	107a	J.	Lantinga				Wed.
+E	175	176-178	108	J.	Wolff	Tabaksbew.				133
+E	192	193-195	108a	H.	Musch	Timmermanskn.
+E	201	202-204,211	109	D.	Welbergen	Timmermanskn.				135
+E	223	224-225	109a	J.	Stobbe
+E	229	230-232	110	R.	Velthuis	Magazijnbed.				137
+E	245	246-249	110a	A. B.	Kubbenga	Mag.bed.
+E	256	257-261	111	J. v. d.	Veen	Chauffeur.				140
+E	278	279-282	111a	J. J.	Brokken	Colporteur.
+E	287	288-290	112	M.	Wieringa	Perser.				143
+E	303	304-306	112a	E.	Wieringa	Pakh.kn.
+E	314	315-318	113	J. de	Witt	Tabaksbew.				145
+E	324	325-327	113a	G.	Verburg	Broodb.kn.
+E	342	343-347,360	114	J.	Prins	Bed. bij de Groenteveiling.				147
+E	369	370-372	114a	H.	Koetsier	Mach.zetter.
+E	379	380-382	115	J.	Douma	Werkman.				150,151
+E	397	398-401,410	115a	J.	Bergsma	Afd. chef Suikerfabriek.
+E	419	420-422	116	L.	Kopp	Brievenbesteller.				153
+E	428	429-432	116a	H.	Ram	Kapt. Hunzeboot.
+E	443	444-447	117	F. J.	Bosker	Werkman.				155
+E	462	463-465	117a	B. L.	Prins
+E	474	475-478	118	J. van	Ede	Werkman.				157
+E	487	488-490	118a	J.	Bosker	Chauffeur.
+E	501	502-504	119	J.	Hamringa	Venter.				158
+E	511	512-514	119a	T.	Wagenaar	Tabaksbew.
+E	525	526-528	120	W.	Bosgra	Werkman.				160
+E	534	535-537	120a	W.	Koster	Werkman.
+E	548	549-552	121	P. G.	Lindeman	Sorteerd.				162
+E	558	559-562	121a	P. J.	Homan	Werkman.
+E	573	574-576	122	J.	Huttinga	Melkslijter.				164
+E	586	587-588,597	122a	B.	Veenkamp	Olieslagersknecht.
+E	603	604-605,615-616	123	Th.	Opdenkamp	Gem. Rein.				166
+E		634-635	123	N.	Gazendam
+E	641	642-644	123a	W.	Schuurman	Werkman.
+E	649	650-652	124	J.	Mennenga	Werkman.				168
+E	665	666-668	124a	N.	Been	Sigarenmaker.
+E	669	670-672	125	M.	Zuidersma	Chauffeur.				170
+E	682	683-686,701	125a	W. v. d.	Molen	Handelsreiziger.
+E	713	714-717	126	H. ter	Horst	Fruithand.				172
+E	723	724-726	126a	C.	Lacrois	Werkman.
+E	735	736-739	127	A. H.	Aarts	Rijwielmont.				174
+N	750	127a
+E	771	760-763	128	J. H.	Meiering	Chauffeur.				175
+E	782	783-786	128a	C. F.	Gaemers	Uitvoerder.
+E	795	796-798	129	E.	Horn	Koemelker.				177

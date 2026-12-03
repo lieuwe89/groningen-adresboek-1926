@@ -1,0 +1,152 @@
+# Page 0730 (printed p. 726), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	177-702,702-1237,1237-1819
+X	1-14,698-707	page number, header, footer
+S		Noorderdwarsstraat	Noorderdwarsstraat
+@	1
+E		24-26	2	K.	Olthoff	Letterzetter.			
+E		35-38	4	J. F.	Huisman	Kleerm.kn.			
+E	48	45-47	6	S.	Harmanni				Wed.
+E	61	57-60	8	J. R.	Sinnige	Letterzetter.			
+E	75	72-74	10	A.	Groen	Broodlooper.			
+E	85	82-84	12	C.	Albers	Schipper.			
+E	96	93-95	14	H.	Zuidland	Schipper.			
+E	105	106-107	16	A.	Lemstra				
+E	118	115-117	18	M.	Zijlstra	Kruidenier.			
+S	134-135	Noorderhaven. (NZ.)	Noorderhaven
+L	142-146,154-155	Loopt van N. Kijk-in-'t Jatstraat tot Werfstraat.
+E		169-171	1	J.	Meijer				Wed.
+E	184	178-183,189	3	J. C. E. v.	Herwerden	Predikant.			Ds.
+E		195-200,214	3	J. C. E. v.	Herwerden Jr.	Postzegelhand.			
+E		227-230,240-241	3	P. J. v.	Herwerden	Litt. Stud.			
+E		246-251	3	H. H. v.	Herwerden	Theol. Stud.			
+E	273	261-266,279-280	5	S. C. H.	Romkes	Adv. en Proc.			Mr.
+E	286	287-288,295-298	7	Eelco	Huizinga	Oor, Neus en Keelarts.			
+E	306	307-311	9	A. E. A.	Schepers	Beambte.			
+E	315	316-319	9a	J. Th.	Nelck	Musicus.			
+E		331-335	9a	J. H.	Tak	Onderw.			Mej.
+E	349	350-353,363-366	9¹		Kant. N.V. Kraus, Wieringa en Co's Graanh			org	
+E		374-377	9¹		Kant. W. Onnes, Koffieh			org	
+E	391	383-387	11	E. C.	Albers	Corresp.			Mej.
+E		394-397	11	R. H.	Albers				Mej.
+E	414	411-413	13	E.	Brans Jzn.				
+E	419	420-422,427-429	15	J. v.	Leeuwen	Piano- en Orgelh.			
+E	436	432-435,442	17	Andr.	Jonkhoff	Agent in Tabak.			
+E	449	450-454	17¹	A. v. d.	Wal	Pakhuiskn.			
+E	463	464-466	17²	K.	Buiter	Werkman.			
+E	474	475-477	17³	F.	Lameyer	Kleermakerskn.			
+E	479	480-481	17⁴	P.	Rollema				
+E	491	492-494,502-504	19-21		Pakhuizen N.V. Kraus, Wieringa en Co.			org	
+E	510	511-514	23	H. B.	Beck	Concierge.			
+E	518	519-521	23a	H. L.	Hommes				
+E	537	538-541,550	25		Kant. Coöp. Gron. Zaadtelersvereeniging			org	
+E	565	562-564,570-571	27		Pakhuis Albion, Coöp. Gron. Zaadtelersvereen			org	
+E	587	582-586	29	J. v. d.	Zee	Kruidenier.			
+E		590-592	29	W.	Fennema				Wed.
+E	609	604-608	31	J. v. d.	Veen	Schilder.			
+E	620	617-619	33	I.	Hoekzema	Bakker.			
+E	632	626-628	35	H. W.	Lameris				
+E	643	638-642	37	G.	Ekens	El. Techn. Bur.			
+E	653	654-655	37a	R.	Kooi				
+E	661	662-663,666-669	39	S.	Achterop	Administr. G. Z. V.			
+E	682	683-686	39a	B. J.	Walstra	Meesterkn.			
+E	695	696-697	41		Smederij Hunzebooten			org	
+@	2
+E	20	21-23	41a	H.	Schuringa	Machinist.			
+E	32	33-34	43	P.	Former				
+E	42	43-44	45	W.	Spier				
+E	54	55-56	45a	J.	Klok				
+E		66-71	45a	J. L.	Klok	Med. Drs., Arts.			
+E	77	78-81	47	D. G.	Andriesse	Waschinr.			
+E	89	90-92,103-104	47a	H.	Huizenga	Timmerman en Aannemer.			
+E		108-110,120-123	47a	H.	Huizenga	Accountants Kant., Leer. M.O. Boekh.			
+E	130	131-133	49	A.	Muis				Wed.
+E		139-141	49	E.	Hamersma	Apotheker.			
+E	147	148-150	49a	W.	Kramer	Schipper.			
+E		156-158,163	49a	A. H.	Barlinckhoff	Huisjuff.			
+E	185	172-174	51	A.	Hijlkema	Brandstofh.			
+E	190	191-193	51a	R.	Kuipers				Wed.
+E		201-204	51a	A.	Gerritsen	Onderw.			Mej.
+E		205-208	51a	A.	Niermeijer	Med. Stud.			
+E		216-221	51a	D. v. d.	Veen	Phil. Stud.			
+E	231	232-234,245	51b		Holst—Heuker	Mode Vakschool.			Mej.
+E	260	252-256,267	53		Pakhuis Fa. Koster & Zn., Bouwmaterialen			org	
+E		274-278,289	53		Pakh. van E. de Maar, Vetsmelterij			org	
+E		299-302,304-305	53		Stoom Wasch- en Strijkinr. „De Volharding"			org	
+E	320	321-324	55	J. A.	Wiek	Vertegenw.			
+E	336	337-339	55a		Waschinr. J. Heidinga			org	
+E	354	346-348,358-362	57		IJzermag. van Firma W. B. Diepeveen en Co.			org	
+E	370	371-373,388-390	57a	J.	Heidinga	Electrische Wasch- en Strijkinr.			
+E	398	399-400	57b		Frieling				Gez.
+E	407	408-410	59		Noord Nederl. Clichéfabr			org	
+N	418	61
+N	430	61a
+S	443-444	Noorderhaven (ZZ)	Noorderhaven
+L	458-462,472-473	Loopt van O. Kijk-in-'t Jatstraat tot Visscherstraat.
+E	486	487-490	2	J. D.	Dijk	Uitgever.			
+E		498-501,509	2	G. H.	Prinsen	Huisjuffr.			Mej.
+E	522	523-527	4	D.	Hoft	Metselaar en Aann.			
+E		533-536,547-549	4	H.	Hoft	Onderw. en Leer. Fransch M.O.			
+E		556-561	4	G.	Plagge	Ll. Mach. N. S.			
+E	574	572-573	6	H.	Jonkhoff				
+E		577-581	6	A. R.	Jonkhoff	Med. Stud.			
+E	596	593-595	8	J.	Landstra	Schilder.			
+E		601-603	8	D.	Landstra	Schilder.			
+E	621	613-616	10	R. J.	Raatjes	Coiffeur.			
+E		629-631	10	J.	Dijkema				Wed.
+E	644	634-637	12	G. J.	Barrée	Meubelmaker.			
+E	656	649-652,660	14	J. H. F.	Welbergen	Stoelmaker.			
+E		670-675	14	A. F.	Huisman	Biol. Stud.			Mej.
+E	691	692-694	16	R.	Rademaker	Schoenm.			
+@	3
+E	15	16-19	16a	H. J.	Waterborg				Wed.
+E	27	28-31,39-41	18	I.	Lifschitz	Conservat. Org. Chem. Laborat.			Dr.
+E	49	50-53	20	C.	Nap J.zn.	Timmerman.			
+E		62-65,76	20	B. C.	Noordhoff	Medisch Student.			
+E	86	87-88	20a	R.	Koiter				
+E	97	98-102	20b	T. de	Vries	Werkv.			Wed.
+E	111	112-114,119	22-22a	H.	Boelmans	Mineraalwaterfabriek.			
+E	124	125-129,136-138,151-153	24	H. P. de	Boer	Kruidenierswaren, Drogist., Borstelwaren en Verfhandel.			
+E	159	160-162	24a	G.	Offeringa	Kellner.			
+E	164	165-168,175-177,186-188,194	26-28		Minnema & v. Hemmen	Grossiers Glas, Porcelein, Aardew. en Verlichtingsartikelen.		org	
+E	215	209-213	30	E. en G.	Kruize				Dames
+E		222-226	30	H. C.	Albers	Onderw.			Mej.
+E		235-239	30	K. v. d.	Tak				Wed.
+E		242-244	30	J. van	Stegeren				
+E		257-259	30	J.	Schuiling	Winkelbed.			
+E	272	268-271	32	A. A. van	Wetering				
+E	285	281-284	34	M. W.	Stuivinga	Graanh.			
+E	290	291-294,303	36	F. de	Muinck	Onderwijzeres.			Mej.
+E		312-314	36	T.	Wendel				Mej.
+E	325	326-330	38	M.	Koens	Leer. en Acc.			
+E	340	341-345,355-357	40	F. v.	Wering	Arts, Huidziekten en Stralenbehandel.			
+E	369	367-368	42	H.	Bos				
+E	378	379-382	42a	L. de	Haas	Beeldh.			
+E		392-393	42a	J.	Coolman				
+E	406	401-405,415-417	44		Wed. L. E. Weinberg & Zonen	Meubel-Engrosh.		org	Fa.
+E	423	424-426	44a	S.	Weinberg	Meubelfabr.			
+N	431	46
+E	437	438-441	48	F. de	Bruin	Lederhandel.			
+E	445	446-448	48a	R.	Eikelboom	Onderw.			
+E	455	456-457	50	J.	Bloemker				
+E	467	468-471,478	50a	G. H. K.	Knaapen	Stereotypeur.			
+E		482-485	50a	J. v.	Dam	Rijkskl.			
+E		495-497	50a	S.	Nink	Handelsr.			
+E	508	505-507	52	A.	Boiten	Handelsr.			
+E		515-517	52	R.	Boiten-Drenth	Coup.			
+E	528	529-532	52a	G. van	Marm	Kleerm.kn.			
+E		542-546	52a	J. v. d.	Vlag	Barbiersbed.			
+E	551	552-555	52¹	J. S.	Leutscher				Wed.
+E	569	566-568,575-576	54	J.	Kamminga	Vertegenw. Beëedigd Scheepsmak.			
+E		588-589	54	J.	Reijenga				
+E	600	597-599	56	A.	Reinders				Wed.
+E		610-612	56	P.	Reinders	Kantoorbed.			
+E		622-625,633	56	J. A. van	Velden	Handelsreiziger.			
+E		645-648,657-659,664-665	56		N.V. Wijnne & Barends' Cargadoors en Agent.kant. Sub-Agenten. (Lloyds)			org	
+E	676	677-681,687-690	58-60		R. Timmer en Zn	Peulvr.. Granen en Zaden.		org	Firma

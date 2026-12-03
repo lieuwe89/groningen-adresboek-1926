@@ -1,0 +1,167 @@
+# Page 0713 (printed p. 709), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	109-639,639-1169,1169-1735
+X	1-14,685-692	page number, header, footer
+S		Lodewijkstraat	Lodewijkstraat
+@	1
+E	21	22-25,44-46	39	G. H. de	Jong	Insp. Levensv. Mij.			
+E		47-49	39	H.	Musch	Handelsreiz.			
+E	64	56-58	40	E.	Homan				Wed.
+E		73-74	40	F.	Lodewijks				
+E	79	80-82	40a	B.	Peper	Kantoorbed.			
+E	92	93-95	41	R.	Lanting	Timmerman.			
+E	103	104-107,117-119	42	M.	Brouwer	Dames- en Heerenkleeding n. Maat.			
+E	121	122-124	42a	H.	Bolhuis				Mej.
+E	136	137-139	43	G.	Kleinberger	Handelsr.			
+E	146	147-150	44	J. de	Boer	Handelsr.			
+E	157	158-162	45	W. P.	Ros	Opz. domeinen.			
+E		170-173,178	45	George J. P.	Ros	Architect.			
+E	192	189-190	46	J.	Schripsema				
+E	198	194-197	47	E.	Hovius	Rang. N.S.			
+E	206	207-209	47a	B.	Lohr	Brievenbest.			
+E	220	214-217	48	M. J.	Edens	Timmerman.			
+E		221-224	48	J. A.	Jans				Wed.
+E	232	233-235	48a	J.	Edens	Timmerman.			
+E	240	241-244,248	49	R. H.	Legger	Insp. Levensverz.			
+E		258-260	49	F.	Lettinga				Wed.
+E	266	263-265	50	J.	Schipper	Wagenkn.			
+E		272-274	50	H.	Balk	Kantoorbed.			
+E		284-287	50	J.	Poel	Werkman N.S.			
+E	295	296-299	51	A. v.	Borssum	Werkman.			
+S	312-313	Lodewijkstraat (Verlengde)	Verlengde Lodewijkstraat
+L	330-332	Loopt vanaf Oosterweg
+E		344-346,351-352	1	M.	Kramer	Kruiden.w. en Wagenmaker.			
+E		362-364	2	H.	Bontekoe				Wed.
+E		373-376	2	T.	Bontekoe	Melkv.			Mej.
+E	384	385-388	3	T. v.	Hogen	Smidskn.			
+E	402	399-401	4	G.	Bontekoe	Melkventer.			
+E	414	411-413	5	J.	Tammes Jzn.				
+E		419-422	5	J. A.	Tammes	Student.			
+E	431	432-433	5a	J.	Bus				
+E	434	435-436	6		Spreeklok. Gemeentearts			org	
+E	444	445-448	6a	S.	Visser	Seinschilder S.S.			
+E	469	462-466	8	J. van der	Hoorn	Kok.			
+E	470	471-473	8¹	J.	Heeres	Tuinier.			
+E	481	482-485	9	R. de	Vries	Procuratieh.			
+E		497-498	9	T.	Kamphuis				
+E	512	507-511	10	A. de	Boer	Koemelkster.			Wed.
+E	515	516-518	11	H. S.	Bos				
+E	536	524-526	12	E.	Bosma	Aannemer.			
+E	537	541-544,549	13	H.	Bebing	Schilder en Meubelmagazijn.			
+E	557	558-561	14	H.	Bonnema	Seinw. N.S.			
+E		574-577	14	J.	Maat	Remmer S.S.			
+E	582	583-586	15	C. J.	Meijwes	Vark.koopm.			
+E	604	600-603	16	J. W.	Doesburg	Brandw.			
+E		605-607	16	A.	Doesburg	Schilder.			
+E	618	619-622	17	D. J.	Boerema	Schilder.			
+E	632	633-636	18	H. ter	Veer				Wed.
+E	646	647-649,655-656	19	W.	Wichers	Kastelein en Veestalling.			
+E	674	666-668	20	J.	Lacrois				Wed.
+E	681	675-677	21	D.	Westerloo	Meterweger.			
+@	2
+E	15	16-20	22	L. v. d.	Ploeg	Stadsr.			
+E	43	32-37	23	J. H. van	As	Wachtpost 74.			
+E	50	51-53	24	J.	Barendse	Timmerman.			
+E	59	60-61	25	L.	Marring				
+E	66	67-69	26	L.	Kosse	Stadsreiniger.			
+E	75	76-78	27	P.	Boter	Stadsreiniger.			
+E	88	89-91	28	L.	Strobach	Stadsrein.			
+E	102	108-111,120	29	L. P.	Strobach, Sr.	Stadsrein.			
+E	125	126-128	30	W.	Wolf	Stadsreiniger.			
+E	133	140-145	31	T. H. v. d.	Veur	Stadsrein.			
+E	151	152-154	32	J.	Wallenga	Stadsreiniger.			
+N	163	33
+N	169	34
+E	184	179-183	35		Darmfabr. v. Gebr. v. Geuns			org	
+E	191	185-188	36		Mestvaalt d. Gem. Gron			org	
+E		199-201	36	J.	Plat	Portier.			
+S	218-219	Loopendediep (N.Z.)	Lopendediep
+L	229-231,236-239	Loopt van Guyotplein tot N. Kijk-in-'t Jatstraat.
+E		252-257,261-262	1	J. J., G. R. en E.	Lichtenvoort				Dames
+E	269	270-271	3		Pakhuis Hunzebooten			org	
+E	275	276-280	3a	K. L. M.	Ram	Ladingm.			
+E	288	289-292	5	J. A.	Leopold				Wed.
+E		300-303	5	C. J.	Heikens				Mej.
+E		308-311,318-319	7	M. de	Muinck Keizer	Em. Predikant.			
+E		324-329	7	H. L. de	Muinck Keizer				Mej.
+S	342-343	Loopendediep (Z.Z.)	Lopendediep
+L	353-356,365-368	Loopt van O. Boteringestraat tot O. Kijk-in-'t Jatstraat.
+E	377	378-379	2		Bergplaats Auto			org	
+E	394	395-398	4	G.	Hoekzema Kzn.	Architect.			
+E	407	408-410	6	A. J.	Opten				
+E	423	424-428	6a	C.	Opten	Organist en Muziekleeraar.			
+E	441	442-443	8	S.	Tholen				
+E		453-457,467-468	8	J. v. d.	Ploeg	Litt. Stud.			Mej.
+E		478-480	8	J.	Abeln	Stuurman.			
+E	490	491-493	10	B.	Waterborg	Dekkl.fabr.			
+E	494	495-496,502	10a		Schoenmakerswerkpl. R. Rademaker			org	
+E	513	514,523,527-529	10b		Schilderswerkplaats van C. van Wolde			org	
+E	538	539-540	12	Jac.	Wiersema				
+E		554-556	12	J.	Hoogstra				Mej.
+E	562	563-566,578	12a	A. v.	Buuren	Pension.			Mej.
+E		587-588	12a	J.	Cremer				
+E		597-599	12a	A.	Albers				Mevr.
+E		608-612	12a	J. de la	Lande Cremer				
+E		623-626	12a	H. J.	Jansen	Kantoorbed.			
+E	637	638-640,650	14	Anton R.	Rondeel	Tandtechn.			
+E	657	658-661	16	M. v.	Gelderen	Boekh.			
+E	669	670-672	16a	J.	Smit	Handelsreiziger.			
+E		682-684	16a	A.	Til	Koopman.			
+@	3
+E	26	27-31	18	C. P. v.	Rijn				Wed.
+E		38-42,54-55	18	P. J.	Dietz	Electr. Tech. Ambt. Telegr.			
+E	65	62-63,70-72	20		Kantoor Gron.-Rott.-Stoomboot Mij. (Hunzebooten.)			org	
+E	83	84-87,96	20a	D. van	Houten	Directeur Hunzebooten.			
+E	112	97-101	22		Mag. Gr. Rott. Stoomb. Mij.			org	
+E	113	114-116	22a	A. H.	Finke				
+E	132	129-131,134-135	24	G. H.	Mulder	Mil. Corveër.			
+E		155-156	24	R.	Rasker				
+E		164-168	24	T. H.	Renken	Boekh.			Mej.
+E		174-177	24	H. M.	Renken				Mej.
+S	193	Loppersummergang	Loppersummergang
+L	202-205,210-213	Loopt van Nieuwe Weg tot Binnen Damsterdiep NZ.
+E		225-228	3		Pakhuis Wed. J. Harkema			org	
+E		245-247	2	H	Poll	Smid.			
+E		249-251	8	A.	Becherer	Bedrijfsl.			
+S	267-268	Louise Henriëttestraat	Louise Henriettestraat
+L	281-283,293-294	Loopt van Kerklaan tot Koninginnelaan.
+E	304	305-307	2	L.	Slopsema	Bode.			
+E	314	315-317	2a	K.	Gelderloos	Werkman.			
+E	320	321-323	4	T.	Albronda	Pakhuiskn.			
+E	333	334-337	4a	K. A.	Ates	Werkman.			
+E		338-341	6	J. H.	Trap	Timmerman.			
+E	347	348-350	6a	P.	Hulzebos	Schilder.			
+E	357	358-361	8	J.	Schipper	Smid Gasfabr.			
+E	369	370-372	8a	F.	Koolma	Magazijnbed.			
+E	380	381-383	10	H.	Mannes	Kolendrager.			
+E	389	390-393	10a	B. C.	Toesman	Timmerm.			
+E	403	404-406	12	M.	Hofhuijzen				Wed.
+E	415	416-418	12a	Th.	Hoff	Fabrieksarb.			
+E		429-430	12a	J.	Emmelkamp				
+E	437	438-440	14	C.	Doddema	Rijksklerk.			
+E	449	450-452	14a	M.	Jonkman	Typograaf.			
+E	458	459-461	16	P.	Kema				Wed.
+E	474	475-477	16a	B.	Doornbos	Pakhuiskn.			
+E	486	487-489	18	J.	Reitsema	Behangerskn.			
+E		499-501	18	T.	Bekius	Behangerskn.			
+E	503	504-506	18a	M.	Wasseur	Drukker.			
+E	519	520-522	20	J.	Carels	Brievenbest.			
+E	530	531-535	20a	S.	Postma	Agent. v. Pol.			
+E	545	546-548	22	J.	Klaucke	Werkman.			
+E	550	551-553	22a	T.	Woudwijk	Magazijnkn.			
+E	567	568-573	24	F. v. d.	Veen	Werkv.			Mej.
+E		579-581	24	A.	Vogels	Meubelm.kn.			
+E	589	590-592	24a	J.	Smallenbroek	Kleerm.			
+E	593	594-596	26	J.	Wichers	Letterzetter.			
+E	613	614-617	26a	Th.	Wijnalda	Beambt. SS.			
+E	627	628-631	28	S. R.	Kamphuis	Machinist.			
+E	641	642-645	28a	H.	Bos	Bouwk. Opz.			
+E	651	652-654	30	E.	Zaadstra	Schilder.			
+E	662	663-665,673	30a	R.	Tho Bockholt	Brievenbesteller.			
+E	678	679-680	32	H.	Brugman				

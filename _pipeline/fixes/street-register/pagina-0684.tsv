@@ -1,0 +1,165 @@
+# Page 0684 (printed p. 680), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	193-732,732-1266,1266-1828
+X	1-14,737-746	page number, header, footer
+S		Hoornschediep	Hoornsediep
+@	1
+E	15	16-17,26-27	53	H.	Groeneveld	Wagenmeester N.S.			
+E	36	37-38,54-55	53a	K.	Hallenga	Wagenm. N.S.			
+E	60	61-62,71-72	55	R.	Oosterhout	Lampenist N.S.			
+E	81	82-85	55a	D.	Hoexum	Hoofdgel. NS.			
+E	94	95-97	57	R.	Keijts	Fourier.			
+E	105	106-109	57a	B.	Top	Seinw. N.S.			
+E	119	120-125	57b	P. H. de	Jong	Ambt. N.S.			
+E	136	137-141	59	J.	Scholte	Ll. Mach. N.S.			
+E	150	151-153	59a	J.	Schenkel	Sergeant.			
+E	162	163-164,175-176	61	J.	Schipper	Hoofd-Cond. N.S.			
+E	185	186-189	63	T.	Tiemens	Sergeant Maj.			
+E	198	199-200,208-209	65	B.	Cleveringa	Schrijver N.S.			
+E		223-227	2	T.	Stuut	Ontv. v. kanaalg.			
+E	240	236-239,250-251	4		Pakhuis van P. Wagenborg	Vatenhandel.		org	
+E		260-263,272-276	4		Mast-, Blok- en Pompmakerij van K. ter Veld			org	
+E		286-289,295	4		Opslagpl. van Mar. Bos	Eikenhouth.		org	
+E	303	304-306,317	6-8		N.V. Noord Ned. Zakkenhandel			org	
+E	327	328-332,343-347,358	10		Pakh. van J. J. Westhoff en Zoon	In Afrastering en Hekwerken.		org	
+E	368	364-367,381-384	12		Mast-, Blok- en Pompmakerij van H. Postema			org	
+E	392	390-391	18	J.	Weldering				
+E	399	400-404	20	J. van	Son	Portier SS.			
+S	424	Hoornschedijk	Hoornsedijk
+L	433-435,446-447	Loopt van Westerhaven naar Paterswolde.
+E		461-464	1	L. de	Jong	Caféhouder.			
+E		472-476	1	H. v. d.	Heide				Wed.
+E	484	485-486,493-495	1a	E.	Ketting	Hoofd eener School.			
+E	504	503,505-507,517	1b	A. C.	Wolthekker	Handelsreiziger.			
+E	527	528-531,540-547	3		Kantoren en Pakhuis van R. S. Stokvis en Zonen L. t. d			org	
+E	557	558-560	5	A. J.	Sipkens				
+E	573	574-577	5a	K. L.	Kool	Betonfabr.			
+E		587-590	5a		Kool en Wildeboer			org	Firma
+E		596-599	5a	G.	Jongedijk	Mod.			Mej.
+E	609	610-613	7	H. C.	Antonissen	Boekh.			
+E	621	622-626,636	7a	Th. J. v. d.	Hell	Scheikundige.			
+E	644	645-646	9	Joh.	Boon				
+E	654	655-657	9a	J.	Heidema				Wed.
+E	666	667-671	11	J. R. M.	Feith				Mej.
+E		680-682	11	E.	Zielstra				Mej.
+E	691	692-695	11a	F. J.	Locher	Assuradeur.			
+E		704-706	11a	T.	Damsté				Mej.
+E	714	715-718,727	13	L. R.	Hummelen	Predikant.			Ds.
+@	2
+E	18	19-21	13a	R.	Boonstra	Kaashandel.			
+E	28	29-31	15	A. de	Witt				
+E	39	40-44	15a	J. v.	Essen Szn.	Kant.bed.			
+E	49	50-53	17	M.	Munstra	Kruiden.w			Wed.
+E	63	64-66	17a	Ten	Have—Edens				Mevr.
+E	73	74-77,86-88	19		Apoth. en Drogist. van E. L. Homan			org	
+E		98-100	19	D.	Dijk	Machinist.			
+E	110	111-113	19a	M.	Boorsma	Handelsreiz.			
+E		126-131	19a	L. J. de	Vries	Uitg. Empl.			
+E	142	143-145	21	W.	Renkema	Makelaar.			
+E	154	155-157	21a	P.	Wagenborg	Vatenh.			
+E	165	166-170	23	P.	Terpstra	Leer.R.H.B.S.			Dr.
+E	177	178-180	23a	R.	Watjer	Priv.-Docent.			
+E		190-193	23a	J. de	Vries	Correspond.			
+E	201	202-203	25	L.	Mulder				
+E	210	211-214,219	25a	J.	Wigboldus	Chef Tech. Handelsmaatschappij.			
+E	228	229-230	27	J.	Emmelkamp				
+E	241	242-245	27a	W.	Albronda Jr.				Wed.
+E	252	253-255	29	P.	Koevoets	Fabriekschef.			
+E	264	265-267	29a	H.	Daverveldt	Scheik.			
+E	277	278-281	31	E. J.	Bierling	Cartonn.fabr.			
+E	290	291-293	31a	K.	Wieringa				Wed.
+E		296-300	31a	G. en P.	Meijer				Dames
+E	307	308-312	33	D. W. de	Boer				Wed.
+E	318	319-322	33¹	U. v.	Dijk	Bouwondern.			
+E	333	334-337	33¹a	H. v. d.	Baan				
+E		352-357,363	33¹a	A. N. v. d.	Baan	Kantoorbed.			Mej.
+E	369	370-374	33²	G. J. v.	Lith	Procuratieh.			
+E	385	386-389,397	33²a	A. F. C.	Brouwer	Handelsagent.			
+E	405	406-407	35	O.	Stienstra				
+E	411	412-415,418-420	35a	A. van	Balsvoort	Rijks-. Zuivelvisiteur 1e kl.			
+E	425	426-429	37	P. J.	Baaré	Tabaksbew.			
+E	436	437-439,448-449	39		N.V. Stoomtabaksfabriek v.h. Th. Niemeijer			org	
+E	453	454-455	41		Remise Drachtstertram			org	
+E	465	466-468	43	P.	Cuperus	Mastiekdekk.			
+E	477	478-480	43¹	M.	Hoeksema	Koemelker.			
+E		487-490,496-497	43¹		Opslagpl. en Kuiperij van E. Harkema			org	
+E	508	509-511	45	F.	Postema	Bankwerker.			
+E	518	519-522	45¹	J.	Brommer	Werkvr.			Wed.
+E		532-534	45¹	K.	Schut	IJzerwerker.			
+E	548-549	550-552	45²	H.	Horst	Koemelker.			
+E	561	562-566	47	H.	Buter	Ll. Mach. NS.			
+E	578	579-582,594-595	47a	P. W. F.	Werndly	Nachtwaker N.S.			
+E	600	601-603	47¹	G.	Bakker	Werkman.			
+E	617	614-616	49	T.	Efdé	Steenhouwer.			
+E	627	628-630	49¹	B.	Vrijdaal	Werkman.			
+E	637	638-641	51	J.	Wedman	Best. N.T.M.			
+E	647	648-650	51¹	W.	Bakker	Houtzager.			
+E	658	659-661	51²	K.	Hamminga	Werkman.			
+E	672	673-675	53	Chr.	Nienkemper	Kruiden.			
+E	683	684-686	53¹	L.	Hoiting	Werkman.			
+E	696	697-699	55	A.	Por				Wed.
+E		707-709	55	G.	Nooteboom	Werkman.			
+E	719	720-722	55¹	J.	Zuidersma	Koopman.			
+E	728	729-731	55²	W.	Neef	Werkman.			
+@	3
+E	22	23-25	57	H.	Spekman	Betonw.			
+E	32	33-35	57¹	E.	Douma				Wed.
+E	45	46-48	59	E.	Draaijer	Werkman.			
+E	56	57-59	59¹	D.	Smit	Voerman.			
+E	67	68-70	59²	U.	Velting	Werkman.			
+E		78-80	59²	A.	Vegter	Scheepstimm.			
+E	89	90-93	61	A. H.	Pieper	Werkman.			
+E	101	102-104	61¹	J.	Rozema	Werkman.			
+E	114	115-118	63	F.	Govers	Seinhuisw. S.S.			
+E	132	133-135	63¹	L.	Alberts	Werkman.			
+E	146	147-149	65	O.	Wolters	Schipper.			
+E	158-159	160-161	65¹	J.	Wolters				
+E	171	172-174	67	H.	Kuiper	Pakhuiskn.			
+E	181	182-184	67¹	J.	Jonker	Drogistbed.			
+E	194	195-197	69	J.	Sjobbema				Wed.
+E	204	205-207	69¹	C.	Engels	Koopman.			
+E	215	216-218	71	A.	Meijwes	Veehandelaar.			
+E		220-222	71	L.	Wiegers	Winkelbed.			
+E	231	232-235	73	H. A.	Boerema	Caféh.			
+E	246	247-249	73¹	A.	Oosterbeek	Veeh.			
+E	256	257-259	73²	F.	Vogelzang	Caféh.			
+E	268	269-271	75	J.	Mekkering	Werkman.			
+E	282	283-285,294	75¹	W.	Snijders	Opzichter Stadspark.			
+E	302	301	77		Ijsbaan			org	
+E	316	313-315	79	G.	Averes	Koemelker.			
+E	323	324-326	81	J.	Wijma	Koemelker.			
+E	338	339-342	83	H. W.	Keizer	Landb.			
+E	348	349-351	85	W.	Hoiting	Landbouwer.			
+E	359	360-362	87	G.	Vos	Koemelker.			
+E	375	376-380	89	D. v. d.	Veen	Veehouder.			
+E	398	393-396,408-410	2	A.	Lanfers	Machinerieën v. Zuivelber. en industrie.			
+E		416-417,421-423	4	P.	Ramaker	Schoenenmag. en Rep.			
+E		430-432	4	H.	Ramaker				Wed.
+E	440	441-445,450-452	6	T.	Huizinga	Smid & Rijw.h. en Huish. Artikelen.			
+E	460	456-459,469-471	8	J. v.	Oosten	Pluimveev., Vogelzaden en Gruttersw.			
+E	481	482-483,491-492	8¹		Kachelmagazijn van T. Huizinga			org	
+E	498	499-502	8a	K. v.	Boon	Mag.meester.			
+E	512	513-516	8b	J. J.	Vonk	Terp-Expl.			
+E	523	524-526	10	H. ten	Cate				
+E	539	535-538	10a	P. van	Boon	Werkmeester.			
+E	556	553-555	12	K.	Smit	Barbier.			
+E	572	567-571	14	J. de	Groot	Voerm. Lemm.b.			
+E	583	584-586	16	K.	Welles	Groentehandel.			
+E	591	592-593	18-20		Remise Eeldertram			org	
+E	604	605-608	18a	J. de	Vries	Koetsier.			
+E		618-620	18a	E.	Slagter	Stalkn.			
+E	631	632-635,642-643	22	A. van	Diepen	Sigarenm. en Suikerw.			
+E	653	651-652	24	J.	Brouwer				
+E	662	663-665	26	H.	Hoiting	Werkman.			
+E	676	677-679	28	A.	Kok	Lakstoker.			
+E	687	688-690	30	P.	Hindriks	Schoenm.			
+E	700	701-703	30a	O.	Euverman	Handelsreiz.			
+E	710	711-713	30b	R. D.	Fraai				
+E	723	724-726	32	B.	Ax	Werkman.			
+E	732	733-736	34	R. de	Goede	Rijkswerkm.			

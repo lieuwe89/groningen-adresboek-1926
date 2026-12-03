@@ -1,0 +1,156 @@
+# Page 1769_19525-1926_0696 (printed p. 692), read from the scan on 2026-12-02.
+# @  column (1-3): clamps the boxes to that column
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = most common in the DB) 	 org
+# Word ids are w_NNNN of the page JSON, as ranges. Empty number ids: the OCR missed the number, or the line shares the number above.
+# The first street has no heading on this page: it continues Kattendiep (Ged.) from p. 691 and runs on into column 2.
+# Kattendiep (Ged.) 23a and Kerklaan 69 are printed without a resident: no entry.
+# !, L, N, X rows: the page constants of the first script (columns, subtitle, no-entry and furniture words).
+!	columns	190-718,722-1260,1264-1778
+X	1-14,693-702	page number, header, footer
+L	95-97,107-108,332-334	Loopt van ... tot ... lines
+N	158,264	numbers without a resident, words the OCR read twice
+@	1
+S		Kattendiep (Ged.)	Gedempte Kattendiep
+E	15	16-19,33-36,44	11		Kantoor en Magazijn N.V. Japan en China Import-Maatschappij			org
+E	48	49-52	13-13a	J.	v. Nieff	Caféhouder.	Caféhouder
+E	59	60-62	15	S.	Berkelo	Pakhuiskn.	Pakhuisknecht
+E	71	72-75	15a	D. P.	Feenstra	Pensionh.	Pensionhouder
+E		80-81	15a	R.	Speelman
+E		87-89	15a	J.	IJtsma	Handelsr.	Handelsreiziger
+E	98	99-101,109-111	17-17a	S.	Dijkema	Mineraalwaterfabr. en Bierhandel.	Mineraalwaterfabriek en Bierhandel
+E	125	120-123,132-134	19		N.V. Bisc.fabr. „het Anker“ v.h. J. Branbergen			org
+E	150	146-148,152-153	21		Electr. Steendrukkerij van J. Beerta			org
+E	168	166-167,178-179	25		Werkplaats Noordelijke Electr. Glasslijperij			org
+E	188	187,195-198	27		Steenhouwerswerkplaats van D. A. Dirks			org
+E		207-209,215-216	27		Werkplaats van Gebr. Madiol	Schilders.	Schilders.	org
+E	230	231-234,243	29-31	H. F.	Swarte	Brandstoffenhandel.	Brandstoffenhandel
+E	248	249-253	33		Glaspakh. v. A. J. Bakker			org
+E	265	266-268	35	D.	Reker	Timmerman.	Timmerman
+E	274	275-277,287-288	35a	B.	Nieboer	Leeraar Boekh. M.O.	Leeraar Boekhouden M.O.
+E	299	300-303	37		Venhuis & Alfing	IJzerw.	IJzerwaren	org
+E	313	314-316,322	2-4		Magazijnen Firma Gebr. Frank			org
+E	335	327-331,340	6		Kantoor en Magazijn H. J. Boekholt			org
+E	345	346-350,358	6a	W. A.	v. d. Hoeven	Magazijnchef.	Magazijnchef
+E	372	365-366	8	G.	Evenhuis
+E	377	378-380	8a	Wed. H.	Groenewold
+E	387	388-391,404-406	10	M. C.	Bossina	Holl. Agent. en Comm.handel.	Hollandsche Agentuur- en Commissiehandel
+E	414	415-416	10a	H.	Mulder
+E	424	425-427	12	T.	Iwema	Smid.	Smid
+E	440	441-443	14	J.	Jans	Werkman.	Werkman
+E	446	447-450,463	16	S. M.	Meijer	Collecteur Staatsloterij.	Collecteur Staatsloterij
+E	476	471-472,484-487	18		Monsterk. Toiletartikelen v. Buitenkamp en Dieters			org
+E	493	494-495	18a	J.	Dijkhuis
+E	501	502-503,516-519	20-20a		Noord-Ned. Lederwarenh. G. P. Vogtländer			org
+E	526	527-529,535-537,541	22	J.	Arends	Hoofdagent Brouwerij en Mineraalwaterfabriek.	Hoofdagent Brouwerij en Mineraalwaterfabriek
+E	553	554-556	24	J.	Hummel	Rijwielherst.	Rijwielhersteller
+E	568	569-573	24a	C.	Pik Dzn.	In Manufac.	In Manufacturen
+E	585	582-584	26	B.	Stam	Caféh.	Caféhouder
+E	597	598-600	26a	K.	Loor	Letterz.	Letterzetter
+E	607	608-612	28	L.	v. d. Ploeg	Handelsr.	Handelsreiziger
+E		621-623	28	E.	Bakker	Handelsr.	Handelsreiziger
+E	633	634-636	30	J.	Meijer	Zakkenverhuurder.	Zakkenverhuurder
+E	650	646-649	32	J.	Jonker	Chef Koffiebr.	Chef Koffiebranderij
+E	662	663-666	34	J.	Venhuizen	Serg. Inf.	Sergeant Infanterie
+E	682	679-681	36	S.	Havinga	Werkvr.	Werkvrouw
+E	689	690-692	38	Gez.	Niehoff	Damesconf.	Damesconfectie
+@	2
+E	20	21-24,37	40	G. G.	Martens	Kunstschilder.	Kunstschilder
+E	39	40-43,53	42a	Mej. C.	Meisner-de Groot	Modiste.	Modiste
+E		63-66	42a	J. G.	Meisner	Kantoorbed.	Kantoorbediende
+S	85	Kattenhage	Kattenhage
+E		126	1		Kantongerecht			org
+E	136	137-140	1a	C.	de Vos	Concierge.	Concierge
+E		154-157,165	2	W.	Themmen	Schilder en Schildersart.	Schilder en Schildersartikelen
+E		172-174	2	Mej. W.	Vries
+E		181-183,190-191	4	Mej. E.	Overdiep-van Oosten
+E		200-202	4	Wed. H.	Hofman
+E	213	210-212	6	Wed. P.	Dekens
+E	221	222-223	8	Gez.	Groenman
+E	238	235-237	10	Wed. H.	Dalmolen
+E		245-247	10	Mej. A.	Wegenaar
+E	263	258-262	12	Joh.	Fellinga	Beh. en Stoff.	Behanger en Stoffeerder
+E	272	269-271	14	P.	Westers	Werkman.	Werkman
+E	282	283-286	16	D. D.	Vonck	Werkman.	Werkman
+E	291	292-295	18	D.	v. d. Tuin
+E	304	305-307	18a	J.	Elberg	Kermiskramer.	Kermiskramer
+S	317	Kerklaan	Kerklaan
+E		351-353	1	Wed. D.	Kapinga
+E		359-361	1	G.	Kapinga	Boekh.	Boekhouder
+E	373	368-371	3	E. J.	Korma	Handelsr.	Handelsreiziger
+E	386	382-385,396-397	5	J.	Beekmeijer	Schilder en in Verfw.	Schilder en in Verfwaren
+E	409	407-408	7	R.	Bonnen
+E		417-420	7	Wed. J.	v. Dijk
+E		429-434,444	9	P. M.	v. Delden	Maj. v. Politie.	Majoor van Politie
+E		451-455	9	T. E.	v. Delden	Klerk.	Klerk
+E	464	460-462,473-475	11	J.	Weertjes	Gedist., Likeuren en Wijnen.	Gedistilleerd, Likeuren en Wijnen
+E	488	481-483,492	13	J. M.	Luchtenburg	Vleeschhouwerij.	Vleeschhouwerij
+E	507	504-506	15	G.	Kremer	Handelsreiziger.	Handelsreiziger
+E	513	514-515	17	K.	Kremer
+E		523-525,533	17	Mej. J.	Kremer	Melkvenster.	Melkvenster
+E		542-544	17	D.	Kremer	Werkm.	Werkman
+E	557	549-552,558-561	19	H.	Dijkhuizen	lid firma Dijkhuizen & van Zanten.	lid firma Dijkhuizen & van Zanten
+E	586	574-577	21	C. E.	Lutgendorp	Schoenm.	Schoenmaker
+E	596	587-590,606	23		Fil. „Toekomst“ afd. Kruidenierswaren			org
+E	616	617-620	23a	J. J.	Faber	Handelsreiziger.	Handelsreiziger
+E	630	631-632	25	W.	Teuben
+E	641	642-645	27	H.	Haan	Kapit. Hunzeb.	Kapitein Hunzeboot
+E	667	651-655	29	J.	Schaveling	Ag. v. Pol.	Agent van Politie
+E	668	669-672,683	31	S.	Muller van Gelder	Vleeschhouwer.	Vleeschhouwer
+@	3
+E	28	25-27	33	G.	Tiddens	Schilder.	Schilder
+E	38	29-32	35	C.	van Neck	Sigarenm.	Sigarenmaker
+E		45-47	35	G.	Otten	Boekh.	Boekhouder
+E	54	55-58	35a	F.	de Jong	Brievenbest.	Brievenbesteller
+E		67-70	35a	Wed. H. R.	Speelman
+E	79	76-78	37	D.	Bonninga	Schipper.	Schipper
+E	86	82-84	39	J.	Brouwer	Letterzetter.	Letterzetter
+E	94	90-93	41	M.	v. Neck	Papierhandel.	Papierhandel
+E	106	102-105	43	B.	v. Dijken	Telefonist.	Telefonist
+E	112	113-116	45	W. H.	Fokkens	Kleerm.	Kleermaker
+E	124	117-119	47	H.	Blaauw	Boekbinder.	Boekbinder
+E	135	127-131	49	K.	Holtrop	Visch en Fruit.	Visch en Fruit
+E	149	141-145,151	51	J.	v. d. Heide	Meubelmakerskn.	Meubelmakersknecht
+E	164	159-163	53	J. D.	de Wit	Magazijnkn.	Magazijnknecht
+E	169	170-171	55	J.	Bosma
+E	180	175-177	57	Mej. R.	Riepma
+E	189	184-186	59	N.	Riepma	Rijwielhandel.	Rijwielhandel
+E	199	192-194	61	C. G.	Wiegers
+E	206	203-205	63	J.	Feenstra	Fruithand.	Fruithandel
+E	214	217-220	65	A. J.	Kraak	Werkman.	Werkman
+E	224	225-229	65a	P. G. Th.	Stinissen	Mag.kn.	Magazijnknecht
+E	244	239-242	67	L.	Bontsema	Huish. art.	Huishoudelijke artikelen
+E	254	255-257	67a	J.	Valentijn	Sigarenmaker.	Sigarenmaker
+E	273	278-281,289-290	71	D. J.	Runhardt	Gedist., Likeuren, Wijnen.	Gedistilleerd, Likeuren, Wijnen
+E	296	297-298,308	73	A.	Waalkens	Schoenenmag.	Schoenenmagazijn
+E	309	310-312	75	Wed. H.	Walrecht
+E		318-321	75	A. J.	Walrecht	Aman.	Amanuensis
+E	323	324-326	77-79	H.	Perdok	Broodbakk.	Broodbakker
+E	336	337-339	77a	Wed. W.	Duister
+E		341-344	77a	G. W.	Duister	Winkelbed.	Winkelbediende
+E	354	355-357	79a	B.	Boon	Timmerfabr.	Timmerfabriek
+E	367	362-364	81	J.	Efdé	Werkman.	Werkman
+E	381	374-376	83	A.	Kruizenga	Likeurst.kn.	Likeurstokersknecht
+E	392	393-395	85	Mej. A.	Bleeker
+E	403	398-402	87	Wed. J. H. L.	Marrink
+E	413	410-412	89	K.	Bultje	Kruidenier.	Kruidenier
+E	428	421-423	91	Wed. B.	Sikkens
+E	439	435-438,445	93	C. J. F.	Oosterwijk	Werkman.	Werkman
+E	456	457-459	95	J.	Stuut	Schoenmaker.	Schoenmaker
+E	465	466-470	97	Wed. K.	v. d. Vaart
+E	480	477-479	99	E.	Koning	Werkman.	Werkman
+E		489-491	99	J.	Koning	Timmerman.	Timmerman
+E	496	497-500,508-512,520-522	99a	J. J.	Gubbels	Matrassenm. en Agent Mij. Voorz. en Steun des Ouderdoms.	Matrassenmaker en Agent Maatschappij Voorzorg en Steun des Ouderdoms
+E	534	530-532	101	G.	Smilde	Sigarenmaker.	Sigarenmaker
+E		538-540	101	A.	Smilde	Rijwielrep.	Rijwielreparateur
+E	545	546-548	101a	J.	Delstra	Bankw.	Bankwerker
+E	562	563-567	101b		Rep. Werkpl. v. A. Smilde			org
+E	578	579-581	103	P.	Oenes	Waschinr.	Waschinrichting
+E	591	592-595	103a	Wed. H. J.	Rose
+E	601	602-605	105	P. H.	Duzink	Werkman.	Werkman
+E		613-615	105	Wed. N.	Huiser
+E	624	625-629	105a	L. W.	de Groot	Portier.	Portier
+E		637-640	105a	J.	Smit	Klerk Rijksbel.	Klerk Rijksbelastingen
+E	656	657-661	105b	J. H. P.	Duzink	Werkman.	Werkman
+E	673	674-678	107	J.	de Vries	Wegw. N.S.	Wegwerker N.S.
+E	684	685-688	107a	Wed. F.	de Vries

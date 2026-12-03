@@ -1,0 +1,148 @@
+# Page 0635 (printed p. 631), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	111-634,634-1164,1164-1722
+X	1-14,657-664	page number, header, footer
+S		Bruine Ruiterstraat	Bruine Ruiterstraat
+@	1
+E	21	22-25	6		Pakhuis v. N.V. Hulsekamp			org	
+E		34-38	8		Pakhuis v. A. J. Bakker			org	
+S	51	Burchtstraat	Burchtstraat
+L	60-62,68-69	Loopt van Heerestraat tot Oosterstraat.
+E		85-91	1		Pakh. v. A. K. v. d. Kamp			org	
+E	94	95-98,107-108	1a	J. v.	Nijmwegen	Werkm. b/d. Waterleiding.			
+E		111-113,126-129	3		Molleboonen en Pinda'sbranderij Fa. R. Warner			org	
+E		135-139	3	A. K. v. d.	Kamp				
+E	145	146-148	5-5b	K.	Erenst	Caféhouder.			
+E	158	159-161	5a	D.	Klootsema				Wed.
+E		168-170	5a	G.	Broedelet	Kellner.			
+E		174-178,187-189,194	7		Kant. en Mag. Firma R. Warner, Molleboonen en Pindasbranderij			org	
+E	201	202-205,212	9	P.	Hollenberg	Boden besteedster.			Wed.
+E	224	225-227	9a	J.	Winkel				Wed.
+E		237-240	9a	H.	Bos	Mont. Bankw.			
+E	249	250-253	11	J. W.	Lacoste				Wed.
+E	261	258-260	13	R.	Pool	Poelier.			
+E	268	269-271	15	H.	Kooistra	Werkman.			
+E	279	280-283	17	G. A.	Heikens				Mej.
+E	295	296	2		Pakhuis			org	
+E	298	299-301	2¹	J.	Kooistra	Kaashandel.			
+E	310	311-313	4-4a	J.	Holthuis	Huisschilder.			
+E		323-326,328,334-336	6		Elec. Houtdraaierij van J. Kolthof en Zoon			org	
+E	341	342-344	6a	J.	Kolthof	Houtdraaier.			
+E		353-356	6a	H. van	Leeuwen				Wed.
+E	367	362	8		Pakhuis			org	
+N	374	10
+S	381	Butjesstraat	Butjesstraat
+L	389-392,402-404	Loopt van O. Ebbingestraat tot O. Boteringestr.
+E		423-425	1	Æ. H.	Swarte				
+E		440-443	3		Smederij v. J. Becker			org	
+E	448	449-451	11		R. K. Gesticht			org	
+E	465	462-464	13		R. K. Liefdegesticht			org	
+E	474	478-480,491	15	B.	Bernardus	Racket Reparateur.			
+E	502	498-500	17	J. W.	Middendorp				
+E	509	510-513	19	M.	Kastje	Melk Contr.			
+E	519	520-522	19a	F.	Meijer	Kleermaker.			
+E		532-534	19a	L.	Lembeck				Wed.
+E		544-547,554-557	21		Mag. en Confectie Atelier van Menco & Co			org	
+E	575	568-571	23		Kantoor Menco & Co			org	
+E	586	579-580	25	M.	Menco				
+E		605-608,611-614	2	E. W.	Raangs	Concierge Bode Raad van Arbeid.			
+E		625-629	2	L. S.	Wildervanck	Biol. Ass.			
+E		645-648,655-656	2	M. B. T.	Tammes	Biol. Stud.			
+@	2
+E	19	20	4		Pakhuis			org	
+E	26	27-30,43-44	6		Japanlakfabr., v.h. K. Kiewiet de Jonge			org	
+E		50	8		Pakhuis			org	
+E	59	52-54	10	Ph. F.	Gaasendam				
+E	67	63-66	12	J. J.	Oltmans				Wed.
+E		70-74	12	J. B. H.	Oltmans	Chauff.			
+E		81-84	12	I. van	Hulten	Winkeljuff.			
+S	105-106	Butjesstraat (Kleine)	Kleine Butjesstraat
+L	114-116,124-125	Loopt van Butjesstraat tot Hardewikerstr.
+E	142	143-144	2		R.K. Gesticht			org	
+E		153-157,167	4		R. en C. Sanders, Stoomzakkenplakkerij			org	
+E		184-186,191-193	7	J.	Seiverling	Carosserie, Rijtuig- en Wagenmaker.			
+E	199	200	9		Pakhuis			org	
+E	211	210	11		Bergplaats			org	
+E	223	219-222	15	A.	Wisman J.zn.	Schilder.			
+E	233	234-236	15a	P.	Werkman	Schoenm.			
+E	245	246-248	15b	E.	Schulz	Loopknecht.			
+S	267	Carolieweg	Carolieweg
+L	276-278,289-290	Loopt van Heerestraat tot Oosterstraat.
+E		302-305	1	R. G.	Hofman	Kapper.			
+E	314	315-318,327	3	A.	Gortworst Hzn.	Vert. Cacaofabriek.			
+E	337	338-339	5		Kantoor Luxor			org	
+E	345	346-352,357-360	7		P. J. Sips & Zn., aanl. Gas-Water en Elect. Leidingen			org	
+E	363	364-366,368-370	7a	J.	Siertsema	Adv. en Proc.			Mr.
+E	377	378-380,382-384	9	G.	Becherer	Behangselpap. en Gros.		org	Firma
+E	393	394-397	9a	L. G.	Klamer	Boekhouder.			
+E		405-408	9a	C. U. J.	Huber				
+E	416	413-415	11	H.	Zwart	Caféh.			
+E	429	426-428	13	P.	Elzenga	Hôtelhouder.			
+E		435-439	13	N. J.	Elzenga	Med. Stud.			
+E	452	453-456,466	15	H. J.	Feldbrugge	Naaimachines.			
+E	481	475-477	17		Tehuis v. Vrouwen			org	
+E		485-490,501	17	W. S. J. v.	Omme	Directrice.			Mej.
+E		514-515	17		Verhuurkantoor „Rhodé”			org	
+E		523-526	17	A.	Schat	Huisjuffr.			Mej.
+E	535	536-539,548-549	19	R. A.	Kamphuis	Meubelm. en mag.			
+E	558	559-563,572-574	21	C. J. van	Velzen	Banketbakkerij en Kok.			
+E	581	582-585	21a	J. F.	Smid	Handelsreiz.			
+E	596	591-595,602-604,615-617	23		Mej. D. Meijer en Mej. A. Kingma, Dameshandwerken „De Weefstoel”			org	
+E		620-624	23	H. de	Haan Jr.	Assurad.			
+E	630	631-633	23a	P.	Lubbers	Onderwijzer.			
+E	640	641-644,649-650	25	A.	Hazekamp	Goud, Zilver en Horlogemaker.			
+@	3
+E	15	16-18,31-33	27-27a	R. J.	Nienhuis	Café en Slijterij.			
+E	39	40-42	29	G.	Uchtman	Drogist.			
+E	45	46-49	31	J. C.	Fonville	Schoenmag.			
+E	55	56-58	33-33a	A.	Drenth	Pandora.			
+E	75	76-80,92-93	2a	H.	Visser	Chef. fil. Perry & Co.			
+E	99	100-104,109-110	4	v. d.	Molen	Manufact. en Modeart.			Gez.
+E	117	118-123	6	K. A. B.	Kastner	Mr. Bontw.			
+E		130-134,140-141	6	H. E. J.	Kastner	Apoth. Ass.			Mej.
+E	149	150-152	8	G.	Stuve	Caféhouder.			
+E	162	163-166	10	S. de	Jong	Tapijten.			
+E	171	172-173	10a		Dames Leek				
+E	179	180-183,190	12-14		Gebr. Levie	Confectionnairs.		org	Fa.
+E	195	196-198	16	J.	Bennink	Caféh.			
+E	209	206-208	18	J.	Jansen	Bloemenwinkel.			
+E	213	214-218	18a	J. v. d.	Veen				Wed.
+E		228-232	18a	J. en P.	Bakema				Gez.
+E		241-244	18a	C. M.	Jaanitschke				Mej.
+E	254	255-257	20-20a	H.	Oostra	Lederh.			
+E	266	262-265	22	H. W.	Spier	Fotograaf.			
+E	275	272-274	24	S.	Alkema	Slager.			
+E	284	285-288,291-294,297	26	P. L.	Sikkens	Magazijn van Uurwerken, Goud en Zilver.			
+E	309	306-308	28	P.	Oostra	Meubelfabr.			
+E	319	320-322	30	Jac.	Martens	Kapper.			
+E	329	330-333,340	32	A. de	Vries	Groenten- en Fruithandel.			
+S	361	Coehoornsingel	Coehoornsingel
+L	371-373,375-376	Loopt van Stationstraat tot Zuidersingelstr.
+E		385-388	1	H. de	Noord	Huisknecht.			
+E		398-401	3	J. H.	Kruiger	Bode.			
+E		409-412	3	J.	Kruiger	Baker.			Mej.
+E	417	418-422	3a	J. J.	Wories	Tech. Ambt.			
+E		430-434	3a	P. J.	Wories	in Agent.			
+E	444	445-447	5a	D.	Oosterheert				Wed.
+E		457-461	5a	R. C.	Boot	Phil. Stud.			
+E	467	468-473,482-484	7		H. R. v. d. Heide en Zoon	Schilders.		org	Firma
+E		492-497	7	R. H. v. d.	Heide	Schilder.			
+E		503-508	7	H. R. van der	Heide				Wed.
+E	518	516-517	9	H.	Veninga				
+E	527	528-531	9a	H. H.	Dansdorp				Wed.
+E		540-543	9a	E. R.	Dansdorp	Lithograaf.			
+E		550-553	9a	T.	Dansdorp	Onderw.			Mej.
+E		564-567	9a	E.	Dansdorp	Onderw.			Mej.
+E		576-578	11	H.	Cohen	Antiquiteiten.			
+E	590	587-589	13	R.	Kooistra	Bode.			
+E	597	598-601	13a	J. H.	Eerhard	Aanspreker.			
+E		609-610,618-619	13a		Kant. Begrafenisvereen. „Het Noorden”			org	
+E	634	635	15		Autogarage			org	
+E	636	637-639	17		Chr. Gereformeerde Kerk			org	
+E	651	652-654	19	H.	Oosterhuis	Kellner.			

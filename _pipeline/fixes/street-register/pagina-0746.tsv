@@ -1,0 +1,145 @@
+# Page 0746 (printed p. 742), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	230-764,764-1301,1301-1864
+X	1-14,719-728	page number, header, footer
+S		Petrus Hendriksz.straat	Petrus Hendrikszstraat
+@	1
+E	19	20-24	27a	H v. d.	Veen	Handelsr.			
+E	28	29-31,43	29	B. J.	Beukema	Meubelteekenaar.			
+E	52	53-54	29a	J.	Simonides				
+E	56	57-60,65-69	31	W. L.	Beekman	Leer. R. H. B. S.			Dr.
+E	76	77-80,94	31a	M. C. W.	Weijsters	Handelsbed.			
+E	96	97-100	33	K.	Helder	Gem. Ambt.			
+E	107	108-111,123-126	33a	G. F.	Kerkkamp	Keurm. b. d. Prov. Keuringsd.			
+E	135	136-138,147-149	35	H. J.	Buist	Leeraar St. Gymnasium.			
+E	156	157-160,172-176	35a	A. de	Pree	Commandant v. h. Leger des Heils.			
+E	183	180-182	37	A.	Snitjer	Onderwijzer.			
+E	192	193-195	37a	J.	IJpes-Rosenboom				Wed.
+E		203-207	37a	M. M.	IJpes	Telegraf.			Mej.
+E	218	219-220,228-230	39	A.	Kramer	Insp. Aann. Mij.			
+E	234	235-237,246-247	39a	F. v.	Schooten	Ambt. N.S.			
+N	255	41
+E	262	259-261,272-275	43	G. de	Boer	Deurw. b. d. Bel.			
+E	282	283-286,298-300	43a	A. A. T.	Burkels	Leeraar Nijverh. School.			
+E	305	306-309	45	J.	Sportel	Brig. Rijksveldw.			
+E	319	320-323	45a	R. v.	Oosten	Handelsr.			
+E	332	333-336,345-346	47	J.	Jans C. J.zn.	Bouwk. Opz.			
+E	355	356-358,367	47a	W.	Polderman	Leeraar Zeevaartschool.			
+E	379	375-378,389	49	S. J.	Zandt	Bureauchef Kantonger.			
+E		398-402	49	R. S.	Zandt	Med. Cand.			
+E	414	415-418,424	49a	F. M. J.	Schaeffer	Handelsr.			
+E	429	430-435,443	51	H. v.	Ringen	Comm. b. d. Bel.			
+E	452	453-456,465-467	51a	A. J.	Backer	Adj. Comm. Secr.			Mr.
+E	476	477-480	53	G. H.	Deelman	Handelsr.			
+E	487	488-490,500-501	53a	D.	Douwma	Agenturen en Comm.handel.			
+E	511	509-510,523-524	55	H.	Wiersma	Gem. Opzichter.			
+E	535	536-540	55a	S. v. d.	Molen	Ingenieur.			
+E	548	549-552	57	J. G.	Cremer	Koopman.			
+E	558	559-562,572-575	57a	D.	Oosterheert	Dir. N.V. v/h. H. P. Steenhuis.			
+E	583	584-586	59	L.	Groenhof	Vertegenw.			
+E	596	597-599	59a	J. van	Zanten				
+E	612	609-611	61	D.	Ridder	Onderwijzer.			
+E	618	619-623,631-634	61a	M. F. A.	Schiphorst	Leer. M. T. Sch.			Ir.
+E	644	645-647	63	F.	Tolsma	Boekhouder.			
+E	656	657-660	63a	F. W.	Lentz	Boekbinder.			
+E	668	669-672,679-682	65	F. A. H.	Kriegsman	Ass. Secr. Gr. Bank.			
+E	693	694-696	65a	A.	Freese	Coupeur.			
+E	707	708-711	67	H. A.	Müller	Winkelier.			
+@	2
+E	25	26-27	67a		Jaarsma				Dames
+E	32	33-34,40-42	69	K.	Bakker	Adj. Comm. Reg.			
+E	45	46-48	69a	J.	Warnders				Wed.
+E		61-63,70	69a	J.	Warnders	Modiste.			Mej.
+E		81-83	69a	P.	Warnders				Mej.
+E	93	86-88,95	71	H. J.	Warnders	Banketbakkerskn.			
+E		105-106	71	R.	Vos				
+E	118	119-122	71a	D. de	Jong	Onderw.			
+E	127	128-130	73	W. de	Jonge				
+E	139	140-145,150	73a	K. v.	Lenning	Opz. b. d. Prov.			
+E	166	167-171,177	75	W.	Noteboom	Ambt. b. d. Lichtfabr.			
+E	184	185-187,200-202	75a	Ph.	Blankenstein	Ambt. Licht- en Trambedr.			
+E	208	209-213	77	J. de	Vries, Pzn.	Schilder.			
+E	221	222-223,231	77a	Th.	Kazemier	Amanuensis.			
+E	238	239-241	79	S.	Jeltema	Bouwkund.			
+E	248	249-252,256-257	79a	P. J. N.	Stütterheim	Ambt. Secr.			
+E	271	267-270,276	81	K. E.	Kuiper	Leeraar Zeevaartschool.			
+E	292	293-297	81a	G. v.	Goor	Opz. Teek.			
+E	318	310-313	2	T. L.	Kwint	Boekhouder.			
+E	324	325-327	2a	K.	Kingma	Onderwijzer.			
+E	337	338-340,347-349	4	H.	Beckeringh	Klerk b. d. Tel.			
+E	359	360-361,368	4a	H.	Wildervanck	Bankbeambte.			
+E	380	381-385,390-393	6	A. v. d.	Wal	Leeraar G. H. B. S.			
+E	403	404-408,423	6a	F.	Boerema	Beambte b. d. Armenraad.			
+E		425-427	6a	M. J.	Boerema				
+E	436	437-438,448-451	8	P.	Wierenga	Deurw. b. d. Bel.			
+E	457	458-460	8a	E.	Assies	Vleeschw.fabr.			
+E	471	472-474	10	R.	Hommes	Chef-Boekh.			
+E	481	482-483	10a	M.	Talens				
+E		491-495,506-508	10a	A. J.	Talens	Gedipl. Kraamvr. en Ziekenverpl.			Mej.
+E	518	519-522	12	P. A.	Hindriks	Onderw.			
+E	525	526-530,541	12a	T.	Bos	Comm. Post. en Tel.			
+E	553	554-556	14	R.	Betten	Onderwijzer.			
+E	568	569-571,581-582	14a	L. A.	Wolffram	Mr. Geweermaker.			
+E	587	588-591,606-608	16	W.	Klomp	Bur. Ambt. Post. en Tel.			
+E	613	614-616	16a	G.	Kuilman	Boekh.			
+E	624	625-627,641-643	18	D.	Loorbach	Comm. b. d. Bel.			
+E	648	649-651	18a	M.	Visser	Opzichter.			
+E	663	664-667	20	G.	Kingma	Ass. Post.			
+E	673	674-676	20a	U.	Hoekstra	Handelsr.			
+E	683	684-687	22	H.	Bos	Ass. Post.			
+E	697	698-701	22a	H.	Roeders	Remmer N.S.			
+E	712	713-715	24	J.	Kuiper	Meubelmaker.			
+@	3
+E	15	16-18	24a	Alb.	Boverhof	Verpleger.			
+E		35-39,44	24a	S. de	Jong	Kraamverpl.			Mej.
+E	55	49-51,64	26	P.	Kost	Leeraar Ambachtsschool.			
+E	71	72-75,84-85	26a	B.	Bijsterveld	1ste klerk Gem. Waterl.			
+E	89	90-92	28	F.	Rispens				Wed.
+E		101-104,112	28	Th.	Rispens	Apoth.			Mej. Dr.
+E	113	114-117	28a	F. van	Baarlen				Wed.
+E		131-134,146	28a	A. v.	Baarlen	Onderwijzeres.			Mej.
+E	151	152-155	30	K. A.	Cley	Onderwijzer.			
+E	161	162-165,178-179	30a	H. W.	Berends	Leeraar Doofst. Instituut.			
+E	188	189-191	32	H.	Oosterbeek	Handelsr.			
+E	196	197-199	32a	Jb.	Gorter	Boekhouder.			
+E	214	215-217	34	H.	Lüschen	Stucadoor.			
+E		224-227,232-233	34	H.	Lüschen	Beambte Raad van Arbeid.			
+E	242	243-245,253-254	34a	S.	Bottinga	Beambte Ned. Bank.			
+N	258	36
+E	263	264-266	36a	B.	Schaap	Boekhouder.			
+E	277	278-281	38	K. A.	Siekman	Onderw.			
+E	287	288-291	38a	G. J.	Bos	Installateur.			
+E	301	302-304	40	J.	Kolthoff	Boekh.			
+E	314	315-317	40a	M.	Vennik	Kantoorbed.			
+E	328	329-331	42	H.	Kroon	Onderwijzer.			
+E	341	342-344	42a	A.	Hamminga	Boekh.			
+E	350	351-354	44	E. J.	Venema	Handelsag.			
+E	362	363-366	44a	J.	Drenth Jr.	Handelsag.			
+E	369	370-374,386-388	46	J. P.	Roos	Adj. Comm. b. d. Bel.			
+E	394	395-397	46a	M.	Molema	Boekhouder.			
+E	409	410-413	48	K.	Zuidema	Tech. Ambt.			
+E	419	420-422,428	48a	P. J.	Conradi	Waterbouwk.			
+E	439	440-442,444-447	50	J.	Huizing	Beheerder Wijk Post- en Tel.-kant.			
+E	461	462-464	50a	C. J.	Colpa				
+E	475	468-470	52	J.	Zantema	Onderwijzer.			
+E	484	485-486	52a	J.	Brouwer				
+E	496	497-499	54	A.	Groen	Onderwijzer.			
+E	502	503-505	54a	M.	Lichtenstein	Filiaalh.			
+E	512	513-517,531-534	56	J. T.	Streek	Tech. Ambt. b. d. Gem. Werken.			
+E	542	543-547,557	56a	B. J. J. van	Wolde	Handelsreiziger.			
+E	563	564-567	58	W.	Eikelboom	Ass. Post.			
+E	576	577-580	58a	K.	Wit	Ass. Post.			
+E	595	592-594	60	J.	Bos	Boekbinder.			
+E	600	601-605,617	60a	W.	Tros	Control. b. d. Laagspanningsnetten.			
+E	628	629-630	62	J.	Blankenstein				
+E	635	636-640	62a	J. v.	Delden	Ass. Post.			
+E	652	653-655	64	S. v.	Dijk				
+E		661-662,677-678	64		Kantoor Woningstichting „Ons Belang"			org	
+E	688	689-692	64a	F. W.	Kornman	Photogr.			
+E	702	703-706,716-718	66	F. W. ten	Doesschate	Comm. Prov. Griffie.			

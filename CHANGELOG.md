@@ -2,6 +2,41 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.34.0] — 2026-12-03
+
+### Changed
+- 1926: the 36 street-register pages that carry hand edits are read again from the scan too, and replaced on the live data. That finishes the street register: every page is now the scan reading (0.32.0 did 154 pages, 0696-0698 were done by hand). The 36 pages go from 4,874 to 5,208 entries, 4,530 of them on a building (was 3,575 after 0.33.0, 987 before it). The whole street register has 27,500 entries, 24,151 on a building (88%; 38% before 0.32.0).
+- 1926: the hand edits of those pages moved with their entries. Each of the 494 edited entries was matched to its line in the new reading: 492 edit records now sit on 431 entries (the old extraction listed some lines twice), with their date; 212 entries keep "verified". Two edited entries were no line of the page and had nothing to move. Where an edit and the scan disagree the scan stands, 55 fields in all: 36 street names that were written out on top of a wrong street of the old extraction (Boterdiep entries filed under the Nieuwe Boteringestraat, Nieuwe Kijk in 't Jatstraat under Oude), two more streets and eight house numbers that scan and name register give otherwise, and three firm names spelled other than printed. The 16 hand-drawn boxes are replaced by the boxes of the reading.
+
+### Added
+- `street_register_page.py`: a page with hand edits is no longer refused when its `.tsv` names the row that takes each edit over (last column of the `E` row) or drops it (`D` row). An edit made after the build still stops the page. The old overrides file goes to the backup folder as `<page>.overrides.json`.
+- `occupations.tsv`: 673 more abbreviations written out (4,668).
+
+## [0.33.0] — 2026-12-03
+
+### Changed
+- 1926: on the 36 street-register pages that carry hand edits (0.32.0 left them alone), an entry without a pand gets the street it stands under and, where the BAG has the address, its pand. 3,066 entries change and 2,777 get a pand: those pages go from 987 to 3,575 of 4,874 entries linked, the whole street register from 20,419 to 23,196 of 27,166 (75% to 85%). `_pipeline/fixes/2026-12-02-straat-leesvolgorde.py` changes entries in place: no entry is renumbered, so the overrides of these pages keep their meaning. The street is the one heading under which the scan reading of the page (`street-register/blocked/`) has the entry's surname at its house number. Without such a row it is the street where the name register lists that surname at that number, when a neighbour in reading order stands in that street too. Where both sources speak they name the same street for 2,365 of 2,540 entries; the rest is a name-register street that lost "Nieuwe", "Oude" or "Verlengde", and the scan wins. A street an admin edited stays, and so does the street of a page replaced in 0.32.0 (there an entry can only gain a pand: 189 do). Reading order alone is not applied: of the entries it would place, about 7% stand in another street on the scan. 820 persons merged with their name-register person.
+- `match_addresses.py`: the BAG index and the lookup of one address are functions (`build_vbo_index`, `find_pand`), so a fix on a live DB uses the same matcher. No change in what it matches.
+
+## [0.32.0] — 2026-12-03
+
+### Changed
+- 1926: 154 pages of the street register are read again from the scan and replaced on the live data, the way pages 0696-0698 were done by hand on 2026-12-02. The old extraction dropped columns, repeated blocks and filed entries under the wrong street. The street register goes from 22,223 to 27,166 entries; 20,419 of them stand on a building (75%, was 8,385 or 38%). Left alone: 36 pages that carry a manual correction (their readings wait in `_pipeline/fixes/street-register/blocked/`), the three pages done by hand and the advertisement pages.
+- 1926: house numbers keep the inner numbering the book prints as a superscript ("47¹", "102⁶a"); the link to a building uses the number in front of it.
+
+### Added
+- `_pipeline/scripts/rank_street_register.py` ranks the street-register pages by extraction damage.
+- `_pipeline/scripts/street_register_scan.py` cuts a scan into column strips, has them read, and ties every line of the reading to the OCR words of the page (`pagina-NNNN.tsv`).
+- `_pipeline/fixes/street_register_page.py` replaces a page on a live DB from its `.tsv` (`build`, `apply`). One script for all pages; it refuses a page somebody edited. `_pipeline/fixes/street-register/occupations.tsv` writes out 3,995 occupation abbreviations.
+
+### Fixed
+- 1926: an entry without a building no longer takes the point of another street or of the town centre from the old geocoding ("Nieuweweg" lay in the Nieuwe Blekerstraat, "Sluisstraat" in Zuidbroek); an entry on a building lies on that building.
+
+## [0.31.3] — 2026-12-02
+
+### Fixed
+- Deploy: the image pull on the VPS gets up to five tries (was two), 15 seconds apart. ghcr.io over IPv6 reset the connection twice in a row on v0.31.1, which left 1854 a version behind.
+
 ## [0.31.2] — 2026-12-02
 
 ### Fixed

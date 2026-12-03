@@ -290,35 +290,23 @@ def parse_book_address(address_full: str | None) -> tuple[str, int, str] | None:
     return HISTORICAL_RENAMES.get(street, street), huisnummer, huisletter
 
 
-def main() -> None:
-    if not BUILDINGS.exists():
-        log.error(f"Missing {BUILDINGS}. Run ingest_bag.py first.")
-        sys.exit(1)
-    if not DB.exists():
-        log.error(f"Missing {DB}. Run scripts/build_db.py first.")
-        sys.exit(1)
+def _in_old_groningen(postcode: str | None) -> bool:
+    """Only VBOs within the old gemeente Groningen postcode range (9700-9744).
+    Haren (9750-9759) and Ten Boer (9788-9789) merged in 2019 but their streets
+    were not in the 1926 address book; their BAG data falls within the bbox and
+    would produce wrong matches without this filter."""
+    if not postcode or len(postcode) < 4:
+        return True  # no postcode info — don't exclude
+    try:
+        pc4 = int(postcode[:4])
+    except ValueError:
+        return True
+    return 9700 <= pc4 <= 9744  # 9745-9748 = Hoogkerk (merged 1969, not in 1926 book)
 
-    log.info(f"Loading {BUILDINGS.relative_to(ROOT)}...")
-    with BUILDINGS.open(encoding="utf-8") as f:
-        bag = json.load(f)
-    log.info(f"  {len(bag['features'])} pand")
 
-    # Build lookup: (street_normalised, huisnummer, huisletter) -> pand_id
-    # Multiple street aliases may be expanded so the same VBO appears under
-    # several keys. Use first-wins semantics if collisions occur.
-    # Only index VBOs within the old gemeente Groningen postcode range (9700-9749).
-    # Haren (9750-9759) and Ten Boer (9788-9789) merged in 2019 but their streets
-    # were not in the 1926 address book; their BAG data falls within the bbox and
-    # would produce wrong matches without this filter.
-    def _in_old_groningen(postcode: str | None) -> bool:
-        if not postcode or len(postcode) < 4:
-            return True  # no postcode info — don't exclude
-        try:
-            pc4 = int(postcode[:4])
-        except ValueError:
-            return True
-        return 9700 <= pc4 <= 9744  # 9745-9748 = Hoogkerk (merged 1969, not in 1926 book)
-
+def build_vbo_index(bag: dict) -> dict[tuple[str, int, str], str]:
+    """(street_normalised, huisnummer, huisletter) -> pand_id. Street aliases are
+    expanded so the same VBO appears under several keys; first wins on collisions."""
     vbo_index: dict[tuple[str, int, str], str] = {}
     n_vbos = 0
     n_vbos_skipped = 0
@@ -338,6 +326,47 @@ def main() -> None:
                 vbo_index.setdefault(key, pand_id)
     log.info(f"  Indexed {len(vbo_index)} VBO keys from {n_vbos} VBOs "
              f"({n_vbos_skipped} skipped — outside 9700-9744 range)")
+    return vbo_index
+
+
+def find_pand(vbo_index: dict, parsed: tuple[str, int, str]) -> str | None:
+    """Pand for a parsed book address; tries every alias the book street could expand to."""
+    street, num, letter = parsed
+    for cand in expanded_streets(street):
+        pand_id = vbo_index.get((cand, num, letter))
+        if pand_id:
+            return pand_id
+        if letter:
+            pand_id = vbo_index.get((cand, num, ""))
+            if pand_id:
+                return pand_id
+        for L in "abcdefgh":
+            pand_id = vbo_index.get((cand, num, L))
+            if pand_id:
+                return pand_id
+        # Fallback for missing house numbers (merged/demolished buildings)
+        # Try same side of the street first (+/- 2), then adjacent (+/- 1)
+        for delta in [2, -2, 4, -4, 1, -1]:
+            pand_id = vbo_index.get((cand, num + delta, ""))
+            if pand_id:
+                return pand_id
+    return None
+
+
+def main() -> None:
+    if not BUILDINGS.exists():
+        log.error(f"Missing {BUILDINGS}. Run ingest_bag.py first.")
+        sys.exit(1)
+    if not DB.exists():
+        log.error(f"Missing {DB}. Run scripts/build_db.py first.")
+        sys.exit(1)
+
+    log.info(f"Loading {BUILDINGS.relative_to(ROOT)}...")
+    with BUILDINGS.open(encoding="utf-8") as f:
+        bag = json.load(f)
+    log.info(f"  {len(bag['features'])} pand")
+
+    vbo_index = build_vbo_index(bag)
 
     log.info("Loading book entries...")
     conn = sqlite3.connect(DB)
@@ -358,33 +387,7 @@ def main() -> None:
         if not parsed:
             n_parse_fail += 1
             continue
-        street, num, letter = parsed
-        # Try every alias the book street could expand to, in turn.
-        candidates = expanded_streets(street)
-        pand_id: str | None = None
-        for cand in candidates:
-            pand_id = vbo_index.get((cand, num, letter))
-            if pand_id:
-                break
-            if letter:
-                pand_id = vbo_index.get((cand, num, ""))
-                if pand_id:
-                    break
-            for L in "abcdefgh":
-                pand_id = vbo_index.get((cand, num, L))
-                if pand_id:
-                    break
-
-            # Fallback for missing house numbers (merged/demolished buildings)
-            # Try same side of the street first (+/- 2), then adjacent (+/- 1)
-            if not pand_id:
-                for delta in [2, -2, 4, -4, 1, -1]:
-                    pand_id = vbo_index.get((cand, num + delta, ""))
-                    if pand_id:
-                        break
-
-            if pand_id:
-                break
+        pand_id = find_pand(vbo_index, parsed)
         if not pand_id:
             n_no_match += 1
             if len(sample_no_match) < 10:

@@ -1,0 +1,151 @@
+# Page 0772 (printed p. 768), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	239-778,778-1318,1318-1922
+X	1-64,783-792	page number, header, footer
+S		Steentilstraat	Steentilstraat
+@	1
+E	73	74-78	10	B. J.	Suidman	Damesh.			Mej.
+E	87	88-90	12-14	D.	Wolthekker	Heerenkl.			
+E	98	99-102,106	14a	G.	Pentenga	lid Gebr. Pentenga.			
+E	114	113,115-116,127-132	16		N.V. Holl. Manufacturenhandel v. d. Werff en Co.			org	
+E		140-142	16	Jos.	Veerkamp	Manufact.			
+E		151-154	16	S. J.	Arends	Winkelbed.			
+E	169	165-168,176	18		Gebr. Bos. Groenten en Fruithandel			org	
+E	191	186-190,203	20	J.	Simons	Brood- en Banketbakkerij.			
+E		211-214,219-220	20	A.	Le Clercq	Pianostemm. en Reparateur.			
+E	227	224-226	22	A.	Waisvisz	Slager.			
+E	236	237-241	22a	J.	Koer	Part. Verpl.			Mej.
+E	247	248-250	24	Z.	Gall	Vleeschhouwer.			
+E	253	254-256,266-268	26-26a	J. H.	Hegeman	Hoeden- en Pettenwinkel.			
+E	275	276-279,287-288	28		Engros Magazijn v. Jac. G. Bodewes			org	
+E	298	299-301	28a	E.	Knot	Kleerm.			
+E		314-318	28a	F. H.	Pot	Onderw.			Mej.
+E	332	328-331,338-340	30	W.	Hofman	Bedden- en Tapijtmag., Behangerij.		org	Fa.
+E		350-353	30	A. A.	Leis	Winkelier.			
+E	363	364-365,375-376	30¹	H.	Kuipers—Glas	Heeren Modeart.			
+E	382	383-385,392	30¹a	N. A.	Mulder	Wissellooper.			
+E	403-404	405-407	30²		Inkoop-vereen. N. Nederl			org	
+E	417	418-421,426	32	K.	Bosman	Chef Bijkant. Brandbergen.			
+E	427	428-432,434-436	34		N.V. Verleur en de Vries, Incasso en Informatiebur			org	
+E	448	449-452	34a	J.	Beerta	El. Steendrukkerij.			
+E	459	460-463	36	Jac. G.	Bodewes	Manufact.			
+E	467	468-472,483-485	38		N.V. „Edik", W. W. Wouters en Zn			org	
+N	498	38a
+E	504	505-508	40	O. R.	Knol	Rijwielenm.			
+E	518	519-523	40a	S. de	Haas	Pension.			Wed.
+E		534-536	40a	W. P.	Delken				
+E		548-550	40a	H. J.	Keuning				
+E	560	561-564	42	O.	Smit	Koffiehandel.			Wed.
+E	571	572-577,582-584,596	44	H. J. v. d.	Kolk	Karpetten, Borstelw., Kinderw. en Korfwarenfabriek.			
+E	609	610-613	46	L. A.	Lambers				Wed.
+E		623-627,632	46	C. M.	Lambers	in Dameshandwerken.			
+E	647	648-649	46a	O.	Hansma				
+E		655-659	46a	J. v. d.	Heide				Mevr.
+E	672	673-677	48	B. G. L.	Abeln	Manufact.			
+E		686-689	48		Gebr. Koopmann	Manuf.		org	Fa.
+E	699	700-704	50	P. v. d.	Meché	Sig.mag.			
+E	710	711-716,731-732	52	A. J. v. d.	Meché	Kruiden. en Slijterij.			
+S	748-749	Steentilstraat (Kleine)	Kleine Steentilstraat
+L	757-759,773-774	Loopt van Steentilstraat tot Kostersgang.
+N	782	1a
+@	2
+E	79	70-72	3	J.	Huizinga	Autogarage.			
+E	85	86	5		Pakhuis			org	
+E	103	95-97	7	D.	Stuijvenberg	Tapper.			
+E	117	118-122,133-134	2	J. v. d.	Poel	Winkelier en Kleermaker.			
+E	143	144-147	2a	J. von	Hebel	Kleermaker.			
+E	155	156-159	2b	J. E.	Moorlag	Kleerm.			
+E	170	171-173	4	H.	Schoneveld	Boterh.			
+E	177	178-180	4a	J.	Bierman	Behanger.			
+E	192	193-196	6		Garage firma E. Drewes			org	
+E	204	205-207	6a	K.	Bakker	Chauffeur.			
+S	221	Stephensonstraat	Stephensonstraat
+L	228-230,242-243	Loopt van Hoornschedijk tot Hoornschediep.
+E		262-265	1	J. L.	Vaatstra	Onderw.			
+E		273-274,285-286	3	K.	Oeseburg	Hoofd-cond. N.S.			
+E	289	290-293	5	W. de	Jong	Boekhouder.			
+E	307	308-313	5a	T. K. v.	Dijk	Klerk N.S.			
+E	327	324-326,336-337	7	M. v.	Buiten	Schrijver N.S.			
+E	343	344-349	7a	G.	Klein	Cond. N. T. M.			
+E	359	360-362	7b	A.	Geuken	Kleerm.			
+E	370	371-374	9	A.	Klopman	Cond. N.S.			
+E	379	380-381,390-391	9a	B.	Flandering	Onderladingm. N.S.			
+E	397	398-402	9b	P. J.	Groese	Beamb. N.S.			
+E	412	413-416	11	A.	Bulten	Lampenist N.S.			
+E	422	423-425	11a	R.	Tabak	Betonwerker.			
+N	437	2
+E	438	439-443	4	H. J.	Stinissen	Ambt. N.S.			
+E	455	456-458	4a	J.	Haykens	Rijksklerk.			
+E		464-466	4a	W.	Schaafsma	Rijksklerk.			
+E	477	478-482	4b	B.	Kunst	L.l. Mach. N.S.			
+E	490	491-497	6	H.	Misker	Best. v. G. & L.			
+E	509	510-512	6a	E.	Ottens	Gev.bewaarder.			
+E	524	525-527	8	H.	Marree	Monteur.			
+E	529	530-533	8a	H.	Klunder	Bankw. N.S.			
+E	542	543-547	10	J. H. van	Dijl	Telegr.w.			
+E	556	557-559,569-570	10a	H.	Woudsma	Schrijver Ned. Sp.			
+E		580-581	10a	J.	Woudsma				
+E	589	590-595	10b	J. v. d.	Berg	Cond. N.S.			
+E	602	603-608	12	J. E. v.	Dijken	Cond. N.S.			
+E	619	620-622	12a	H.	Arnolli	Letterzetter.			
+E	633	634-636	12b	W. de	Vries				
+E	643	644-646,652-654	14	C.	Welbedacht	Tramcond. N. T. M.			
+E	665	666-671	14a	W. J. v.	Rooy	Remm. N.S.			
+E	681	682-685	16	K.	Balkema	Bankw. N.S.			
+E	693	694-698	16a	J. L. de	Hoog	Kleerm.			
+E	717	718-720,729-730	16b	A. P.	Stroobach	Remmer N.S.			
+E		735-737	16b	H. v.	Groenenbergh				
+E	744	745-747	18	J.	Boerema				Wed.
+E	751	752-756	18a	G. M.	Jansen	Rang. N.S.			
+E	760	761-765	18b	J. de	Vries	Werkm. N.S.			
+E	777	778-781	20	J.	Bolhuis	Remmer N.S.			
+@	3
+E	65	66-69	20a	S.	Sjoerdsma	Bankw. N.S.			
+E	80	81-84	22	J.	Pruis	Rang. N.S.			
+E	91	92-94,104-105	22a	J. H.	Strasmeijer	Magazijnbed. N.S.			
+E	107	108-112	22b	H. H.	Grijze	Draaier N.S.			
+E	123	124-126	24	H.	Havenga	Brievenbest.			
+E	135	136-139	24a	H.	Boersma	Cond. SS.			
+E	148	149-150	26	G.	Zandvoort				
+E	160	161-164,174-175	26a	J.	Mulder	Onder Ladingmeester N.S.			
+E	181	182-185	26b	B.	Beekhuis	Mach. N.S.			
+E	197	198-202,208-210	28	M. H.	Kosse	Best. v. Gend & Loos.			
+E	215	216-218,222-223	28a	H. W.	Braamhorst	Rangeerder N.S.			
+E	231	232-235	30	S.	Timmer	Rang. N.S.			
+E	244	245-246,251-252	30a	L.	Kleersnijder	Remmer N.S.			
+E	257	258-261	30b	W.	Mensinga	Bankw. N.S.			
+E	269	270-272	32	C. K.	Wieringa				
+E	280	281-284	32a	G. L.	Evenhuis	Rang.N.S.			
+E	294	295-297	34	J. C.	Nieuwenboer				
+E	302	303-306	34a	R.	Snijder	Seinw. N.S.			
+E	319	320-323	34b	E.	Piek	Lampenist N.S.			
+E	335	333-334,341-342	36	J.	Aaldenberg	Poetser N.S.			
+E	354	355-358	36a	B.	Roemers	Poetser N.S.			
+E	366	367-369,377-378	38	K.	Dijksma	Ond. Mach. N.S.			
+E	386	387-389	38a	M.	Homan				Wed.
+E		393-396	38a	D.	Hartman	Comm. N.S.			
+E		408-411	38a	F. A.	Roseveldt	Kant.bed.			
+S	433	Sterreboschstraat	Sterrebosstraat
+L	444-447,453-454	Loopt van 2de Willemstraat tot Waterloolaan.
+E	473	474-476	2	J.	Havinga				Wed.
+E		486-489	2	J.	Havinga	Besteller S.S.			
+E	499	500-503	4	H. S.	Kamerling				Wed.
+E	513	514-517,528	4a	H.	Salomons	Expert en Scheepsbevrachter.			
+E	537	538-541	6	H.	Stevens	Hoofd Cond.			
+E	551	552-555	6a	de	Tel	Boekhouder.			H.
+E	565	566-568,578-579	8	L.	Erenstein	Timmerm. en Aannemer.			
+E	585	586-588,597-601	8a	G.	Jeltsema	Firmant Fa. P. Mees & Zn.			
+E	614	615-618	10	J. H.	Ike Bzn.				
+E	628	629-631	12		Ali Cohen				Mevr.
+E		637-642,650-651	12	M. L. A. S.	Ali Cohen	Med. Stud.			
+E	660	661-664,678-680,690-692	14	J. A.	Steenmeijer	Adj. Direct. N.V. Hulsekamps Agent en Goederenzaken.			
+E	705	706-709	16	J. H.	Springer	Assurad.			
+E	721	722-728,733-734	18	J. F. v. d.	Blij	Secr. Gemeente Groningen.			Mr.
+E	743	738-742,750	20	J. F. H.	Beins	Bankier.			Mr.
+E	766	767-772,775-776	22	J. E.	Hesse	Adv. en Proc.			Mr. Dr.

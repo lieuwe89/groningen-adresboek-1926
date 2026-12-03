@@ -1,0 +1,124 @@
+# Page 0608 (printed p. 1), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	202-734,734-1276,1276-1815
+X	553-562	page number, header, footer
+@	1
+X	4-5	STRATEN, GRACH
+S	10-12	A. (Hooge der)	Hoge der A
+L	25-29	Loopt van Brugstraat tot Visscherstraat.
+E		48-51	1	P. B.	Bos				Wed.
+E		61-63	2	J.	Hofstede	Barbier.			
+E	73	74-79	2a	A.	Bakker	H. e. Bew.sch.			Mej.
+E		93-95	2a	N.	Bakker				Mej.
+E	98	99-101	3	K.	Reitsema	Café-Restaurant.			
+E	110	111-113	3a	S.	Lüschen				Mej.
+E		116-118	3a	E.	Bronsema				Mej.
+E		132-134	3a	H.	Huizinga	Kantoorbed.			
+E	140	141	3¹-3²		Pakhuizen			org	
+E		150-154,164	4	H. Th.	Krone	Dames- en Heerenkleermaker.			
+E	171	172-173	4a	K.	Douma				
+E	183	184-187,198	5-6		Pakh. Coöp. Gron. Zaadtelersvereeniging			org	
+E		203-206,218	5-6	P. de	Vries	Aardappelhandel.			
+E	227	228-232,245	6a		Pakh. P. de Vries, Aardappelhandel			org	
+E	253	254-257	7	H. A.	Buisman	Notaris.			
+E	266	267-269	8	K.	Kooy				Dr.
+E		275-278,287	8	Helene J. M.	Westveer	Kinderarts.			
+E	288	289-291	9	H.	Helder Pzn.				
+E	296	297-300	10	G.	Bauduin	Maj. Maréch.			
+E	307	308-311	10a	J. A.	Mulock Houwer				
+E	324	325-328,330-333	10b	J. A.	Meijer	Steengoedwinkel en Ass. Post.			
+E	344	345-355,364-365	11	F. J. G.	Furda	Dir. N.V. Gron. Conf. Fabr. v. h. Gebr. Furda.			
+E	374	375-379,384	11a	J.	Beetjer	In Rijwielen en Onderdeelen.			
+E	388	389-393	12	P. C.	Romkes	Arts.			Dr.
+E	404	405-407,413	13		N.V. Handelsver. „Atlanta" Puddingfabriek			org	
+E	420	421-423	13a	M.	Eikenhout				Mej.
+E		437-439	13a	S.	Hielema	Handelsreiz.			
+E	442	443-446	14	J.	Muller	Lederhandel.		org	Firma
+E		456-459	14	G. C.	Mulder	Lederhand.			
+E	467	468-473,479-482	14a	B. A. G.	Ubink	Dir. Uitg. Maatsch. J. B. Wolters.			
+N	487	14b
+E	493	494-496	15	G.	Mulder	Caféhouder.			
+E	508	509-513,530-532	15¹		Kant. en Magaz. van A. Tamling, In Machinerieën			org	
+E	546	535-538,547-548	16	J. C.	Diderich	Schoenhandel en Schoenmaker.			
+@	2
+X	1	HABETISCHE L
+X	3	DER
+X	6-7	HTEN, PLEINEN, ENZ.,
+E	13	14-17,22	17		Filiaal van den Bergh's Schoenfabriek			org	
+E		30-33	17	L. H.	Goris	Filiaalh.			
+E		40-42	17	L. J.	Goris				
+N	52	17a
+E	57	58-60	18	A.	Veldman	Landbouwm.			
+E	70	71-72	18a		Elema—Wiersema				Mevr.
+E	81	82-84,96-97	19		Ned. Amer. Hypoth.bank Intern. Hypotheekbank			org	
+E		107-109	19	R.	Tuzee	Procuratieh.			
+E	119	120-124,128-131	20	J. A.	Dagelet	Heeren- en Kinderkleeding en gros.		org	Firma
+E		142-145	20	A. J. G.	Dagelet				
+E		155-158	20	C. J.	Dagelet				Mej.
+E	165	166-169,174-177	21	J. H.	Waterborg	Zakkenverh. Kant. en Pakhuis.			
+E	188	189-191,194-197,207-211	22-23		Magazijnen N.V. Handel in IJzerwaren en Huish. Artik. v/h. J. G. Adriani			org	
+E	219	220-222	24	J.	Nederhoed	Broodb.			
+E	233	234-237,242-244	24a	A.	Kuiper	Agent R. v. Arb.			Mej.
+E	250	251-252	25	H.	Sloots				
+E		262-265,273-274	25	H.	Eerkens	Koster Christ. Ger. Kerk.			
+E		279-283,292-293	25	D. N. v.	Heerden	Direct. Bew. dienst.			
+E		301-306	25	J. R. H.	Buining	Jur. Stud.			
+E		312-316	25	B. A.	Groeneveld	Ph. Stud.			
+E	329	319-323,334-335	26	J. H.	Reneman en Zonen	Meubelmakers.		org	Firma
+E		337-340	26	J. H.	Reneman	Meubelm.			
+E		361-363	26	M.	Reneman	Meubelm.			
+E	369	370-373,380	27-27a		Kantoor Falke en Mekel, Tricotagefabriek			org	
+E		381-383	27-27a	A.	Hummel	Huisbew.			
+E	394	395-398	28	H. J.	Dertien	Handelsr.			
+E	408	409-412	28a	G. ter	Borg				Mej.
+E	414	415-419	29	F. A. G.	Blöte	Fotograaf.			
+E		430-433,440	29	Jac.	Norden	Agentuur en Comm.hand.			
+E	447	448-451,460-462,474-476	29a	S.	Willemsen	Lid der Handelsvenn. v.h. Firma Jb. Norden, Confect.			
+E	483	484-486,492	30	H.	Groenewold	Dames Hoeden.			
+E	497	498-502	30a	P.	Munstra en Co.	Verfw.		org	
+E	521	522-525,533-534	31	B.	Stalman	Machine en Constr. Fabriek.			
+E		539-542,549	31	G. S.	Stalman	Esperanto Works.			
+@	3
+X	2	LIJST
+X	8-9	MET INWONERS.
+E		18-21,23-24	31	J.	Scheltens	Cand. Wis- en Natuurkunde.			
+E	34	35-39	31a	J. A. de	Graaf	onderw.			
+E	43	44-47	32-32a	K.	Flik	in melkbussen.			
+E		53-56	32-32a	J.	Reinking	Med. Stud.			
+E	64	65-69,80	33	E.	Pais Rzn.	in Scheepsbenoodigdheden.			
+E	85	86-92	33a	J. van	Zijl	leeraar M. T. S.			
+E	102	103-106,114-115	34	P. D.	Kruizenga	Barbier en sigarenmag.			
+E	125	126-127	34a	H.	Berends				
+E	135	136-139	35	J. H.	Dijkhuizen	Kapper.			
+E	146	147-149	35a	B.	Hof				Mej.
+E		159-163,170	35a	A. J. van	Leusen	Med. Student.			
+E		178-182,192-193	35a	J. H. de	Muinck Keizer	Med. Stud.			
+E	199	200-202	36	H.	Eisseler	Caféh.			
+E	212	213-217	36a	C. J. H.	Drewes				Wed.
+E		223-226	36a	A. D.	Goedhuis	Med.Stud.			
+E	238	239-241	37	J.	Gerritsen				Wed.
+E	246	247-249	37a	E. R.	Vriesema				
+E		258-261	37a	J.	Oosterhuis	Phil. Stud.			
+S	270-272	A. (Kleine der)	Kleine der A
+L	284-286,294-295	Loopt van Brugstraat tot Reitemakersrijge.
+N	317	1
+N	318	2
+N	336	2a
+E	341	342-343	3-4-5-6		N.V. Bouwmat.h			org	
+E		356-360	3-4-5-6		J. Ph. Broekschmidt en Co.			org	
+E		366-368	3-4-5-6	H.	Münninghoff	Direct.			
+S	385-387	A. (Lage der)	Lage der A
+L	399-403	Loopt van A-straat tot Reitdiepskade.
+E		424-429,434-436,441	1		N.V. Mennens & Co.	Aannemers- en Scheepsbenoodigdheden.		org	
+E	452	453-455	1a	A.	Sundermeijer	Winkelchef.			
+E	463	464-466,477-478	2		Dekkleedenfabr. en Verh., Gebr. Waterborg			org	
+E	488	489-491,503-507	3		Pakhuis „Frankrijk" (Graanhandel J. v. d. Berg)			org	
+E	514	515-520,526-529	4		J. D. Imelman, D. C. de Jonge	Drog. en Verfw.		org	
+E		543-545	4	H.	Schoondorp				Mej.
+E		550-552	4	H. de	Vries				
