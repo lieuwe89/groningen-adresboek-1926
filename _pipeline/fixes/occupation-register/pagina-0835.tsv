@@ -1,0 +1,249 @@
+# Page 0835 (printed p. 831), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0835.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	675	Raad	
+W	673	(W.	
+W	674	de)	
+W	794	(F.	
+W	1093	(I.)	
+W	1203	(P.)	
+W	676	Roggen	123,694,233,721
+W	1249	Birza (E)	128,1598,271,1631
+W	728	Boerema	128,1638,258,1658
+W	730	Bos	128,1673,185,1693
+W	735	Harms	129,1738,227,1761
+W	751	Rademaker	130,1939,297,1966
+W	753	Rust	130,1975,197,2001
+W	756	Schreuder	130,2008,283,2035
+W	758	Seiverling	130,2042,283,2074
+W	762	Tor	131,2117,187,2137
+W	768	Visser	131,2184,226,2206
+W	779	Albers	132,2389,231,2418
+!	columns	103-514,514-907,907-1299,1299-1706	0.00558	1348
+X	1-14,641-648	page number, header, footer
+@	1
+H		Voerwerken	Voerwerken
+X	721-722	l‘ WI
+E	649-651	Hoiting	T.	Wed.		
+E	652-653	Holen	M.			
+E	654-655	Holen	P.			
+E	656-657	Kremer	G.			
+E	658-659	Krikken	P.			
+E	660-662	Kuipers	S. J.			
+E	663-664	Kuipers	S.			
+E	665-666	Marrink	J			
+E	667-668	Nederhoed	J.			
+E	669-670	Piek	D.			
+E	671-672	Piek	W.			
+E	673-675	Raad	W. de			
+E	676-677	Roggen	J.			
+E	678-679	Rump	K.			
+E	680-681	Schultz	J.			
+E	682-684	Slochteren	K. van			
+E	685-686	Smid	J.			
+E	687-688	Stevens	T.			
+E	689-691	Trox	A. H.			
+E	692-695	Veur	Joh. v. d.			
+E	696-697	Vos	A.			
+E	698-700	Vries	R. de			
+E	701-704	Wal	M. v. d.			
+E	705-707	Weis	G.	Fa.		
+E	708-710	Wolde & Zweep	v.d.	Fa.	org	
+E	711-712	Woldijk	J.			
+H	713	Vulcaniseerinrichtingen	Vulcaniseerinrichtingen
+E	714-715	Brouwer	J.			
+E	716-718	Sinot & Klaassens		Fa.	org	
+E	719-720	Vulcaniseerinr. „Gruno"			org	
+H	723	Wagenmakers	Wagenmakers
+E	724-725	Alers	K.			
+E	726-727	Beks	J.			
+E	1249	Birza	E			
+E	728-729	Boerema	J.			
+E	730-732	Bos Dzn.	G.			
+E	733-734	Brukker	H.			
+E	735-737	Harms & Zn	O.			
+E	738-740	Hulst	J. H.			
+E	741-742	Leutscher	J.			
+E	743-745	Oosteweeghel	G. L.			
+E	746-748	Oosteweeghel	J. H.			
+E	749-750	Rademaker	B.			
+E	751-752	Rademaker	P.			
+E	753-755	Rust & Zn	J.			
+E	756-757	Schreuder	J.			
+E	758-759	Seiverling	J.			
+E	760-761	Tepper	J.			
+E	762-763	Tor	J.			
+E	764-767	Veen	S. v. d.			
+E	768-769	Visser	G.			
+E	770-771	Welp	H.			
+E	772-773	Woest	D.			
+H	774-778	Wasch- en Strijkinrichtingen	Wasch- en Strijkinrichtingen
+E	779-781	Albers	A. A.			
+@	2
+H		Wasch- en Strijkinrichtingen	Wasch- en Strijkinrichtingen
+E	782-785	Brouwers	B. M. Th.			
+E	786-787	Bruins	H.			
+E	788-790	Deelman	H.	Wed.		
+E	791-792	Froma	H.			
+E	793-795	Glansbeek	F. van			
+E	796-802	Glansbeek en Zn	F. H. v.	Wed.		
+E	803-804	Heidinga	J.			
+E	805-811	Horstmanshof	D. H.			en Ferwerda (A. T.)
+E	812-814	Huiser	W. L.			
+E	815-816	Kloppenborg	N.			
+E	817-820	Kregten	M. T. van			
+E	821-822	Meijer	A.			
+E	823-825	Middel	A. H.			
+E	826-827	Oenes	P.			
+E	828-830	Paans en Buning			org	
+E	831-834	Roos	B. de	Wed.		
+E	835-838	Top & Zn	A.	fa.		
+E	839-842	Veen	T. v. d.			
+E	843-844	Volharding (De)			org	
+E	845-847	Wijert (de) N.V			org	
+E	848-849	Wolters	J.			
+E	850-852	Zwart	D.	Fa.		
+H	853-856	Wild en Gevogelte. (In)	Wild en Gevogelte (In)
+Z	857-858	(Zie Poeliers.)
+H	859-860	Witte Goederenmagazijn	Witte Goederenmagazijn
+E	861-863	Boddé	A. L.			
+E	864-868	Breet Jansen	C. de	fa.		
+E	869-870	Burmann	B.			
+E	871-875	Deveer Sinnige	J. Th. A.			
+E	876-877	Emmelkamp	D.			
+E	878-882	Ferwerda	S.			v.h. J. Juchter.
+E	883-885	Fischer	L. W.			
+E	886-892	Rodenberg	Th. J.			Firma Greitemann en Rodenberg
+E	893-894	Niekus	Chr.			
+E	895-896	Oostenrijk	Jan			
+E	897-899	Poppel	L. v.			
+E	900-901	Rijskamp	A.			
+E	902-905	Sips & Molenaar			org	(en gros)
+E	906-910	Wall	K. & Z. v. d.	Gez.		
+E	911-912	Wintzand	Jan			
+E	913-915	Witte	H. J.			
+H	916	Wolkammers	Wolkammers
+E	917-920	Dam	J. A. van			
+E	921-923	Heikens	M.	Fa.		
+H	924-928	Wollen Garens en Kousen. (In)	Wollen Garens en Kousen (In)
+E	929-931	Boddé	A. L.			
+E	932-935	Bijlenga	G. C.	Fa.		
+E	936-940	Dijk	J. R. van	Firma		
+@	3
+H		Wollen Garens en Kousen. (In)	Wollen Garens en Kousen (In)
+E	941-942	Erenstein	H.			
+E	943-945	Heikens	M.	fa.		
+E	946-949	Hommes	J. W.	Fa.		
+E	950-951	Kloppenburg		Mej.		
+E	952-953	Kloostra	H.			
+E	954-956	Kuipers	Joh.	fa.		
+E	957-958	Leber	J.			
+E	959-961	Ridder	F. de			
+E	962-963	Rijskamp	A.			
+E	964-967	Savenije	H. J.	fa.		
+E	968-970	Schut	W.	Wed.		
+E	971-972	Smith	G.			
+E	973-975	Smit Hz	J.			
+E	976-978	Thiescheffer	Ch. H.			
+E	979-980	Thiescheffer	R.			
+E	981-983	Tiddens	W. R.			
+E	984-986	Veldkamp	B.	N.V. v./h.		
+E	987-988	Vogt & Co.			org	
+E	989-991	Witte	H. I.			
+H	992	Worstfabrikanten	Worstfabrikanten
+E	993-995	Assink	W. A.			
+E	996-997	Bouman	H.			
+E	998-1000	Gelder	S. van			
+E	1001-1005	Hessen	A. B. van	Fa.		
+E	1006-1007	Kraft & Co.			org	
+E	1008-1009	Leutscher		Gebr.		
+E	1010-1013	N.V. Gerzon's Vleeschconservenfabrieken			org	
+E	1014-1015	Spandauw	B.			
+H	1016	Wijnhandelaren	Wijnhandelaren
+E	1017-1019	Alma	H. R.			
+E	1020-1022	Cock & Cleveringa	De		org	
+E	1023-1026	Dik Ezn.	G.	fa.		
+E	1027-1029	Erp	H. v.			
+E	1030-1032	Ferwerda & Tieman		Fa.	org	
+E	1033-1034	Geertsma	J.			
+E	1035-1037	Hammingh	J. K.			
+E	1038-1039	Hindriks	M.			
+E	1040-1043	Hooghoudt	H. J.	Fa.		
+E	1044-1045	Huisinga	J.			
+E	1046-1050	Janssen	v. d.	Fa.		Werp
+E	1051-1052	Klune	M			
+E	1053-1055	Mak's Wijnhandel		N.V.	org	
+E	1056-1057	Meelker	J.			
+E	1058-1060	Meijer	W. P.			
+E	1061-1066	Mispelblom Beijer & Zn	J. J.	Firma		
+E	1067-1070	Onnes & Zn	F.	Firma		
+E	1071-1072	Reilingh	H.			
+E	1073-1079	Royen & Co.	Van	Fa.		Dibbits (W. A.)
+E	1080-1081	Santee	H.			
+E	1082-1084	Sissingh	H. J.			
+E	1085-1088	Smith	A. A.	firma		
+E	1089-1091	Sormani	Jac.	fa.		
+E	1092-1093	Spier	I.			
+E	1094-1098	Thoden v. Velzen & Co.	A.			
+E	1099-1103	Veen	J. H. van der			
+@	4
+H		Wijnhandelaren	Wijnhandelaren
+E	1104-1105	Vegter	Jan			
+E	1106-1108	Viëtor & Co.		Firma	org	
+E	1109-1111	Woldring en Idema		Fa.	org	
+A	1112	IJ.
+H	1113	IJsfabrikanten	IJsfabrikanten
+E	1114-1115	Bouman	D.			
+E	1116-1118	Steenhuis	P.	fa.		
+H	1119-1121	IJzer en IJzerwaren	IJzer en IJzerwaren
+E	1122-1126	Adriani	J. G.	N.V. v.h.		
+E	1127-1128	Alfing	Alb.			
+E	1129-1130	Bakker Niemeyer	H.	Fa.		
+E	1131-1132	Bennema	S.			
+E	1133-1137	Boelens	S. en C.	Fa.		
+E	1138-1139	Bolte & Gorter			org	
+E	1140-1143	Diepeveen	W. B.	fa.		
+E	1144-1146	Dijken	P. van			
+E	1147-1149	Ebeling & Witte		Fa.	org	
+E	1150-1151	Folkers	J.			
+E	1152-1154	Geertsema	J.	Fa.		
+E	1155-1156	Hartelust		N.V.	org	
+E	1157-1165	Holthuis	A. J.	Fa.		J. Noorda & M. v. d. Veen
+E	1166-1168	Hoen	M.	Firma		
+E	1169-1171	Hommes	H. R.			
+E	1172-1173	Huisinga	K.			
+E	1174-1176	Ike	G. R.			
+E	1177-1180	Kempen	P. E. J.			
+E	1181-1184	Naber	A. Th.	Firma		
+E	1185-1188	Nanninga	P. C.			
+E	1189-1191	Neuteboom	J. C.			
+E	1192-1196	Oving Jr.'s IJzer en Staalhandel		N.V.	org	
+E	1197-1198	Poll & Zonen			org	
+E	1199-1201	Rosenboom	L. M.			
+E	1202-1203	Schaaphok	P.			
+E	1204-1205	Schmidt	N.			
+E	1206-1207	Schreuder	Korn.			
+E	1208-1210	Schreuder en Nanninga			org	
+E	1211-1212	Smidt & Birza			org	
+E	1213-1215	Stokvis & Zn		Ltd.	org	
+E	1216-1218	Stots	J. M.			
+E	1219-1222	Technische Handelsmaatschappij		N.V.	org	
+E	1223-1226	Veen	M. van der			
+E	1227-1228	Venhuizen & Alfing			org	
+E	1229-1230	Weening	R.			
+E	1231-1233	Westhoff	J. J.			
+E	1234-1237	Wigboldus Szn.	E.	Fa.		
+E	1238-1240	Woldringh	S. A.			
+A	1241	Z.
+H	1242	Zaadhandelaren	Zaadhandelaren
+E	1243-1244	Bolhuis	W.			
+E	1245-1248	Gron. Coöp. Zaadtelersvereeniging			org	

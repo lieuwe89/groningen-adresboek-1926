@@ -1,0 +1,233 @@
+# Page 0824 (printed p. 820), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0824.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	895	Veerkamp (J.)	
+W	709	(A.)	
+W	810	(I.)	
+!	columns	229-640,640-1038,1038-1435,1435-1847	0.00461	1381
+X	358-371,669-678	page number, header, footer
+@	1
+H		Manufacturen, Stoffen en Gem. goederen. (In)	Manufacturen, Stoffen en Gemengde goederen (In)
+E	679-680	Dekker	G.			
+E	681-682	Delicaat—Valk	H.			
+E	683-684	Deveer—Sinnige		Fa.	org	
+E	685-686	Drewes	A.			
+E	687-688	Dröge & Co.			org	
+E	689-692	Feldbrugge & Co.			org	en gros
+E	693-694	Feenstra	A.			
+E	695-699	Ferwerda	S.			voorh. J. Juchter
+E	700-701	Furda	K.			
+E	702-703	Furda	T.			
+E	704-705	Gankema	S.			
+E	706-707	Gerzon		Gebr.		
+E	708-709	Godschalk	A.			
+E	710-716	Grol & Zonen	C. E.	Fa.		en gros
+E	717-720	Grol	W.	fa. Wed.		
+E	721-723	Hanenkamp	G. W.			
+E	724-728	Hendriks	J.	Fa.		en gros
+E	729-731	Hensen	C. A.			
+E	732-734	Hinrichs		Fa. Gebr.		
+E	735-737	Holleboom	H. C.			
+E	738-739	Hömmen & Co.			org	
+E	740-741	Huisman	J.			
+E	742-743	Huizing		Gez.		
+E	744-745	Huisinga	Jac.			
+E	746-750	Ike & Zn	J. H.	Fa.		
+E	751-752	Jansen	G.			
+E	753-754	Janssen		Gebr.		
+E	755-756	Kampen	J.			
+E	757-761	Kats Jr.	M.			en gros
+E	762-763	Kisch	L.			
+E	764-765	Kloostra	H.			
+E	766-768	Kock	G. J.			
+E	769-773	Kolthoff	I. I.			en gros
+E	774-778	Koopmann		Fa. Gebr.		en gros
+E	779-780	Koster	A.			
+E	781-785	Leefsma	D.	fa.		en gros
+E	786-791	Fa. Leefsma's Manufacturenh			org	en gros
+E	792-794	Lieberom	M. A.			
+E	795-797	Meinders	H. C.			
+E	798-800	Meijer	K. P.			
+E	801-802	Möhlmann & Ovelgönne			org	
+E	803-806	Molen	van der	Gez.		
+E	807-808	Mooijman		Gez.		
+E	809-810	Nathans	I.			
+E	811-813	Niekus	Chr.	fa.		
+E	814-816	Ninteman	H. J.			
+E	817-819	Nissink	H. F.			
+E	820-822	Nissink	H. J.			
+E	823-825	Norden	Jb.	fa.		
+E	826-827	Nuismer	A.			
+E	828-831	Pieters	M. en A.			
+E	832-834	Pik Dzn.	C.			
+E	835-838	Polak	J. N.	Fa.		
+E	839-841	Polak	M.	fa.		
+E	842-845	Ronda	J. A.	fa.		
+E	846-848	Roos Czn.	D.			
+@	2
+H		Manufacturen, Stoffen en Gem. goederen. (In)	Manufacturen, Stoffen en Gemengde goederen (In)
+E	849-852	Rost, Muller & Co.		Fa.	org	
+E	853-856	Schaaf	van der	Gez.		
+E	857-860	Schmitz	W. B.	fa. Wed.		
+E	861-863	Schrandt	J. J.			
+E	864-866	Schwenke	G. A.			
+E	867-869	Siemer	H.	Fa.		
+E	870-871	Sinnige—Fein		Fa.	org	
+E	872-874	Sips	H. M.			
+E	875-877	Slinger	W. H.			
+E	878-879	Smid	K.			
+E	880-882	Tak	J.	Wed.		
+E	883-885	Troostwijk	C. K.			
+E	886-890	Vat	D. H. v. d.			
+E	891-894	Veen	J. v. d.			
+E	895	Veerkamp	J.			
+E	896-898	Veltrup	W. C.			
+E	899-901	Verhagen	J.	N.V.		
+E	902-904	Vries	A. de			
+E	905-908	Vries Dzn.	D. de			
+E	909-912	Vries	G. S. de			
+E	913-914	Vroom	Bernard			
+E	915-919	Vroom	C. H.			en gros
+E	920-923	Wald & Zonen	A.	F a.		
+E	924-927	Wal	P. v. d.			
+E	928-931	Wall	v. d.	Gez.		
+E	932-939	N.V. Hollandsche Manufacturenhandel v. d. Werf & Co.			org	
+E	940-941	Werlingshoff	B.			
+E	942-943	Westermann	J.			
+E	944-946	„Wichers” manuf. mag			org	
+E	947-948	Wielinga	J.			
+E	949-950	Wintzand	J.			
+E	951-953	Woerdeman	A. J.			
+E	954-956	Zervaas	H. J.	Wed.		
+E	957-959	Zuidema	L.	Wed.		
+E	960-962	Zwart	A. L.			
+H	963-967	Mast-, Blok- en Pompmakers	Mast-, Blok- en Pompmakers
+E	968-970	Meijer	H. G.			
+E	971-973	Postema & ter Veld			org	
+H	974	Meelhandelaren	Meelhandelaren
+E	975-979	Beer	J. H. de	Fa.		
+E	980-981	Boon & Rowaan			org	
+E	982-986	Bosman	J. J.	N.V. vh.		
+E	987-988	Corporaal	A.			
+H	989-992	Meelhandelaren en Bakkersartikelen	Meelhandelaren en Bakkersartikelen
+E	993-997	Bakker JDzn.	J. W.	Fa.		
+E	998-1000	Dommering Ezn.	W.	Fa.		
+E	1001-1004	Have & Mekel	ten	Fa.		
+E	1005-1007	Kok	E. H.			
+E	1008-1014	H. Lottering				Firma J. H. de Beer
+E	1015-1017	Miedendorp	W.	Fa. Wed.		
+E	1018-1020	Wiersema Rzn.	E.			
+@	3
+H	1021-1024	Meel- en Graanhandelaren	Meel- en Graanhandelaren
+E	1025-1029	Bakker J.D.zn.	J. W.	fa		
+E	1030-1032	Boer & Schuitema	de		org	
+E	1033-1034	Boon & Rowaan			org	
+E	1035-1039	Bosman	J. J.	N.V. v.h.		
+E	1040-1042	Boersema	A.	fa.		
+E	1043-1044	Erenstein	J.			
+E	1045-1046	„Friso” Meelfabriek			org	
+E	1047-1048	Harkema	G.			
+E	1049-1051	Kraus & Wieringa		N.V.	org	
+E	1052-1058	Lottering	H.			Firma J. H. de Beer
+E	1059-1061	Wiersema Rzn.	E.			
+H	1062	Melkinrichtingen	Melkinrichtingen
+E	1063-1068	Gron, Melkinrichting „Ick kick noch int”			org	
+E	1069-1072	Hofman (P.) & Boerema (P.)				
+E	1073-1074	„De Nijverheid”			org	
+E	1075-1080	Melkinr. „Vredewold”, H. de Jonge & Co.			org	
+H	1081	Mesthandelaren	Mesthandelaren
+E	1082-1084	Bos	O. J.			
+E	1085-1086	Evenhuis	D.			
+E	1087-1090	Havinga & Co.	G.	fa.		
+H	1091	Mastiekdekkers	Mastiekdekkers
+E	1092-1093	Cuperus	P.			
+E	1094-1097	Molen	R. van der			
+H	1098	Metaalhandelaren	Metaalhandelaren
+E	1099-1101	Rosenboom	L. M.			
+E	1102-1107	Rijn	H. J. v. d.	Fa.		
+E	1108-1109	Simmeren&Wijnstok		fa.	org	
+E	1110-1113	Meer	R. v. d.			
+E	1114-1117	Ned. IJzer & Metaalh		N.V.	org	
+E	1118-1119	Stokvis'Kon.fabr	W.J.			
+H	1120	Metselaars	Metselaars
+Z	1121-1124	(Zie Timmerlieden en Metselaars).
+H	1125	Meubelmakers	Meubelmakers
+E	1126-1128	Barreé	G. J.			
+E	1129-1130	Beck	F.			
+E	1131-1132	Beekmeijer	J.			
+E	1133-1135	Berg	I. van			
+E	1136-1139	Berger	F. L. H.			
+E	1140-1141	Blikslager	E.			
+E	1142-1143	Bosch	F.			
+E	1144-1145	Brinkman	D.			
+E	1146-1147	Brontsema	L.			
+@	4
+H		Meubelmakers	Meubelmakers
+E	1148-1150	Bijleveld	J. H.			
+E	1151-1152	Cremer	G.			
+E	1153-1154	Eiking	S.			
+E	1155-1157	Factor	J. H.			
+E	1158-1159	Folkers	O.			
+E	1160-1161	Helder	K.			
+E	1162-1164	Hensens	J. G.			
+E	1165-1166	Horrel	J.			
+E	1167-1168	Kamphuis	A.			
+E	1169-1172	Lande	C. v. d.			
+E	1173-1175	Medendorp	J. A.			
+E	1176-1177	Mostert	J.			
+E	1178-1180	Noorbergen	F. H.			
+E	1181-1182	Oostra	P.			
+E	1183-1184	Pestman	B.			
+E	1185-1186	Prins	J.			
+E	1187-1189	Reneman & Zonen	J.H.			
+E	1190-1193	Rodenberg	D. T.	Fa.		
+E	1194-1195	Rozeveld	J.			
+E	1196-1199	Ruiter	C. J. de			
+E	1200-1201	Scheffels & Co.			org	
+E	1202-1203	Schubad	W.			
+E	1204-1205	Schuuring	D.			
+E	1206-1209	Sluis	J. v. d.			
+E	1210-1211	Smits	W.			
+E	1212-1213	Spier	A.			
+E	1214-1216	Suidman	B. J.			
+E	1217-1218	Suiveer	H.			
+E	1219-1222	Timmer en Zonen	J.			
+E	1223-1224	Urban	E.			
+E	1225-1227	Vinkers	J. H.			
+E	1228-1230	Vonk	A. J.			
+E	1231-1232	Vos	H.			
+E	1233-1236	Vries	A. H. de			
+E	1237-1239	Waard	de	Gebr.		
+E	1240-1243	Wachters	J. B.	Fa.		
+E	1244-1245	Weinberg	S.			
+E	1246-1249	Werf	R. van der			
+E	1250-1251	Wiegers	R.			
+E	1252-1253	Wiersma & Zonen			org	
+H	1254-1258	Meubelmakers, tevens Magazijnhouders van Meubelen	Meubelmakers, tevens Magazijnhouders van Meubelen
+E	1259-1260	Benier & Co.			org	
+E	1261-1262	Beute	G.			
+E	1263-1264	Biel	F.			
+E	1265-1266	Boerema	G.			
+E	1267-1268	Boomstra	L.			
+E	1269-1270	Cremer	G.			
+E	1271-1273	Criens & Zn	G.			
+E	1274-1275	Eiking	S.			
+E	1276-1278	Franke	H. J.			
+E	1279-1280	Goutier	J.			
+E	1281-1282	Huisman	J.			
+E	1283-1285	Huizinga	J. A.			
+E	1286-1288	Kamphuis	R. A.			
+E	1289-1290	Laméris	A.			
+E	1291-1293	Levie	A. de			
+E	1294-1295	Martinus		Gebr.		
+E	1296-1297	Martinus	L.			
+E	1298-1300	Medema	P. W.			

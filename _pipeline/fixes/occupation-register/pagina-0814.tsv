@@ -1,0 +1,231 @@
+# Page 0814 (printed p. 810), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0814.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	921	(fa.)	
+!	columns	246-657,657-1053,1053-1450,1450-1862	0.00296	1350
+X	1-59,168-169,702-711	page number, header, footer
+@	1
+H		Effecten. (In)	Effecten (In)
+E	712-713	Amsterdamsche Bank			org	
+E	714-715	Assen&Veendorp	v.	Fa.	org	
+E	716	Bank-Associatie			org	
+E	717-718	Boaz Bank			org	
+E	719-721	F. Bontkes Gosselaar				
+E	722-724	Bouwes & Bontkes Wijk			org	
+E	725-728	Dam & Zoon	J. van			
+E	729-732	Effectenkantoor N. A. Wichers				
+E	733-734	Geldersche Credietver			org	
+E	735-736	Gron. Bank			org	
+E	737-740	Gron. Eff.kant. Maten & Co.			org	
+E	741-743	Handels- en Landb.bank			org	
+E	744-745	Hesselink	H.			
+E	746-748	Hogema	A. A.			
+E	749-753	Holl. Crediet- en Depositobank			org	
+E	754-758	Laan Jr.	G. v. d.			
+E	759-761	Lautenbach	Th. P.			
+E	762-764	Mesdag	G.	Firma		
+E	765-767	Mesdag & Zonen's Effectenkantoor			org	
+E	768-770	Mulder & Sibinga		Fa.	org	
+E	771-775	Nap	A. J. van der			
+E	776-780	Nationale Bankvereen. (Geertsema,Feith & Co.			org	
+E	781-783	Oppenheim's Bank	Julius			
+E	784-786	Pik	J.	Firma		
+E	787-788	Ploeger	C.			
+E	789-791	Rijkholt	J. C.			
+E	792-794	Tichelaar & Cleveringa		Firma	org	
+E	795-797	Vos & Koppius		Fa.	org	
+E	798-799	Wieringa	J.			
+E	800-803	Wijk Szn.	P. J.			
+H	804-805	Eieren (handelaren)	Eieren (handelaren)
+E	806-807	Andriessen	J.			
+E	808-811	„Friesland”	V. P. N.		org	
+E	812-814	Klamer	J. H.			
+E	815-816	Nieuwold	B.			
+E	817-818	Prummel	A.			
+E	819-822	Reitsma en Zoon	J.			
+H	823-827	Electr. Techn. Bureaux en Radioapparaten	Electrische Technische Bureaux en Radioapparaten
+E	828-830	Apol	A. J.			
+E	831-833	Anssems & Co.		Fa.	org	
+E	834-835	Bakker	G.			
+E	836-838	Bazuin	M. P.			
+E	839-840	Beekman		Gebr.		
+E	841-842	Bleeker	J.			
+E	843-844	Blumenberg	F.			
+E	845-846	Bolhuis	R.			
+E	847-849	Borg	H. ter			
+E	850-851	Bos	A.			
+E	852-853	„Edison” (Mag.)			org	
+E	854-855	Ekens		Gebr.		
+E	856-863	„Gema” (Dir. A. N. Huisman en G. Spakman)			org	
+@	2
+H		Electr. Techn. Bureaux en Radioapparaten	Electrische Technische Bureaux en Radioapparaten
+E	864-867	Gerretsen	A. L.	Fa.		
+E	868-869	Gramsbergen Jr.	E.			
+E	870-872	Gransbergen	A. C.			
+E	873-876	Haas	S. de	Fa.		
+E	877-878	Hemmes	F.			
+E	879-883	Hoog en Smit	de	Fa.	org	
+E	884-888	Jonas J. Hzn.	J. C.			
+E	889-890	Jonkman H				
+E	891-894	Jonkman	M. M.	fa.		
+E	895-896	Keip	Oscar			
+E	897-898	Korenhoff	H,			
+E	899-900	Kroon	D.			
+E	901-903	Kuitert	R.	Firma		
+E	904-906	Laffra	J. C.			
+E	907-911	La Gro Wzn.	P. J.			
+E	912-913	Leydsman	J.			
+E	914-918	Meulen	S. J. v. d.			
+E	919-921	Meijer & Wijma		fa.	org	
+E	922-923	Mos	L.			
+E	924-925	Mug	G.			
+E	926-928	Mulder	J. H.			
+E	929-930	Mulder	W.			
+E	931-939	Ned. Electr. Techn. en Techn. Bureau v.h. Gebr. Nap			org	
+E	940-944	Nip		N.V.	org	Tech. Bur.
+E	945-947	Nijholt Ezn.	E.			
+E	948-950	Oostmeyer	J.	Wed.		
+E	951-952	Pellaerts	P.			
+E	953-954	Perdok	J.			
+E	955-957	Peters	M.	Fa.		
+E	958-960	Prins & v. Ewijck			org	
+E	961-964	Ridder	J. A. de			
+E	965-967	Rijksen	W. J.			
+E	968-969	Sannes	A.			
+E	970-972	Siemelink	H. F.			
+E	973-976	Sips & Zn	P. J.			
+E	977-978	Sonntag & Nusmann			org	
+E	979-980	Smit	D.			
+E	981-982	Smit	F.			
+E	983-985	Stalman	G. S.			
+E	986-987	Steenmeijer	R.			
+E	988-989	Stienstra	L.			
+E	990-993	Struik Jr.	W. P.			
+E	994-997	Swaagman Lzn	J. J.			
+E	998-999	Timmer	F.			
+E	1000-1002	Vries	E. de			
+E	1003-1005	Vries	F. de			
+E	1006-1008	Wetterauw	J. H.			
+E	1009-1017	Zelander's Electr. Tech. en Techn. Handelsvereen	L.	N.V.	org	
+H	1018	Expediteurs	Expediteurs
+E	1019-1021	Aannemers en Transportmij			org	
+E	1022-1023	Alons	L.			
+E	1024-1025	Bleker	K.			
+E	1026-1027	Blok	H.			
+E	1028-1029	Boersema & Scholtens			org	
+E	1030-1034	Bosman Jan J				Gron. Goederenvervoer
+@	3
+H		Expediteurs	Expediteurs
+E	1035-1040	„Cargo" (Nrd. Ned. Cargadoors en Agent.mij.)			org	
+E	1041-1042	Dr. Stoombootmij			org	
+E	1043-1045	Gend & Loos (Van)			org	
+E	1046-1047	Groninger-Lemmer Stoomboot-Mpij			org	
+E	1048-1049	Hemmes & Smid			org	
+E	1050-1052	Heukelem	v.	Gebr.		
+E	1053-1057	Hunzebooten (Gron. Rotterdammer Stoomboot-Maatschappij.)			org	
+E	1058-1059	Jager	F.			
+E	1060-1062	Jansen	H. J.			
+E	1063-1065	Jansen	H. W.			
+E	1066-1067	Klamer	D.			
+E	1068-1069	Kraak	D.			
+E	1070-1073	N.V. v.h. J. Holwerda			org	
+E	1074-1075	Peterson & Hauchmann			org	
+E	1076-1078	Stevens & Wolvega		Fa.	org	
+E	1079-1080	Visser	E.			
+E	1081-1084	Vries & Co.	Fred. de			
+E	1085-1088	Winschoter Expeditie Ond		N.V.	org	
+A	1089	F.
+H	1090-1091	Fourage handelaren	Fourage handelaren
+E	1092-1093	Bolwijn	J.			
+E	1094-1095	Bouman	L.			
+E	1096-1098	Evenhuis	J. R.			
+E	1099-1100	Harkema	E.			
+E	1101	HuitsinghSiccama	H.H.			
+E	1102-1108	Klein Hzn.	H.			v.h. Fa. D. Goudberg
+E	1109-1110	Kloosterhuis	C.			
+E	1111-1112	Kuiper	A.			
+E	1113-1114	Nienhuis	J.			
+E	1115-1116	Plas	F.			
+E	1117-1118	Reinders	E.			
+E	1119-1123	Smit	K.	N.V. v/h Fa.		
+E	1124-1130	Uffen & v. d. Berg (N.V. Handelmij. v.)			org	
+E	1131-1132	Wagenaar	J.			
+E	1133-1137	Weert	K. en J.	Firma		
+H	1138	Fustenhandelaren	Fustenhandelaren
+E	1139-1141	Bos Jzn.	G.			
+E	1142-1143	Wagenborg	A.			
+E	1144-1145	Wagenborg	P.			
+A	1146	G.
+H	1147-1151	Galanterieën en Kramerijen. (In)	Galanterieën en Kramerijen (In)
+E	1152-1154	Bazar Français (Grand)			org	
+E	1155-1156	Broekman	J.	Fa.		Bazar
+E	1157-1158	Brugmans & Co.			org	
+E	1159-1161	Delft	J. van			
+@	4
+H		Galanterieën en Kramerijen. (In)	Galanterieën en Kramerijen (In)
+E	1162-1164	Eekhoff	R.	Fa.		
+E	1165-1167	Emmelot	Joh.	Fa.		
+E	1168-1170	Emmelot	Th. J.			
+E	1171-1172	Grashuis	A.			
+E	1173-1175	Lammers	R. G.			
+E	1176-1178	Lammerts	J. H.			
+E	1179-1180	Looijinga	J.			
+E	1181-1182	Maison (Vogel)			org	
+E	1183-1185	Omloo en Garmann			org	
+E	1186-1187	Schäfers		Gebr.		
+E	1188-1189	Siemelink	H.			
+E	1190-1194	Simmeren	S.	Fa.		en gros
+E	1195-1196	Veldman	E.			
+E	1197-1198	Vogel (Maison)			org	
+E	1199-1200	Vogt	J.			
+E	1201-1204	Vries	B. Kets de			
+E	1205-1206	Wallage		Firma		
+E	1207-1209	Weinberg	Laz.	fa.		
+E	1210-1212	Wilmink	Th. J.			
+E	1213-1215	Woldring	J. J.			
+E	1216-1217	Wortelboer & Co.			org	
+H	1218-1221	Garen en Band. (In)	Garen en Band (In)
+E	1222-1224	Amerongen	M. van			
+E	1225-1227	Broekman	J.	Firma		
+E	1228-1229	Deveer—Sinnige		Fa.		
+E	1230-1231	Dols	A.			
+E	1232-1236	Dijk	J. R. van	firma		
+E	1237-1239	Fischer	L. W.			
+E	1240-1243	Fokkens	H.			en gros
+E	1244-1245	Kempen	G.			
+E	1246-1247	Niekus	Chr.			
+E	1248-1250	Schäfers		Fa. Gebr.		
+E	1251-1253	Schröder	H. & G.			
+E	1254-1256	Timmer	L B.			
+E	1257-1261	Vat	D. H. van der			
+E	1262-1264	Vogt & Co.		Firma	org	
+E	1265-1266	Wallage		Firma		
+E	1267-1268	Weinberg	Laz			
+E	1269	Witte-Vogt				
+E	1270-1272	Wortmann	B. J.			
+E	1273-1276	Zuhorn	Th. F. C.			
+H	1277-1283	Gas- en Waterl., Lood- en Zinkwerkers. (Aanl.)	Gas- en Waterleiding-, Lood- en Zinkwerkers (Aanleggers)
+E	1284-1286	Altepost	H. B.			
+E	1287-1288	Bakker	G.			
+E	1289-1293	Beek	A. J. v. d.			
+E	1294-1297	Beek	D. v. d.			
+E	1298-1299	Bekker	R.			
+E	1300-1301	Bellinga	R.			
+E	1302-1303	Bleeker	W.			
+E	1304-1305	Bleeker	F.			
+E	1306-1308	Broek	G. A.			
+E	1309-1312	Buttinger	J.			en gros
+E	1313-1316	Buttinger	Ph.			en gros
+E	1317-1319	Bijleveld	J. H.			
+E	1320-1321	Bijleveld	R.			
+E	1322-1323	Greving	E.			
+E	1324-1326	Haas	D. de			

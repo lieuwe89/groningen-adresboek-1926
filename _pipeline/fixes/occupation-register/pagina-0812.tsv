@@ -1,0 +1,150 @@
+# Page 0812 (printed p. 808), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0812.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	782	(F.)	
+!	columns	237-648,648-1045,1045-1443,1443-1856	0.0	1596
+X	93-159,469-478	page number, header, footer
+@	1
+H		Calligraaf	Calligraaf
+H	479-481	Cargadoors en Scheepsmakelaars	Cargadoors en Scheepsmakelaars
+E	482-483	Bultje	H.			
+E	484-487	Holwerda	J.	N.V. v.h.		
+E	488-489	Kamminga	J.			
+E	490-491	Koops	G.			
+E	492-493	Kramer	H.			
+E	494-497	Krüse & Koops	H.	fa.		
+E	498-499	Kruize	J.			
+E	500-503	Kwint Azn	H. M.			
+E	504-505	Makkes	J.			
+E	506-510	Münsterische Schiff.- und Lagerhaus (A.G.)			org	
+E	511-516	Noord-Nederlandsche Cargadoors- en Agentuur-Mij. („Cargo")			org	
+E	517-518	Salomons	H.			
+E	519-521	Tunteler	H. J.			
+E	522-524	Wijnne & Barends		Fa.	org	
+H	525	Cartonnagefabrikanten	Cartonnagefabrikanten
+E	526-528	Bierling	E. J.			
+E	529-530	Buchele	R.			
+E	531-534	Groen	J.	N.V. v/h		
+E	535-538	Hindriks en Zoon	N.			
+E	539-544	Wolde	P. en A. v.	Fa.		
+H	545-548	Cacao-, Chocolade- en Suikerwerkenfabr	Cacao-, Chocolade- en Suikerwerkenfabrieken
+E	549-550	Prijt	E.			
+E	551-554	Tammes	B. G.	Fa.		
+H	555-559	Chocolade en Suikerwerken. (In)	Chocolade en Suikerwerken (In)
+E	560-561	Bennink	J.			
+E	562-566	Berg	P. B. v. d.			
+E	567-568	Bosman	H.			
+@	2
+H		Chocolade en Suikerwerken. (In)	Chocolade en Suikerwerken (In)
+E	569-571	Diepen	A. v.			
+E	572-574	Dijken	J. v.			
+E	575-576	Engberts	K.			
+E	577-578	Evenhuis	A.			
+E	579-581	Jamin	C.	fa.		
+E	582-583	Kramer	Tj.			
+E	584-585	Kroon	S.			
+E	586-588	Mulder Hzn.	D.			
+E	589-590	Nieuwold	J.			
+E	591-592	Postma	P.			
+E	593-594	Prijt	E.			
+E	595-598	Prummel	J. L.	Wed.		
+E	599-601	Rosenboom	L. M.			
+E	602-604	Spier	C. B.			
+E	605-607	Stiekema	O. B.			
+E	608-610	Tupinier	A. A.			
+E	611-613	Weert	C. de			
+E	614-615	Woest	M.			
+H	616-617	Chem. Wasscherijen	Chemische Wasscherijen
+E	618-619	Gerner		Fa.		
+E	620-623	Hoyer	C. en H.			
+E	624-627	Kregten	M. T. v.			
+E	628-631	Langen	H. de	Fa.		
+E	632-633	Gebr. Palthe				
+H	634-636	Centrale Verwarming (Aanleg)	Centrale Verwarming (Aanleg)
+E	637-639	Haas	D. de			
+E	640-643	Haas	S. de	fa.		
+E	644-645	Kastje	H.			
+E	646-648	Kroes & Co.		fa.	org	
+E	649-651	Lohman	Th. W.			
+E	652-655	Woude & Zn	J. v. d.	fa.		
+H	656	Cichoreifabrikanten	Cichoreifabrikanten
+E	657-659	„De Marne"		N.V.	org	
+E	660-662	Pieters	J.	Firma		
+@	3
+H		Cichoreifabrikanten	Cichoreifabrikanten
+E	663-675	Vereen. Peekoffie- en Cichoreifabrieken v.h. Fa.'s H. Keizer en J. S. Havinga Oortwijn			org	
+H	676	Cigarettenfabrieken	Cigarettenfabrieken
+E	677-681	British American Tobacco Co., Ltd			org	
+E	682-686	Niemeijer	Th.	N.V. Tabaksfabr. v./h.		
+E	687-690	Philips		N.V. v./h. Gebr.		
+H	691-692	Comestibles. (In)	Comestibles (In)
+E	693-696	Berger	F. L. H.			
+E	697-698	Bierman	H.			
+E	699-700	Boer	Eiko			
+E	701-705	Boer	H. M. de	Firma		
+E	706-708	Boer	W. de			
+E	709-710	Boerema	R.			
+E	711-715	Borgesius Sikkema	J. G.	Fa.		
+E	716-717	Born	C.			
+E	718-720	Boss	J. H.			
+E	721-723	Boss	M. J.			
+E	724-725	Bouwman	Anne			
+E	726-727	Brik	J.			
+E	728-730	Calcar	L. van			
+E	731-736	Dost	D.			firma E. de Maar
+E	737-739	Drewes Jr.	E.			
+E	740-742	Dijkema	T. J.			
+E	743-744	Goldhoorn	B.			
+E	745-746	Heijn	Alb.			
+E	747-750	Hoorn	M. M. van			
+E	751-752	Huberts	J.			
+E	753-755	Jonkhoff		Fa. Gebr.		
+E	756-759	Klamer	L.			en gros
+E	760-761	Lammerts	J.			
+@	4
+H		Comestibles. (In)	Comestibles (In)
+X	762	PSTR.6
+E	763-765	Meijer	A. T.			
+E	766-767	Meyer	L.			
+E	768-769	Monsma	E.			
+E	770-771	Noorda	H.			
+E	772-774	Noordhof	L. L.			
+E	775-777	Nijmeyer	G. H.			
+E	778-779	Oosterloo	H.			
+E	780-782	Plaat Czn.	F.			
+E	783-784	Rozema	M.			
+E	785-787	Smaal	A. J.			
+E	788-793	Smit Dzn.	Bern. H.			en gros
+E	794-795	Strüber	A.			
+E	796-797	Stukje	G.			
+E	798-799	Toornstra	D.			
+E	800-804	Tuuk	J. A. van der			
+E	805-806	Watjer	H.			
+E	807-809	Wieringa	P. J.			
+E	810-811	Wildervanck	T.			
+H	812-814	Confectie en gros	Confectie en gros
+E	815-818	Dagelet	J. A.	Firma		
+E	819-822	Dam	v.	Fa. Gebr.		
+E	823-827	Dam	N. A. v.	Fa. Wed.		
+E	828-829	Furda		Gebr.		
+E	830-831	Gockel	J.			
+E	832-833	Groninger Confectiefabr			org	
+E	834-835	Groninger Mantelfabr			org	
+E	836-837	Gudema	L.			
+E	838-841	Handelsvenn			org	v.h. Jb. Norden
+E	842-847	Hasselt (J. E.) en Monasch (L.)				
+E	848-850	Herz & Co.		Fa.	org	
+E	851-853	Kats	A. & J.			
+E	854-856	Levie		Fa. Gebr.		
+E	857-859	Menco en Co.			org	
+E	860-863	Muller & Co.	S.	Fa.		
+E	864-865	Polak & Feldbrugge		Fa.	org	

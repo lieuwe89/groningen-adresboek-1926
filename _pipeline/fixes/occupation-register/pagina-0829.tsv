@@ -1,0 +1,273 @@
+# Page 0829 (printed p. 825), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0829.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	758	Backer	
+W	756	(F.	
+W	757	K.)	
+W	825	Eppes	
+W	908	(F.)	
+W	1017	Roerig	
+W	1018	(W.)	
+W	1207	(fa.)	
+W	1258	(P.)	
+W	1019	Rijploeg	899,1148,1017,1181
+!	columns	80-493,493-889,889-1283,1283-1692	0.00068	1400
+X	325-338,637-644	page number, header, footer
+@	1
+H		Schoenenmagazijnen	Schoenenmagazijnen
+E	645-647	Kerremans	C. A.			
+E	648-649	Klei	F.			
+E	650-652	Kroon	H. L.			
+E	653-656	Meier	K. T.	firma		
+E	657-659	Nissink	L. N.			
+E	660-663	Noord	J. van der	Wed.		
+E	664-665	Noorman	H.			
+E	666-668	Paanakker	J.	firma		
+E	669-672	Paanakker	J. J. G.			
+E	673-674	Ramaker	P.			
+E	675-676	Reker	H.			
+E	677-678	Roede	B.			
+E	679-680	Roerdink	W.			
+E	681-683	Roerdink	Z.	Fa.		
+E	684-685	Roerig	W.			
+E	686-688	Schattenberg	J.	fa.		
+E	689-690	Schlichter	Ch.			
+E	691-694	Schlichter	E. J. A.			
+E	695-696	Schlichting		Gebr.		
+E	697-700	Schlichting	H. A.	fa.		
+E	701-703	Steenmeijer	J. A.			
+E	704-705	Stoppelman	B.			
+E	706-707	Torenbeek	G.			
+E	708-709	Torenbeek	J.			
+E	710-711	Torenbeek	R.			
+E	712-713	Toxopéus	R.			
+E	714-717	Veen	G. v. d.			
+E	718-721	Veen	R. van der			
+E	722-723	Vegt	H.			
+E	724-725	Venema	L.			
+E	726-727	Waalkens	A.			
+E	728-729	Wilkens	G.			
+E	730-732	Woltjer	H.	fa.		
+E	733-734	Woltjer	J.			
+E	735-739	Woude & Zn	H. v. d.			
+H	740	Schoenmakers	Schoenmakers
+E	741-742	Alberts	H.			
+E	743-745	Albronda	L. S.			
+E	746-747	Albronda	P.			
+E	748-749	Alsema	E.			
+E	750-753	As	W. M. v.			
+E	754-755	Assenberg	E.			
+E	756-758	Backer	F. K.			
+E	759-761	Bakker	P. G.			
+E	762-764	Barelds	Joh. H.			
+E	765-769	Beek	J. J. v. d.			
+E	770-771	Bergema	J.			
+E	772-773	Bindewaldt	A.			
+E	774-775	Bloem	E.			
+E	776-780	Bock	J. W. H. de			
+E	781-783	Boersma	F.	Wed.		
+E	784-785	Bok	Joh.			
+E	786-787	Bolhuis	P.			
+E	788-789	Bongertman	W.			
+E	790-791	Bos	B.			
+E	792-793	Bos	F.			
+E	794-795	Bos	J.			
+E	796-797	Bossinade	K.			
+E	798-799	Brands	J.			
+E	800-801	Bruggema	S.			
+E	802-803	Buiter	J.			
+@	2
+H		Schoenmakers	Schoenmakers
+E	804-805	Bijlstra	A.			
+E	806-808	Diderich	J. C.			
+E	809-811	Douma	G. F.			
+E	812-813	Dusseljee	D.			
+E	814-815	Dijk	G.			
+E	816-818	Dijken	A. van			
+E	819-820	Dijkstra	J.			
+E	821-822	Edens	W.			
+E	823-824	Eppes	H.			
+E	825-826	Eppes	J.			
+E	827-828	Fokkelman	J.			
+E	829-833	Garden	J. C. v. d.			
+E	834-835	Gorter	G.			
+E	836-837	Grasmeijer	G.			
+E	838-840	Groen	G. H.			
+E	841-842	Groen	Tj.			
+E	843-845	Groothuis	H. A.			
+E	846-849	Grijspaarde	I. v. d.			
+E	850-853	Grijspaarde	P. v. d.			
+E	854-855	Guikema	H.			
+E	856-858	Hei	E. Le			
+E	859-861	Hei	O Le			
+E	862-863	Heidelberg	J.			
+E	864-867	Heijst	H. J. W.			
+E	868-869	Hindriks	P.			
+E	870-871	Hoeksema	R.			
+E	872-873	Hoekstra	G.			
+E	874-878	Hoetjer en Zn	T. H.			
+E	879-880	Hoiting	F.			
+E	881-884	Horst	J. v. d.			
+E	885-886	Huizinga	G.			
+E	887-888	Hulst	M.			
+E	889-890	Jansen	F.			
+E	891-895	Janssen D. Azn.	J. D.			
+E	896-898	Jansen	R. R.			
+E	899-901	Jonge	B. de			
+E	902-903	Kerstholt	J.			
+E	904-906	Klapdoor	J. H.			
+E	907-908	Klei	F.			
+E	909-910	Koetze	H.			
+E	911-912	Kolbe	K.			
+E	913-914	Kollé	P.			
+E	915-917	Kroon	H. L.			
+E	918-919	Kruisinga	C.			
+E	920-921	Kuilman	R.			
+E	922-924	Lambeck	J. H.			
+E	925-926	Lamer	J.			
+E	927-928	Leemhuis	H.			
+E	929-930	Looijer	B.			
+E	931-933	Lutgendorp	C. E.			
+E	934-935	Maneschijn	A.			
+E	936-939	Meier	K. T.	Firma		
+E	940-941	Mensinga	G.			
+E	942-943	Meijers	H.			
+E	944-945	Moes	P.			
+E	946-947	Molenkamp	R.			
+E	948-950	Niemeijer	B. J.			
+E	951-955	Noord	J. v. d.	Wed.		
+E	956-957	Noordhoff	E.			
+E	958-959	Noorman	H.			
+E	960-961	Noteboom	J.			
+E	962-963	Nieuwenhuis	H.			
+E	964-966	Nissink	L. N.			
+@	3
+H		Schoenmakers	Schoenmakers
+E	967-969	Nissink	N. L.			
+E	970-971	Olieslagers	J.			
+E	972-973	Oosterhuis	H.			
+E	974-975	Oosterhuis	J.			
+E	976-977	Orsel	G.			
+E	978-979	Oudgenoeg	J.			
+E	980-981	Pieterson	P.			
+E	982-983	Plas	E.			
+E	984-985	Plas	J.			
+E	986-987	Plas	M.			
+E	988-989	Prak	H.			
+E	990-991	Rademaker	R.			
+E	992-993	Ramaker	P.			
+E	994-995	Rap	W.			
+E	996-998	Reilman	H. H.			
+E	999-1000	Reilman	J.			
+E	1001-1003	Reilman	J. H.			
+E	1004-1005	Reinhart	P.			
+E	1006-1007	Reker	H.			
+E	1008-1009	Ritburg	A.			
+E	1010-1011	Roede	B.			
+E	1012-1013	Roerdink	W.			
+E	1014-1016	Roerdink	Z.	Fa.		
+E	1017-1018	Roerig	W.			
+E	1019-1020	Rijploeg	S.			
+E	1021-1024	Savenije	H. J. J.			
+E	1025-1026	Scholte	R			
+E	1027-1028	Schreuder	W.			
+E	1029-1030	Schwartz	J.			
+E	1031-1032	Seiverling	J.			
+E	1033-1034	Sluiter	J.			
+E	1035-1036	Stavenga	H.			
+E	1037-1038	Stavenga	R.			
+E	1039-1040	Steen	J.			
+E	1041-1042	Sijbring	J.			
+E	1043-1044	Tebbes	H.			
+E	1045-1046	Terpstra	K.			
+E	1047-1048	Theodorie	J.			
+E	1049-1050	Tjemmes	L.			
+E	1051-1052	Torenbeek	G.			
+E	1053-1054	Torenbeek	J.			
+E	1055-1056	Torenbeek	R.			
+E	1057-1058	Toxopéus	R			
+E	1059-1062	Veen	G. v. d.			
+E	1063-1066	Veen	M. v. d.			
+E	1067-1070	Veen	R. v. d.			
+E	1071-1072	Vegt	H.			
+E	1073-1075	Veldman	J. G.			
+E	1076-1077	Venema	L.			
+E	1078-1080	Vries	H. de			
+E	1081-1084	Vugt	A. H. van			
+E	1085-1086	Waalkens	A.			
+E	1087-1088	Warners	A.			
+E	1089-1090	Wedema	F.			
+E	1091-1092	Werkman	P			
+E	1093-1094	Westenbrink	W.			
+E	1095-1096	Wever	J.			
+E	1097-1098	Wilkens	G.			
+E	1099-1101	Woltjer	H.	fa.		
+E	1102-1103	Woltjer	J.			
+E	1104-1108	Woude & Zn	H. v. d.			
+E	1109-1110	Zantinga	K.			
+E	1111-1112	Zeedijk	D.			
+@	4
+H	1113-1115	Schoorsteenvegers en Rookverdrijvers	Schoorsteenvegers en Rookverdrijvers
+E	1116-1118	Balli	J. W.			
+E	1119-1121	Bardelli	A. R.			
+E	1122-1124	Beltrami	F. J.			
+E	1125-1127	Dallessi	J.			
+E	1128-1129	Kunst	A.			
+E	1130-1131	Kunst	G.			
+E	1132-1135	Meer	H. v. d.			
+E	1136-1138	Siccama	M. A.			
+E	1139-1141	Tomasini	A. H.			
+E	1142-1145	Tonini & Co.	D.	Fa.		
+H	1146-1148	Sigaren (Grossiers in)	Sigaren (Grossiers in)
+E	1149-1150	Boerma	R.			
+E	1151-1153	Bolhuis	F. v.			
+E	1154-1155	Meijer	H.			
+E	1156-1157	Rook	J.			
+H	1158	Sigarenfabrikanten	Sigarenfabrikanten
+E	1159-1160	Bark	M.			
+E	1161-1163	Barnstijn	A.	Firma		
+E	1164-1167	Berge	H. J. ten			
+E	1168-1169	Dittrich	H.			
+E	1170-1171	Dorst	G.			
+E	1172-1175	Helmens & Zonen	T.	N.V.		
+E	1176-1177	Hollander	H.			
+E	1178-1179	Hollander	H.			
+E	1180-1185	Holl. sigarenfabriek v/h. D. Zijlstra Jzn.			org	
+E	1186-1187	Homan	J.			
+E	1188-1189	Homan	M.			
+E	1190-1191	Houttuin	J.			
+E	1192-1193	Jeronimus	H.			
+E	1194-1195	Kalk	H			
+E	1196-1198	Klooster	J. H.			
+E	1199-1200	Kruisinga	I.			
+E	1201-1204	Krul	H. C. J.			
+E	1205-1207	Kuilman & Co.		fa.	org	
+E	1208-1210	Kuiper	J. H.			
+E	1211-1213	Kwint Azn.	M.			
+E	1214-1216	Levie Szn.	B.			
+E	1217-1219	Levie Szn.	Josh.			
+E	1220-1222	Lieftinck	H.	fa.		
+E	1223-1225	Marrink	H. J.			
+E	1226-1227	Masson	J.			
+E	1228-1229	Meijer	E.			
+E	1230-1232	Mulder	G. W.			
+E	1233-1235	Mulder Fzn	H.			
+E	1236-1237	„Nevado" (Sigarenfabr.)			org	
+E	1238-1240	Piek & Blaauw		fa.	org	
+E	1241-1242	Pionier (De)			org	
+E	1243-1244	Remkes	N.			
+E	1245-1246	Rumpff	D.			
+E	1247-1248	Slijver	J.			
+E	1249-1251	Spinder	J. J.			
+E	1252-1254	Swieringa	B.	firma		
+E	1255-1256	Tinga	C.			
+E	1257-1258	Tinga	P.			

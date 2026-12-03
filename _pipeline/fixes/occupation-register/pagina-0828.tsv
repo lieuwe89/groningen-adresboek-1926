@@ -1,0 +1,255 @@
+# Page 0828 (printed p. 824), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0828.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	656	Vennix	
+W	657	(Th.)	
+W	922	(I.	
+W	1105	(I.)	
+W	1161	Wijbenga	
+W	1162	(J.)	
+W	659	Vogelzang	219,424,377,452
+!	columns	191-604,604-1000,1000-1399,1399-1813	-0.00368	1394
+X	1-14,483-492	page number, header, footer
+@	1
+H		Rijwielen, Auto's en Motorhandelaren	Rijwielen, Auto's en Motorhandelaren
+X	658	15
+E	652-653	Veldthuis	H.			
+E	654-655	Velleman	Alex.			
+E	656-657	Vennix	Th.			
+E	659-661	Vogelzang	J. M.			
+E	662-663	Vonk	C.			
+E	664-666	Vonk	H. W.			
+E	667-669	Vries	J. J.			
+E	670-671	Vrucht	H.			
+E	672-673	Walrecht	W.			
+E	674	Wassing	M.			
+E	675-676	Weits	H.			
+E	677-681	Werf	B. J. v. d.			
+E	682-683	Westerdiep & Co.			org	
+E	684-686	Westerhuis & Zn	R.			
+E	687-688	Wiekel	D.			
+E	689-690	Wielinga	J.			
+E	691-693	Wit	D. de			
+E	694-695	Woldring	H.			
+E	696-698	Wolters	J. Ph.			
+E	699-701	Wolthuis	M. B.			
+E	702-703	Woldijk	W.			
+E	704-705	Zevenberg	J			
+E	706-708	Zuidhof—Boer	D. J.			
+E	709-710	Zijlstra	J.			
+H	711-718	Rijwielen en onderdeelen, Auto's en Motoren engros	Rijwielen en onderdeelen, Auto's en Motoren engros
+E	719-722	Acksen & Co.			org	N.V. Handelsmij.
+E	723-725	Boer	C. de			
+E	726-729	Boer	de	Fa. Gebr.		
+E	730-731	Boomstra	A.			
+E	732-733	Bronda	J.			
+E	734-735	Cohen	H.			
+E	736-739	Cremer & Co.	G.	Fa.		
+E	740-741	Dik		Gebr.		
+E	742-744	Eppinga & Vogelzang		Fa.	org	
+E	745-751	Folkeringa	J. en L.	N.V. v/h. Fa.		
+E	752-756	Fongers	A.			Gron. Rijw. fabriek
+E	757-760	de Jong	D. S.			
+E	761-762	Jüncker & Co.			org	
+E	763-765	Krüger & Co.	André			
+E	766-767	Kuipers	Y			
+E	768-771	Meer	Paul van der			
+E	772-773	Smid	Folkert			
+E	774-775	Timmer	H.			
+E	776-778	Venema	P. B.			
+E	779-782	Vrieze & Co	de	Fa.		
+H	783-787	Sanitaire inrichting op Waterl. gebied	Sanitaire inrichting op Waterleiding gebied
+E	788-789	Kastje	H.			
+E	790-791	Jeltes	Fr.			
+E	792-793	Brouwer	R	Fa.		
+E	794-795	Wiardi	P.			
+E	796-798	Haas	D. de			
+E	799-802	Haas	S. de	Fa.		
+@	2
+H		Sanitaire inrichting op Waterl. gebied	Sanitaire inrichting op Waterleiding gebied
+E	803-804	Bakker	G.			
+E	805-807	Kroes & Co.		Fa.	org	
+E	808-812	Leij	E. J. v. d.			
+A	813	S.
+H	814-815	Schatter (Beëdigd)	Schatter (Beëdigd)
+E	816-817	Boomstra	L.			
+H	818	Scheepsbouwmeesters	Scheepsbouwmeesters
+E	819-821	Bos		Firma Gebr.		
+E	822-825	Botje, Ensing & Co.		Fa.	org	
+E	826-828	Diepen	H. van			
+E	829-831	Diepen	J. van			
+E	832-835	Drewes & Co.	J.	N.V.		
+E	836-837	Kerstholt	P.			
+E	838-840	Koster Hzn.	J.			
+E	841-844	Scheepswerven (N.V. Nrd. Ned.)			org	
+E	845-846	Smit	Jac.			
+E	847-848	Vos	G.			
+E	849-851	Vos & Zn	J.			
+E	852-855	Wilmink	J. Th.	N.V. v/h		
+H	856-857	Scheepsvictualiën. (In)	Scheepsvictualiën (In)
+E	858-859	Aukes	H.			
+E	860-861	Feenstra	A.			
+E	862-863	Hoogerman	H.			
+E	864-868	Laan Ezn.	R. v. d.			
+E	869-871	Lever	A. T.			
+E	872-874	Mennens & Co.		N.V.	org	
+E	875-876	Oeseburg	B.			
+E	877-879	Pais Rzn.	E.			
+E	880-882	Rasker	J.	Fa.		
+E	883-884	Zuithoff	H.			
+H	885-889	Schilders. (Huis-, Decoratie- en Rijtuig-)	Schilders (Huis-, Decoratie- en Rijtuig-)
+E	890-891	Akkerman	J.			
+E	892-893	Arkema	G.			
+E	894-896	Bakker	P. H.			
+E	897-898	Bebing	H.			
+E	899-901	Bebingh	J. K.			
+E	902-904	Bebingh	R. G.			
+E	905-907	Beekmeijer	J. J.			
+E	908-911	Bekkering en Ofkes		Firma	org	
+E	912-913	Birza	L.			
+E	914-915	Birza & Hilverda			org	
+E	916-918	Bleeker	G. T.			
+E	919-920	Boels	H.			
+E	921-924	Boer	I. B. de			
+E	925-926	Boer	L.			
+E	927-928	Boerema	G.			
+E	929-931	Bos	C. T.			
+E	932-934	Bouwman	K. W.			
+E	935-936	Brons	R.			
+E	937-938	Brons	U.			
+E	939-941	Bulthuis Hzn.	H.			
+E	942-943	Buning	H.			
+@	3
+H		Schilders. (Huis-, Decoratie- en Rijtuig-)	Schilders (Huis-, Decoratie- en Rijtuig-)
+E	944-946	Bijl Jzn.	J.			
+E	947-948	Bijl	J.			
+E	949-950	Diele	J.			
+E	951-952	Doff	J.			
+E	953-954	Doornkamp	J.			
+E	955-956	Doornbos	E.			
+E	957-959	Drielst	H. van			
+E	960-961	Duiker		Gebr.		
+E	962-964	Dijk	S. van			
+E	965-967	Dijkema	H. J.			
+E	968-970	Ebels	E. B.			
+E	971-974	Eekhof en Buitjes		Fa.	org	
+E	975-976	Eimers	C.			
+E	977-979	Evenhuis & Zn	E.			
+E	980-981	Evenhuis	H.			
+E	982-984	Eunuma & Tichelaar		fa.	org	
+E	985-986	Faber	J.			
+E	987-989	Freese	J. U.			
+E	990-991	Furda	J.			
+E	992-993	Furda	K.			
+E	994-996	Greven	G. C.			
+E	997-998	Hansems	A.			
+E	999-1000	Hansen	B.			
+E	1001-1002	Harkema	J.			
+E	1003-1004	Haven	R.			
+E	1005-1006	Havinga	T.			
+E	1007-1008	Hazenkamp	R.			
+E	1009-1015	Heide en Zn	H. R. v. d.			
+E	1016-1019	Heuveln	B. van	Fa.		
+E	1020-1023	Heuveln Jr.	H. van			
+E	1024-1026	Hollander	J. A.			
+E	1027-1028	Holthuis	J.			
+E	1029-1030	Huender	Gie			
+E	1031-1032	Idema	R.			
+E	1033-1035	Jonge	H. de			
+E	1036-1037	Kamphuis	G.			
+E	1038-1040	Kappelhof	H. B.			
+E	1041-1042	Keuning	S.			
+E	1043-1044	Kielman	J.			
+E	1045-1046	Kingma	K.			
+E	1047-1048	Knol & Buikema			org	
+E	1049-1051	Landstra	J.	fa.		
+E	1052-1053	Madiol		Gebr.		
+E	1054-1055	Magermans	Chr.			
+E	1056-1058	Marlen	J. van			
+E	1059-1060	Mensinga	D.			
+E	1061-1062	Meijer	J.			
+E	1063-1065	Meijer Czn.	R.			
+E	1066-1068	Olthoff H.Ozn.	W.			
+E	1069-1071	Ongering	S. S.			
+E	1072-1074	Otten	J. C.			
+E	1075-1076	Oudgenoeg	J.			
+E	1077-1078	Plenter	H.			
+E	1079-1080	Postema		Gebr.		
+E	1081-1082	Pothoff	H.			
+E	1083-1085	Reinders	W. F.			
+E	1086-1088	Roetink	J. H.			
+E	1089-1091	Schilt	R. C.			
+E	1092-1093	Schoonbeeg	H.			
+E	1094-1095	Schoonbeeg	O.			
+E	1096-1097	Schoonbeeg	P.			
+E	1098-1099	Sennema	D.			
+E	1100-1101	Sips	H.			
+@	4
+H		Schilders. (Huis-, Decoratie- en Rijtuig-)	Schilders (Huis-, Decoratie- en Rijtuig-)
+E	1102-1103	Spoelstra	B.			
+E	1104-1105	Struyk	I.			
+E	1106-1107	Suiding	A.			
+E	1108-1111	Tekelenburg Gzn.	A. H.			
+E	1112-1113	Themmen	W.			
+E	1114-1115	Tulp	K.			
+E	1116-1119	Tuuk	J. v. d.			
+E	1120-1123	Veen	H. van der			
+E	1124-1125	Veldman	H.			
+E	1126-1127	Veldman	M.			
+E	1128-1129	Vos	J.			
+E	1130-1131	Vos	M.			
+E	1132-1135	Vries Pzn.	J. de			
+E	1136-1138	Vries	R. de			
+E	1139-1141	Walstra	H. G.			
+E	1142-1143	Wieringa	E.			
+E	1144-1146	Wisman Jzn.	A.			
+E	1147-1152	Wits & Zonen	W. K.	N.V. v/h.		
+E	1153-1155	Wolde	C. van			
+E	1156-1158	Woldendorp Jr.	J.			
+E	1159-1160	Woldendorp	T.			
+E	1161-1162	Wijbenga	J.			
+E	1163-1167	Zee & Zn	G. van der			
+E	1168-1169	Zeeman	H.			
+E	1170-1173	Zuiden	M. S. van			
+E	1174-1175	Zwaagman	E.			
+E	1176-1177	Zwaagman	H			
+E	1178-1180	Zwaneveld	J. N.			
+E	1181-1182	Zijlstra	J.			
+H	1183	Schoenenmagazijnen	Schoenenmagazijnen
+E	1184	Bata			org	
+E	1185-1188	Beer	F. I. de			
+E	1189-1191	Beer	I. de			
+E	1192-1195	Bergh's Schoenenfabr	van der		org	
+E	1196-1199	Bievrie	L.	Fa. Wed.		
+E	1200-1201	Bloem	E.			
+E	1202-1204	Boersma	F.	Wed.		
+E	1205-1206	Bolhuis	P.			
+E	1207-1208	Bossinade	K.			
+E	1209-1210	Brands	J.			
+E	1211-1212	Broesder	R.			
+E	1213-1214	Buiter	J.			
+E	1215-1216	Bijlstra	A.			
+E	1217-1220	Daggers & Zn		Fa.		Engros
+E	1221-1223	Diderich	J. C.			
+E	1224-1225	Dijk	G.			
+E	1226-1227	Dijkstra	J.			
+E	1228-1229	Eppes	E.			
+E	1230-1231	Eppes	J.			
+E	1232-1234	Fonville	J. C.			
+E	1235-1237	Groen	G. H.			
+E	1238-1240	Groen	T. J.			
+E	1241-1242	Guikema	H.			
+E	1243-1244	Hindriks	P.			
+E	1245-1248	Hoetjer & Zn	T. H.			
+E	1249-1250	Hommes	E.			
+E	1251-1252	Huizinga	G.			
+E	1253-1256	Janssen D.Azn.	J. D.			

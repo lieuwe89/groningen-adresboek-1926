@@ -1,0 +1,253 @@
+# Page 0834 (printed p. 830), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0834.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	668	(fa.)	
+W	874	(Jac.	
+W	998	(G.	
+W	1182	(F.)	
+!	columns	201-613,613-1010,1010-1408,1408-1821	-0.00123	1382
+X	1-14,485-494	page number, header, footer
+@	1
+H	655-660	Verfwaren en Vensterglas. (Winkeliers in)	Verfwaren en Vensterglas (Winkeliers in)
+E	661-663	Bebingh	J. K.			
+E	664-666	Bensik	C. C.			
+E	667-669	Bijholt		fa.	org	grossier
+E	670-672	Beekmeijer	J. J.			
+E	673-676	Boer	H. P. de			
+E	677-678	Boer	L.			
+E	679-681	Bossina & Zn	K.			
+E	682-683	Bossina	R.			
+E	684-687	Bouman Tzn.	K.	Fa.		
+E	688-690	Driesens	F. J.			
+E	691-692	Dwarshuis	J			
+E	693-694	Eimers	C.			
+E	695-698	Eekhof	J. K. F.			
+E	699-700	Feenstra	A.			
+E	701-703	Freese	J. U.			
+E	704-706	Heuveln	B. van			
+E	707-710	Heuveln Jr.	H. van			
+E	711-712	Huizinga	G.			
+E	713-717	Jonge	D. C. de	Fa.		
+E	718-723	Kiewiet de Jonge	K.	N.V. v.h.		
+E	724-726	Landstra	J.	Fa.		
+E	727-733	N.V. Gron. Lakfabr. v/h. v. 't Oever & Bos			org	
+E	734-740	N.V. Gron. Verffabriek v/h. E. H. Cordes			org	
+E	741-745	N.V. Verffabriek v.h. J. Seven			org	
+E	746-748	Ritsema	D.			engros
+E	749-751	Sikkema	A. J.			
+E	752-753	Themmen	W.			
+E	754-757	Veen	H. v. d.			
+E	758-759	Vos	H.			
+E	760-761	Vos	J.			
+E	762-765	Wadners & Zoon	J. K.			
+E	766-767	Wedema	H.			
+E	768-769	Wieringa	J.			
+E	770-772	Witt	M. de			
+E	773-777	Zee & Zn	G. v. d.			
+H	778	Verkoophuizen	Verkoophuizen
+E	779-780	Boerema	G.			
+E	781-782	Boomstra	L.			
+E	783-785	Nrd. Ned. Venduhuis			org	
+H	786	Ververijen	Ververijen
+E	787-788	Gerner		Fa.	org	
+E	789-792	Hoyer	C. & H.	Fa.		
+E	793-796	Kregten	M. T. v.			
+E	797-800	Langen	H de	Fa.		
+E	801-802	Palthe		Gebr.	org	
+H	803-804	Visch. (In)	Visch (In)
+E	805-809	Berg & Zn	A. v. d.	Fa.		
+E	810-812	Bos	W. H.			
+E	813-815	Boss	M. J.			
+@	2
+H		Visch. (In)	Visch (In)
+E	816-817	Boven		Wed.			0
+E	818-819	Bulk	H.				1
+E	820-822	Drewes Rzn.	E.			
+E	823-825	Dijk	A. v.			
+E	826-827	Holtrop	K.			
+E	828-830	Nibbelke	J. H.			
+E	831-833	Nieff	G. v.			
+E	834-836	Nieff	H. v.			
+E	837-838	Prins	A.			
+E	839-840	Scherpenhuizen	H.			
+E	841-842	Scherpenhuizen	W.			
+E	843-844	Scherpenhuizen	Mart.			
+E	845-847	Scherpenhuizen Jr.	M. H.			
+E	848-850	Schut & Zn	J.			
+E	851-852	Snip	J.			
+E	853-855	Smit	A. A.			
+E	856-859	Vries	S. W. de			
+E	860-863	IJmuider Vischhandel			org	J. Brik
+H	864	Vlashandelaren	Vlashandelaren
+E	865-866	Erenstein	J.			
+E	867-869	Klein Hzn.	H.			
+E	870-872	Poelman	H. H.			
+E	873-875	Vries	Jac. de			
+H	876	Vleeschhouwers	Vleeschhouwers
+E	877-879	Adelsbergen	L. van			
+E	880-882	Albers	J. B.			
+E	883-884	Alkema	S.			
+E	885-886	Arons	S.			
+E	887-889	Assink	W. A.			
+E	890-891	Bakker	Joh.			
+E	892-894	Bazuin	H. A.			
+E	895-896	Benes	J.			
+E	897-898	Beukema	A.			
+E	899-900	Blok	A.			
+E	901-904	Bosma Lzn.	G. L.			
+E	905-907	Bosma	L. G.			
+E	908-910	Bosma Rzn.	R.			
+E	911-912	Bouman		Gebr.		
+E	913-914	Bouman	H.			
+E	915-917	Bouwman	J. H.			
+E	918-919	Bouwkamp	G.			
+E	920-921	Brommet	J.			
+E	922-923	Bulthuis	D.			
+E	924-925	Buurma	K.			
+E	926-927	Buursema	S.			
+E	928-933	Cohen	B.			Firma Prummel H. J.
+E	934-935	Cohen	E.			
+E	936-937	Cohen		Gebr.		
+E	938-940	Cohen	N. J.			
+E	941-942	Cohen	H.			
+E	943-945	Dantzich	H. v.			
+E	946-947	Dolfien	H.			
+E	948-949	Douwes	B.			
+E	950-951	Duhoux	F.			
+E	952-954	Durville	B. H.			
+E	955-956	Dusseljée	E.			
+@	3
+H		Vleeschhouwers	Vleeschhouwers
+E	957-958	Dijkstra	K. M.				2
+E	959-961	Evenhuis Wzn.	H.				3
+E	962-963	Fellinger	S.				4
+E	964-965	Feringa	J.			
+E	966-968	Fokkens	J. G.			
+E	969-971	Folkers	T. F.			
+E	972-973	Fresz	S.				8
+E	974-975	Frieling	J.			
+E	976-977	Gaasbeek	C.			
+E	978-979	Gall	Z.			
+E	980-981	Garrels	E.			
+E	982-984	Gelder	L. van			
+E	985-987	Gelder	L. v.			
+E	988-990	Gelder	S. v.			
+E	991-992	Gietema	D.			
+E	993-994	Gosler	J.			
+E	995-996	Gosschalk	B.			
+E	997-999	Graafhuis	G. W.			
+E	1000-1003	Groot	H. S. de			
+E	1004-1006	Haan	J. de			
+E	1007-1008	Harms	G.			
+E	1009-1010	Havinga	R.			
+E	1011-1012	Heerema	A.			
+E	1013-1015	Hemmen	J. v.			
+E	1016-1020	Hessen	A. B. van	Fa.		
+E	1021-1022	Heys	A.			
+E	1023-1024	Hofsteenge	K.			
+E	1025-1026	Hofsteenge	K.			
+E	1027-1028	Hoving		Gebr.		
+E	1029-1030	Hovinga	D.			
+E	1031-1032	Iwema	Kl.			
+E	1033-1034	Kisch	J.			
+E	1035-1036	Jonkman	K.			
+E	1037-1038	Joosten	H.			
+E	1039-1040	Koopman	L.			
+E	1041-1044	Kroon	J. J.	fa.		
+E	1045-1047	Kroon	R. J.			
+E	1048-1049	Laning	P.			
+E	1050-1051	Lestestuiver	J.				40
+E	1052-1053	Leutscher		Gebr.		
+E	1054-1055	Lubbers	L.			
+E	1056-1058	Luchtenburg	J. M.			
+E	1059-1060	Marcus	M.			
+E	1061-1064	Mei	Jac. v. d.			
+E	1065-1066	Meijwes	H.			
+E	1067-1068	Minnema	G.			
+E	1069-1072	Muller v. Gelder	S.			
+E	1073-1074	Nieweg	A.			
+E	1075-1077	Nieweg	A. H.			
+E	1078-1080	Nieweg	I. L.			
+E	1081-1082	Nieweg	M.			
+E	1083-1086	Noord Fzn.	Joh. de			
+E	1087-1088	Nijveen & Zn			org	
+E	1089-1090	Olthoff	P.			
+E	1091-1092	Oomkes	J.			
+E	1093-1094	Oosterhof	J.			
+E	1095-1097	Plagge	A. G.			
+E	1098-1099	Plagge	H.			
+E	1100-1103	Plagge	J. M.	Wed.		
+E	1104-1106	Plas Kzn.	P.			
+E	1107-1108	Postema	F.			
+E	1109-1110	Prins	A.			
+E	1111-1112	Randel	E.			
+@	4
+H		Vleeschhouwers	Vleeschhouwers
+E	1113-1114	Roorda	M.			
+E	1115-1116	Schripsema	H.			
+E	1117-1118	Schuuring	H.			
+E	1119-1122	Sluiter	A. A. B.			
+E	1123-1124	Sluiter	J.			
+E	1125-1127	Sluiter	J. Th.			
+E	1128-1129	Somers	Th.			
+E	1130-1131	Stapert	H.			
+E	1132-1135	Steeg	F. v. d.			
+E	1136-1137	Strating	W			
+E	1138-1140	Swaan	E. de			
+E	1141-1143	Swijgman Bzn.	R.			
+E	1144-1146	Terpstra	J. G.			
+E	1147-1149	Teuben	N. B.			
+E	1150-1151	Themmen	K.			
+E	1152-1153	Theijssen	H.			
+E	1154-1157	Theijssen Szn.	G. H.			
+E	1158-1160	Theijssen Szn.	F.			
+E	1161-1164	Theijssen Szn. & Zn	W.			
+E	1165-1167	Timmer H.T.zn.	H.			
+E	1168-1169	Tromp	J.			
+E	1170-1174	Veen	R. S. v. d.			
+E	1175-1176	Veltens	A.			
+E	1177-1178	Vissel	K.			
+E	1179-1180	Volberda	H.			
+E	1181-1182	Vorstenburg	F.			
+E	1183-1184	Vorstenburg	J.			
+E	1185-1187	Vos	J. P.			
+E	1188-1190	Vries	B. de			
+E	1191-1193	Vries	Mart. de			
+E	1194-1196	Vries	N. de			
+E	1197-1199	Vries	T. de			
+E	1200-1202	Vries	T. de			
+E	1203-1204	Waisvisz	A.			
+E	1205-1206	Waisvisz	E.			
+E	1207-1209	Wegerif	H. C.			
+E	1210-1211	Wierema	F.			
+E	1212-1214	Wieringa	A. G.			
+E	1215-1216	Wieringa	K.			
+E	1217-1219	Wit	P. de			
+E	1220-1221	Woest	A.			
+E	1222-1223	Woldring	J.			
+E	1224-1226	Woldring	H. J.			
+E	1227-1229	Zandkuil	H. J.			
+E	1230-1232	Zielstra	H. T.			
+E	1233-1235	Zwaag	C. v/d			
+H	1236	Voerwerken	Voerwerken
+E	1237-1238	Beks	K.			
+E	1239-1242	Berg	J. v. d.			
+E	1243-1245	Bos	O. J.			
+E	1246-1248	Bouwman & Zn	T.			
+E	1249-1250	Brouwer	L.			
+E	1251-1252	Edzes	H.			
+E	1253-1254	Groeneveld	D.			
+E	1255-1257	„Groninger Goederenvervoer"			org	
+E	1258-1259	Gron. Transportbedrijf			org	
+E	1260-1263	Havinga & Co.	G.	Fa.		
+E	1264-1266	Heikens	A.	Fa.		
+E	1267-1269	Heukelem	van	Gebr.		

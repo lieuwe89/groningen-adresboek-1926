@@ -1,0 +1,246 @@
+# Page 0815 (printed p. 811), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0815.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	737	Leij	
+W	738	)E.	
+W	739	J.	
+W	741	d.)	
+W	1012	(I.)	
+W	1255	Fr.)	
+W	813	Vogel	125,1772,204,1799
+!	columns	97-509,509-902,902-1295,1295-1703	0.00464	1338
+X	1-14,687-694	page number, header, footer
+@	1
+H		Gas- en Waterl., Lood- en Zinkwerkers. (Aanl.)	Gas- en Waterleiding-, Lood- en Zinkwerkers (Aanleggers)
+X	812	w
+E	695-698	Haas	S. de	Fa.		
+E	699-700	Helder	H.			
+E	701-703	Heller	J. P.			
+E	704-706	Hertz	A. C.			
+E	707-708	Hertz	S.			
+E	709-712	Jonas J.Hzn.	J. C.			
+E	713-714	Jonkman	H.			
+E	715-718	Jonkman & Zn	M. M.			
+E	719-720	Joustra	J.			
+E	721-722	Kamstra	A.			
+E	723-725	Kooten	A. v.			
+E	726-727	Kuilman	R.			
+E	728-731	Laan	W. v. d.			
+E	732-733	Leffers	G.			
+E	734-736	Legger & Zn	Rmt.			
+E	737-741	Leij	E. J. v. d.			
+E	742-744	Lohman	Th. W.			
+E	745-746	Meijer	J.			
+E	747-749	Mulder	J. H.			
+E	750-751	Mulder	P.			
+E	752-755	Nap	H. Th.	Fa.		
+E	756-757	Niesen	H.			
+E	758-759	Oldenzeel	B.			
+E	760-761	Oldenzeel	H.			
+E	762-763	Oswald	Jan			
+E	764-765	Otto	R.			
+E	766-767	Perdok	J.			
+E	768-770	Peters	M.	Fa.		
+E	771-772	Reisiger	H.			
+E	773-776	Ridder	A. J. de			
+E	777-780	Ridder	J. A. de			
+E	781-782	Sannes	A.			
+E	783-784	Schuiten	J.			
+E	785-787	Siemelink	H. F.			
+E	788-791	Sips & Zn	P. J.			
+E	792-793	Smit	D.			
+E	794-795	Smit	F.			
+E	796-797	Steenmeijer	R.			
+E	798-799	Stienstra	L.			
+E	800-802	Stok	H. E.			
+E	803-804	Timmer	C.			
+E	805-806	Timmer	F.			
+E	807-809	Velde	E. te			
+E	810-811	Visser	J.			
+E	813-815	Vogel & de Wolf			org	
+E	816-818	Vries	C. de			
+E	819-821	Vries	F. de			
+E	822-823	Wiardi	P.			
+E	824-826	Wolthoorn Hzn.	H.			
+E	827-828	Wolderingh	J.			
+E	829-832	Woude & Zn	J. v. d.	Fa.		
+E	833-834	Zijlmaker	B.			
+H	835-837	Gebreide Goederen. (In)	Gebreide Goederen (In)
+E	838-841	Bijlenga	G. C.	Fa.		
+E	842-843	Dekker	G.			
+E	844-847	Dijk	J. R. van			
+E	848-850	Falke & Mekel		Fa.	org	
+E	851-853	Fischer	L. W.			
+E	854-858	Hasselt	J. E. van	Fa.		
+E	859-863	Hasselt	H. J. v.	Fa.		
+E	864-865	Heikens	M.			
+@	2
+H		Gebreide Goederen. (In)	Gebreide Goederen (In)
+E	866-869	Hommes	J. W.	Fa.		
+E	870-872	Kuipers	Joh.	Firma		
+E	873-877	Muller	R.	N.V. Tricotage-fabr.		
+E	878-880	Oudgenoeg	H.	Wed.		
+E	881-883	Ridder	F. de			
+E	884-885	Roemers	H.			
+E	886-887	Rijskamp	A.			
+E	888-890	Schut	W.	Wed.		
+E	891-892	Smith	G.			
+E	893-895	Tiddens	W. R.			
+E	896-897	Vogt & Co.			org	
+E	898	Witte-Vogt			org	
+E	899-901	Witte	H. I.			
+H	902-905	Gedistilleerd en Likeuren. (In)	Gedistilleerd en Likeuren (In)
+E	906-909	Adelsbergen	I. M. v.			
+E	910-911	Albino Maatschappij			org	
+E	912-914	Alma	H. R.			
+E	915-916	Beeres	J.			
+E	917-921	Borgesius Sikkema	J. G.	Fa.		
+E	922-923	Breedveld	R.			
+E	924-925	Brons	Fr.			
+E	926-927	Catz		Gebr.		
+E	928-929	Catz & Zn			org	
+E	930-932	Doornbos	A.	Firma		
+E	933-934	Dijkman	W.			
+E	935-937	Erp	H. v.			
+E	938-939	Ferwerda & Tieman			org	
+E	940-942	Fruitema	J. M.			
+E	943-944	Geertsma	J.			
+E	945-946	Goldhoorn	B.			
+E	947-948	Groenier	H.			
+E	949-952	Groningsche Handelsmpij (Eerste)			org	
+E	953-955	Hammingh	J. K.			
+E	956-957	Hein	Albert			
+E	958-959	Hindriks	M.			
+E	960-963	Hooghoudt	H. J.	Fa.		
+E	964-966	Hoove	M. ten			
+E	967-968	Huizinga	G.			
+E	969-970	Jintes	J.			
+E	971-973	Klaassens	L. G.			
+E	974-975	Klune	M.			
+E	976-981	Lange	J. en S. de	Gez.		
+E	982-983	Meelker	J.			
+E	984-987	Meihuizen	H. K.	Fa.		
+E	988-989	Mensinga	P.			
+E	990-992	Oosterhuis	H. J.			
+E	993-996	Polak Gzn.	C.	N.V.		
+E	997-999	Runhardt	D. J.			
+E	1000-1002	Rutgers	J. R.			
+E	1003-1005	Rijpstra	S. P.			
+E	1006-1007	Santee	H.			
+E	1008-1010	Sormani	Jac.	Fa.		
+E	1011-1012	Spier	I.			
+E	1013-1014	Weertjes	J.			
+E	1015-1017	Woldring & Idema		Fa.	org	
+E	1018-1020	Wubbolt	W. J.			
+@	3
+H	1021-1024	Geweer- en Balansmaker	Geweer- en Balansmaker
+E	1025-1030	Man in 't Veld	L. J.			
+E	1031-1033	Wolffram	L. A.			
+H	1034-1036	Gipsen Beelden. (In)	Gipsen Beelden (In)
+E	1037-1038	Cramer	Th.			
+H	1039	Gisthandelaren	Gisthandelaren
+E	1040-1043	Jong	L. B. de			
+E	1044-1046	Uri	V. J.			
+E	1047-1048	Zijlstra	G.			
+H	1049	Glashandelaren	Glashandelaren
+E	1050-1052	Abeln	J. G.			
+E	1053-1055	Bakker	A. J.			
+E	1056-1059	Bouman Tzn.	K.	Fa.		
+E	1060	D. E. R. E. M			org	
+E	1061-1063	Glas Mij. Leufkens		N.V.	org	
+E	1064-1070	Gron. Verffabr. v/h. E. H. Cordes		N.V.	org	
+E	1071-1075	Kranenburg	R.	Naaml. Venn. v.h.		
+E	1076-1082	Kiewiet de Jonge	K.	Nml. Venn. v/h.		
+E	1083-1087	Landstra		Fa.	org	Fa. Jonkhoff
+E	1088-1090	Ned. Electr. Glasslijperij			org	
+E	1091-1095	Oever en Bos	v. 't	Fa.		
+E	1096-1098	Witt	M. de			
+H	1099-1106	Glas, Kristal, Porselein Aardewerk, Luxe Artikelen enz. (In)	Glas, Kristal, Porselein Aardewerk, Luxe Artikelen enz. (In)
+E	1107-1108	Bakker	D.			
+E	1109-1110	„Beauty” (Mag.)			org	
+E	1111-1115	Borg	A. A. v. d.			
+E	1116-1118	Broekmans	J.	Fa.		
+E	1119-1120	Brugmans & Co.			org	
+E	1121-1123	Delft	J. v.			
+E	1124-1126	Diehlman	B. J.			
+E	1127-1129	Duut	H. H.			
+E	1130-1134	Dijkema en Zn	W. P.			
+E	1135-1136	Eissing	C.			
+E	1137-1139	Geubels	J. J.			
+E	1140-1142	Grand Bazar Français			org	
+E	1143-1144	Groenveld	H.			
+E	1145-1148	Gron. Glas- en Pors.h			org	
+E	1149-1151	Gron. Steenfabr		N.V.	org	
+E	1152-1156	Heinz	J. H.	N.V. v/h.		
+E	1157-1158	Hulzebos	H.			
+E	1159-1161	Kiers	Th.			grossier
+E	1162-1163	Koning	Jacob			
+E	1164-1167	Limborgh Meijer	A. B.			
+E	1168-1171	Limborgh Meijer	G. C.			
+E	1172-1174	Meijer	J. A.			
+E	1175-1179	Minnema en v. Hemmen			org	engros
+@	4
+H		Glas, Kristal, Porselein Aardewerk, Luxe Artikelen enz. (In)	Glas, Kristal, Porselein Aardewerk, Luxe Artikelen enz. (In)
+E	1180-1181	Pastoor	C.			
+E	1182-1184	Polak	M. J.			
+E	1185-1186	Poort	H.			
+E	1187-1191	Poort	R			Fa. Wed. Servaas
+E	1192-1195	Veen	v.	Fa.		engros
+E	1196-1197	Veenhoven	J.			
+E	1198-1199	Vogel (Maison)			org	
+E	1200-1203	Vries	J. W. de			
+E	1204-1208	Weert	H. & L.	Gebr.		engros
+E	1209-1211	Woldring	J. J.			
+H	1212	Glazenwasscherijen	Glazenwasscherijen
+E	1213-1216	Holthuis & Zn	H.	Fa.		
+E	1217-1218	Kamperman	H.			
+E	1219-1221	Karssen	J. R.			
+E	1222-1223	Suiding	S.			
+E	1224-1226	Tjalkes	T. P.			
+E	1227-1228	Veenstra	J.			
+E	1229-1230	Suidhof	J.			
+H	1231-1235	Goud, Zilver en Juweelen. (In)	Goud, Zilver en Juweelen (In)
+E	1236-1239	Anholt en Zn	H.			
+E	1240-1242	Arkel	J. v.			
+E	1243-1245	Barkema	S. C.			
+E	1246-1248	Berge	Jan ten			
+E	1249-1250	Berghuis	G.			
+E	1251-1252	Boer	J.			
+E	1253-1255	Brugsma	Fr.	Fa.		
+E	1256-1259	Crone	P. H.	Fa.		
+E	1260-1262	Duinen	H. v.			
+E	1263-1265	Galis	S. A.			
+E	1266-1268	Greving	J.	Firma		
+E	1269-1272	Grijs	F. J. de			
+E	1273-1274	Hazekamp	A.			
+E	1275-1277	Hazekamp Tzn.	R.			
+E	1278-1280	Hemmes		Fa. Gebr.		
+E	1281-1284	Hemmes Jzn.	H.	firma		
+E	1285-1287	Huisman	M. P.			
+E	1288-1291	Hijszeler	C. F. J.			
+E	1292-1294	Jans	H. F.			
+E	1295-1298	Jong Wzn.	D. de			
+E	1299-1301	Kiestra	P.	Fa.		
+E	1302-1305	Kuitert	T. W.	Fa.		
+E	1306-1307	Kijff	J.			
+E	1308-1311	Kijlstra	A. G.			engros
+E	1312-1315	Molenberg & Zn	A.			engros
+E	1316-1319	Niermann	A. J. H.			
+E	1320-1322	Nywolt	C. H.			
+E	1323-1325	Oosterwijk	J. L.			
+E	1326-1329	Oving Bzn.	H. E.			
+E	1330-1333	Reijd	H. v. d.			
+E	1334-1336	Ruding	C. R.			
+E	1337-1339	Ruyter	J. H.			
+E	1340-1341	Rijkens	L.			
+E	1342-1343	Sikkens	P.			
+E	1344-1345	Stots	H.			

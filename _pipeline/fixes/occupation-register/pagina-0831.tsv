@@ -1,0 +1,279 @@
+# Page 0831 (printed p. 827), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0831.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	967	—Fekkes	
+W	968	(K.)	
+W	1150	Knijpenga (J.)	
+W	1203	Wolfgram & Zn. (fa.	
+W	1204	E. R.)	
+W	784	Cadena	
+W	866	Horn	
+W	867	(C.)	
+W	897	Kruizenga	
+W	899	D.)	
+W	904	Lammers	
+W	905	(H.)	
+W	959	Noordberger	
+W	960	(J.)	
+W	1004	(J.	
+W	1005	v.	
+W	1006	L.)	
+W	1010	Sluiman	
+W	1011	(H.	
+W	1012	W.)	
+W	1056	Veer	
+W	1131	Huizinga	
+W	1132	(J.	
+W	1133	A.)	
+W	1211	(L.)	
+W	780	Buitjes (O.)	101,1756,258,1784
+W	782	Buttinger (Ph.)	101,1784,297,1812
+W	906	Looijinga (J.)	426,1369,608,1397
+W	984	Popken (G.)	744,429,885,456
+W	987	Porrenga (H. M.)	744,456,949,483
+W	1007	Slopsema (F.)	744,682,911,704
+W	1030	Terpstra (J C.)	745,955,937,983
+W	1054	Veeger (W.)	746,1201,887,1229
+!	columns	76-414,414-735,735-1055,1055-1390	0.00303	1134
+X	1-14,477-484	page number, header, footer
+@	1
+H		Suikerwerken. (Fabrikanten van)	Suikerwerken (Fabrikanten van)
+E	666-668	Kollem	E. van			
+E	669-670	Prijt	E.			
+E	671-674	Tammes	B. G.	Fa.		
+E	675-676	Veldkamp	Jurrien			
+A	677	T.
+H	678	Tabaksfabrikanten	Tabaksfabrikanten
+E	679-680	Dambrink	J.			
+E	681-689	Groninger Tabak- en Sigarenfabriek v/h. I. Kranenburg		N. V.	org	
+E	690-694	Huiser en Zn	J. A.			
+E	695-697	Koning	P.	Firma		
+E	698-702	Lieftinck	F.	N.V. Tabaks-fabriek		
+E	703-705	Lieftinck	H.	Fa.		
+E	706-709	Loot	R. A. J.			
+E	710-713	N.V. Tabaksfabriek J. Gruno			org	
+E	714-717	Niemeijer	Theodorus	N.V. Firma		
+E	718-720	Oldenkotts & Zonen	Herm.			
+H	721-723	Tabak en Sigaren	Tabak en Sigaren
+E	724-726	Albers	J. P.			
+E	727-729	Bakker	O. J.			
+E	730-731	Bark	M.			
+E	732-734	Bartels	J. H.			
+E	735-736	Barnstijn	Louis			
+E	737-739	Bebingh	R. G.			
+E	740-741	Beckeringh	J. J.			
+E	742-744	Beerta	T. W.			
+E	745-746	Beishuizen	P.			
+E	747-748	Beringer	J.			
+E	749-750	Bisschop	B.			
+E	751-752	Bisschop	H.			
+E	753-754	Bisschop	Jac.			
+E	755-756	Blaauw	J.			
+E	757-761	Blom	T.			Fa. S. Weinberg.
+E	762-764	Bloem	A. L.			
+E	765-766	Bloemhof		Firma	org	
+E	767-769	Boer	R. de			
+E	770-771	Bos	H.			
+E	772-773	Bos	J.			
+E	774-775	Bosma	A.			
+E	776-777	Bosman	H.			
+E	778-779	Brink	H.			
+E	780	Buitjes	O.			
+E	782	Buttinger	Ph.			
+E	784	Cadena			org	
+E	785-788	Dekkers	A. G. W.			
+E	789-791	Diepen	A. v.			
+E	792-793	Douma	Y.			
+E	794-795	Drost	G.			
+E	796-797	Drijfhamer	J.			
+E	798-800	Dijk	W. T.			
+@	2
+H		Tabak en Sigaren	Tabak en Sigaren
+E	801-803	Feenstra	A.	Wed.		
+E	804-806	Gerbers	S.	Fa.		
+E	807-808	Goossen	H.			
+E	809-810	Gramsbergen	E.			
+E	811-813	Groof	A. de			
+E	814-818	Groof Jr.	P. de	Wed.		
+E	819-821	Haack	N.	Mej.		
+E	822-823	Hamming		Erven		
+E	824-825	Haumerssen	H.			
+E	826-828	Haumerssen Hzn.	H.			
+E	829-831	Havinga	J. H.			
+E	832-834	Hees	F. v.			
+E	835-838	Heide	H. v. d.			
+E	839-842	Heithuis	J. & M.	Gez.		
+E	843-844	Hendriks	G.			
+E	845-846	Hermse	J.			
+E	847-850	Hoekstra	F. A.	Wed.		
+E	851-852	Hoekstra	P.			
+E	853-854	Hollander	H.			
+E	855-856	Hollander	H.			
+E	857-858	Hollander	H.			
+E	859-861	Hollander	J. G.			
+E	862-863	Holsteyn	H.			
+E	864-865	Hoogenberg	A.			
+E	866-867	Horn	C.			
+E	868-871	Hijns	G. M. A.			
+E	872-874	Idskes	R. H.			
+E	875-876	Imminga	L.			
+E	877-879	Jaarsma	S.	Wed.		
+E	880-881	Jacobs	A.			
+E	882-883	Janssens	J.			
+E	884-885	Jeromius	H.			
+E	886-887	Kastelein	Tj.			
+E	888-890	Kiers	F. H.			
+E	891-892	Koets	G.			
+E	893-894	Kooi	L.			
+E	895-896	Korfage	J.			
+E	897-899	Kruizenga	P. D.			
+E	900-903	Krul	H. C. J.			
+E	904-905	Lammers	H.			
+E	906	Looijinga	J.			
+E	907-909	Lucassen	P. J.			
+E	910-912	Lust	J. D.			
+E	913-914	Luijtink	H.			
+E	915-917	Maar	Joh. de			
+E	918-919	Maathuis	L.			
+E	920-923	Machielse	P. & J. F.			
+E	924-927	Marm	G. C. v.			
+E	928-930	Maris	P. T.			
+E	931-933	Martens	Tj. E.			
+E	934-937	Meché	P. v. d.			
+E	938-939	Mekel	H.			
+E	940-942	Meijer	Jan E.			
+E	943-946	Molen	G. v. d.			
+E	947-948	Mulder	D.			
+E	949-950	Mulder	H.			
+E	951-953	Nibbelke	H.	Wed.		
+E	954-955	Niezen	R			
+E	956-958	Noordbergen	J. P.			
+E	959-960	Noordberger	J.			
+E	961-962	Noordhoff	A			
+E	963-965	Noorman	M. P.			
+E	966-968	Nijdam—Fekkes	K.			
+@	3
+H		Tabak en Sigaren	Tabak en Sigaren
+X	1031-1032	Ù C
+E	969-971	Nijland	C. J.			
+E	972-974	Oldenborger	G. T.			
+E	975-976	Oostmeijer	A.			
+E	977-978	Pera	D.			
+E	979-980	Pesman	J.			
+E	981-983	Philippus	J. H.			
+E	984	Popken	G.			
+E	987	Porrenga	H. M.			
+E	990-991	Robaard	M.			
+E	992-993	Rook	J.			
+E	994-996	Rozema	W. R.			
+E	997-998	Rumpff	D.			
+E	999-1000	Schaap	B.			
+E	1001-1002	Schrijver	G.			
+E	1003-1006	Slatérus	J. v. L.			
+E	1007	Slopsema	F.			
+E	1010-1012	Sluiman	H. W.			
+E	1013-1015	Smidt	J. A.			
+E	1016-1017	Smit	H.			
+E	1018-1019	Smit	J.			
+E	1020-1022	Smit	J. L.			
+E	1023-1024	Smit	R.			
+E	1025-1026	Smit	W.			
+E	1027-1029	Sijpkens & Lorgion	H. & T.	Fa.		
+E	1030	Terpstra	J C.			
+E	1036-1037	Tesebeld	A.			
+E	1038-1039	Tiddens	G.			
+E	1040-1041	Tiesinga	S.			
+E	1042-1043	Tilman	H.			
+E	1044-1045	Toornbeek	H.			
+E	1046-1047	Troostwijk	L.			
+E	1048-1051	Ubink	A. H. B.			
+E	1052-1053	Vechter	H.			
+E	1054	Veeger	W.			
+E	1056-1058	Veer	A, ter			
+E	1059-1061	Veldman	B. H.			
+E	1062-1063	Velzing	S.			
+E	1064-1066	Vos	H. J.			
+E	1067-1069	Vries	H de			
+E	1070-1071	Wachter	A.			
+E	1072-1074	Walrecht	A. J.			
+E	1075-1076	Walvius	F.			
+E	1077-1079	Wering	B. v.			
+E	1080-1081	Wiersma	A			
+E	1082-1084	Wilde	W. de			
+E	1085-1086	Wildevuur	B.			
+E	1087-1089	Wilmink	H. B.			
+E	1090-1092	Wolters	Ph. J.			
+E	1093-1095	Zaaijen	G. van			
+E	1096-1102	Zijlstra Jzn.				Holl. Sig.-fabr. v/h. D.
+E	1103-1104	Zijlstra	G.			
+H	1105-1106	Tapijten. (In)	Tapijten (In)
+E	1107-1109	Adema	H. M.			
+E	1110-1113	Bos	J. M.	Fa.		
+E	1114-1115	Brongers	P.			
+E	1116-1119	Doorn	J. M. v.			
+E	1120-1121	Doornbos	C.			
+E	1122-1124	Draijer Jr.	R.			
+@	4
+H		Tapijten. (In)	Tapijten (In)
+E	1125-1127	Hanekamp & de Flint			org	
+E	1128-1130	Hofman	W.	Fa.		
+E	1131-1133	Huizinga	J. A.			
+E	1134-1138	Jong	L. D. de	Fa.		
+E	1139-1144	Jonge Jr.	J. J. de	Fa.		
+E	1145-1149	Klausmeyer	D. H.	Fa.		engros
+E	1150	Knijpenga	J.			
+E	1151-1155	Kolk	H. J. v. d.			
+E	1156-1160	Kuik	D. J.	N.V. v.h.		
+E	1161-1164	Maas	M. M.	Fa.		
+E	1165-1166	Martinus	Leo			
+E	1167-1168	Martinus		Gebr.		
+E	1169-1173	Meddens	B. J. R.	Fa.		
+E	1174-1176	Molenaar Jnr	H.			
+E	1177-1179	Olthoff	T. W.			
+E	1180-1183	Oosten	H. M. van			
+E	1184-1187	Rodenberg	D. T.	Fa.		
+E	1188-1191	Rubingh & Zn	H.	Fa.		
+E	1192-1197	Stoel	L. A.	N.V. Tapijthandel v.h.		
+E	1198-1200	Verhagen	J.	N.V.		
+E	1201-1202	Vroom	Bernard			
+E	1203-1204	Wolfgram & Zn	E. R.	fa.		
+E	1205-1208	Zuidema—Nieuwenhuis		N.V. v/h.	org	
+H	1209	Taxateurs	Taxateurs
+E	1210-1211	Boomstra	L.			
+E	1212-1214	Dam	B. v.			
+E	1215-1218	Dam	S. I. v.			
+E	1219-1220	Falkenburg	B.			
+E	1221-1224	Gelder	J. Ph. van			
+E	1225-1229	Gelder	L. J. v.	Fa.		
+E	1230-1233	Werf	D. v. d.			
+H	1234	Thee	Thee
+Z	1235-1238	(Zie Koffie en Thee.)
+E	1239-1241	Abresch en Louwerens			org	
+E	1242-1245	Bakker & Co.	D.	Fa.		
+E	1246-1247	Berkenbosch	R.			
+E	1248-1250	Boer	K. de			
+E	1251-1253	Broekema	P.	Fa.		
+E	1254-1258	De Plantage		Firma	org	Fokkinga, Wiersema
+E	1259-1262	Dijkstra	J. B.	Fa.		
+E	1263-1266	Heslinga	Hk.			„Insu- linde"
+E	1267-1268	Hoekstra	J.			
+E	1269-1271	Hommes	J.	Firma		
+E	1272-1273	Jansonius	R.			
+E	1274-1276	Kahrel	R. J.			
+E	1277-1280	Leeuwen	J. K. v.			
+E	1281-1284	Nelle	J.	Erven Wed.		
+E	1285-1286	Orsel	K.			
+E	1287-1289	Pool	F. S.			
+E	1290-1292	Smith	H.	Firma		
+E	1293-1295	Tiktak	K.	Firma		
+E	1296-1298	Zijlstra	E. J.			
+X	781,783,985,986,988,989,1008,1009,1033,1034,1035,1055	garbled words of the rows set by hand

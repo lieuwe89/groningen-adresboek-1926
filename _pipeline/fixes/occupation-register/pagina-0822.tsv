@@ -1,0 +1,251 @@
+# Page 0822 (printed p. 818), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0822.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	699	(I.)	
+!	columns	225-638,638-1035,1035-1433,1433-1846	-0.00302	1346
+X	157-190,629-638	page number, header, footer
+@	1
+H		Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	639-640	Prummel	A.			
+E	641-642	Pijpker	B.			
+E	643-645	Rademaker	T.	Wed.		
+E	646-648	Reijntjes	C. M.			
+E	649-650	Roggen	J.			
+E	651-653	Roo	G. de			
+E	654-655	Roossien	W.			
+E	656-658	Rosenboom	J. H.			
+E	659-660	Rozema	M.			
+E	661-662	Rozeboom	K.			
+E	663-665	Rutgers	J. R.			
+E	666-667	Sanders	H.			
+E	668-669	Scheltens	T.			
+E	670-671	Schilderop	A.			
+E	672-673	Scholma	H.			
+E	674-676	Scholtmeijer	H. A.			
+E	677-679	Scholtens	H. B.			
+E	680-681	Schoonhoven	A.			
+E	682-683	Schröder	H.			
+E	684-687	Schuur	G. v. d.			
+E	688-689	Schuring	H.			
+E	690-691	Sesselaar	D.			
+E	692-693	Siemelink	H.			
+E	694-697	Simmeren	M. B.	Wed.		
+E	698-699	Sikkema	I.			
+E	700-701	Sikkema	P.			
+E	702-703	Sleehuis	H.			
+E	704-706	Smaal	A. J.			
+E	707-708	Smeda	P.			
+E	709-710	Smid	H.			
+E	711-712	Smith	J.			
+E	713-715	Smith	F.	Wed.		
+E	716-718	Smit	F.	Wed.		
+E	719-720	Smit	H.			
+E	721-723	Smit	O.	Wed.		
+E	724-725	Spa	J.			
+E	726-728	Sprang	U. J.			
+E	729-730	Steenhuis	U.			
+E	731-733	Strating	H.	Wed.		
+E	734-736	Strating	R.	Wed.		
+E	737-738	Strüber	A.			
+E	739-740	Stuit	K.			
+E	741-742	Suiveer	J.			
+E	743-744	Stuivinga	E.			
+E	745-746	Stukje	G.			
+E	747-748	Stuut	H.			
+E	749-750	Tameling	L.			
+E	751-752	Texer	H.			
+E	753-754	Tilman	H.			
+E	755-757	Timmer	P. H.			
+E	758-759	Toekomst	de		org	
+E	760-761	Toornstra	D.			
+E	762-763	Trox	A.			
+E	764-768	Tuuk	J. A. van der			
+E	769-771	Veer	D. de			
+E	772-776	Velde	D. W. v. d.			
+E	777-778	Venema	A.			
+E	779-780	Venhuizen	H.			
+E	781-784	Vennen	H. v. d.			
+E	785-787	Vink	W. C.			
+E	788-789	Vonk	J.			
+E	790-791	Vorenkamp	G.			
+E	792-794	Vos	J. H.			
+@	2
+H		Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	795-796	Vos	M			
+E	797-799	Vries	J. de			
+E	800-802	Vries	J. de			
+E	803-806	Vries	R. K. de			
+E	807-809	Vries	D. de			
+E	810-811	Vroom	A.			
+E	812-813	Watjer	H.			
+E	814-815	Weeber	E.			
+E	816-819	Weerden	S. F. van			
+E	820-822	Weersing	H. H.			
+E	823-825	Weinberg	E.	Wed.		
+E	826-829	Werf	D. van der			
+E	830-831	Wessels	H.			
+E	832-833	Westerveld	H.			
+E	834-836	Wiardi	A.	Wed.		
+E	837-838	Wielenga	H.			
+E	839-841	Wieringa	P. J.			
+E	842-844	Wiersema	J. P.			
+E	845-847	Wiersum	H. J.			
+E	848-849	Wildervanck	T.			
+E	850-852	Wind	J.	Wed.		
+E	853-854	Winterwerp	B.			
+E	855-856	Winterwerp	H.			
+E	857-859	Wit	Simon de			
+E	860-861	Woldijk	K.			
+E	862-863	Woldijk	K.			
+E	864-866	Wollerich	L. R.			
+E	867-868	Wolma	J.			
+E	869-870	Wolthoorn	A.			
+E	871-872	Wolters	A.			
+E	873-874	Wolters	W.			
+E	875-877	Wolters	W. J.			
+E	878-879	Wolthuis	W.			
+E	880-883	Woude	B. v. d.			
+E	884-887	Woude	W. v. d.			
+E	888-889	Wriede	H.			
+E	890-892	Wijngaarden	Y. v.			
+E	893-894	Wijgerts	J.			
+E	895-896	Zandinga	L.			
+E	897-900	Zee	J. v. d.			
+E	901-902	Zuidland	A.			
+E	903-904	Zuithoff	H.			
+E	905-906	Zijlstra	J.			
+E	907-908	Zijlstra	M.			
+H	909	Kuipers	Kuipers
+E	910-912	Bos Jzn.	G.			
+E	913-915	Hindriks	A. J.			
+E	916-918	Melles	E. G.			
+E	919-922	Monningh & Zn	D.	Fa.		
+E	923-924	Wagenborg	A.			
+E	925-926	Wagenborg	H.			
+E	927-928	Wagenborg	J.			
+E	929-930	Wagenborg	P.			
+E	931-933	Wolthers J.Lzn.	J.			
+H	934	Kunstdraaiers	Kunstdraaiers
+E	935-937	Emmelot	Théod. J.			
+E	938-939	Folkers	W.			
+E	940-941	Hendriks	H.			
+E	942-944	Kolthof & Zn	J.			
+@	3
+H	945	Kunsthandelaren	Kunsthandelaren
+E	946-947	Aa	Ed.			
+E	948-949	Gazendam	J.			
+E	950-951	Klamer	H.			
+E	952-953	Meijer	R.			
+E	954-955	Nienhuis	K.			
+E	956-958	Ongering	S. S.			
+E	959-960	Rodermond	L.			
+E	961-962	Scholtens & Zoon			org	
+E	963-965	Vogel	Ph. de			
+H	966-967	Kunstmeststoffen. (In)	Kunstmeststoffen (In)
+E	968-971	Groenhuis Jac.zn.		N.V. v/h.		
+E	972-975	Noord Nederl. Kunstmesthandel			org	
+E	976-978	Vereen. Chem. Fabr			org	
+H	979	Kweekers(sters)	Kweekers(sters)
+E	980-981	Aldershof	L.			
+E	982-983	Aldershof	L.			
+E	984-985	Aldershof	S.			
+E	986-987	Arends	A.			
+E	988-989	Arends	C.			
+E	990-992	Bartels	G.	Mej.		
+E	993-994	Bos	H.			
+E	995-996	Bouwman	G.			
+E	997-998	Bouwman	S.			
+E	999-1000	Buringa	W.			
+E	1001-1003	Dammen	E. v.			
+E	1004-1006	Diepen	A. v.			
+E	1007-1008	Feeringa	B.			
+E	1009-1010	Feeringa	R.			
+E	1011-1012	Hagema	P.			
+E	1013-1014	Harssema	E.			
+E	1015-1016	Hoeksema	T.			
+E	1017-1018	Hofman	D.			
+E	1019-1020	Huizinga	L.			
+E	1021-1022	Jager	S.			
+E	1023-1025	Jansen	B. O.			
+E	1026-1027	Jeronimus	D.			
+E	1028-1031	Kamp	H. v. d.			
+E	1032-1035	Kamp	J. v. d.			
+E	1036-1037	Kapma	G.			
+E	1038-1039	Kerkstra	A.			
+E	1040-1042	Kwant	F.	Wed.		
+E	1043-1044	Lameris	H.			
+E	1045-1047	Luurs	J. ter			
+E	1048-1049	Mannes	G.			
+E	1050-1051	Mannes	H.			
+E	1052-1053	Mannes	J.			
+E	1054-1055	Matthijs	H.			
+E	1056-1057	Mennes	J.			
+E	1058-1059	Mennes	N.			
+E	1060-1061	Mensinga	J.			
+E	1062-1063	Meyboom	H.			
+E	1064-1065	Mulder	B.			
+E	1066-1067	Mulder	H.			
+E	1068-1069	Mulder	F.			
+E	1070-1071	Mulder	J.			
+@	4
+H		Kweekers(sters)	Kweekers(sters)
+E	1072-1073	Nienhuis	J.			
+E	1074-1076	Niewold	J.	Wed.		
+E	1077-1078	Niewold	P.			
+E	1079-1081	Onnes	J.	Wed.		
+E	1082-1083	Roffel	J.			
+E	1084-1085	Struik	E.			
+E	1086-1087	Takens	F.			
+E	1088-1091	Tuin	T. v. d.			
+E	1092-1095	Velde	W. v. d.			
+E	1096-1097	Veldhuis	G.			
+E	1098-1099	Veldhuis	R			
+E	1100-1102	Veldhuis	W. J.			
+E	1103-1104	Velthuis	L.			
+E	1105-1106	Vos	H.			
+E	1107-1108	Vos	J.			
+E	1109-1111	Vos	M. & J.			
+E	1112-1114	Vries	E. de			
+E	1115-1117	Vries	R. de			
+E	1118-1121	Werf	O. v. d.			
+E	1122-1123	Wit	A.			
+E	1124-1125	Wit	J.			
+E	1126-1127	Wit	R.			
+E	1128-1129	Wories	H.			
+A	1130	L.
+H	1131-1136	Landbouw- en andere Werktuigen. (Handelaren in)	Landbouw- en andere Werktuigen (Handelaren in)
+E	1137-1138	Boerema	A.			
+E	1139-1142	Brinkman en Niemeijer		Fa.	org	
+E	1143-1147	Kon. Handel Mij. Boeke & Huidekoper			org	
+E	1148-1149	Flik	K.			
+E	1150-1153	Kremer & Zn	J. J.	fa.		
+E	1154-1155	Lanfers	A.			
+E	1156-1159	Technische Handelsmaatschappij		N.V.	org	
+E	1160-1161	Veldman	A.			
+H	1162-1164	Leder (Handelaren in)	Leder (Handelaren in)
+E	1165-1167	Blumenthal	S. S.			
+E	1168-1170	Boer	E. de			
+E	1171-1172	Boerema	J.			
+E	1173-1179	Bruin	K. de	Fa.		(W. v.) Iddekinge
+E	1180-1182	Cohen Jr.	S.			
+E	1183-1185	Eilers	H. F.			
+E	1186-1187	Handelsmij (Enkadé)			org	
+E	1188-1191	Koekebacker	C. F. W.			
+E	1192-1193	Kolbe	K.			
+E	1194-1195	Koster	H.			
+E	1196-1199	Kuiper	H.	Fa. Wed.		
+E	1200-1203	Mulder	H. & A. J.	fa.		
+E	1204-1206	Muller	J.	Firma		
+E	1207-1211	Nap	G. van der	fa.		
+E	1212-1215	Nicolay Jr.	W. D.			
+E	1216-1222	N. Ned. Drijfriemenfabr. de Bruin en Berends			org	
+E	1223-1224	Noordhoff	E.			

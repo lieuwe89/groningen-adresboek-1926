@@ -1,0 +1,247 @@
+# Page 0806 (printed p. 802), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0806.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	903	(Sj.)	
+W	1216	(F.	
+W	1219	d.)	
+!	columns	241-651,651-1048,1048-1445,1445-1857	0.0	1338
+X	1-14,684-693	page number, header, footer
+@	1
+H		Apothekers	Apothekers
+E	694-703	Apoth. Dr. De Zaaijer	Y. v. d.	Mej. Dr.		Wal
+E	704-706	Zijlstra	G. J.			
+H	707	Assurantiebezorgers	Assurantiebezorgers
+E	708-710	Albronda	H. G.			
+E	711-712	Arends	J.			
+E	713-715	„Arnhem” (Levensverz. Mij)			org	
+E	716-717	Arnolli	A.			
+E	718-719	Bakker	K.			
+E	720-723	Becherer	A. A. B.			
+E	724-725	Bemiddelingskantoor		N.V.	org	
+E	726-728	Beunder	C. J.			
+E	729-730	Biel	J.			
+E	731-733	Boer	J. G.			
+E	734-736	Boer	B. de			
+E	737-739	Boerma	D.	Mej.		
+E	740-741	Boon & Rowaan			org	
+E	742-745	Boor	M. v. d.			
+E	746-748	Bos	J. W.			
+E	749-750	Bosma	M.			
+E	751-753	Buntjer	J. B.			
+E	754-755	Brugmans	A.			
+E	756-758	Centraal Beheer (Coöp.)			org	
+E	759-762	Delteyk	P. B. N.			
+E	763-766	Deursen	P. H. C.			
+E	767-768	Douma	IJ.			
+E	769-774	Drift	M. A. L. v. d.			
+E	775-779	Duijn	E. D. A. v.			
+E	780-783	Dijkstra Kzn.	J.			
+E	784-785	Ebens	A.			
+E	786-790	Eerste Ned. Verzekering Mij.			org	
+E	791-796	Eerste Ned. Verz. bank (De Nieuwe)			org	
+E	797-801	„Eigen Hulp” (Levensverz. Mij.)			org	
+E	802-803	Eltingh	J.			
+E	804-806	Erkelens	P. P.			
+E	807-809	Evenhuis	R. T			
+E	810-812	„Fatum” (Ongevallen Verz.)			org	
+E	813-816	Fortuyn	G. B.	Mr.		
+E	817-818	Franke	J			
+E	819-820	Frinking	H			
+E	821-822	Gasman	G			
+E	823-824	Gerbers	H.			
+E	825-827	Gosselaar	Bontkes F.			
+E	828-829	Gramsbergen	A.			
+E	830-833	Gron. Brandw.borg Mij.			org	
+E	834-836	Gubbels	J J.			
+E	837-839	Haagsche Verz. Sociëteit			org	
+E	840-842	Haan	E. de			
+E	843-846	Haan Jr.	H. de			
+E	847-850	Haan	T. J. de			
+E	851-852	Hager	H.			
+E	853-855	Hamminga	K. J.			
+E	856-857	Heiklaar	K.			
+E	858-859	Hesse & Co.			org	
+E	860-862	Heuvel	Tj. v.			
+@	2
+H		Assurantiebezorgers	Assurantiebezorgers
+E	863-864	Hoexum	W.			
+E	865-866	Hollander	T			
+E	867-869	Holtkamp Hzn.	J.			
+E	870-872	Homan	J. Th.			
+E	873-876	Hovinga	D. T. S.			
+E	877-878	Huberts	W.			
+E	879-880	Huizing	L.			
+E	881-883	Hijszeler	F. R.			
+E	884-885	Idema	A.			
+E	886-891	Iddekinge	T. J. v.	Jhr. Mr.		
+E	892-894	Imelman Jzn.	J.			
+E	895-896	Jager	A.			
+E	897-899	Janse	Th. J.			
+E	900-901	Jansen	H.			
+E	902-903	Jansen	Sj.			
+E	904-905	Jobing	G.			
+E	906-909	Jong Hzn.	C. de			
+E	910-913	Jong	G. H de			
+E	914-916	Jong	Jorrit de			
+E	917-920	Jong	J. P. de			
+E	921-924	Jong	Th. G. de			
+E	925-926	Jonkhoff	P.			
+E	927-929	Kalter	J. A			
+E	930-931	Kampel	H.			
+E	932-934	Kamphuis	J. R.			
+E	935-936	Keizer	J.			
+E	937-938	Kieft	P.			
+E	939-941	Kielman	K. F.			
+E	942-943	Kleefman	M.			
+E	944-945	Koster	J.			
+E	946-947	Kramer	A.			
+E	948-949	Kramer	R.			
+E	950-951	Krans	E.			
+E	952-953	Kriegsman	K.			
+E	954-957	Kruize & Zn	J. H			
+E	958-961	Krüse & Koops	H.	fa.		
+E	962-963	Kuipers	J			
+E	964-969	Laan Jr.	G. v. d.	fa.		
+E	970-974	Laan	H. K v. d.			
+E	975-977	„Labor" (Verz. Mij.)			org	
+E	978-981	La Gro	H. C			
+E	982-987	La Gro & Zn	J. L.	fa.		
+E	988-990	Laning	K. H.			
+E	991-992	Legger	H			
+E	993-995	Legger	R. H.			
+E	996-997	Leunstra	J			
+E	998-999	Leuthoff	W.			
+E	1000-1002	Lever	H J			
+E	1003-1005	Locher	F. J			
+E	1006-1007	Lofvers	S.			
+E	1008-1011	„L'Union" (Brandwaarb. Mij.)			org	
+E	1012-1014	Lust	J. D			
+E	1015-1016	Maris	J.			
+E	1017-1020	Marle	L. J. v.			
+E	1021-1023	Marwitz	J. M.			
+E	1024-1026	Matthijs	H. B.			
+E	1027-1029	Meijer	S. M.			
+E	1030-1031	Mulder	G			
+E	1032-1033	Mulder	J.			
+E	1034-1035	Mulder	J.			
+E	1036-1037	Mulder	P.			
+@	3
+H		Assurantiebezorgers	Assurantiebezorgers
+E	1038-1043	Münsterische Schiffund Lagerhaus (A. G.)			org	
+E	1044-1047	Naald	F. v. d.			
+E	1048-1050	Nanninga Tzn.	G.			
+E	1051-1053	Nat. Levensverz. Bank			org	
+E	1054-1055	Ned. Lloyd			org	
+E	1056-1057	Nederlanden" (,,De)			org	
+E	1058-1063	Nederlanden van 1845" (Ass. Mij. ,,De)			org	
+E	1064-1068	Nieland	L. J. A. J.			
+E	1069-1070	Nienhuis	J.			
+E	1071-1072	Noordberger	R.			
+E	1073-1077	Noordelijk Assurantiekantoor (N.V. Het)			org	
+E	1078-1079	Numan	J			
+E	1080-1081	Nijdam	H.			
+E	1082-1087	Oever	J. M. H. v. 't			
+E	1088-1092	Onderlinge Landb. Verzekering (Fed.)			org	
+E	1093-1095	Oltmans	Th. J.			
+E	1096-1098	Oosten	P. v.			
+E	1099-1100	Oosterhuis	J			
+E	1101-1102	,,Oranje" (Vereen.)			org	
+E	1103-1105	Oude Zwolsche (De)			org	
+E	1106-1108	Overloeg	H. P.			
+E	1109-1111	Padding	A. H.			
+E	1112-1113	Pasma	A.			
+E	1114-1116	Poelman	H H.			
+E	1117-1119	Post Jr.	Jac.			
+E	1120-1121	Poutsma	H.			
+E	1122-1125	,,Providentia" (Alg. Verz. Mij.)			org	
+E	1126-1128	Raad van Arbeid			org	
+E	1129-1131	Redeker	H. J.			
+E	1132-1133	Roders	S.			
+E	1134-1136	Rondeel	E. J.			
+E	1137-1139	Roos	B. de			
+E	1140-1144	Roosmalen	B. J. H. v.			
+E	1145-1146	Rozema	P.			
+E	1147-1148	Scholtens	P			
+E	1149-1150	Schuil	H.			
+E	1151-1153	Schuiling	J. A.			
+E	1154-1155	Sevinga	B.			
+E	1156-1157	Sierks	H.			
+E	1158-1160	Sietzema	D. K.			
+E	1161-1162	Simonides	H			
+E	1163-1165	Springer	J. H.			
+E	1166-1167	Sterk	B.			
+E	1168-1169	Stuutje	J.			
+E	1170-1171	Troost	H.			
+E	1172-1173	Veenhuis	A.			
+E	1174-1175	Veenstra	O.			
+E	1176-1178	Vegter	E. L.			
+E	1179-1181	,,Vesta" (Verz. Mij.)			org	
+E	1182-1185	Vliet	J. J. v.			
+E	1186-1187	Vos	B.			
+E	1188-1190	Vos Jzn.	K.			
+E	1191-1193	Vos Sr.	R.			
+E	1194-1196	Vries	W. de			
+E	1197-1198	Walvius	J.			
+E	1199-1200	Warners	J.			
+E	1201-1204	Werff	R. v. d			
+E	1205-1206	Westra	S.			
+@	4
+H		Assurantiebezorgers	Assurantiebezorgers
+E	1207-1209	Wiersema	E. M.			
+E	1210-1211	Wildeboer	N			
+E	1212-1214	Wolthuis	W. H.			
+E	1215-1219	Woude	F. J. v. d.			
+E	1220-1221	Wijbenga	C.			
+E	1222-1224	Wijnne & Co,		fa.	org	
+E	1225-1227	Zanten	J. v.			
+E	1228-1230	Zeeven	J. H.			
+E	1231-1235	Zee Lzn.	S. v. d.			
+H	1236-1238	Autogarage's en Verhuurders	Autogarage's en Verhuurders
+E	1239-1241	Baarlen	Fr. v.			
+E	1242-1244	Bandringa	J. M.			
+E	1245-1247	Bierman	W. G.			
+E	1248-1249	Bossinade	E.			
+E	1250-1251	Bruggema	Joh.			
+E	1252-1253	Caspers	Ant.			
+E	1254-1255	Dijkstra	J.			
+E	1256-1258	G.A.D.O. (Auto Mij.)			org	
+E	1259-1261	Goliath (Auto Mij.)			org	
+E	1262-1265	Gron. Autom.zaak			org	A. Fongers
+E	1266-1268	Gron. Auto Mij.			org	
+E	1269-1270	Haitsma	J.			
+E	1271-1272	Huizinga	J.			
+E	1273-1277	Hüsemann	J. W. T. H.			
+E	1278-1279	Imex (Autogarage)			org	
+E	1280-1283	Kamp en Speelman		Fa.	org	
+E	1284-1286	Koets	J. W.			
+E	1287-1288	Leverman	B.			
+E	1289-1290	Melessen	J.			
+E	1291-1294	Minnen en Konneman			org	(Van)
+E	1295-1301	N.V. Eerste Nrd. Ned. Auto Mij.v h D.Bakker			org	
+E	1302-1304	Nankman	H. F.			
+E	1305-1307	Nienhuis	Jac. C.			
+E	1308-1309	Pietersen	J			
+E	1310-1312	Renkema en Koets			org	
+E	1313-1314	Runhardt	J.			
+E	1315-1316	Saak	A.			
+E	1317-1319	Timp en Kliphuis			org	
+E	1320-1322	Vos	E H.			
+E	1323-1324	Venema	J.			
+E	1325-1327	Vries	Jaap de			
+E	1328-1330	Vries	J. de			
+E	1331-1332	Vrucht	H.			
+E	1333-1334	Winius	H.			
+E	1335-1337	Wouda's Auto Mij.		N.V.	org	
+H	1338	Azijnfabrikanten	Azijnfabrikanten
+E	1339-1343	Gron. Azijn Industrie			org	J. Vegter
+E	1344-1346	Luigies	P.	Fa.		
+E	1347-1353	Wouters & Zn	W. W.	Fa.		N.V. „Edik".

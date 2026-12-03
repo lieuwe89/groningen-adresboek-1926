@@ -228,6 +228,11 @@ def unbreak(text: str) -> str:
     return re.sub(r"(\w)- (?=[A-Z])", r"\1-", text).strip()
 
 
+def no_stop(name: str) -> str:
+    """The period that ends the line is not part of a name; that of "Jaczn." or "& Co." is."""
+    return re.sub(r"(?<![.\s])(?<!zn)(?<!Jr)(?<!Sr)(?<!Co)(?<!Cie)(?<!Mij)(?<!Gebr)\.$", "", name)
+
+
 def reading(path: Path) -> list[dict]:
     """The rows of one strip reading. Every row gets its literal text and, for an entry, its fields."""
     rows = []
@@ -244,9 +249,7 @@ def reading(path: Path) -> list[dict]:
             else:
                 row.update(number=DASH.sub("-", f[0]), prefix=f[-7] if len(f) > 7 else "",
                            initials=" ".join(x for x in (f[-6], f[-5]) if x),
-                           # the period that ends the line is not part of a name; that of "Jaczn." or "& Co." is
-                           name=re.sub(r"(?<![.\s])(?<!zn)(?<!Jr)(?<!Sr)(?<!Co)(?<!Cie)(?<!Mij)(?<!Gebr)\.$", "",
-                                       unbreak(f[-4])),
+                           name=no_stop(unbreak(f[-4])),
                            occupation=unbreak(f[-3]), org=f[-2].upper() == "O", text=f[-1])
         rows.append(row)
     return rows
@@ -318,6 +321,42 @@ def tie(words: list[tuple[dict, int]], rows: list[dict]) -> tuple[list[int | Non
             near = sorted((abs(j - i), j) for j in range(len(words)) if words[j][1] == line and votes[j])
             got[i] = max(votes[near[0][1]], key=votes[near[0][1]].get) if near else None
     return got, [n > 0 for n in in_number]
+
+
+def place(columns: list[list]) -> None:
+    """Second pass over a page's columns ([words, rows, got, ...] each, got from tie): give every row its
+    "extra" words. Shared with occupation_register_scan.py."""
+    # Where the OCR ran two printed lines together its words come in the wrong order and stay loose.
+    # Such a word goes to the row, in any column, that still lacks exactly that word; nearest in height wins.
+    lacking, misfit = [], set()
+    near = lambda t, cw: t == cw or len(cw) > 3 and difflib.SequenceMatcher(None, t, cw).ratio() >= 0.75
+    for c, (words, rows, got, _) in enumerate(columns):
+        y = 0.0
+        for i, r in enumerate(rows):
+            if r["kind"] == "E" and r["hit"] < 0.6 * r["n_chars"]:  # mostly another row's words: let them go
+                got[:] = [None if g == i else g for g in got]
+            mine = [k for k, g in enumerate(got) if g == i]
+            want = [chars(t) for t in r["text"].split()]
+            odd = []
+            for k in mine:
+                cw = chars(words[k][0]["text"])
+                want.remove(cw) if cw in want else odd.append((k, cw))
+            # A word its row does not spell, not even nearly, may be another row's (OCR lines run together).
+            misfit |= {(c, k) for k, cw in odd if cw and not any(near(t, cw) for t in want)}
+            y = sum(words[k][0]["bbox"][1] for k in mine) / len(mine) if mine else y + 17  # no words: a line on
+            r["extra"], r["y"] = [], y
+            lacking += [(t, c, i) for t in want if t]
+    for c, (words, rows, got, _) in enumerate(columns):
+        for k, ((w, _), g) in enumerate(zip(words, got)):
+            cw = chars(w["text"])
+            # Goes to the row that lacks this word (or nearly this word); a single letter only on its own line.
+            cand = [(t != cw, dy, n) for n, (t, c2, i) in enumerate(lacking)
+                    if cw and (g is None or (c, k) in misfit and (c2, i) != (c, g)) and near(t, cw)
+                    and (dy := abs(columns[c2][1][i]["y"] - w["bbox"][1])) < (80 if len(cw) > 1 else 15)]
+            if cand:
+                _, c2, i = lacking.pop(min(cand)[2])
+                columns[c2][1][i]["extra"].append(w)
+                got[k] = -1  # placed in another row
 
 
 SIDE = re.compile(r"\s*\(?\b[NZOW]\.\s?Z\.?\)?\s*$")
@@ -420,37 +459,7 @@ def align(json_dir: str, work_dir: str, tsv_dir: str, db_path: str, csv_path: st
             rows = reading(text)
             got, is_number = tie(words, rows)
             columns.append([words, rows, got, is_number])
-        # Where the OCR ran two printed lines together its words come in the wrong order and stay loose.
-        # Such a word goes to the row, in any column, that still lacks exactly that word; nearest in height wins.
-        lacking, misfit = [], set()
-        near = lambda t, cw: t == cw or len(cw) > 3 and difflib.SequenceMatcher(None, t, cw).ratio() >= 0.75
-        for c, (words, rows, got, _) in enumerate(columns):
-            y = 0.0
-            for i, r in enumerate(rows):
-                if r["kind"] == "E" and r["hit"] < 0.6 * r["n_chars"]:  # mostly another row's words: let them go
-                    got[:] = [None if g == i else g for g in got]
-                mine = [k for k, g in enumerate(got) if g == i]
-                want = [chars(t) for t in r["text"].split()]
-                odd = []
-                for k in mine:
-                    cw = chars(words[k][0]["text"])
-                    want.remove(cw) if cw in want else odd.append((k, cw))
-                # A word its row does not spell, not even nearly, may be another row's (OCR lines run together).
-                misfit |= {(c, k) for k, cw in odd if cw and not any(near(t, cw) for t in want)}
-                y = sum(words[k][0]["bbox"][1] for k in mine) / len(mine) if mine else y + 17  # no words: a line on
-                r["extra"], r["y"] = [], y
-                lacking += [(t, c, i) for t in want if t]
-        for c, (words, rows, got, _) in enumerate(columns):
-            for k, ((w, _), g) in enumerate(zip(words, got)):
-                cw = chars(w["text"])
-                # Goes to the row that lacks this word (or nearly this word); a single letter only on its own line.
-                cand = [(t != cw, dy, n) for n, (t, c2, i) in enumerate(lacking)
-                        if cw and (g is None or (c, k) in misfit and (c2, i) != (c, g)) and near(t, cw)
-                        and (dy := abs(columns[c2][1][i]["y"] - w["bbox"][1])) < (80 if len(cw) > 1 else 15)]
-                if cand:
-                    _, c2, i = lacking.pop(min(cand)[2])
-                    columns[c2][1][i]["extra"].append(w)
-                    got[k] = -1  # placed in another row
+        place(columns)
         for c, (words, rows, got, is_number) in enumerate(columns, 1):
             lines.append(f"@\t{c}")
             loose = [w for (w, _), g in zip(words, got) if g is None]

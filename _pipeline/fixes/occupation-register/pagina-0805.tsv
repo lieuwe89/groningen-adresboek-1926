@@ -1,0 +1,172 @@
+# Page 0805 (printed p. 801), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0805.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	671	(F.W.C.	
+W	785	(I.	
+W	786	v.)	
+!	columns	101-511,511-905,905-1298,1298-1706	0.0059	1385
+X	1-14,386-393,522	page number, header, footer
+@	1
+P	523-525,632-635,763-765,888-891	0
+H		Aardappelen engros. (Kooplieden in)	Aardappelen engros (Kooplieden in)
+E	526-528	Rijssel	J. van			
+E	529-532	Temmen en Zoon	A.			
+E	533-535	Vries	P. de			
+H	536	Aardappelmeelfabr	Aardappelmeelfabrieken
+E	537-542	Scholten's A.meelfabr	W. A.	N.V. v/h		
+E	543-545	N.V. Gron. A.meelfabr			org	
+H	546	Aardewerk	Aardewerk
+E	547-550	Limborgh Meijer	A. B.			
+E	551-554	Limborgh Meijer	G. C.			
+E	555-557	N.V. Gron. Steenfabr			org	
+H	558	Accountants	Accountants
+E	559-562	Amsterdamsch Trustee's kantoor		N.V.	org	
+E	563-564	Arkema	K.			
+E	565-567	Bazuin	H. C.			
+E	568-569	Bakker	T.			
+E	570-572	Boer	H. de			
+E	573-575	Bouwman en Houttuin			org	
+E	576-580	Van Dien, v. Uden & Co			org	
+E	581-583	Doornbos	Joh.	Fa.		
+E	584-586	Dijksterhuis	P. H.			
+E	587-589	Huizenga Hz	H.			
+E	590-593	Jager	J. W. de			
+E	594-599	Klijnveld v.h. A. Nagelsmit	P.			
+E	600-601	Koens	M.			
+E	602-604	Kramer	N. de			
+E	605-608	Land	J. van 't			
+E	609-610	Nagelsmit	A.			
+E	611-615	Ploeg	J A. v. d.			
+E	616-619	Poleê	J. J. B.			
+E	620-621	Schilder	A.			
+E	622-623	Streuper	H.			
+E	624-625	Visser	Cor.			
+E	626-629	Vries	J. W. de			
+E	630-631	Weenink	L			
+@	2
+H		Accountants	Accountants
+H	636-637	Advertentie Bureau's	Advertentie Bureau's
+E	638-641	Alta's Alg. Adv. Bur			org	
+E	642-643	Casparie		Fa.	org	
+E	644-646	Westenborg's Adv. Bur			org	
+H	647-649	Advocaten en Procur	Advocaten en Procureurs
+E	650-653	Aberson	W. J. B.			
+E	654-655	Bakker—Nort	B.			
+E	656-659	Berkum	H. P. v.			
+E	660-661	Bolt	J.			
+E	662-664	Breukelaar	D. M.			
+E	665-667	Buwalda	H. J.			
+E	668-669	Frima	H.			
+E	670-672	Gebhard	F. W. C. Hund			
+E	673-677	Greebe	J. J. A. F.			
+E	678-681	Groenewegen	J. A. C.			
+E	682-683	Hannema	A.			
+E	684-686	Hesse	J. E.			
+E	687-689	Holthuis	J. G.			
+E	690-694	Iddekinge	T. J. v.	Jhr.		
+E	695-697	Jong	T. de			
+E	698-699	Jorna	B.			
+E	700-704	Kloeke	F. K. van Ommen			
+E	705-708	Knap	H. W.	Mej.		
+E	709-710	Koppe	R.			
+E	711-712	Koppius	M.			
+E	713-714	Levie	M.			
+E	715-717	Mesdag	T. v.			
+E	718-720	Okken	U. P.			
+E	721-723	Rademaker	H. W. M. J.			
+E	724-729	Rivière	P. J. F. H. v. d.			
+E	730-731	Römelingh	J.			
+E	732-734	Romkes	A. W.			
+E	735-738	Romkes	S. C. H.			
+E	739-741	Rood	A. B.			
+E	742-743	Schaap	H.			
+E	744-746	Schaap	H P.			
+E	747-750	Schutter	E. D. H.			
+E	751-752	Siertsema	J.			
+E	753-755	Veldman Kzn.	R.			
+E	756-758	Visser	H. de			
+E	759-762	Waard	S. K. de			
+@	3
+H		Advocaten en Procur	Advocaten en Procureurs
+E	766-769	Warburg	G. L. P.			
+E	770-773	Weersma	W. J. M.			
+E	774-776	Weyl	C. H.			
+E	777-779	Wigboldus	J. L.			
+H	780-781	Antiquiteiten. (In)	Antiquiteiten (In)
+E	782-783	Benninga	C.			
+E	784-786	Berg	I. v.			
+E	787-788	Boomstra	L.			
+E	789-791	Brinkman	A. J.			
+E	792-793	Cohen	Herman			
+E	794-795	Cohen	R.			
+E	796-798	Dam	B. van			
+E	799-800	Falkenburg	A.			
+E	801-805	Gelder	L. J. v.	fa.		
+E	806-808	Hensens	J. G.			
+E	809-811	Muller	E. R.			
+E	812-815	Reneman Jr.	J. H.			
+E	816-818	Stroboer	P. J.			
+E	819-822	Vries	L. de	Wed.		
+H	823	Architecten	Architecten
+E	824-827	Boer	J. A. de			
+E	828-831	Bruggen	J. T. van			
+E	832-834	Bulder	H. B.			
+E	835-838	Elmpt	A. Th. van			
+E	839-841	Eelkema	M. G.			
+E	842-844	Evenhuis	A. D.			
+E	845-847	Feberwee	A. J.			
+E	848-850	Hansen	J. G.			
+E	851-853	Hoekzema Kzn.	G.			
+E	854-856	Holthuis	K. H.			
+E	857-859	Holthuis K.Hz	T.			
+E	860-862	Huurman en Zuithoff			org	
+E	863-865	Kazemier en Tonkens			org	
+E	866-868	Kuiler en Drewes			org	
+E	869-872	Laffra Gzn.	Corn. G.			
+E	873-875	Linge	E. v.			
+E	876-878	Mulder	J. H.			
+E	879-881	Nijhuis & Reker		Firma	org	
+E	882-883	Prummel	Joh.			
+E	884-885	Reitsma	Egb.			
+E	886-887	Reiziger	A.			
+@	4
+H		Architecten	Architecten
+E	892-895	Ros	George J. P.			
+E	896-897	Rots	Henri			
+E	898-899	Saville	G.			
+E	900-903	Scheffel Gzn.	H. C.			
+E	904-906	Smit Jr.	D.			
+E	907-909	Timmers & Co.	Corn. H.			
+E	910-911	Tonkens	T.			
+E	912-915	Veen	Y. van der			
+E	916-919	Weele	A. v. d.			
+E	920-922	Wibbelink	J. J.			
+E	923-925	Wieringa	H. E.			
+E	926-929	Wint	P. van de			
+E	930-932	Wissen	A. L.			
+E	933-935	Wittop-Koning	A. R.			
+E	936-939	Zondag	J. en H.			
+E	940-941	Zuithoff	Joh.			
+H	942	Apothekers	Apothekers
+E	943-949	Apoth. Centraal	D. M. A. Pagenkamp	Mej.		
+E	950-952	Fagginger Auer	A.			
+E	953-955	Apoth. Tiddo Haan				
+E	956-961	Apoth. „Het Noorden"	R. de Boer			
+E	962-964	Apoth	R. Oudman			
+E	965-970	Apoth. Dr. Post	K. R. Labberté			
+E	971-972	Rinsma	F.			
+E	973-979	Apoth. Van Schaick	H. H. Janssonius	Dr.		
+E	980-984	Tonella	A. Th. H.	Wed.		
+E	985-989	Tonella	J. A. J.	Dr.		
+E	990-1006	Apoth. Viersen & Co.	E. H. Hamersma			Brugstraat. (Mevr. Schouten Ramaker). Oosterstraat. (J. F. A. Rijkholt) N. Ebbingestr.
+E	1007-1013	Apoth. van Wermeskerken	S. Smeding Szn.			
+E	1014-1016	Witt	S. de			

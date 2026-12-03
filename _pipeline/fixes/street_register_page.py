@@ -40,7 +40,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 # The person comparison of the whole book.
 sys.path[:0] = [str(HERE.parent / "scripts"), str(HERE)]
-from cluster_persons import same_person, split_title  # noqa: E402
+from cluster_persons import _strip_title, same_person, split_title  # noqa: E402
 
 BOOK = "1769_19525-1926_"
 LOC = ("lat", "lng", "geocode_score", "geocode_type", "geocode_matched", "geocode_flags", "pand_id")
@@ -66,8 +66,10 @@ def bbox(words: dict, ids: list[str], column: list[int]) -> list[int] | None:
         return None
     boxes = [words[i]["bbox"] for i in ids]
     lo, hi = column
-    return [max(lo, min(b[0] for b in boxes)), min(b[1] for b in boxes),
-            min(hi, max(b[2] for b in boxes)), max(b[3] for b in boxes)]
+    x0, x1 = max(lo, min(b[0] for b in boxes)), min(hi, max(b[2] for b in boxes))
+    if x0 >= x1:  # the OCR spread the words of a line it could not read over the page: the column at that height
+        x0, x1 = lo, hi
+    return [x0, min(b[1] for b in boxes), x1, max(b[3] for b in boxes)]
 
 
 def read_tsv(path: Path) -> dict:
@@ -284,6 +286,19 @@ def person_for(conn: sqlite3.Connection, r: dict, page_id: int, before: dict) ->
          r["address_full"], r["pand_id"])).lastrowid
 
 
+def person_header(conn: sqlite3.Connection, pid: int) -> None:
+    """A person's name and occupation from its entries, the longest value as cluster_persons.py and
+    lib/adminDbSync.ts: a person the occupation register made had the old reading's heading for an occupation."""
+    name = occ = None
+    for ini, prefix, nm, o in conn.execute("SELECT initials, name_prefix_expanded, name, occupation_expanded "
+                                           "FROM entries WHERE person_id = ? ORDER BY id", (pid,)):
+        full = " ".join(filter(None, [_strip_title(ini)[0] if prefix else ini, prefix, nm]))
+        name = full if not name or len(full) > len(name) else name
+        occ = o if o and (not occ or len(o) > len(occ)) else occ
+    if name:
+        conn.execute("UPDATE persons SET canonical_name = ?, canonical_occupation = ? WHERE id = ?", (name, occ, pid))
+
+
 def carry_fields(fields: dict, row: dict) -> tuple[dict, bool]:
     """A hand edit on its new row: the edited fields the reading agrees with (in the reading's spelling), and
     whether it agrees with all of them. A house number agrees when the reading only adds to it ("12" and "12¹"):
@@ -317,6 +332,8 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
     stem, rows = payload["stem"], payload["rows"]
     page_path = json_dir / f"{stem}.json"
     page = json.loads(page_path.read_text(encoding="utf-8"))
+    if "words" in payload:  # occupation register: the page was read again by the OCR too, column by column
+        page["words"] = payload["words"]
     words = {w["id"]: w for w in page["words"]}
     page_id = conn.execute("SELECT id FROM pages WHERE stem = ?", (stem,)).fetchone()[0]
     current = [dict(r) for r in conn.execute("SELECT * FROM entries WHERE page_id = ? ORDER BY entry_index", (page_id,))]
@@ -363,14 +380,19 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
         return f"STOP page {stem}: panden neither in the target nor in the payload: {sorted(lost)}"
 
     # Boxes from the target's own words: prod repaired word boxes after the archive copy.
+    # An occupation-register payload (occupation_register_page.py) has "occupations" for "streets", and gives
+    # each row its own x range: its pages lean, so a column has no single one.
+    key = "streets" if "streets" in payload else "occupations"
     columns = {int(k): v for k, v in payload["columns"].items()}
-    for block in payload["streets"]:
-        block["heading_bbox"] = bbox(words, block["street_heading_word_ids"], columns[block.pop("col")])
+    column = lambda c: columns[c] if isinstance(c, int) else c  # None: a block without a heading has no box
+    for block in payload[key]:
+        block["heading_bbox"] = bbox(words, block.get("street_heading_word_ids", block.get("heading_word_ids")),
+                                     column(block.pop("col")))
         for e in block["entries"]:
-            col = columns[e.pop("col")]
+            col = column(e.pop("col"))
             e.update(entry_bbox=bbox(words, e["word_ids"], col), name_bbox=bbox(words, e["name_word_ids"], col),
                      address_bbox=bbox(words, e["address_word_ids"], col))
-    boxes = [e for block in payload["streets"] for e in block["entries"]]
+    boxes = [e for block in payload[key] for e in block["entries"]]
 
     if not (json_backup / page_path.name).exists():
         shutil.copy2(page_path, json_backup / page_path.name)
@@ -381,7 +403,12 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
               for r in current if r["person_id"]}
     persons = {r["person_id"] for r in current if r["person_id"]}
     pands = {r["pand_id"] for r in current if r["pand_id"]} | {r["pand_id"] for r in rows if r["pand_id"]}
+    # Scans 0802-0803 are the last two pages of the street register; the first run filed them under the
+    # occupation register (config.STREET_REGISTER_SCANS).
+    moved = key == "streets" and page.get("section") != "street_register"
     with conn:
+        if moved:
+            conn.execute("UPDATE pages SET section = 'street_register' WHERE id = ?", (page_id,))
         conn.execute("DELETE FROM cross_references WHERE source_entry_id IN (SELECT id FROM entries WHERE page_id = ?)",
                      (page_id,))
         conn.execute("DELETE FROM entries WHERE page_id = ?", (page_id,))
@@ -400,6 +427,8 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
         for pid in persons - {None}:
             conn.execute("UPDATE persons SET entry_count = (SELECT count(*) FROM entries WHERE person_id = ?) "
                          "WHERE id = ?", (pid, pid))
+            if key == "occupations":
+                person_header(conn, pid)
             addrs = conn.execute("SELECT DISTINCT address_full, pand_id FROM entries WHERE person_id = ?",
                                  (pid,)).fetchall()
             if len(addrs) == 1:  # header follows the entries when they agree, as apply_admin_fixes.py
@@ -423,9 +452,15 @@ def apply_page(conn: sqlite3.Connection, json_dir: Path, overrides_dir: Path, pa
         marks = ",".join("?" * len(pands))
         conn.execute(f"DELETE FROM buildings WHERE entry_count = 0 AND pand_id IN ({marks})", [*pands])
 
-    page["streets"] = payload["streets"]
-    last = payload["streets"][-1]
-    page["_last_street_reading_order"] = {k: last[k] for k in ("street_name", "street_name_expanded")}
+    page[key] = payload[key]
+    if moved:
+        page["section"] = "street_register"
+        page.pop("occupations", None)
+    if key == "streets":
+        last = payload["streets"][-1]
+        page["_last_street_reading_order"] = {k: last[k] for k in ("street_name", "street_name_expanded")}
+    else:
+        page["_read_from_scan"] = True  # as _last_street_reading_order: this page is the scan reading
     for k in ("_street_register_reassigned", "_street_register_orphans"):  # counts of the old extraction
         page.pop(k, None)
     tmp = page_path.with_suffix(".json.tmp")

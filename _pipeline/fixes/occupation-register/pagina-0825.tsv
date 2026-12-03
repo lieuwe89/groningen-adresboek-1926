@@ -1,0 +1,253 @@
+# Page 0825 (printed p. 821), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0825.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	960	(F.	
+W	998	(F.	
+W	999	R.)	
+W	1038	Zuhorn	
+W	1042	C.)	
+W	1072	(Mej.	
+W	1073	G.	
+W	1074	E.)	
+!	columns	110-522,522-916,916-1308,1308-1715	0.0	1386
+X	1-14,743-750	page number, header, footer
+@	1
+H		Meubelmakers, tevens Magazijnhouders van Meubelen	Meubelmakers, tevens Magazijnhouders van Meubelen
+E	751-753	Melles & Co.	W.			
+E	754-756	Mulder	H. H.			
+E	757-759	Musters	P. W.			
+E	760-763	Naald	J. v. d.			
+E	764-766	Nanninga	R. H.			
+E	767-769	Norden	H. C.			
+E	770-771	Oosterhuis	P.			
+E	772-773	Oostra	P.			
+E	774-775	Pestman	B.			
+E	776-777	Pieters	Corn.			
+E	778-780	Pieters	H.	Firma		
+E	781-783	Reneman & Zn	J.H.	Fa.		
+E	784-787	Reneman Jr.	J. H.			
+E	788-791	Rodenberg	D. T.	Fa.		
+E	792-795	Ruiter	C. J. de			
+E	796-797	Selder	W.			
+E	798-799	Smit	H.			
+E	800-804	Veen	H. v. d.	Fa. Wed.		
+E	805-807	Vlieghuis	H. C.			
+E	808-811	Vries	A. H. de			
+E	812-814	Vries	G. de			
+E	815-817	Vries	Jac. de			
+E	818-820	Waard	de	Gebr.		
+E	821-824	Wachters	J. B.	Firma		
+E	825-829	Weinberg & Zn	L. E.	Wed.		
+E	830-831	Wiersma & Zn			org	
+E	832-836	Wit	L. A. de	Firma		
+E	837-838	Zigterman	F.			
+E	839-842	Zuidema & Nieuwenhuis		N.V. v.h.	org	
+H	843-847	Meubelmakers en Stoffeerdersartikelen. (In)	Meubelmakers en Stoffeerdersartikelen (In)
+E	848-850	Boekholt	H. D.			
+E	851-853	Leuven	C. v.			
+H	854-856	Meubelen. (Winkeliers in)	Meubelen (Winkeliers in)
+E	857-858	Bebing	H.			
+E	859-863	N.V. Install.-bureau v.h. Benier & Co.			org	
+E	864-865	Benninga	C.			
+E	866-870	Boer	H. H. de	Wed.		
+E	871-872	Boerema, Verkoophuis			org	
+E	873-874	Boomstra	L.			
+E	875-876	Bos	A.			
+E	877-878	Brongers	P.			
+E	879-881	Criens & Zn	G.			
+E	882-885	Dam	S. I. v.			
+E	886-889	Kiewiet	E. A.			engros
+E	890-892	Kuipers, Visscher & Co.			org	
+E	893-894	Martinus		Gebr.		
+E	895-896	Martinus	L.			
+E	897-900	Oosten	H. M. van			
+E	901-903	Pieters	H.	Fa.		
+E	904-905	Pieters	Corn.			
+E	906-907	Stoppelman	S.			
+E	908-909	Streuper	J.			
+E	910-911	Voet	K.			
+E	912-914	Vries	Jac. de			
+@	2
+H		Meubelen. (Winkeliers in)	Meubelen (Winkeliers in)
+E	915-916	Zigterman	F.			
+E	917-920	Zuidema & Nieuwenhuis		N.V. v.h.	org	
+H	921	Meubelschilders	Meubelschilders
+E	922-924	Albaaren	L. J.			
+E	925-926	Bijl	J.			
+E	927-929	Madiol	A. J.			
+E	930-931	Madiol	J.			
+H	932	Meubelstoffeerders	Meubelstoffeerders
+E	933-936	Botter	A. J. A.			
+E	937-939	Bruse J.Czn.	J.			
+E	940-942	Dam	van	Gebr.		
+E	943-945	Groothuis	H. J.			
+E	946-947	Lammers	A.			
+E	948-949	Lutz	A.			
+E	950-951	Nanninga	H.			
+E	952-955	Rooy	H. S. de			
+E	956-958	Ruiter	B. de			
+E	959-962	Vries	F. J. de			
+H	963	Mineraalwater	Mineraalwater
+Z	964-966	(Zie Limonade etc.)
+H	967-968	Modes (engros)	Modes (engros)
+E	969-972	Behrens	H.	Handelsvenn. v.h.		
+E	973-975	Dechesne	B.	Fa.		
+E	976-982	Feldbrugge	J. B. T.	Handelsvenn. v/h.		
+E	983-984	Folgering	H.			
+H	985-987	Dames Modeartik. (In)	Dames Modeartikelen (In)
+E	988-990	Amerongen	M. van			
+E	991-994	Dam	J. A. van			
+E	995-996	Dols	A.			
+E	997-999	Eelkema	F. R.			
+E	1000-1003	Glansbeek	R. C. van			
+E	1004-1008	Jong	L. D. de	Fa.		
+E	1009-1010	Kamphuis	J.			
+E	1011-1013	Kempen	G.	Mej.		
+E	1014-1016	Kisch	H. A.			
+E	1017-1020	Molen	v. d.	Gez.		
+E	1021-1024	Schröder	H. & G.	N.V.		
+E	1025-1027	Sievers		Firma Gez.		
+E	1028-1030	Timmer	L. B.			
+E	1031-1033	Vogt & Co.		Firma	org	
+E	1034	Witte—Vogt			org	
+E	1035-1037	Wortmann	B. J.			
+E	1038-1042	Zuhorn	Th. F. C.	Fa.		
+H	1043-1046	Modisten, Coupeuses en Naaisters	Modisten, Coupeuses en Naaisters
+E	1047-1050	Albers	A. A.	Dames		
+E	1051-1053	Albers	K.	Mej.		
+E	1054-1055	Alma		Gez.		
+E	1056-1058	Amsing	A.	Mej.		
+@	3
+H		Modisten, Coupeuses en Naaisters	Modisten, Coupeuses en Naaisters
+E	1059-1062	Annokkee	J. W.	Mej.		
+E	1063-1064	Assenberg	W.G.A.	Mej.		
+E	1065-1067	Bakker	A.	Mej.		
+E	1068-1070	Bakker	S.	Mej.		
+E	1071-1074	Banting	G. E.	Mej.		
+E	1075-1077	Bazuin	A.	Mej.		
+E	1078-1080	Bellinga	R.	Wed.		
+E	1081-1085	Berg	E. v. d.	Mej.		
+E	1086-1089	Bergen	A. van	Wed.		
+E	1090-1093	Bernink	A. T.	Mej.		
+E	1094-1096	Best	W.	Mej.		
+E	1097-1099	Beugelink	J.	Wed.		
+E	1100-1102	Beukema	M.	Mej.		
+E	1103-1105	Bieze	D.	Mej.		
+E	1106-1110	Bleek	T. v. d.	Mej.		
+E	1111-1114	Bloem	A. J.	Mej.		
+E	1115-1118	Bloemen	G. M.	Mej.		
+E	1119-1121	Boezeman	R.	Mej.		
+E	1122-1124	Boiten—Drenth	R.	Mej.		
+E	1125-1127	Bolmeijer	H.	Mej.		
+E	1128-1130	Borgman	A.	Wed.		
+E	1131-1133	Böttrich—Smit	D.	Mej.		
+E	1134-1136	Breuker	G.	Mej.		
+E	1137-1139	Broesder	R.	Mej.		
+E	1140-1144	Bruggen	H. M. v.	Mej.		
+E	1145-1148	Bruggen	M. v.	Mej.		
+E	1149-1153	Bruske	S. A. E.	Mej.		
+E	1154-1157	Bucher	C. M.	Mej.		
+E	1158-1160	Buiter	S.	Mej.		
+E	1161-1164	Bulthuis	G. H.	Mej.		
+E	1165-1168	Dalen	H. v.	Mej.		
+E	1169-1171	Deen	M.	Mej.		
+E	1172-1174	Diderich	E.	Mej.		
+E	1175-1178	Dioncré	F. A.	Mej.		
+E	1179-1182	Dun	C. van	Mej.		
+E	1183-1186	Duns en Reinders		Dames		
+E	1187-1190	Dijk	T. v.	Mej.		
+E	1191-1193	Dijkstra	R.	Mej.		
+E	1194-1196	Edelman	A.	Mej.		
+E	1197-1199	Eissing	G.	Mej.		
+E	1200-1202	Ekamp	H.	Mej.		
+E	1203-1205	Eppinga	R.	Mej.		
+E	1206-1208	Enting	E.	Mej.		
+E	1209-1211	Essing	G.	Mej.		
+E	1212-1218	Ferwerda	E. C. en B. E.	Dames		
+E	1219-1221	Fikkers	B.	Mej.		
+E	1222-1224	Folkeringa	L.	Mej.		
+E	1225-1227	Frank	V.	Mej.		
+E	1228	Freese—Nijdam	A.	Mej.		
+E	1229-1231	Frenke	M.	Mej.		
+E	1232-1235	Gerdes	J. M,	Mej.		
+E	1236-1238	Geuken	M.	Mej.		
+E	1239-1242	Glas	H. E.	Mej.		
+E	1243-1246	Groot	J. de	Wed.		
+E	1247-1249	Hekman	A.	Mej.		
+E	1250-1252	Hesse	A.	Mej.		
+E	1253-1257	Heuveln	M. J. v.	Mej.		
+E	1258-1260	Heijerman	F.	Mej.		
+E	1261-1263	Hoekstra	L.	Mej.		
+E	1264-1266	Hoekstra	L.	Mej.		
+E	1267-1269	Hoing	G.	Mej.		
+@	4
+H		Modisten, Coupeuses en Naaisters	Modisten, Coupeuses en Naaisters
+E	1270-1272	Hoving	W.	Wed.		
+E	1273-1275	Huisman	G.	Wed.		
+E	1276-1278	Huizinga	M.	Mej.		
+E	1279-1282	Jager	M. de	Mej.		
+E	1283-1285	Janssen—Verhallen	E.	Wed.		
+E	1286-1288	Janssen			org	Maison Jo
+E	1289-1292	Jonge	N. de	Mej.		
+E	1293-1295	Jongedijk	G.	Mej.		
+E	1296-1298	Kampen	M.	Mej.		
+E	1299-1301	Kamps	W.	Mej.		
+E	1302-1305	Kamstra	G. H.	Mej.		
+E	1306-1308	Kappinga	M.	Mej.		
+E	1309-1316	Klok	H. L. en P. v. d.	Dames		
+E	1317-1319	Kloosterhuis	G.	Mej.		
+E	1320-1322	Kloosterhuis	J.	Mej.		
+E	1323-1325	Koch	F.	Mej.		
+E	1326-1329	Koëter	M. A.	Mej.		
+E	1330-1332	Koetsier	G.	Mej.		
+E	1333-1335	Kok	E.	Mej.		
+E	1336-1338	Koning	H.	Wed.		
+E	1339-1341	Kraak	A.	Mej.		
+E	1342-1344	Kram	R.	Mej.		
+E	1345-1348	Kromziek	A. C.	Mej.		
+E	1349-1352	Kuiper	H. H.	Mej.		
+E	1353-1356	Kuiper	R. W.	Mej.		
+E	1357-1358	Künkler		Mej.		
+E	1359-1361	Kunst	A.	Mej.		
+E	1362-1364	Kunst	J.	Wed.		
+E	1365-1369	Laan	F. v. d.	Mej.		
+E	1370-1374	Laan	M. v. d.	Mej.		
+E	1375-1377	Loorbach	A,	Mej.		
+E	1378-1381	Loorbach	S. G.	Mej.		
+E	1382-1384	Looyer	K.	Mej.		
+E	1385-1387	Luitjens	M.	Wed.		
+E	1388-1390	Maagdenburg	J. v.			
+E	1391-1394	Maat	P. ter	Mej.		
+E	1395-1397	Magnin	G.	Mej.		
+E	1398-1400	Makken	J.	Mej.		
+E	1401-1402	Masker		Dames		
+E	1403-1404	Matthijs		Gez.		
+E	1405-1408	Meggelen	J. v.	Mej.		
+E	1409-1412	Meisner—de Groot	C.	Mej.		
+E	1413-1415	Meijer	G.	Mej.		
+E	1416-1418	Meijer	T.	Mej.		
+E	1419-1421	Mulder	A.	Mej.		
+E	1422-1424	Mulder	C.	Mej.		
+E	1425-1427	Munniksma	R.	Mej.		
+E	1428-1429	Niehoff		Gez.		
+E	1430-1432	Nijdam	G.	Mej.		
+E	1433-1435	Nijp	E.	Mej		
+E	1436-1438	Olthof	A.	Mej.		
+E	1439-1441	Olthof	H.	Mej.		
+E	1442-1444	Olthoff	J.	Mej.		
+E	1445-1447	Oosterbaan	R.	Mej.		
+E	1448-1450	Oostra	G.	Mej.		
+E	1451-1453	Pestman	P.	Mej.		
+E	1454-1456	Pieters	K.	Wed.		
+E	1457-1459	Poelman	J.	Mej.		
+E	1460-1462	Postma	J.	Mej.		
+E	1463-1465	Pronk	N.	Mej.		

@@ -1,0 +1,142 @@
+# Page 0802 (printed p. 798), read from the scan by gemini-4-hydrogen-low and tied to the OCR words by street_register_scan.py.
+# !  columns: x ranges on the scan that clamp the boxes
+# @  column (1-3)
+# S  heading word ids 	 heading as printed 	 street_expanded 	 street to borrow a street-level point from
+# E  number word ids 	 text word ids 	 number 	 initials 	 name 	 occupation 	 occupation_expanded (empty = glossary) 	 org 	 name_prefix 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# L  word ids 	 the 'Loopt van ... tot ...' line under a heading
+# N  word ids 	 a house number printed without a resident
+# X  word ids 	 page header, footer, advertisement, OCR noise
+!	columns	223-751,751-1288,1288-1855
+X	1-16,651-660	page number, header, footer
+S		Zuiderpark	Zuiderpark
+@	1
+E	17	18-20	22		Inspectie, Ned. Spoorw			org	
+E	29	30-34	23	H. J.	Backer				Prof. Dr.
+E		41-44	23	J. P.	Backer				Wed.
+E	54	55-57,62	24	A.	Kluyver	Hoogleeraar.			Dr.
+E		72-75,82-85	24	E. R.	Kluyver	Ass. Rijks Univ. Bibl.			Mej.
+E		92-95	24	A.	Kluyver	Jur. Stud.			
+E	101	102-105,112-114	25	L. B.	Timmer	Modeart. Pelterijen en Corsetten.			
+E	125	122-124	26	G.	Mulder				Wed.
+S	150	Zuidersingelstraat	Ubbo Emmiusstraat
+L	156-158,170-172	Loopt van Zuiderdiep tot Ubbo Emmiussingel.
+E		188-190	1	M.	Nijveen	Mag.kn.			
+E	202	199-201	3	R.	Markes				Mej.
+E	207	208-212	3a	J. F. van	Os	Propagandist.			
+E	227	224-226	5	E.	Luiken	Timmerman.			
+E	232	233-236	7	B. van	Coevorden				Wed.
+E	243	244-246	9a	J.	Kramer	Concierge.			
+E	248	249	9-11		Politiepost			org	
+E	255	256-260,266-267	13	W. J.	Birza Jr.	Behanger en Stoffeerder.			
+E	278	275-277,282-283	15		Mag. Chr. Rinket	In Feestart.		org	
+E	284	285-287	17	S.	Barnstijn				Wed.
+E	293	294-296	17a	E. v.	Bon				
+E	306	307-311,321	19	A.	Hannema	Adv. en Procureur.			Mr.
+E	336	331-335	21	J.	Willemze	Herv. Pr.			Ds.
+N	341	23
+E	350	351-355,366	23a	R. T.	Smid	Agentuur en Comm.h.			
+E		374-377	23a	H.	Everts	Med. Stud.			
+E	390	385-389	25	J. J. W.	Borleffs				Wed.
+E		398-401,403-404	25	J. W. Ph.	Borleffs	Litt. Stud.			
+E		408-411	25	L.	Borleffs	Med. Stud.			
+E	419	420-424	27	H. en G.	Doornbos				Dames
+E	445	446-448	2	M.	Velleman	Koopman.			
+E	458	459-461	4-4a	D.	Brinkman	Meubelm.			
+E	473	469-472	6	H. v.	Dantzich	Slager.			
+E	483	484-487	6a	I. v.	Dantzich	Pakhuiskn.			
+E	502	492-495,508-512,524	8		Magazijn en Werkpl. van Joh. v. Ewijck Jr.	Muziekinstrum.handel.		org	
+E	529	530-534,543	8a	Joh. v.	Ewijck Jr.	Muziekinstrumentenhandel.			
+E	549	550-552	10	F.	Scholtens	Musicus.			
+E	562	563-565	10a	Z.	Simmeren	Handelsreiz.			
+E	578	574-576	12	N.	Bohemen	Pakhuiskn.			
+E	584	585-589	12a	M. v. d.	Reis	Zuiveraar.			
+E		598-601,609	12a	E. van	Hasselt	Winkeljuffr.			Mej.
+E	614	615-617	14	S.	Pekelder	Metselaar.			
+E	630	631-632,641	14a	A.	Brinkhuizen	Tabaksbew.			
+E	646	647-649	16	K.	Bruinenberg	Koopman.			
+@	2
+E	21	22-23,35	16a	K.	Brandsema	Limonadefabrikant.			
+E	37	38-40	16b	H.	Scheffer	Loopknecht.			
+E	50	51-53	18	G.	Timmermans				Wed.
+E	66	63-65	20	J.	Hanning	Bakkerskn.			
+E	68	69-71	22	T.	Scheltens	Kruidenier.			
+E	86	87-89	24	J.	Groothuis	Loopknecht.			
+E	91	96,106-108	26		Schilderswerkplaats H. v. Heuveln			org	
+E	115	116-119	28	A.	Visser	Wegw. N.S.			
+E	126	127-130	28a	T. H.	Bos	Handelsreiz.			
+E	137	134-136	30		Inrichting voor Ooglijders			org	
+E		141-146,151	30	A. A. A.	Burghgraef	Dir.			Mej.
+E		159-162,178	30	J. van	Houten	Hoofdverpl. Zuster			
+E	179	180-183,191-192	32	J. H.	Reneman Jr.	Meubelen, Antiek.			
+E		203-205	32	A.	Kamerling				Mej.
+E	217	213-216	34	S. H.	Bouman				Wed.
+E		228-230	34	F.	Borcherts				Mej.
+S	250	Zwanestraat	Zwanestraat
+L	261-264,268-269	Loopt van Gr. Markt tot Stoeldraaierstraat.
+E	288	289-292	1a	Jorrit de	Jong	Assur.			
+E		302-305	1a	H. E.	Wessels	Arts.			
+E	315	316-320	3		Haijer & Co.	Photoart.		org	Fa.
+E		328-330	3	J. D.	Haijer				
+E	342	343-345	3a	G.	Huiser				Wed.
+E		356-357	3a	J.	Strating				
+E	360	361-365,373	5	J. H. de	Groot	Bloemenmagazijn.		org	Fa.
+E		381-384	5	H. de	Groot	Bloemist.			
+E	394	395-397,405	5a	J.	Kerremans Czn.	Kleermaker.			
+E		412-413,418	5a	D.	Kerremans	Confectionnair.			
+E	430	426-429,436	7	J.	Meelker	Wijnen en gedistilleerd.			
+E		441-444	7	T.	Nieland	Comm. Post.			
+E	462	454-457,467-468	9	M. C.	Zimmermann Dassel	Dameshandw.		org	Fa.
+E	479	480-482	9a	G.	Tjebbes				Mej.
+E	501	496-500,507	11	D.	Dost	Fa. de Maar, Vleeschwaren.			
+E	519	520-523,535	13		Wed. J. Filippus	Fruithandel.		org	Fa.
+E	539	540-542	13a	J.	Becherer	Fruithandel.			
+E	544	545-546,558-561	15	H.	Scherpenhuizen	Versche en geb. visch.			
+E	577	569-572,582-583	17	S. C.	Barkema	Horlogem. en Goudsmid.			
+E	594	595-597	19	M.	Meesenbroek	Deurw.			
+E	605	606-608,618	21-21a	Frans van	Halsema	Instrumentmaker.			
+E	625	626-629	23	H.	Poort	Huish. Art.			
+E	635	636-640,650	25	A. Th. A.	Tonella	Apoth.			Wed.
+@	3
+E	28	24-27,36	27	J. A. van	Zuiden	Café-Rest.			
+E	45	46-49	27a	E.	Dusseljee	Mach. N.S.			
+E		58-61,67	29		Bekkering & Ofkes	Schilders.		org	Fa.
+E	76	77-81,90	29a	F. J.	Ofkes	Huis- en Decoratieschilder.			
+E	97	98-100,109-111,120-121	31-31a	H. F.	Siemelink	Electricien, Gasfitter en Sanitaire Art.			
+E	131	132-133,138-140	31b		Handelsdrukkerij ,,Modern" Weessies & Vrieze			org	
+E	149	147-148	33		Bibliotheek Universiteit			org	
+E	152	153-155	35	H.	Reilingh	Wijnhandel.			
+E	163	164-169	35a	B. P. v. d.	Sloot	Agent.			
+E	173	174-177	37	L. v.	Dam	Manufacturen.			
+E	184	185-187	37a	B.	Velleman	Handelsr.			
+E	193	194-198,206	39	W. P. T.	Idema	Heeren-Modeartikelen.			
+E	218	219-223,231	41	C. en N.	Bodewes	Dameshoeden.			Dames
+E	242	237-241,247	43	H. M. de	Boer Jr.	Comestibles.			
+E	254	251-253,265	45	P.	Melles	Heeren-Modeartikelen.			
+E	274	270-273,279-281	47	J. en S.	Steenmeijer	Electr. Fotograf. Atelier.			
+E	297	298-301,312-314	2	A. W.	Groenman	Dir. Bank-Assoc., Kant. Gron.			
+E	322	323-327	4-6	H. S.	Plaat	Lederh.		org	Firma
+E	337	338-340	6a	Jul.	Gruno	Tabaksfabr.			
+E	346	347-349	8	H.	Juchter—Juit				Wed.
+E		358-359	8	F.	Born				
+E	367	368-372,378-380	10-10a	S. E.	Berkelo	Fa. Pels, Behangs.papier en Parapl.			
+E		391-393,402	12		Kant. Begraf. Vereen. ,,Groningen"			org	
+E		406-407	12		Centraal Bureau			org	
+E		414-417,425	12	T.	Boer	Adm. ,,Centr. Woningbeheer".			
+E	431	432-435	14	G. H.	Fischer	Rijwielh.			
+E		437-440	14	A.	Put	Huisjuffr.			Mej.
+E	449	450-453	14a	G. J.	Post	Kantoorbed.			
+E		463-466	14a	A.	Andela	Bouwk. Teek.			
+E		474-478	14a	J. v. d.	Brink	Kok.			
+E		488-491	14a	M.	Mulder	Onderw.			Mej.
+E		503-506	14a	J.	Lekkerkerker	Med. Stud.			
+E		513-518	14a	F. v. d.	Werf	Med. Stud.			
+E	528	525-527	16	H.	Radelaar	Bloemenmag.			
+E		536-538	16	D.	Radelaar	Steendr.			
+E		547-548	16	J.	Radelaar				
+E	553	554-557	16a	M. J. L.	Beckel				
+E	573	566-568,579-581	18	Jac.	Looman	Tricotages en Gebr. Goederen.			
+E	593	590-592,602-604	20		Inform.kant en Handelsagentschap Ned. Spoorw			org	
+E	610	611-613	20a	H.	Bekkering	Schilder.			
+E	619	620-624,633-634	22	G. J.	Sluiter	Grafkr. en Boekhandel.		org	Fa.
+E		642-645	22	J. G. J.	Sluiter				

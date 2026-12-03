@@ -1,0 +1,261 @@
+# Page 0810 (printed p. 806), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0810.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	768	(P.)	
+W	884	(G.)	
+W	1001	(I.)	
+!	columns	230-641,641-1038,1038-1435,1435-1847	-0.01589	1340
+X	1-14,606-615	page number, header, footer
+@	1
+H	616-617	Brandstoffen. (In)	Brandstoffen (In)
+E	618-619	Bakema	B.			
+E	620-623	Berg	J. v. d.			
+E	624-627	Berg	K. v. d.			
+E	628-629	Blaauw	H.			
+E	630-631	Blaauw	T.			
+E	632-633	Boelens	K.			
+E	634-635	Bont	A.			
+E	636-638	Borgesius	J. W.			
+E	639-641	Bos	O. J.			
+E	642-643	Brands	H.			
+E	644-646	Broek	W. de			
+E	647-648	Brouwer	G.			
+E	649-650	Brouwer	L.			
+E	651	Bultje—Folkerts			org	
+E	652-653	Bultje	J.			
+E	654-655	Consiel	O.			
+E	656-658	Coöp. „de Toekomst”			org	
+E	659-660	Dikema & Camphuis			org	
+E	661-663	Donderen	F. v.			
+E	664-665	Drent	M.			
+E	666-667	Edens	L.			
+E	668-669	Engelsman	P.			
+E	670-671	Eppes	R.			
+E	672-673	Fekkes	H.			
+E	674-675	Fekkes	R.			
+E	676-679	Folkers	A. F. J.			
+E	680-682	Glint	J. de			
+E	683-684	Gerringa	J.			
+E	685-688	Goede & Zonen	J. de			
+E	689-691	Grijs	A. de			
+E	692-693	Hekman	H.			
+E	694-695	Helmers	A.			
+E	696-698	Hemmes	E. J.			
+E	699-700	Holen	M.			
+E	701-702	Hoogakker	C.			
+E	703-704	Hooghoudt	G.			
+E	705-707	Hoop	K. de			
+E	708-710	Hoop	K. de			
+E	711-713	Huis	R. van			
+E	714-715	Huizinga	B.			
+E	716-717	Huizinga	Joh.			
+E	718-719	Hijlkema	A.			
+E	720-721	Jonker	M.			
+E	722-723	Kalk	K.			
+E	724-725	Klamer	D.			
+E	726-727	Klein	H.			
+E	728-730	Klunder	J. H.			
+E	731-732	Kloostra	R.			
+E	733-734	Kroeze	A.			
+E	735-736	Leverman	J.			
+E	737-740	Ley	J. de	Wed.		
+E	741-742	Litmaath	B.			
+E	743-744	Meijer	C.			
+E	745-746	Middel	H.			
+E	747-748	Oets	P.			
+E	749-750	Oswald	G.			
+E	751-752	Posthumus	R.			
+E	753-754	Posthumus	S.			
+E	755-757	Raad	W. de			
+E	758-760	Range	Ph. C.			
+E	761-762	Rozenberg	K.			
+@	2
+H		Brandstoffen. (In)	Brandstoffen (In)
+E	763-766	Schaaf	D. v. d.			
+E	767-768	Scharmga	P.			
+E	769-772	Schreuder	W. G.	Wed.		
+E	773-774	Schultz	J.			
+E	775-777	Slooten	H. v.			
+E	778-781	Sluis	P. v. d.			
+E	782-783	Smit	H.			
+E	784-785	Smit	R.			
+E	786-789	Stol en Zn	T.			
+E	790-792	Swarte	H. F.			
+E	793-795	Tiessens	J.	Wed.		
+E	796-797	Tinge	H.			
+E	798-799	Trox	A			
+E	800-802	Uithof	C. J.			
+E	803-804	Veeger & Co.			org	
+E	805-807	Veer	A ter			
+E	808-809	Vegter	H.			
+E	810-812	Vries	J. de			
+E	813-815	Vries	P. de			
+E	816-817	Vroom	E.			
+E	818-821	Wal	M. v. d.			
+E	822-826	Weersing	H.			en B. Reining.
+E	827-828	Weges	L.			
+E	829-831	Weis	G.	Fa.		
+E	832-833	Wessels & Diephuis			org	
+E	834-835	Westervaarder	A.			
+E	836-837	Westervaarder	W.			
+E	838-840	Wolde&Zweep	v.d.	Fa.		
+E	841-842	Woldijk	J.			
+E	843-844	Zielstra	G.			
+E	845-846	Zoethout	W.			
+E	847-848	Zuidema	P.			
+E	849-850	Zuidland	J.			
+E	851-852	Zuidland	W.			
+H	853	Bronwater	Bronwater
+E	854-855	Boelmans	H.			
+E	856-858	Busscher	H.	Fa.		
+E	859-861	Vos	T. P.			
+H	862	Broodbakkers	Broodbakkers
+E	863-865	Alderts	J. A.			
+E	866-867	Amsinga	G.			
+E	868-869	Arkema	J.			
+E	870-873	Berg	M. v. d.			
+E	874-875	Blaauw	J.			
+E	876-877	Boddé	E.			
+E	878-879	Boekema	P.			
+E	880-882	Boerema	E. A.			
+E	883-884	Boerema	G.			
+E	885-886	Boerema	K.			
+E	887-888	Boerema	T.			
+E	889-891	Bolt	F.			Fa.Joh.Crebas
+E	892-893	Bolt	J.			
+E	894-897	Boogaard	J. van den			
+E	898-900	Boois	W. de			
+E	901-903	Bos	A. R.			
+E	904-905	Bos	J.			
+E	906-907	Bosman	J.			
+E	908-909	Bottema	A.			
+@	3
+H		Broodbakkers	Broodbakkers
+E	910-912	Broodfabr. (N. Gron.)			org	
+E	913-914	Broodfabriek „Hunze.”			org	
+E	915-917	Broodfabriek (De Toekomst)			org	
+E	918-922	Broodbakkerij (R. K. Zelf Help)			org	
+E	923-926	Broodfabr. „Samenwerking” (Patrimonium)			org	
+E	927-928	Bultje	F.			
+E	929-931	Bos	A. R.			
+E	932-934	Bos	W. P.			
+E	935-937	Bruine	H. de			
+E	938-939	Bus	Joh.			
+E	940-945	Crebas	C. A.	Firma		J. Bakker
+E	946-948	Deelman	L. J.			
+E	949-950	Dobbenga	H.			
+E	951-952	Doesburg	A.			
+E	953-954	Drewes	J.			
+E	955-956	Dijk	H.			
+E	957-959	Dijken	P. v.			
+E	960-961	Dijkhuis	D.			
+E	962-963	Dijkhuis	L.			
+E	964-965	Dijkhuis	T.			
+E	966-967	Ebbinge	K.			
+E	968-969	Eigenberg	B.			
+E	970-972	Evenhuis	A. C.			
+E	973-975	Geerlings	H. H.			
+E	976-977	Groothof	A.			
+E	978-980	Haan	H. de			
+E	981-983	Ham	D. v.			
+E	984-986	Hemmes Ezn.	J.			
+E	987-988	Helder	J.			
+E	989-990	Heslinga	S.			
+E	991-992	Hildesheim	Ph.			
+E	993-994	Hoeksema	J.			
+E	995-996	Hoekstra	H.			
+E	997-999	Hoekstra Pzn.	J.			
+E	1000-1001	Hoekzema	I.			
+E	1002-1003	Hoexum	J.			
+E	1004-1006	Hooghoudt	B.	Fa.		
+E	1007-1008	Houwen	S.			
+E	1009-1010	Huitsing	K.			
+E	1011-1012	Huizinga	K.			
+E	1013-1014	Janzing	L. W.			
+E	1015-1017	Jong	H. de			
+E	1018-1019	Knol	E.			
+E	1020-1022	Koch	A. N.			
+E	1023-1024	Kolstein	K.			
+E	1025-1026	Koning	P.			
+E	1027-1028	Kuipers	M.			
+E	1029-1030	Levitus	L.			
+E	1031-1033	Meinema	H.	Erven		
+E	1034-1035	Meles	J.			
+E	1036-1037	Mulder	A.			
+E	1038-1039	Mulder	G.			
+E	1040-1042	Nederhoed Lzn.	A.			
+E	1043-1044	Nederhoed	J.			
+E	1045-1046	Niestijl	H.			
+E	1047-1048	Oosterwold	P.			
+E	1049-1050	Pama	W.			
+E	1051-1052	Perdok	A.			
+E	1053-1054	Perdok	H.			
+@	4
+H		Broodbakkers	Broodbakkers
+E	1055-1056	Perdok	J.			
+E	1057-1058	Perdok	J.			
+E	1059-1060	Pinto	H.			
+E	1061-1062	De „Pionier"			org	
+E	1063-1065	Post	R. G.			
+E	1066-1067	Prins	K.			
+E	1068-1069	Rosing	H.			
+E	1070-1071	Schotsman	J.			
+E	1072-1074	Schuurman	G. H.			
+E	1075-1076	Schuurman	T.			
+E	1077-1078	Simons	J.			
+E	1079-1080	Smid	K.			
+E	1081-1084	Straatman	N. J. A.			
+E	1085-1086	Swart	W.			
+E	1087-1088	Thie	F.			
+E	1089-1094	Timmer	Joh.			firma L. A. Brink
+E	1095-1096	Tuinema	H.			
+E	1097-1099	Tijum	H. van			
+E	1100-1101	Veenstra	J.			
+E	1102-1103	Vegter	T.			
+E	1104-1106	Veld	H. ter			
+E	1107-1108	Vleeschhouwer	J.			
+E	1109-1111	Vogel	W.	Wed.		
+E	1112-1114	Vonck	J. B.			
+E	1115-1116	Westerkamp	D.			
+E	1117-1119	Westerman	S. W.			
+E	1120-1122	Wieringa	A. H.			
+E	1123-1124	Wildeboer	H.			
+E	1125-1126	Woldijk	K.			
+E	1127-1128	Wolma	J.			
+E	1129-1130	Zuidema	G.			
+E	1131-1132	Zuidema	K.			
+E	1133-1136	Zuiden	B. S. van			
+E	1137-1138	Zuidhof	E.			
+E	1139-1141	Zuidhof—Swart	J. J.			
+E	1142-1143	Zijlstra	A.			
+A	1144	C.
+H	1145-1148	Café-Rest., Koffiehuizen en Logementen	Café-Restaurants, Koffiehuizen en Logementen
+E	1149-1151	Addens	N. J.			
+E	1152-1153	Albers	B.			
+E	1154-1157	Albers	J. E. J.			
+E	1158-1159	Albronda	S.			
+E	1160-1161	Alkema	M.			
+E	1162-1163	Arends	J.			
+E	1164-1165	Asmus	J.			
+E	1166-1167	Aukes	H.			
+E	1168-1170	Bakema	R.	Mej.		
+E	1171-1173	Bakker	F. A.			
+E	1174-1175	Bakker	G.			
+E	1176-1177	Bakker	J.			
+E	1178-1180	Bandringa	J. M.			
+E	1181-1182	Baulig	A.			
+E	1183-1184	Baving	A.			
+E	1185-1187	Beer	A. de			
+E	1188-1189	Bennink	J.			
+E	1190-1193	Bergh	A. v. d.			
+E	1194-1196	Berkhuis	K.	Wed.		
+E	1197-1200	Bieleveld	W. H. J.			

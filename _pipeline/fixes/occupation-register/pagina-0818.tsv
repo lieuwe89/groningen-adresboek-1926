@@ -1,0 +1,218 @@
+# Page 0818 (printed p. 814), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0818.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	692	(F.	
+W	890	Roggenkamp	
+W	891	(E.	
+W	892	H.)	
+W	1073	(E.	
+W	1090	I.)	
+!	columns	237-648,648-1045,1045-1442,1442-1854	-0.02344	1350
+X	1-14,659-668	page number, header, footer
+@	1
+H		Horlogemakers	Horlogemakers
+E	669-671	Barkema	S. C.			
+E	672-674	Barlinckhoff	A. A.			
+E	675-679	Berge	Jan C. B. ten			
+E	680-681	Berghuis	G.			
+E	682-683	Boer	J.			
+E	684-686	Brugsma	Frans	Fa.		
+E	687-690	Buttinger	R. W. A.			
+E	691-694	Grijs	F. J. de			
+E	695-696	Hazekamp	A.			
+E	697-699	Kammen	G. van			
+E	700-701	Kamphuis	J.			
+E	702-703	Kamps	J.			
+E	704-705	Keizer	P.			
+E	706-708	Kiestra	P.	Fa.		
+E	709-710	Kirner	F.			
+E	711-714	Kirner	J. Greving	Fa.		
+E	715-718	Kuitert	T. W.	Fa.		
+E	719-720	Kijff	J.			
+E	721-723	Leutscher	J. F.			
+E	724-726	Mulder	L. W.			
+E	727-730	Nierman	A. J. H.			
+E	731-733	Rentjes	A. P.			
+E	734-735	Rijkens	L.			
+E	736-738	Sikkens	P. L.			
+E	739-741	Smit	B. H.			
+E	742-743	Snaak	B.			
+E	744-745	Strooboer	H.			
+E	746-747	Sönnichsen	E.			
+E	748-751	Veen	B. van der			
+E	752-754	Veenhoff	B. F.			
+E	755-758	Vries	P. M. de			
+E	759-761	Weg	S. J.			
+E	762-765	Wolthoorn & Zn	B. H.			
+E	766-767	Homan	M.			
+E	768-771	Swarte	H. L.	Fa.		
+E	772-773	Stanlein	J.			
+H	774-775	Horlogefourn. engros	Horlogefournituren engros
+E	776-779	Visser & Co.,	Joh. B.			
+E	780-783	N. V. Molenberg & Holle			org	
+H	784-785	Hotel Rest	Hotel Restaurants
+E	786-789	Hotel Boer	H. de			
+E	790-792	Hotel Bouwman	H.			
+E	793-794	Hotel Brouwer			org	
+E	795-796	Hotel „Centraal”			org	
+E	797-799	Hotel Cohen	J.			
+E	800-801	Hotel Frascatie			org	
+E	802-804	Hotel Frascatie Noord			org	
+E	805-807	Hotel „De Doelen”			org	
+E	808-809	Hotel Elzenga			org	
+E	810-811	Hotel „Friesland”			org	
+E	812-813	Hotel „Frigge”			org	
+E	814-815	Hotel Gans			org	
+E	816-818	Hotel „Gouden Kroon”			org	
+E	819-820	Hotel „Gruno”			org	
+E	821-823	Hotel Hommema	P.			
+E	824-825	Hotel Kerremans			org	
+E	826-827	Hotel „Kiek”			org	
+E	828-829	Hotel „Kisch”			org	
+@	2
+H		Hotel Rest	Hotel Restaurants
+E	830-833	Hotel R. J. Kollé				
+E	834-835	Hotel Marktzicht			org	
+E	836-837	Hotel Menninga				
+E	838-839	Hotel „Odewald”			org	
+E	840-841	Hotel „Parkzicht”			org	
+E	842-844	Hotel Joh. Pots				
+E	845-848	Hotel Prins	H.	Wed.		
+E	849-851	Hotel „De Unie”			org	
+E	852-855	Hotel Smit	J. L.			
+E	856-859	Hotel „Sport en Veeh.”			org	
+E	860-861	Hotel „Struvé”			org	
+E	862-863	Hotel „Victoria”			org	
+E	864-866	Hotel Visser	D.			
+E	867-868	Hotel „Willems”			org	
+E	869-871	Vries	A de			
+E	872-873	Westhoff	B.			
+H	874	Houtagenten	Houtagenten
+E	875-877	Bennema Kzn.	J.			
+E	878-882	Bruins & Co.	F. D.	Fa.		
+E	883-884	Hesse & Co.			org	
+E	885-886	Meihuizen	R.			
+E	887-889	Onnes	J. J.			
+E	890-892	Roggenkamp	E. H.			
+E	893-894	Romeling	D.			
+H	895-898	Houtbewerking. (Fabrieken voor)	Houtbewerking (Fabrieken voor)
+E	899-901	Bolhuis	J & G.			
+E	902-903	Boon & Gaemers			org	
+E	904-909	Bouw- en Houtwaren Industrie „Eik en Den”			org	
+E	910-916	N.V. G. v. Calcar's Houthandel Aº. 1754				
+E	917-921	Diepen	D. en O. van			
+E	922-925	Dijk	B. v.	Fa.		
+E	926-928	Enuma	J. J.			
+E	929-930	Folkers	W.			
+E	931-933	Freese & Dekens		Firma	org	
+E	934-936	Kolthof & Zn	J.			
+E	937-938	Kortrijk	W.			
+E	939-941	Kuiper & Zonen	G.			
+E	942-945	Kunst	W.	N.V. v.h.		
+E	946-948	Lameris Jr.	H.			
+E	949-956	N.V. Loonzagerij, Schaverij en Stoomtimmerfabr. „Gruno”			org	
+E	957-959	N.V. Kistenafbriek „Gideon”			org	
+E	960-961	Nanninga & Zonen	H.G.			
+E	962-965	Penon	R.	N.V. v/h		
+E	966-969	Scheering & Zn	B.	fa.		
+E	970-974	Schrage en v. d. Goot			org	
+E	975-977	Timmer & Zonen	J.			
+E	978-980	Tulp	F. K.			
+E	981-984	Vries	A. H. de			
+E	985-986	Wolters	W.			
+E	987-989	Wolde	H. ten			
+H	990	Houthandelaren	Houthandelaren
+E	991-995	Berg	E. J. v d.			
+@	3
+H		Houthandelaren	Houthandelaren
+E	996-997	Boiten	A.			
+E	998-999	Bos	Mar.			
+E	1000-1005	Diepen	D. en O. van	Gebr.		
+E	1006-1009	Hemmes	J. L.	N.V. v.h.		
+E	1010-1012	Houten	D. van			
+E	1013-1015	Huizen	N. van			
+E	1016-1019	Kunst	W.	N.V. v.h.		
+E	1020-1022	Nanninga & Zonen		Fa.	org	
+E	1023-1031	N.V. Gr. H. en H. f. Sappem. „Noorddijk" Oosterhoogebrug			org	
+E	1032-1035	„Het Noorden", H. Rodenhuis			org	
+E	1036-1042	N.V. G. van Calcar's Houthandel A⁰ 1754			org	
+E	1043-1045	Overzeesche Hardhout-Import-Maatsch			org	
+E	1046-1048	Penon	P. H.			
+E	1049-1052	Penon	R.	N.V. v.h.		
+E	1053-1058	Schrage en v. d. Goot		Firma	org	
+E	1059-1062	Stoit Jr.	J.	N.V.		
+E	1063-1064	Timmer	J.			
+E	1065-1067	Timmer & Zonen	J.			
+E	1068-1071	Veen	A. S. v. d.			
+E	1072-1074	Wigboldus	E. R.			
+H	1075-1076	Huiden. (In)	Huiden (In)
+E	1077-1080	Coevorden	J. van			Vos
+E	1081-1084	Dam	J. A. van			
+E	1085-1087	Hart	S. I.			
+E	1088-1090	Hart	M. I.			
+E	1091-1093	R'damsche Huiden Club			org	
+E	1094-1095	Salomons & Marcus			org	
+H	1096-1099	Huis- en Decoratieschilders	Huis- en Decoratieschilders
+Z	1100-1101	(Zie Schilders).
+H	1102-1105	Huishoudelijke artikelen. (In)	Huishoudelijke artikelen (In)
+E	1106-1112	Adriani N V. v.h	J.G.			en gros
+E	1113-1114	Bennema	S.			
+E	1115-1116	Boerema	G.			
+E	1117-1118	Bontsema	L.			
+E	1119-1122	Boonstra	J M. W.			
+E	1123-1125	Cohen	Z. S.			
+E	1126-1128	Dijkhuis	G. G.			
+E	1129-1132	Ewijck & Zn	van	Fa.		
+E	1133-1134	Folkers	J.			
+E	1135-1137	Frank		Firma Gebr.		
+E	1138-1139	Franke	J.			
+E	1140-1142	Geertsema	J.	Fa.		
+E	1143-1144	Huizinga	T.			
+E	1145-1148	Mees Lzn.	P.	Firma		
+E	1149-1150	Noosten	J.			
+E	1151-1152	Poort	H.			
+E	1153-1155	Reijenga	J. W.			
+E	1156-1157	Schaaphok	P.			
+@	4
+H		Huishoudelijke artikelen. (In)	Huishoudelijke artikelen (In)
+X	1283	L
+E	1158-1160	Servaas	R.	Fa.		
+E	1161-1163	Toren	F.	Fa.		
+E	1164-1168	Veen Hzn	H. v. d			
+E	1169-1170	Vissel	J.			
+E	1171-1172	Vos (Maison)			org	
+E	1173-1175	Wigboldus Szn.	E.			
+E	1176-1177	Zigterman	F.			
+H	1178-1179	Hypotheekbanken (enz.)	Hypotheekbanken (enz.)
+E	1180-1184	Amsterd. Bank (Kant. Groote Markt)			org	
+E	1185-1189	Bank-Associatie			org	Kant. Gron. Guldenstr. 24
+E	1190-1197	Eerste Leeuwarder Hyp.- en Credietbank			org	O. Ebbingestr. 75
+E	1198-1202	Friesch-Groningsche Hyp.-Bank			org	Haddingestraat 6
+E	1203-1207	Geldersche Crediet-Vereen.			org	Vischm. 39—41
+E	1208-1214	Groningsche Hyp.-Bank voor Nederland			org	Oude Boteringestr. 72
+E	1215-1219	Groninger Bank			org	Munnekeholm 10
+E	1220-1221	Incassobank			org	Vischm.54
+E	1222-1228	Internationale Hyp. Bk.			org	Hooge der A 19
+E	1229-1233	Julius Oppenheims Bank			org	Munnekeholm 10
+E	1234-1235	Middenstandsbank			org	Haddingestraat
+E	1236-1240	Middenstands hyp.bk.			org	Kl. Pelsterstr. 9
+E	1241-1244	Nationale Bankvereen.			org	Akerkhof 34
+E	1245-1250	Nederl.-Amerik. Hyp.- bank			org	Hooge der A 19
+E	1251-1254	Nederlandsche Bank			org	Heereplein 4—5
+E	1255-1260	Noord-Nederlandsche Hyp.-Bank			org	Kl. Pelsterstraat 9
+E	1261-1266	Onderl. Nederl. Hyp.- Bank			org	Haddingestr. 6
+E	1267-1271	Veendammer Hypoth.b.			org	Kl. Pelsterstr. 9
+E	1272-1278	Voorschotbank „De Nederlanden”			org	Jacobijnerstr. 20
+E	1279-1282	Westlandsche Hyp.bk. Akerkhof 18			org	
+H	1284-1287	Informatie-bureaux voor den handel	Informatie-bureaux voor den handel
+E	1288-1289	Agterbos	J.			
+E	1290-1292	Albronda	H. G.			

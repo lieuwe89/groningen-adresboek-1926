@@ -1,0 +1,244 @@
+# Page 0809 (printed p. 805), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0809.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	720	(Joh.	
+W	1047	Jonge	
+W	1048	Jr.	
+W	1205	(F.	
+W	1207	d.)	
+W	829	Noordelijk	127,1808,300,1841
+W	854	Uchtman	131,2049,264,2077
+!	columns	93-503,503-897,897-1291,1291-1700	0.01771	1340
+X	1-14,704-711	page number, header, footer
+@	1
+H		Boekbinders	Boekbinders
+E	712-713	Nuiver	J.			
+E	714-715	Oostmeijer	L.			
+E	716-718	Pikker	C. F.			
+E	719-721	Rooy	Joh. de			
+E	722-723	Spanjer	H.			
+E	724-726	Stronkhorst	C. E.			
+E	727-729	Verschuir	J.	Erven		
+E	730-732	Vries	M. de			
+E	733-734	Walrecht	J.			
+H	735-738	Boek- en Handelsdrukker	Boek- en Handelsdrukker
+E	739-741	Broekmans	M. W.			
+E	742-744	Casparie	W. A.			
+E	745-751	Casparie & Zn	W. R.	N.V. v.h. Fa.		
+E	752-754	Dingen	v.	Gebr.		
+E	755-756	Drent	J.			
+E	757-758	Drukkerij „Gruno”			org	
+E	759-761	Duns & Geertsema		Fa.	org	
+E	762-764	Dijkhuizen & v. Zanten			org	
+E	765-772	Dijkstra v.h. Fa. Hoving en de Groof		Gebr.		
+E	773-775	Haan	Jan	Firma		
+E	776-778	Hazewinkel Jzn.	R.			
+E	779-780	Heijkens	H.			
+E	781-787	Heijningen Bosch en Co.			org	Uitg.-Mij. v.h. v.
+E	788-790	Hoitsema		Fa. Gebr.		
+E	791-795	Holtkamp & Van der Laan		Firma	org	
+E	796-798	Hoving		Fa. Gebr.		
+E	799-802	Jacobs' Kantoorboekh. en Drukkerij			org	
+E	803-806	Jong	T. Joh. de			
+E	807-811	Kamp	B. v. d.	Erven		
+E	812-816	Kamerlingh	W.	Firma		Snel (F.)
+E	817-820	König	R. A.	Fa.		
+E	821-823	Kuipers & de Jong			org	
+E	824-825	Maas	G.			
+E	826-828	Nauta en Bleeker			org	
+E	829-831	„Noordelijk Trio"		N.V.	org	
+E	832-834	Oppenheim	I.	Firma		
+E	835-837	Raspe	H.	Fa.		
+E	838-840	Riemersma	H. G.			
+E	841-844	Schut Azn.	H.	Fa.		
+E	845-849	Schut en v. d. Molen			org	
+E	850-853	Spiering & Zoon	A. W.			
+E	854-856	Uchtman	J. A.			
+E	857-860	Ven & Huisinga	Van de		org	
+E	861-862	Venema	Edzo			
+E	863-864	Volharding			org	Drukkerij
+E	865-867	Waal	M. de			
+E	868-874	Weber & Co., Fa. J. C				D. Vos
+E	875-877	Weessies en Vrieze			org	
+E	878-879	Weis	C.			
+E	880-882	Werkman	H. N.			
+E	883-884	Wolff	J.			
+@	2
+H		Boek- en Handelsdrukker	Boek- en Handelsdrukker
+E	885-888	Wolters' Uitgev.-Mpij	J. B.			
+E	889-892	Woude	H. v. d.			
+H	893	Boekhandelaren	Boekhandelaren
+E	894-896	Aarts & Co.		Fa.	org	
+E	897-898	Bieman	J.			
+E	899-901	Boekhandel (N. Ned.)			org	
+E	902-903	Bouma	J.			
+E	904-907	Bouwman	E. F.	Wed		
+E	908-910	Cloetingh	P. L.			
+E	911-913	Dijk	J. D.			
+E	914-916	Dijk	K.	fa.		
+E	917-919	Dijkema	P. C.			
+E	920-922	Edzes Jr.	H.			
+E	923-925	Haan	Jan	Firma		
+E	926-928	Heuvel	A.	Wed.		
+E	929-930	Hiddema	J.			
+E	931-933	Hollander	H,	Wed.		
+E	934-937	Jacobs' Kantoorboekh. en Drukkerij			org	
+E	938-940	Kamerlingh	W.	Firma		
+E	941-945	Kamp	B v. d.	Erven		
+E	946-949	Lentz	F. R.	Firma		
+E	950-952	Modderaar	H. J.			
+E	953-955	Neck	M. v.			
+E	956-959	Noording	K. L.	fa.		
+E	960-961	Ontwikkeling (Boekh.)			org	
+E	962-963	Peper	J.			
+E	964-965	Pesman	F.			
+E	966-969	Reits	G. J.	Fa.		
+E	970-971	Rodermond	L.			
+E	972-974	Schaank Fzn.	J.			
+E	975-977	Schaank R.Szn.	M.			
+E	978-979	Scholtens & Zoon			org	
+E	980-982	Schut Azn.	H.			
+E	983-986	Sluiter	G. J.	Fa.		
+E	987-989	Stern	M. B.			
+E	990-991	Vink	J.			
+E	992-993	Voorhans	Joh.			
+E	994-995	Walrecht	J.			
+E	996-999	Wermeskerken	P. H. v.			
+H	1000-1001	Bontwerken. (In)	Bontwerken (In)
+E	1002-1004	Eijnsbergen	R. v.			
+E	1005-1006	Goldsmith (Maison)			org	
+E	1007-1009	Jong	D. de			
+E	1010-1013	Kastner	K. A. B.			
+E	1014-1015	Knorringa	Ph.			
+E	1016-1020	Schröder	H. en G.	N.V.		
+E	1021-1026	Reis—Wolffers	S. v. d.	Mevr.		
+E	1027-1029	Timmer	L. B.			
+E	1030-1033	Vopel	L. W.	Firma		
+H	1034-1035	Borstelwerken. (In)	Borstelwerken (In)
+E	1036-1037	Amsing	K.			
+E	1038-1041	Bos	J. M.	Fa.		
+E	1042-1044	Dijkhuis	G. G.			
+E	1045-1046	Erenstein	H.			
+@	3
+H		Borstelwerken. (In)	Borstelwerken (In)
+E	1047-1051	Jonge Jr.	J. J. de			
+E	1052-1054	Koekkoek	B. A.			
+E	1055-1059	Kolk	H. J. van der			
+E	1060-1064	Kuik	D. J.	N.V. v/h		
+E	1065-1066	Pals & Reuter			org	
+E	1067-1070	Rubingh & Zn	H.	Fa.		
+E	1071-1072	Versol	T.			
+E	1073-1075	Weinberg	L.	fa.		
+E	1076-1078	Wijnberg & Israëls		Fa.	org	
+E	1079-1080	Zijlema	G.			
+H	1081-1086	Boter en Vet. (Handelaren in)	Boter en Vet (Handelaren in)
+E	1087-1088	Andriessen	J.			
+E	1089-1090	Borgman	G.			
+E	1091-1094	Calker	R. J. van			
+E	1095-1097	Consument (Mij. de)			org	
+E	1098-1100	Drewes	E.	Firma		
+E	1101-1102	Heikens	J.			
+E	1103-1108	Hendriks, Brongers en Bos (Naaml. Venn.)			org	
+E	1109-1111	Huisinga	H. W.			
+E	1112-1114	Jellesma	E. A.			
+E	1115-1118	Jurgens Margarine Fabriek (Filiaal)			org	
+E	1119-1120	Kampinga		Gebr.		
+E	1121-1123	Koopmans	G. & J.	Gebr.		
+E	1124-1127	Maar Jr.	E. de			
+E	1128-1129	Ned. Plantenboterfabr			org	
+E	1130-1131	Nieuwe Marg.fabr			org	
+E	1132-1135	„Nijverheid” (De) Steenhuis—Bijsterveld			org	
+E	1136-1140	Potjer	E.	N.V. Handelsm. v.h.		
+E	1141-1144	Reitsma en Zoon	J.			
+E	1145-1146	Renken	L.			
+E	1147-1149	Sixma	J. Ph.			
+E	1150-1151	Tijnagel	J.			
+E	1152-1155	Verschure's Margarine Fabriek (Depôt)			org	
+E	1156-1157	„Vibo” (Marg.fabr.)			org	
+H	1158-1162	Boter, Kaas en Eieren. (In)	Boter, Kaas en Eieren (In)
+E	1163-1164	Boer	A.			
+E	1165-1166	Borgman	G.			
+E	1167-1168	Bouwman	D.			
+E	1169-1170	Brand	H.			
+E	1171-1173	Brinkman Jr.	J.			
+E	1174-1175	Dijkstra	A.			
+E	1176-1177	Evenhuis	J.			
+E	1178-1179	Gosliga	J.			
+E	1180-1182	Groenewoud	F. J.			
+E	1183-1184	Heller	J.			
+E	1185-1186	Hemmen	W.			
+E	1187-1188	Hoeksema	J.			
+E	1189-1191	Hofker	R. H.			
+E	1192-1193	Hoving	G.			
+E	1194-1196	Jonge	H. de			
+E	1197-1198	Kooistra	J.			
+E	1199-1201	Langhout	D. A.			
+E	1202-1203	Laning	K.			
+@	4
+H		Boter, Kaas en Eieren. (In)	Boter, Kaas en Eieren (In)
+E	1204-1207	Leij	F. v. d.			
+E	1208-1210	Oosting	H. T.			
+E	1211-1213	Pik	J. K.			
+E	1214-1215	Schilstra	S.			
+E	1216-1217	Schoneveld	H.			
+E	1218-1219	Sipkens	G.			
+E	1220-1221	Staal	C.			
+E	1222-1223	Swart	W.			
+E	1224-1225	Vorspel	B.			
+E	1226-1228	Vries	D. de			
+E	1229-1231	Vrij	A. de			
+E	1232-1237	Wal	J. K. v. d.	Wed.		
+E	1238-1240	Westen	M.	Mej.		
+E	1241-1242	Zumkehr	A.			
+H	1243	Bouwkundigen	Bouwkundigen
+E	1244-1246	Bol	Herm. H.			
+E	1247-1250	Doel	C. v. d.			
+E	1251-1252	Herzog	J.			
+E	1253-1255	Hilbert	H. J.			
+E	1256-1258	Hof	R. A.			
+E	1259-1261	Huisman	J. E.			
+E	1262-1264	Jager	J. H.			
+E	1265-1266	Kramer	D.			
+E	1267-1270	Laan	J. v. d.			
+E	1271-1274	Laan	K. v. d.			
+E	1275-1277	Lameris Jr.	H.			
+E	1278-1280	Lentz	J. Ph.			
+E	1281-1283	Maring	H. P.			
+E	1284-1286	Mulder	J. G.			
+E	1287-1290	Nap Jr.	Chr. F.			
+E	1291-1294	Nijdam Ezn.	J. J.			
+E	1295-1296	Ossevorth	G.			
+E	1297-1298	Rietsema	J.			
+E	1299-1301	Rietsema	Tj. R.			
+E	1302-1304	Severien	J. H.			
+E	1305-1307	Smit & Co.'s Bouwbur			org	
+E	1308-1310	Streun	T. van			
+E	1311-1312	Taai	S.			
+E	1313-1316	Werf	P. van der			
+E	1317-1321	Zee Lzn.	S. van der			
+H	1322-1323	Bouwmaterialen. (In)	Bouwmaterialen (In)
+E	1324-1325	Bregman	F.			
+E	1326-1331	Broekschmidt en Co.	J. Ph.	N.V.		
+E	1332-1334	Busscher	H.	Fa.		
+E	1335-1338	Duursma, Aukes en Co.			org	
+E	1339-1341	Dijken	v.	Gebr.		
+E	1342-1343	Glaudé	J.			
+E	1344-1346	Hoften	O. van			
+E	1347-1350	Hoving	H. T.	Fa.		
+E	1351-1354	Koster & Zn,	H.	Fa.		
+E	1355-1359	Meer	S. v. d.	Firma		
+E	1360-1364	Meer	S. B. v. d.			
+E	1365-1367	Mees	M.	Firma		
+E	1368-1370	Reiziger	P. R.			
+E	1371-1375	Roelfsema R		N.V.		Kalkzandsteenfabriek
+E	1376-1381	Switters & Co.		N. V.	org	Bouwmaterialen v/h
+E	1382-1384	Wigboldus	E. R.			

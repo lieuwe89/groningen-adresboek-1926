@@ -1,0 +1,231 @@
+# Page 0827 (printed p. 823), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0827.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	588	(S.	
+W	589	E.)	
+W	939	(J.	
+W	940	F.)	
+W	904	Taverne"	901,1301,1051,1327
+!	columns	81-495,495-890,890-1283,1283-1691	0.00074	1382
+X	1-14,421-428	page number, header, footer
+@	1
+H	580-581	Parapluies. (In)	Parapluies (In)
+E	582-583	Berkelo	S.			
+E	584-586	Berkelo Sr.	S.			
+E	587-589	Berkelo	S. E.			
+E	590-592	Fischer	L. W.			
+E	593-594	Lestrade		Gebr.		
+E	595-599	Fa. Linhoff-Lienard	J. J. A.			
+E	600-602	Polak	M. J.			
+H	603-606	Parfumerieën en Toiletart. (In)	Parfumerieën en Toiletartikelen (In)
+E	607-609	Banning	H.	Wed.		
+E	610-613	Buitenkamp & Dieters		Fa.	org	engros
+E	614-616	Havinga	H. J.			
+E	617-619	Hulst	E. T.			
+E	620-621	Okken	K.			
+E	622-624	Pandora Parfum. fabr			org	
+H	625	Passageagenten	Passageagenten
+E	626-628	Boersema & Scholtens		Firma	org	
+E	629-631	Kruize	J. H.			
+E	632-633	Reisbureau Lindeman			org	
+E	634-636	Wijnne & Barends		Fa.	org	
+H	637-638	Passementerieën. (In)	Passementerieën (In)
+E	639-640	Passem.fabr. (Gron.)			org	
+H	641	Pelterijen	Pelterijen
+Z	642-643	(Zie Bontwerkers).
+H	644-647	Petroleum- en Benzinemaatschappijen	Petroleum- en Benzinemaatschappijen
+E	648-652	Am. Petr. Comp. „De Automaat"			org	
+E	653-657	Am. Pure Oil Company „Automaat"			org	
+E	658-660	Cont. Petr. Comp			org	
+E	661-662	N.V. Acetylena			org	
+E	663-666	Petr. Mij. Petrolifère „Renault"			org	
+E	667-669	Texaco Petr. Produkten			org	
+H	670	Photographen	Photographen
+E	671-674	Adelsbergen	R. v.	Mej.		
+E	675-677	Blöte	J. F.			
+E	678-681	Blöte	F. A. G.			
+E	682-685	Bongenaar		Fa.		A. Simmeren
+E	686-689	Bouchier	P. E. M.			
+E	690-692	Datema	H. J.			
+E	693-695	Dreise	L. H.			
+E	696-698	Koeroo	J. B.			
+E	699-701	Kramer	P. B.			
+E	702-704	Lange	J. de			
+@	2
+H		Photographen	Photographen
+E	705-707	Lange	L. de			
+E	708-710	Sanders	S.	Fa.		
+E	711-713	Spier	H. W.			
+E	714-718	Steenmeijer	J. en S. J.			
+E	719-720	Warburg	A.			
+E	721-723	Weinberg	A. S.			
+E	724-726	Wieringa Dzn.	H.			
+H	727-728	Photografieartikelen. (In)	Photografieartikelen (In)
+E	729-730	Bronsdijk & Co.			org	
+E	731-734	Capi Ivens & Co.		Firma	org	
+E	735-737	Hayer & Co.		Fa.	org	
+E	738-741	Veen Jzn.	D. van			
+E	742-744	Spier	H. W.			
+E	745-746	Warburg	A.			
+H	747-748	Piano's etc	Piano's etc
+Z	749-750	(Zie Muziekinstrumenten.)
+H	751	Pianostemmers	Pianostemmers
+E	752-753	Bac	E.			
+E	754-756	Beukema	W. K.			
+E	757-759	Brink en Co.			org	
+E	760-761	Gerritsen	P.			
+E	762-763	Hildebrand	Max.			
+E	764-765	Kok	Corn.			
+E	766-767	Kunst		Fa.	org	
+E	768-770	Le Clercq	A.			
+E	771-773	Leeuwen	J. van			
+E	774-775	Nauta	D.			
+E	776-779	N.V. v/h. H. P. Steenhuis			org	
+E	780-782	Noord Ned. Pianohandel			org	
+E	783-784	Oosterheert	D.			
+E	785-787	Vink	P. H.			
+E	788-789	Weelinck	W.			
+E	790-792	Wolthers	W.	Fa.		
+H	793	Poeliers	Poeliers
+E	794-795	Bergsma	S.			
+E	796-798	Glas	S. R.			
+E	799-802	Jager	G.			v/h. Niezen
+E	803-804	Marcus	A.			
+E	805-807	Mulder	J.	Wed.		
+E	808-809	Oosterwijk	J.			
+E	810-811	Pool	R.			
+E	812-814	Scheringa	A. R.			
+E	815-817	Stratum	H. v.			
+H	818	Pindabranders	Pindabranders
+E	819-821	Bos	A. R.			
+E	822-825	Bosman	J. J.	N.V.		
+E	826-830	Kamp	A. K. v. d.			
+E	831-832	Smit	S.			
+H	833	Puddingfabrikanten	Puddingfabrikanten
+E	834-836	Handelsver. „Atlanta"		N.V.	org	
+E	837-840	Polak	A. J.	Fa.		
+@	3
+A	841	R.
+H	842-843	Reclame Bureau's	Reclame Bureau's
+E	844-847	N. Ned. Reclame Bur			org	
+E	848-850	Ten Have		Gebr.		
+E	851	„Claxon"			org	
+H	852	Restaurateurs	Restaurateurs
+E	853-855	Addens	N. J.			
+E	856-857	Albers	B.			
+E	858-861	Albers	J. E. J.			
+E	862-863	Baulig	A.			
+E	864-865	Bouwman	O.			
+E	866-869	Dahmen	P. G. F.			
+E	870-872	Duinen	A. van			
+E	873	„Frigge"			org	
+E	874-875	Gans	D.			
+E	876-877	Horst	J.			
+E	878-882	„De Kroon"	R. J.			Hopma
+E	883-887	„Metropole"	W. de	Wed.		Jager
+E	888-892	Nap	L. F. van der			
+E	893-895	„Riche"	H.			Kramer
+E	896-898	„Royal"	I.			Kruizenga
+E	899-900	Sjoerds	H.			
+E	901-903	„Suisse"	E.			Jansonius
+E	904-906	„Taverne"	W.			Bosman
+E	907-910	Thiele Jr.	Fr. A.			
+E	911-917	„De Unie"	E. H. H. v.			Limburg
+E	918	Volksgaarkeuken			org	
+E	919-920	„Willems"		NV.	org	
+H	921	Rijtuigmakers	Rijtuigmakers
+Z	922-923	(Zie Wagenmakers).
+H	924-927	Rijwielen, Auto's en Motorhandelaren	Rijwielen, Auto's en Motorhandelaren
+E	928-929	Aalders	W.			
+E	930-931	Albers	J.			
+E	932-934	Alberts Azn.	W.			
+E	935-937	Andrea	H. C.			
+E	938-940	Bakker	J. F.			
+E	941-942	Bakker	K.			
+E	943-944	Bansberg	Joh.			
+E	945-946	Barlinckhoff	Jac.			
+E	947-948	Beetjer	J.			
+E	949-951	Beumer	J. W.			
+E	952-954	Biemolt	H. A.			
+E	955-956	Bieze	L.			
+E	957-958	Bruggema	J.			
+E	959-961	Bruggema Sr.	J.			
+E	962-963	Bruggema	S.			
+E	964-965	Buiter	R.			
+E	966-967	Buizing	J.			
+E	968-969	Buursema	T.			
+E	970-972	Dam	H. van			
+E	973-975	Dam	H. van			
+E	976-978	Dam	M. van			
+@	4
+H		Rijwielen, Auto's en Motorhandelaren	Rijwielen, Auto's en Motorhandelaren
+E	979-980	Delstra	H.			
+E	981-982	Desar	J.			
+E	983-984	Dik	J.			
+E	985-986	Dik	H.			
+E	987-989	Dijk	E. H.			
+E	990-992	Dijken	J. v.			
+E	993-994	Edens	P.			
+E	995-997	Eerden	A. v.			
+E	998-999	Eppinga	J.			
+E	1000-1002	Fischer	G. H.			
+E	1003-1004	Groeneveld	F.			
+E	1005-1009	Gron. Rijw. en Motor Industrie			org	
+E	1010-1011	Guikema	K.			
+E	1012-1013	Hindriks	H.			
+E	1014-1016	Hogen	S. v.			
+E	1017-1018	Huisinga	K.			
+E	1019-1020	Huizenga	D.			
+E	1021-1022	Huizinga	T.			
+E	1023-1025	Kalt	G. H.			
+E	1026-1028	Kestens	A. G.			
+E	1029-1030	Kleinbergen		Gebr.		
+E	1031-1032	Klevering	L.			
+E	1033-1034	Klugkist	S.			
+E	1035-1037	Knol	O. R.			
+E	1038-1039	Koopmans	J.			
+E	1040-1041	Koster	L.			
+E	1042-1043	Leverman	A.			
+E	1044-1045	Leverman	B.			
+E	1046-1047	Luytinck	C.			
+E	1048-1052	Mei	D. J. van der			
+E	1053-1054	Mennes	M.			
+E	1055-1056	Meijering	W.			
+E	1057-1060	Minck Jr.	J. C.			
+E	1061-1062	Mulder	H.			
+E	1063-1064	Mulder	L.			
+E	1065-1066	Mulder	T.			
+E	1067-1068	Nauta	G.			
+E	1069-1070	Nijholt	E.			
+E	1071-1072	Pekelder	G.			
+E	1073-1075	Pestman	P. G.			
+E	1076-1077	Poelstra	H.			
+E	1078-1079	Posthuma	F.			
+E	1080-1081	Reker	J.			
+E	1082-1086	Remmers	J. H.	Fa. Wed.		
+E	1087-1088	Riepma	N.			
+E	1089-1091	Rondeel	E. G.			
+E	1092-1093	Ruiter	W.			
+E	1094-1095	Schokkenbroek	J.			
+E	1096-1097	Schmidt	R.			
+E	1098-1099	Sieling	W.			
+E	1100-1101	Smilde	A.			
+E	1102-1103	Smit	J.			
+E	1104-1107	Spoel	K. v. d.			
+E	1108-1109	Stoppelman	H.			
+E	1110-1111	Stuut	G.			
+E	1112-1113	Stuurwold	E.			
+E	1114-1117	Spa	P. v. d.			
+E	1118-1119	Tammes	A			
+E	1120-1122	Thiadens	Th.			
+E	1123-1126	Tuuk	J. v. d.			
+E	1127-1130	Veen	K. van der			

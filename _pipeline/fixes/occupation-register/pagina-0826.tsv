@@ -1,0 +1,240 @@
+# Page 0826 (printed p. 822), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0826.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	995	(F.	
+W	996	van)	
+W	1143	(Fr.	
+W	1144	v.)	
+W	1005	Dumorée (J.)	618,1955,810,1990
+W	1004	Feldbrugge (H. J.)	618,1990,906,2025
+!	columns	196-609,609-1006,1006-1403,1403-1815	-0.00247	1390
+X	202-217,675-684	page number, header, footer
+@	1
+H		Modisten, Coupeuses en Naaisters	Modisten, Coupeuses en Naaisters
+E	685-687	Reese	M.	Mej.		
+E	688-691	Renzema	J. R.	Wed.		
+E	692-694	Riedenberg	D. C.	Mej.		
+E	695-697	Ritzema	J.	Mej.		
+E	698-700	Ritzema	T.	Mej.		
+E	701-703	Roelfzema	A.	Mej.		
+E	704-706	Rozema	E.	Mej.		
+E	707-710	Ruiter	E. de	Mej.		
+E	711-713	Scherling	V.	Mej.		
+E	714-716	Schuitema	E.	Mej.		
+E	717-719	Siersema	E.	Mej.		
+E	720-722	Sikkens	J.	Mej.		
+E	723-725	Slopsema	A.	Mej.		
+E	726-729	Smit	M J.	Wed.		
+E	730-732	Spandauw	H.	Mej.		
+E	733-737	Stol	A. en J.	Gez.		
+E	738-741	Stuiver	G. B.	Mej.		
+E	742-744	Sweer	A.	Mej.		
+E	745-747	Takkenberg	C.	Mej.		
+E	748-749	Tillema		Gez.		
+E	750-752	Toesman	M.	Mej.		
+E	753-755	Tuinman	H.	Mej.		
+E	756-760	Tuuk	A. v. d.	Mej		
+E	761-763	Tijpens	M.	Mej.		
+E	764-766	Udes	G.	Mej.		
+E	767-771	Veen	T. v. d.	Mej		
+E	772-774	Veger	K.	Wed.		
+E	775-777	Verwer	J.	Mej.		
+E	778-780	Visser	G.	Mej.		
+E	781-783	Visser	R.	Mej.		
+E	784-786	Vos	G.	Mej.		
+E	787-789	Vos	J.	Mej.		
+E	790-793	Vries	A. de	Mej.		
+E	794-797	Vries	H. de	Mej.		
+E	798-801	Vries	J. de	Mej.		
+E	802-805	Vries	J. de	Wed.		
+E	806-809	Vries	M. de	Mej.		
+E	810-813	Vries	R. de	Mej.		
+E	814-816	Wagenborg	M.	Mej.		
+E	817-819	Warnders	J.	Mej.		
+E	820-821	Weinberg		Gez.		
+E	822-827	Werff	C. J. E. v. d.	Mej.		
+E	828-831	Werff	v. d.	Gez.		
+E	832-834	Werkema	G.	Mej.		
+E	835-838	Westen—Rademaker	A. A.	Mej.		
+E	839-841	Westerhuis	M	Mej.		
+E	842-844	Westerman	J.	Mej.		
+E	845-847	Westra	I.	Mej.		
+E	848-850	Wetsema	E.	Wed.		
+E	851-853	Wiersma	M.	Mej.		
+E	854-856	Witte	P.	Mej.		
+E	857-858	Woldring		Gez.		
+E	859-861	Wolf	J.	Mej.		
+E	862-865	Wolff	E de	Mej.		
+E	866-868	Wolring	H.	Mej.		
+E	869-871	Zetten—Tiel	v.	Maison		
+E	872-874	Zuidersma	J.	Wed.		
+E	875-877	Zijlvaart	C.	Mej.		
+H	878	Mosterdfabr	Mosterdfabrieken
+E	879-883	Bakker Dzn.	J. W.	Fa.		
+@	2
+H		Mosterdfabr	Mosterdfabrieken
+X	1007	J)
+E	884-887	Cadee & Zn	A.	Fa.		
+E	888-890	Lekkum	P. v.			
+E	891-892	Lemstra	J.			
+E	893-895	„de Marne”		N.V.	org	
+H	896-900	Muziekinstrumenten en Muziek. (Handelaren in)	Muziekinstrumenten en Muziek (Handelaren in)
+E	901-903	Alkema	E. W.			
+E	904-907	Bachmann	Joh. E.	Fa.		
+E	908-910	Beukema	W. K			
+E	911-914	Braamhorst	A. H.	Fa.		
+E	915-918	Brink & Co.	v. d.			
+E	919-921	Brinkman	J. E.			
+E	922-924	Bruins	Th.	Wed.		
+E	925-927	Clerq	C. le			
+E	928-930	Elzer	M. J.			
+E	931-934	Ewijck Jr.	Joh. v.			
+E	935-936	Groeneveld		Fa.		
+E	937-940	Guiaux	Chr. J. A.			
+E	941-942	Hermse	J.			
+E	943-944	Hofman	J.			
+E	945-946	Koek	B.			
+E	947-950	König	R. A.	Fa.		
+E	951-954	Kunst	E. D.	Fa.		
+E	955-957	Leeuwen	J. v.			
+E	958-959	Mulder	G.			
+E	960-963	Noord-Ned. Piano- en Orgelhandel			org	
+E	964-965	Ossen	P.			
+E	966-969	Rinket	H. J. J.			
+E	970-971	Rozema	P.			
+E	972-974	Spanjer	J.	Mej.		
+E	975-979	Steenhuis	H. P.	N.V. vh.		
+E	980-983	Veen	B. v. d.			
+E	984-985	Veltman	H.			
+E	986-988	Vink	H. P.			
+E	989-990	Weelinck	W.			
+E	991-993	Wolthers	W.	Fa.		
+E	994-996	Zandbergen—Helder	F. van			
+A	997	N.
+H	998-1001	Naaimachines en Rep. (In)	Naaimachines en Reparaties (In)
+E	1002-1003	Boomstra	A.			
+E	1005	Dumorée	J.			
+E	1004	Feldbrugge	H. J.			
+E	1011-1012	Havenga	H.			
+E	1013-1015	Kiestra	P.	Fa.		
+E	1016-1018	Luttmer	L. G.			
+E	1019-1023	Mei	D. J. v. d.			
+E	1024-1027	Pas	A. J. G.			
+E	1028-1029	Rozema	P.			
+E	1030-1033	Singer Manufacturing Co. (The)			org	
+E	1034-1035	Venema	A.			
+E	1036-1037	Vennix	Theod.			
+H	1038	Naaisters	Naaisters
+Z	1039-1040	(Zie Modisten).
+@	3
+H	1041	Notarissen	Notarissen
+E	1042-1044	Buisman	H. A.			
+E	1045-1049	Gouverne	F. R. M. Th.			
+E	1050-1053	Hellema	H. W.	Mr.		
+E	1054-1056	Hoetink	J. G.			
+E	1057-1058	Hummelen	T.			
+E	1059-1060	Lelsz	D.			
+E	1061-1066	Muller	C. C. C. Warmolts			
+E	1067-1069	Offerhaus Wz	J.			
+E	1070-1071	Sanders	H.			
+E	1072-1073	Verheijen	A.A.J.M.	Jhr.		
+E	1074-1079	Vloten	W. van Bommel van			
+A	1080	O.
+H	1081	Oesterhandel	Oesterhandel
+E	1082-1083	Datema	G.			
+H	1084	Oliefabrikanten	Oliefabrikanten
+E	1085-1087	Botje	M. D.			
+E	1088-1091	Deves	E. R.	Fa.		
+E	1092-1095	Dijken	van	Fa. Gebr.		
+E	1096-1100	Dijken & Co.	Jac. v.	Fa.		
+E	1101-1102	Geertsema	H.			
+E	1103-1104	Landt	E.			
+E	1105-1107	Noord Nederl. Oliefabr			org	
+E	1108-1112	Roelfsema's Oliefabr	P. R.	N.V.		
+E	1113-1115	Schrieven	J. & H.	Gebr.		
+E	1116-1117	Siebers	Joh.			
+E	1118-1123	Smit Jr.'s Oliefabr	A. N.	N.V.		
+E	1124-1125	Tijmstra	S.			
+H	1126	Opticiens	Opticiens
+E	1127-1128	Bebingh	W.			
+E	1129-1131	Becker	A. H.			
+E	1132-1133	Boekholt	H.			
+E	1134-1135	Feltman	R.			
+E	1136-1141	Folkeringa	J. en L.	N.V. v/h.		
+E	1142-1144	Halsema	Fr. v.			
+E	1145-1146	Holleman	J.			
+E	1147-1150	Hopma	J. M. H.			
+E	1151-1159	Houwink Hzn.	J.	Fa.		H. A. v. d. Munnik.
+E	1160-1161	Kollée	L.			
+E	1162-1163	Kijff	J.			
+E	1164-1165	Laméris	G.			
+E	1166-1168	Mössinger	J.	Fa.		
+E	1169-1170	Paul & Jukkema			org	
+E	1171-1173	Simmeren	H. H.			
+E	1174-1175	Sönnichsen	E.			
+E	1176-1177	Sportel	D.			
+E	1178-1180	Veenhoff	B. F.			
+E	1181-1185	Visser & Co.	Joh. B.			engros
+E	1186-1189	Vries	P. M. de			
+@	4
+H	1190-1192	Orgelfabrikanten en handelaren	Orgelfabrikanten en handelaren
+E	1193-1194	Beukema	W.			
+E	1195-1202	v. d. Brink en Timmer	J. M.	Fa.		
+E	1203-1205	Doornbos Jzn.	A.			
+E	1206-1207	Doornbos	K.			
+E	1208-1209	Groeneveld		Fa.		
+E	1210-1211	Hofman	J.			
+E	1212-1215	Kunst	E. D.	Fa.		
+E	1216-1217	Nauta	D			
+E	1218-1221	Nrd. Ned. Orgel & Pianohandel			org	
+E	1222-1223	Ossen	P.			
+E	1224-1227	Steenhuis	H. P.	N.V. vh.		
+E	1228-1230	Vink	H. P.			
+H	1231	Orgelhandelaren	Orgelhandelaren
+Z	1232-1233	(Zie Muziekhandelaren)
+A	1234	P.
+H	1235	Paardenhandelaren	Paardenhandelaren
+E	1236-1237	Bolt	D.			
+E	1238-1240	Bolt	H.			
+E	1241-1242	Homan	J.			
+E	1243-1245	Homan	K. C.			
+E	1246-1248	Jutting	A. J.			
+E	1249-1250	Jutting	W.			
+E	1251-1252	Meijer	Jan			
+E	1253-1255	Koning	T. H.			
+E	1256-1258	Kuiper	W. H.			
+E	1259-1260	Landman	J.			
+E	1261-1263	Schuiling	E. J.			
+E	1264-1266	Schuiling	H. J.			
+E	1267-1269	Schuiringa	J. J.			
+E	1270-1272	Vries	T. de			
+E	1273-1274	Wijma	J.			
+H	1275	Papierhandelaren	Papierhandelaren
+E	1276-1278	Aarts & Co.		Firma	org	
+E	1279-1280	„Augura,” Grooth			org	
+E	1281-1283	Becherer	G.	Fa.		
+E	1284-1285	Bosch	H.			
+E	1286-1288	Cloetingh	P. L.			
+E	1289-1293	Cohen & Co.	A. N.	Fa		
+E	1294-1297	Corvey	C. G. A.			
+E	1298-1299	Drent	J.			
+E	1300-1301	Goudsmit	M.			
+E	1302-1303	Heijkens	H.			
+E	1304-1307	Hove & Co.	T. ten			
+E	1308-1310	Jacobs	B.	Fa.		
+E	1311-1314	Jong	T. J. de			
+E	1315-1317	König	R. A.			
+E	1318-1321	Ozinga	B. F.	Fa.		
+E	1322-1324	Sikkema	A. J.			
+E	1325-1326	Stellingwerf	C.			
+E	1327-1328	Venema	Edzo			
+X	1006,1008,1009,1010	garbled words of the rows set by hand

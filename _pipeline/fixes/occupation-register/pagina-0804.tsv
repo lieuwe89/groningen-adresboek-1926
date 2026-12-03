@@ -1,0 +1,240 @@
+# Page 0804 (printed p. 1), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0804.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	763	(F.	
+W	764	J.)	
+W	908	Egb.)	
+W	960	(E.	
+W	961	R.)	
+W	1015	(F.)	
+W	1051	Schuil	
+W	1052	(H.)	
+W	1055	(W.)	
+W	1053	Sinning	1475,1046,1566,1073
+!	columns	257-669,669-1067,1067-1465,1465-1903	0.00221	1209
+X	580-589	page number, header, footer
+@	1
+X	590-591	LIJST VAN
+A	592	A.
+H	593	Aannemers	Aannemers
+E	594-595	Adema	H.			
+E	596-597	Advokaat	W.			
+E	598-599	Amerika	J.			
+E	600-602	Bakker	E. F.			
+E	603-605	Bakker	J. E.			
+E	606-607	Bakker	S.			
+E	608-610	Birza	H. A.			
+E	611-614	Bol & Zn	H. K.			
+E	615-617	Bolhuis	L. van			
+E	618-619	Booy	A.			
+E	620-621	Bos	H.			
+E	622-623	Bosma	E.			
+E	624-625	Brekhoff	D.			
+E	626-627	Bremer	Ch.			
+E	628-629	Brons	J.			
+E	630-633	Buser & Zn	J. H.			
+E	634-635	Buur	W.			
+E	636-638	Coöp. Bouwondern. (Gron.)			org	
+E	639-641	Dalen	J. v.			
+E	642-644	Dalmolen D.Th.zn.	J.			
+E	645-646	Datema	J.			
+E	647-649	Deel	A. van			
+E	650-652	Dellen	K. v.			
+E	653-656	Diddens Jr.	D. S.			
+E	657-658	Dieters	H.			
+E	659-661	Dingen	P. v.			
+E	662-663	Drenth	J.			
+E	664-666	Drewes	A. J.			
+E	667-670	Duinen Gzn.	J. van			
+E	671-674	Duinen H.Tzn.	R. van			
+E	675-676	Dunning	H.			
+E	677-678	Dussel	L.			
+E	679-681	Dijk	G. van			
+E	682-684	Dijk	U. van			
+E	685-687	Eerden	J. v.			
+E	688-689	Erenstein	L.			
+E	690-691	Evenhuis	K.			
+E	692-693	Fokkens	H.			
+E	694-695	Fokkens	M.			
+E	696-698	Fransen	G. J.			
+E	699-701	Geersinga en Postema			org	
+E	702-703	Glaudé	J.			
+E	704-708	Goot	A. J. v. d.			
+E	709-710	Groenewold	G.			
+E	711-712	Groenewold	Jac.			
+E	713-715	Haan	H. IJ.			
+E	716-719	Heide	G. van der			
+E	720-721	Hof	G.			
+E	722-724	Hof	R. A.			
+E	725-726	Hoft	D.			
+@	2
+H		Aannemers	Aannemers
+X	727	BEROEPE
+E	728-729	Holsteijn	H.			
+E	730-731	Huisman	H.			
+E	732-733	Huitzing	P.			
+E	734-736	Huizen	G. van			
+E	737-738	Huizenga	H			
+E	739-740	Ibelings	H.			
+E	741-743	Jansen Bzn.	B.			
+E	744-745	Jansen	B.			
+E	746-747	Jansen	J.			
+E	748-750	Jansen	L. R.			
+E	751-752	Jansen	R.			
+E	753-755	Jansen	R. J.			
+E	756-757	Janssen	H.			
+E	758-761	Jong	H. T. de			
+E	762-764	Kalt	F. J.			
+E	765-767	Kastje	K. H.			
+E	768-769	Klok	B.			
+E	770-772	Klos	H. W.			
+E	773-774	Kooi	J.			
+E	775-778	Koster & Zn	H.	fa.		
+E	779-780	Kremer	G.			
+E	781-784	Krüse	W. C. F.			
+E	785-788	Kruizinga Jr.	H. J.			
+E	789-791	Kuiper & Zonen	G.			
+E	792-793	Kuiper	J.			
+E	794-797	Laan	J. v. d.			
+E	798-800	Laffra & Zn	G.			
+E	801-802	Lambeek	H.			
+E	803-804	Laméris	H.			
+E	805-806	Laverman	R.			
+E	807-810	Lemstra	R. G. P.			
+E	811-813	Lentz	J. Ph.			
+E	814-817	Leij	J. v. d.			
+E	818-819	Luurs	S.			
+E	820-822	Meekeren	C. v.			
+E	823-825	Meekeren	H. v.			
+E	826-827	Meersma	H.			
+E	828-829	Modderman	J.			
+E	830-833	Molen	J. v. d.			
+E	834-837	Mulder	V. A. W.			
+E	838-841	Mulder	W. J. N.			
+E	842-844	Munniks	R. R.			
+E	845-847	Nap	Chr. F.			
+E	848-851	Nap	Joh. v. d.			
+E	852-854	Ningen	G. P.			
+E	855-856	Nijdam	E.			
+E	857-858	Oegema	J.			
+E	859-860	Oosterhof	T.			
+E	861-862	Oosterhoff	J.			
+E	863-864	Oostinga	H.			
+E	865-866	Pastoor	H.			
+E	867-868	Pehlig	M.			
+E	869-870	Pehlig	Th.			
+E	871-872	Pentenga		Gebr.		
+E	873-875	Postma	G. K.			
+@	3
+H		Aannemers	Aannemers
+X	876-877	EN, BEDRIJ
+E	878-879	Pot	H.			
+E	880-883	Pot	J. en P.			
+E	884-886	Raat	A. de			
+E	887-888	Rademaker	H.			
+E	889-890	Renkema	B.			
+E	891-892	Ridder	G.			
+E	893-894	Ronner	G.			
+E	895-896	Scheltens	J.			
+E	897-900	Siepe	H. J. ter			
+E	901-903	Sissing	P. V.			
+E	904-905	Smidt	E.			
+E	906-908	Smit	H. Egb.			
+E	909-910	Steenhuis	D.			
+E	911-912	Stienstra	S.			
+E	913-914	Swarts	J.			
+E	915-916	Taai	S.			
+E	917-918	Tekelenburg	R.			
+E	919-920	Thörbrugge	L.			
+E	921-922	Timmer	J.			
+E	923-924	Timmer	W.			
+E	925-926	Tonkens	H.			
+E	927-928	Tuininga	J.			
+E	929-931	Tulp	F. K.			
+E	932-933	Tijms	W.			
+E	934-935	Venema	W.			
+E	936-937	Versteegh	G.			
+E	938-940	Voorma	G. H.			
+E	941-944	Vries	F. H. de			
+E	945-947	Vries	St. de			
+E	948-949	Walstra	H.			
+E	950-951	Wanders	J.			
+E	952-953	Westerhoff	G.			
+E	954-957	Witt	B. G. de			
+E	958-961	Wolfgram Jr.	E. R.			
+E	962-966	Woude	M. M. v. d.			
+E	967-971	Zee Szn.	L. van der			
+E	972-973	Zeeff	R.			
+E	974-977	Zuilen	W. A. van			
+H	978	Aansprekers	Aansprekers
+E	979-980	Afman	Joh.			
+E	981-982	Albers	P.			
+E	983-984	Bakker	B.			
+E	985-988	Berg	J. v. d.			
+E	989-991	Buttinger Lzn.	Ph.			
+E	992-994	Dagelet	A. H.			
+E	995-996	Drenth	J.			
+E	997-998	Dutijn	F.			
+E	999-1001	Eerhard	J. H.			
+E	1002-1003	Faber	J.			
+E	1004-1007	Groot	J. L. de			
+E	1008-1009	Heiklaar	K.			
+E	1010-1011	Hoogman	R.			
+@	4
+H		Aansprekers	Aansprekers
+X	1012-1013	JVEN, ENZ.
+E	1014-1015	Jager	F.			
+E	1016-1019	Jansens	A. L. M.			
+E	1020-1021	Kloek	A.			
+E	1022-1023	Kloostra	J.			
+E	1024-1025	Kraijer	H.			
+E	1026-1029	Meggelen	W. H. v.			
+E	1030-1031	Mook	B.			
+E	1032-1033	Niehuis	J:			
+E	1034-1036	Nieuwenhuis	A. J.			
+E	1037-1038	Nust	A.			
+E	1039-1041	Pieper	A. H.			
+E	1042-1044	Pol	G. F.			
+E	1045-1047	Poppema	G. V.			
+E	1048-1050	Porrenga	H. M.			
+E	1051-1052	Schuil	H.			
+E	1053	Sinning	J.			
+E	1054-1055	Tiel	W.			
+E	1056-1059	Tuin	D. van der			
+E	1060-1062	Vries	H. de			
+E	1063-1064	Westra	S.			
+E	1065-1066	Wildeboer	N.			
+E	1067-1068	Wilken	M.			
+E	1069-1070	Winterboer	J.			
+E	1071-1072	Witlox	P.			
+E	1073-1074	Wolters	P.			
+E	1075-1076	Wijbenga	C.			
+E	1077-1078	Zaagman	A.			
+H	1079-1081	Aardappelen (Exporteurs in)	Aardappelen (Exporteurs in)
+E	1082-1086	Berg Jr.	A. v. d.			
+E	1087-1089	Biessum	H. v.			
+E	1090-1091	Elerie	H.			
+E	1092-1093	Harkema	E.			
+E	1094-1098	Smit	K.	N.V. v/h Fa.		
+E	1099-1100	Schubart	C.			
+E	1101-1103	Tuntler's Handelmij		N.V.	org	
+E	1104-1111	Uffen en v. d. Berg		N.V. Handelsmij. v.	org	
+H	1112-1115	Aardappelen engros. (Kooplieden in)	Aardappelen engros (Kooplieden in)
+E	1116-1118	Adema & Post		Fa.	org	
+E	1119-1123	Berg Jr.	A. v. d.			
+E	1124-1128	Blom en Kasemier		Fa.	org	
+E	1129-1131	Dellen	J. van			
+E	1132-1134	Gerbers	S.	Fa.		
+E	1135-1136	Hoekstra	G.			
+E	1137-1140	Huitsingh Siccama	H. H.			
+E	1141-1143	Klunder	J. H.			
+E	1144-1145	Postma	A.			

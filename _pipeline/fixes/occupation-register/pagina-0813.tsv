@@ -1,0 +1,229 @@
+# Page 0813 (printed p. 809), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0813.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	807	(L.	
+W	808	H. v.)	
+W	1056	(Fa.	
+W	1123	(F.	
+W	1124	J.)	
+W	1128	(E.)	
+W	1193	Schortinghuis	
+W	1195	H.)	
+!	columns	91-502,502-897,897-1290,1290-1698	0.01968	1347
+X	1-14,465-472	page number, header, footer
+@	1
+H		Confectie en gros	Confectie en gros
+E	639-641	Polak	M.	Fa.		
+E	642-645	Polak	J. N.	Fa.		
+E	646-647	Prummel	G.			
+E	648-654	Rodenberg	Th. J.			Fa. Greitemann & Rodenberg
+E	655-656	Straatman	Joh.			
+E	657-659	Terpstra	J. H.			
+H	660-662	Copiëer- en Vertaalinrichting	Copiëer- en Vertaalinrichting
+E	663-665	„Quick” Willem de Vries			org	
+H	666	Confiseurs	Confiseurs
+Z	667-670	(Zie Koek- en Banketbakkers)
+H	671-672	Corsetten. (In)	Corsetten (In)
+E	673-676	Corset Royal			org	N. Cohen
+E	677-680	Coppers	G. W.	Fa.		
+E	681-684	Eelen	N. W. v.			
+E	685-687	Korsten	Th.	Wed.		
+E	688-690	Rottinghuis en Co.			org	
+E	691-693	Timmer	L. B.			
+E	694-695	Vogt & Co.			org	
+E	696-697	Walker	B.			
+H	698	Costumiers	Costumiers
+E	699-702	Boomsma	F. A.	Fa.		
+E	703-706	Maagdenburg	D. H. v.			
+E	707-711	Mulder	F.			Fa. B. Culp
+H	712	Costuumscholen	Costuumscholen
+E	713-715	Alssema	A.	Mej.		
+E	716-718	Becker	T.			Maison
+E	719-721	Beekman	N.	Mej.		
+E	722-725	Drielst	A. v.	Mej.		
+E	726-727	Holst—Heukers		Mej.		
+E	728-730	Klein	A.	Mej.		
+E	731-735	Koerts	G. A. A.	Mej.		
+E	736-738	Koopmans-Mensinga	M.			
+E	739-741	Kremer	F.	Mej.		
+E	742-745	Lambeck	J. P.	Mej.		
+E	746-748	Meijer	A.	Mej.		
+E	749-752	Numan	P. J.	Mej.		
+E	753-755	Rengers—Speelman	L.	Mej.		
+E	756-759	Veend	G. v.	Mej.		
+E	760-762	Versol	H.	Mej.		
+E	763-765	Ypes	M.	Mej.		
+H	766	Coupeuses	Coupeuses
+Z	767	(zie modisten)
+A	768	D.
+H	769-770	Dameshoeden. (In)	Dameshoeden (In)
+E	771-773	Auping	D.	Fa.		
+E	774-779	Behrens	H.	Handelsvenn. v/h.		en gros.
+E	780-783	Bodewes	C. en N.			
+E	784-786	Bosman	T.	Mej.		
+@	2
+H		Dameshoeden. (In)	Dameshoeden (In)
+E	787-789	Bouman—Jongsma	A.			
+E	790-792	Bruins	J. H.			
+E	793-794	Cohen	E.			
+E	795-797	Dames Mode-Industrie		N.V.	org	
+E	798-800	Dechesne	B.	Firma		
+E	801-805	Diderich—Hartzema	W. J.	Mej.		
+E	806-808	Dijk—Olieslagers	L. H. v.			
+E	809-812	Eelen	N. W. v.			
+E	813-817	Feldbrugge	J. B. T.			engros.
+E	818-821	Folgering	H.			en gros.
+E	822-824	Garmann	M. W.			
+E	825-827	Gebr. Gerzon's Modemag			org	
+E	828-831	Glansbeek	M. D. v.			
+E	832-833	Groenewold	H.			
+E	834-835	Groenewold—Kooi	F.			
+E	836-838	Heinen	A.	Wed.		
+E	839-841	Jong	D. de			
+E	842-844	Kleve	T.	Fa.		
+E	845-846	Knorringa	Ph.			
+E	847-849	Kool	H. C.			
+E	850-852	Kuipers	A.	Mej.		
+E	853-854	Lautenbach-Tonkes	G.			
+E	855-856	Lever—Koopmans	G.			
+E	857-858	Maison Vos			org	
+E	859-860	Maison Petite			org	
+E	861-865	Meuge	H. en M.	Gez.		
+E	866-867	Nivard	G.			
+E	868-869	Noorman—Bouman		Mej.		
+E	870-874	Plaat	H. en M.	Fa.		
+E	875-877	Pool	A.	Fa.		
+E	878-880	Procée—Willems		Maison		
+E	881-885	Reis—Wolffers	S. v. d.	Mevr.		
+E	886-888	Roorda	J.	Mej.		
+E	889-890	Sibris	Alida			
+E	891-893	Smith	E. & T.			
+E	894-897	Stinnissen—Oothoud	B.	Mej.		
+E	898-901	Suidman	J. B.	Mej.		
+E	902-903	Swarte		Maison		
+E	904-906	Tammes	G.	Mej.		
+E	907-908	Thoonsen	A.			
+E	909-913	Veen	J. v. d.	Mej.		
+E	914-919	Veen en Koopmans	v. d.	Fa.	org	
+E	920-922	Veend	J. van			
+E	923-925	Vos	M.	Mej.		
+E	926-930	Sicars	J. T.			de Vlijt
+E	931-935	Wetering—Kamerlingh	T. C.	Firma		
+H	936-939	Dameskleeding en stoffen. (In)	Dameskleeding en stoffen (In)
+E	940-942	Bakker	P. S.			
+E	943-945	Bartels		Fa. Gebr.		
+@	3
+H		Dameskleeding en stoffen. (In)	Dameskleeding en stoffen (In)
+E	946-952	Brenninkmeijer	C. en A.	Firma		„de Adelaar"
+E	953-955	Brink	ten	Fa.		
+E	956-958	Bruins	J. H.			
+E	959	Buisman—Stienstra			org	
+E	960-961	Cohen	Z.			
+E	962-963	Duitsch Modehuis			org	
+E	964-967	Eelen	N. W. v.			
+E	968-969	Ferwerda	S.			
+E	970-972	Gebr. Gerzon's Modemag			org	
+E	973-976	Graaf	J. de			engros
+E	977-978	Groninger Mantelfabr			org	
+E	979-981	Hömmen				& Co.
+E	982-985	Ike	J. H.			& Zn.
+E	986-988	Ikebé		N.V.	org	engros
+E	989-990	Janssen		Gebr.		
+E	991-993	Kock	G. J.			
+E	994-995	Kooima	H.			
+E	996-999	Maison Chic	H. Levitus			
+E	1000-1001	Oostenrijk	Jan			
+E	1002-1003	Rottinghuis & Co.			org	
+E	1004-1008	Siemelink	J. T. H.			(grooth.)
+E	1009-1010	Swarte				Maison
+E	1011-1013	Ville de Paris			org	
+E	1014-1017	Vopel	L. W.	Fa.		
+E	1018-1022	Wester en de Groot		Fa.	org	
+E	1023-1025	Zwartsenberg		fa. Gebr.		
+E	1026-1027	Zijlstra & Koiter			org	
+H	1028-1031	Darm en Afvalhandelaren	Darm en Afvalhandelaren
+E	1032-1034	Geuns	van	Gebr.		
+E	1035-1038	Hessen & Zn	S. van			
+H	1039	Dekkleedenverhuurders	Dekkleedenverhuurders
+E	1040-1042	Baas & Zn	J.			
+E	1043-1044	Kuiper	J.			
+E	1045-1046	Kwint	J.			
+E	1047-1049	Kwint	A.	Fa.		
+E	1050-1052	Kwint Azn.	M.			
+E	1053-1054	Scholte	A.			
+E	1055-1057	Waterborg		Fa. Gebr.		
+E	1058-1059	Waterborg	Koos			
+E	1060-1062	Waterborg	J. H.			
+E	1063-1065	Wessels	K. J.			
+E	1066,1067,1068	Wieringa	G.	Firma		
+H	1069	Dienstverrichting	Dienstverrichting
+E	1070	Blauwe			org	
+E	1071-1072	Eerste Groninger			org	
+E	1073	Geheelonthouders			org	
+E	1074-1075	Groninger (Algem.)			org	
+E	1076-1077	Groninger (Nieuwe)			org	
+E	1078-1080	Groninger (Nieuwe Alg.)			org	
+E	1081	Witte			org	
+@	4
+X	1235	B:
+H	1082	Distillateurs	Distillateurs
+E	1083-1085	Doornbos	A.	Fa.		
+E	1086-1087	„Nijverheid” (De)			org	
+E	1088-1092	Veen	J. H. v. d.			
+H	1093-1097	Drogerijen en Chemicaliën. (In)	Drogerijen en Chemicaliën (In)
+E	1098-1100	Ates Jr.	H.			
+E	1101-1103	Bensik	C. C.			
+E	1104-1106	Beckeringh	J. J.			
+E	1107-1110	Boer	H. P. de			
+E	1111-1113	Boer	R. de			
+E	1114-1117	Bossinade en Zn	K.			
+E	1118-1121	Bouman Tzn.	K.	Fa.		
+E	1122-1124	Driesens	F. J.			
+E	1125-1126	Dwarshuis	J.			
+E	1127-1128	Ebels	E.			
+E	1129-1132	Eekhof	J. K. F.			
+E	1133-1135	Egberts	J. K.			
+E	1136-1137	Eimers	C.			
+E	1138-1139	Feenstra	A.			
+E	1140-1141	Feenstra	K.			
+E	1142-1143	Frank & Co.			org	
+E	1144-1145	Goossen	H.			
+E	1146-1148	Grijpma & de Hosson			org	
+E	1149-1151	Haan	Tiddo	Fa.		
+E	1152-1153	Homan	J.			
+E	1154-1156	Imelman	J. D.			
+E	1157-1159	Jansen	J. H.			
+E	1160-1162	Kappelhof	P. V.			
+E	1163-1164	Korfage	J.			
+E	1165-1166	Musch	J.			
+E	1167-1176	N.V. Gron. Lakfabriek Verfw. en Chemic. v/h. van 't Oever & Bos			org	
+E	1177-1183	N.V. Gron. Verffabriek v.h. E. H. Cordes			org	
+E	1184-1186	Noorman	M. P.			
+E	1187-1190	Ottenhof en Bruins		Fa.	org	
+E	1191-1192	Oudman	R.			
+E	1193-1195	Schortinghuis	A. H.			
+E	1196-1199	Singer	E. A.	Mej.		
+E	1200-1201	Singer	J.			
+E	1202-1203	Stagge	J.			
+E	1204-1205	Torringa	R.			
+E	1206-1207	Uchtman	G.			
+E	1208-1209	Veenstra	J.			
+E	1210-1213	Velde	A. v. d.			
+E	1214-1216	Viersen & Co.		Firma	org	
+E	1217-1218	Viersen		Gez.		
+E	1219-1220	Vos	H.			
+E	1221-1223	Walrecht	A. J.			
+E	1224,1225	Wieringa	J.			
+E	1226-1228	Witt	S. de			
+E	1229-1234	Zee en Zn	G. v. d.			
+H	1236-1237	Effecten. (In)	Effecten (In)
+E	1238-1242	Adm. kant. voor Gem. fondsen			org	

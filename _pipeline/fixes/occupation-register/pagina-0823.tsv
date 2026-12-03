@@ -1,0 +1,228 @@
+# Page 0823 (printed p. 819), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0823.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	989	Dijkema (P.)	
+W	701	Immenga	
+W	702	(E.)	
+W	805	Gramsma	
+W	806	(C.)	
+W	860	(Fa.	
+W	861	I.	
+W	862	v.)	
+W	808	Kappenburg	109,2369,290,2396
+W	990	Eyle	904,1023,970,1041
+!	columns	87-499,499-892,892-1285,1285-1693	-0.00278	1354
+X	1-14,651-658	page number, header, footer
+@	1
+H		Leder (Handelaren in)	Leder (Handelaren in)
+X	807	G
+E	659-662	Nuiver	J. Ph.	Fa.		
+E	663-664	Oostra	Herm.			
+E	665-666	Oudman	J.			
+E	667-670	Plaat	H. S.	Firma		
+E	671-674	Steenkamp & Zn	J.	Fa.		
+E	675-676	Stel	J.			
+E	677-678	Telkamp	S.			
+E	679-680	Troste	C.			
+E	681-683	Vogtländer	G. P.			
+E	684-686	Wolthuis	B.	Wed.		
+H	687	Leesbibliotheken	Leesbibliotheken
+E	688-691	Bibl. der Rijks Univ			org	
+E	692-693	Bouman	R.			
+E	694-696	Cloetingh	P. L.			
+E	697-698	Feenstra	J.			
+E	699-700	Frijdal	A.			
+E	701-702	Immenga	E.			
+E	703-706	Lentz	F. R.	Firma		
+E	707-712	Mij. tot Nut v. 't Algem			org	
+E	713-715	Neck	M. v.			
+E	716-718	Nieff	J. v.			
+E	719-721	Oosterhuis	E. J.			
+E	722-726	Openbare leeszaal en Boekerij, Vischmarkt			org	
+E	727-728	Patersbiblioth. Hoogstr			org	
+E	729-730	Peper	J.			
+E	731-732	Postma	A.			
+E	733-734	R.K. Leesvereeniging			org	
+E	735-737	Heuvel	A.	Wed.		
+E	738-740	Spanjer	J.	Mej.		
+E	741-742	Sprietsma		Gebr.		
+E	743-744	Valk	H.			
+E	745-749	Volksbibliotheek, R.K. Vereen geb. Moesstr			org	
+E	750-751	Voorhans	Joh.			
+E	752-754	Walrecht	H. K.			
+E	755-756	Walrecht	J.			
+H	757	Likeurstokers	Likeurstokers
+Z	758-762	(Zie In Gedistilleerd en Likeuren.)
+H	763-770	Limonade en Mineraalwater. (Fabrikanten en Handelaren in)	Limonade en Mineraalwater (Fabrikanten en Handelaren in)
+E	771-772	Alma	Th.			
+E	773-774	Arends	J.			
+E	775-777	Assen	J. van			
+E	778-781	Bakker & Zn	C. M.			
+E	782-784	Boelema	B. L.			
+E	785-786	Boelmans	H.			
+E	787-790	Boon	R. P.			Haren
+E	791-797	Boss	J. H.			Fa. T. P. Vos
+E	798-799	Brandsema	K.			
+E	800-802	Busscher	H.	Firma		
+E	803-804	Dijkema	S.			
+E	805-806	Gramsma	C.			
+E	808-810	Kappenburg	J. C.			
+E	811-812	Olberts	H.			
+@	2
+H		Limonade en Mineraalwater. (Fabrikanten en Handelaren in)	Limonade en Mineraalwater (Fabrikanten en Handelaren in)
+E	813-816	Polak Gzn.	C.	N.V.		
+E	817-819	Rijpstra	S. P.			
+E	820-821	Sanders	P.			
+E	822-823	Udema	B.			
+E	824-825	Vos	R.			
+E	826-827	Woldring	P.			
+E	828-830	Wubbolt	W. J.			
+H	831	Lingeriefabrikanten	Lingeriefabrikanten
+E	832-838	Rodenberg	Th. J.			Fa. Greitemann & Rodenberg
+E	839-842	Hasselt	J. E. van			
+E	843-844	Sips & Molenaar			org	
+H	845-850	Lompen en Oude Metalen. (In)	Lompen en Oude Metalen (In)
+E	851-853	Beer	M. de			
+E	854-856	Dam	A. v.			
+E	857-862	Dam en Zonen	I. v.	Fa.		
+E	863-865	Jacobs	R. B.			
+E	866-868	Jacobs	S.	Fa.		
+E	869-871	Jong	Simon de			
+E	872-874	Rosenboom	L. M.			
+E	875-878	Simmeren	E. M.	Fa.		
+E	879-884	Wijk & Zonen	J. v. d.	Wed.		
+E	885-887	Wijnberg & Co.	Jozef			
+H	888-891	Loodgieters en Zinkwerkers	Loodgieters en Zinkwerkers
+Z	892-895	(Zie Gas- en Waterl.)
+H	896	Lunchrooms	Lunchrooms
+E	897-898	Beenen	J.			
+E	899-900	Branbergen	F.			
+E	901-903	Brongers	J. D.			
+E	904-906	Kerstholt	H. J.			
+E	907-911	Laan	H. D. v. d.			
+E	912-914	Mulder	J.	Mej.		
+E	915-916	Sievers		Gez.		
+E	917-918	Zwart	F.			
+H	919	Lijkkistenfabrikanten	Lijkkistenfabrikanten
+E	920-923	Dalmolen	D. Th.	Fa.		
+E	924-926	Dijk	K. van			
+E	927-928	Hulzebus	H.			
+H	929	Lijnkoekfabrikanten	Lijnkoekfabrikanten
+E	930-931	Noord-Ned. Oliefabriek			org	
+E	932-936	Roelfsema's Oliefabriek	P. R.	N.V.		
+E	937-942	Smit Oliefabriek	A. N.	N.V.		
+@	3
+A	943	M.
+H	944-948	Machinefabrikanten Handelaren in Machine-onderdeelen	Machinefabrikanten Handelaren in Machine-onderdeelen
+E	949-951	Alberts Azn.	W.			
+E	952-954	Alberts & Zonen	R.			
+E	955-958	Boeke & Huidekoper			org	Kon. Handelsmpij.
+E	959-961	Boekholt	A. D.			
+E	962-964	Boekholt	H. J.			
+E	965-966	Boerema	A.			
+E	967-968	Boerema	E.			
+E	969-971	Bolte en Gorter			org	
+E	972-974	Bot	M. R.			
+E	975-978	Botje, Ensing & Co.		Fa.	org	
+E	979-980	Bouwman	J.			
+E	981-985	Comm. Venn. v/h. D. Drenth			org	
+E	986-988	Dam	J. van			
+E	989	Dijkema	P.			
+E	990-993	Eyle & Ruygers		Fa v.	org	
+E	994-1002	„Gema" (Dir. A. N. Huis-man en G. Spakman)			org	
+E	1003-1004	Hoeksema	Jan			
+E	1005-1007	Kamp & Speelman		Fa.	org	
+E	1008-1012	Kremer & Zn	J. J.	fa.		
+E	1013-1016	Fa. M. Kuipers & Co.				
+E	1017-1019	Kuitert	R.	Fa.		
+E	1020-1024	La Gro Wzn.	P. J.			
+E	1025-1026	Luiken	J.			
+E	1027-1029	Naaijer	H. J.			
+E	1030-1032	Nienhuis Jzn.	D.			
+E	1033-1034	Lanfers	A.			
+E	1035	Pot & Ter Borg		N.V. v.h.	org	
+E	1036-1039	Schneider	A. J.	Fa.		
+E	1040-1041	Sluys	S.			
+E	1042-1043	Stalman	B.			
+E	1044-1046	Stokvis & Zonen			org	Handelmij.
+E	1047-1048	Tamling	A.			
+E	1049-1050	Veldman	A.			
+E	1051-1053	Wartum	D. v.			
+E	1054-1056	Wieringa en Naaijer			org	
+E	1057-1058	Wigboldus	S.			
+E	1059-1061	Woerlee	P. C.			
+E	1062-1064	Wijk (Van) & Boerma			org	
+E	1065-1068	Zwartenkort & v. d. Woude			org	
+H	1069	Mach.-Letterzetterij	Machinale-Letterzetterij
+E	1070-1071	Broekhuizen	P.			
+H	1072-1074	Makelaars. (Vaste Goederen.)	Makelaars (Vaste Goederen)
+E	1075-1076	Bemiddelings kantoor			org	
+E	1077-1080	Becherer	A. A. B.			
+E	1081-1083	Boer	R. de			
+E	1084-1085	Ebens' Woningbureau			org	
+E	1086-1088	Hijszeler	F. R.			
+E	1089-1091	Imelman Jzn.	J.			
+E	1092-1093	Jonkhoff	P.			
+@	4
+H		Makelaars. (Vaste Goederen.)	Makelaars (Vaste Goederen)
+E	1094-1098	Laan Jr.	G. v. d.			
+E	1099-1101	Lameris Jr.	H.			
+E	1102-1104	Laning	K. H.			
+E	1105-1108	Lagro en Zoon	J. L.	Fa.		
+E	1109-1111	Poelman	H. H.			
+E	1112-1114	Vries	T. de			
+E	1115-1117	Zeeven	J. H.			
+H	1118-1120	Makelaar (Roerende Goederen)	Makelaar (Roerende Goederen)
+E	1121-1122	Boomstra	L.			
+E	1123-1125	Douwes	G. J.			
+E	1126-1128	Gelder	Joz. van			
+E	1129-1131	Noorman	P. J.			
+E	1132-1134	Zuiden	Mart. van			
+H	1135-1138	Manden- en Rietenstoelmakers	Manden- en Rietenstoelmakers
+E	1139-1141	Boer	Jac. de			
+E	1142-1143	Evers	G.			
+E	1144-1146	Franke	K. A.			
+E	1147-1148	Groen	Jb.			
+E	1149-1152	Groenhoff	G. D.	Fa.		
+E	1153-1161	Klamer	J.			Fa. F. F. H. v. d. Kolk.
+E	1162-1166	Kolk	H. J. van der			
+E	1167-1170	Nanninga	H. C.	Fa.		
+H	1171-1176	Manufacturen, Stoffen en Gem. goederen. (In)	Manufacturen, Stoffen en Gemengde goederen (In)
+E	1177-1180	Abeln	B. G. L.			
+E	1181-1182	Abeln		Gebr.		
+E	1183-1186	Albering	G. C.	Wed.		
+E	1187-1189	Algera	A.	Mej.		
+E	1190-1191	Andringa	H.			
+E	1192-1195	Berg	J. v. d.			
+E	1196-1202	Berge	J. F. ten	Fa.		(en gros)
+E	1203-1207	Berge	J. en E. ten			
+E	1208-1209	Bodewes	J.			
+E	1210-1212	Bodewes	J. G.			
+E	1213-1215	Boekhout & Co.		Fa.	org	
+E	1216-1218	Boekhout	E. G.			
+E	1219-1223	Boelens	A. en A.	Gebr.		
+E	1224-1225	Boelens	J.			
+E	1226-1228	Boer	A. de			
+E	1229-1230	Boerema	J.			
+E	1231-1233	Bos	J. G.			
+E	1234-1235	Bos	K.			
+E	1236-1238	Braun	V. A.			
+E	1239-1240	Brinker	Jac.			
+E	1241-1242	Brinker	Joh.			
+E	1243-1245	Brokken	A. J.			
+E	1246-1249	Bruns	J. W.	Fa.		
+E	1250-1251	Bugel	P.			
+E	1252-1253	Buisman & Stienstra			org	
+E	1254-1256	Cohen	A. E.			
+E	1257-1258	Cohen	E.			
+E	1259-1264	Croon & Zn	H.	fa.		(en gros)
+E	1265-1267	Dam	L. van			

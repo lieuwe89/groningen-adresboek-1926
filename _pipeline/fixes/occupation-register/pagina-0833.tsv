@@ -1,0 +1,256 @@
+# Page 0833 (printed p. 829), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0833.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	1047	(T. v.	
+W	1048	d.)	
+W	651	(I.)	
+W	770	Randel (E.)	506,535,682,569
+W	771	Reinkingh (H.)	507,569,730,603
+!	columns	90-505,505-902,902-1300,1300-1713	0.01108	1369
+X	1-14,593-600	page number, header, footer
+@	1
+H	601	Vatengroothandelaren	Vatengroothandelaren
+E	602-604	Bos Jzn.	G.			
+E	605-606	Harkema	E.			
+E	607-608	Wagenborg	A.			
+E	609-610	Wagenborg	P.			
+H	611	Veehandelaren	Veehandelaren
+E	612-614	Adelsbergen	L. van			
+E	615-616	Adelsbergen	Ph.			
+E	617-619	Bamberger Jzn.	A.			
+E	620-621	Baruch	I.			
+E	622-623	Benthem	H.			
+E	624-626	Benthem	H. H.			
+E	627-628	Blok	Ph.			
+E	629-630	Brouwer		Gebr.		
+E	631-632	Buikema	E.			
+E	633-634	Cohen	H.			
+E	635-637	Cohen	L. B.			
+E	638-640	Dam	L. van			
+E	641-643	Dam	Ph. van			
+E	644-646	Datema	H. J.			
+E	647-649	Datema	A. J.			
+E	650-651	Gans	I.			
+E	652-654	Gelder	Jac. van			
+E	655-658	Gelder	L. R. van			
+E	659-661	Gelder	S. van			
+E	662-664	Gelder	D. v.			
+E	665-667	Gelder	S. v.			
+E	668-669	Goldsmid	A.			
+E	670-671	Goslinski	I.			
+E	672-674	Goslinski	M. H.			
+E	675-676	Goslinski	S.			
+E	677-678	Goslinski	S.			
+E	679-680	Gosschalk	B.			
+E	681-682	Gosschalk	J.			
+E	683-685	Goudberg Jr.	J.			
+E	686-689	Hak	D. v. d.			
+E	690-693	Hak	L. v. d.			
+E	694-697	Hal	A. van der			
+E	698-699	Harssema	A.			
+E	700-702	Hasselt	H. van			
+E	703-705	Hasselt	S. van			
+E	706-707	Homan	L.			
+E	708-709	Huizinga	J.			
+E	710-711	Joosten	H.			
+E	712-714	Knorringa	S. M.			
+E	715-717	Kijlstra	P. W.			
+E	718-721	Laan	B. van der			
+E	722-725	Land	G. v. d.			
+E	726-728	Leeuw	M. de			
+E	729-731	Leeuw	S. de			
+E	732-734	Leeuw	J. de			
+E	735-737	Makken	H. J.			
+E	738-739	Makken	K.			
+E	740-742	Marcus	E. A.			
+E	743-744	Marcus	H.			
+E	745-746	Marcus	H.			
+E	747-748	Marcus	J.			
+E	749-750	Marcus	M.			
+E	751-752	Meijer	L.			
+E	753-754	Meijwes	A.			
+@	2
+H		Veehandelaren	Veehandelaren
+E	755-757	Meijwes	C. J.			
+E	758-759	Nienhuis	J.			
+E	760-761	Nieweg	A.			
+E	762-763	Nieweg	B.			
+E	764-765	Nieweg	M.			
+E	766-767	Oosterbeek	H.			
+E	768-769	Pinto	N.			
+E	770	Randel	E.			
+E	771	Reinkingh	H.			
+E	773-775	Rhoer	M. v. d.			
+E	776-777	Rollema	H.			
+E	778-779	Rosenbaum	J.			
+E	780-781	Schott	A.			
+E	782-784	Schuiling	E. J.			
+E	785-786	Sinasappel	R.			
+E	787-788	Smith	H.			
+E	789-792	Steen	K. v. d.			
+E	793-794	Timmer	J.			
+E	795-796	Tromp	M.			
+E	797-798	Verhoog	A.			
+E	799-800	Vrieling	E.			
+E	801-802	Wierema	J.			
+E	803-805	Zanten	B. van			
+E	806-807	Zevenberg	M.			
+E	808-809	Zuidema	J.			
+H	810	Veehouders	Veehouders
+E	811-812	Averes	G.			
+E	813-815	Bakker	J. P.			
+E	816-817	Bakker	L.			
+E	818-819	Benthem	H.			
+E	820-822	Benthem	H. H.			
+E	823-824	Berends	G.			
+E	825-827	Bergen	J. v.			
+E	828-829	Berghuis	L.			
+E	830-831	Bierling	B.			
+E	832-833	Bierling	H.			
+E	834-835	Bierling	H.			
+E	836	Bierling	W.			
+E	837-840	Boer	A. de	Wed.		
+E	841-843	Boer	H. de			
+E	844-846	Boer	J. de			
+E	847-848	Bolhuis	J.			
+E	849-850	Bolhuis	P.			
+E	851-853	Bolhuis	J. v.			
+E	854-855	Bouman	S.			
+E	856-857	Buist	K.			
+E	858-859	Buirme	A.			
+E	860-861	Buirma	J.			
+E	862-863	Buringa	W.			
+E	864-866	Cate	H. ten			
+E	867-869	Dijken	J. v.			
+E	870-872	Dijken	J. v.			
+E	873-875	Edens	E.	Wed.		
+E	876-877	Edens	G.			
+E	878-879	Eitens	J.			
+E	880-881	Ellens	H.			
+E	882-883	Evers	J.			
+E	884-886	Evenhuis	J. E.			
+E	887-888	Faber	K.			
+E	889-890	Goldhoorn	W.			
+E	891-892	Groenendal	R.			
+@	3
+H		Veehouders	Veehouders
+E	893-894	Groeneveld	J.			
+E	895-897	Groot	A. de			
+E	898-899	Hamming	H.			
+E	900-901	Hamming	W.			
+E	902-903	Havinga	E.			
+E	904-905	Havinga	K.			
+E	906-907	Havinga	T.			
+E	908-909	Heukers	H.			
+E	910-911	Hoeksema	E.			
+E	912-913	Hoeksema	M.			
+E	914-916	Hoekzema	H.	Wed.		
+E	917-918	Hoiting	W.			
+E	919-920	Horn	E.			
+E	921-922	Horst	H.			
+E	923-924	Jansen	A.			
+E	925-926	Kamps	G.			
+E	927-928	Kamps	H.			
+E	929-930	Kamps	J.			
+E	931-932	Kamps	L.			
+E	933-934	Kapma	J.			
+E	935-937	Keizer	H. W.			
+E	938-939	Kleibeda	J.			
+E	940-942	Kleiberda	G.	Wed.		
+E	943-944	Klooster	H.			
+E	945-946	Klooster	M.			
+E	947-948	Korringa	H.			
+E	949-950	Kwant	J.			
+E	951-952	Lameris	J.			
+E	953-954	Lanting	S			
+E	955-958	Lei	J. v. d.			
+E	959-960	Leutscher	I.			
+E	961-962	Leverman	J.			
+E	963-964	Makken	W.			
+E	965-966	Meidenga		Gebr.		
+E	967-968	Mennes	D.			
+E	969-970	Mennes	H.			
+E	971-972	Mennes	N.			
+E	973-974	Mennes	W.			
+E	975-976	Mensinga	F.			
+E	977-978	Mensinga	H.			
+E	979-980	Mensinga	J.			
+E	981-982	Mensinga	J.			
+E	983-985	Mensinga	J. H.			
+E	986-987	Mensinga	L.			
+E	988-989	Mulder	B.			
+E	990-991	Mulder	H.			
+E	992-993	Nienhuis	J.			
+E	994-995	Nienhuis	Jac.			
+E	996-997	Nienhuis	K.			
+E	998-999	Nienhuis	K.			
+E	1000-1001	Numan	J.			
+E	1002-1003	Onnes	J.			
+E	1004-1005	Onnes	J.			
+E	1006-1007	Onnes	N.			
+E	1008-1010	Oomkes Jr.	J.			
+E	1011-1012	Oosterbeek	A.			
+E	1013-1014	Pentinga	L.			
+E	1015-1016	Postema	H.			
+E	1017-1018	Reitsma	R.			
+E	1019-1020	Reitsma	T.			
+E	1021-1022	Riemersma	A.			
+E	1023-1024	Schuitema	S.			
+E	1025-1026	Schutter	A.			
+@	4
+H		Veehouders	Veehouders
+E	1027-1028	Snip	J.			
+E	1029-1031	Tammes Ezn.	H.			
+E	1032-1033	Timmer	P.			
+E	1034-1037	Veen	Chr. v. d.			
+E	1038-1041	Veen	D. v. d.			
+E	1042-1045	Veen	K. v. d.			
+E	1046-1048	Veen	T. v. d.			
+E	1049-1052	Velde	J. v. d.			
+E	1053-1054	Vos	G.			
+E	1055-1058	Werf	O. v. d.			
+E	1059-1060	Westerhoff	J.			
+E	1061-1062	Wit	H.			
+E	1063-1065	Woldring	J. W.			
+E	1066-1067	Wolthuis	E.			
+E	1068-1069	Wijgerts	E.			
+E	1070-1073	Wijgerts	J. R.	Wed.		
+E	1074-1075	Wijma	J.			
+E	1076-1077	Ypma	A.			
+E	1078-1079	Zuurveen	H.			
+H	1080-1082	Veem en Factorsbedrijf	Veem en Factorsbedrijf
+E	1083-1084	Elevator Mij.			org	
+E	1085-1087	Veem en Factorsbedrijf			org	
+H	1088	Vendumeester	Vendumeester
+E	1089-1090	Boomstra	L.			
+E	1091-1093	Venduhuis (N. N.)			org	
+H	1094	Vernikkelders	Vernikkelders
+E	1095-1098	Barkema	W. Ch. L.			
+E	1099-1100	Dik		Gebr.		
+E	1101-1102	Fongers Rijwielenfabr			org	
+E	1103-1104	Koning	J.			
+E	1105-1107	Nankman	P. H.			
+E	1108-1110	Oostmeijer	A. S.			
+H	1111-1117	Vernissen, Lakken. (Engros handelaren en Fabrikanten van)	Vernissen, Lakken (Engros handelaren en Fabrikanten van)
+E	1118-1119	Bijholt		firma.		
+E	1120-1122	Drijfhamer & Logman		Fa.	org	
+E	1123-1125	Groenhuyzen	J. C.			
+E	1126-1128	Kranenburg	R.	Fa.		
+E	1129-1135	Kiewiet de Jonge	K.	N. V. v/h.		
+E	1136-1144	N. V. Gron. Lakfabriek, Verfw. & Chemical. vh. Van 't Oever & Bos			org	
+E	1145-1151	N.V. Gron. Verffabr .vh. E. H. Cordes			org	
+E	1152-1154	Ned. Electr. Lakfabr			org	
+E	1155-1157	Molijn (& Co.)			org	
+E	1158-1160	Munstra & Co.	P.			
+E	1161-1164	Sikkens & Co.	G. W.	Fa.		
+E	1165-1167	Witt	M. de			
+X	772	garbled words of the rows set by hand

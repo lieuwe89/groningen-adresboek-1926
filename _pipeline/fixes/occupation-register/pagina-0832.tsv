@@ -1,0 +1,248 @@
+# Page 0832 (printed p. 828), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0832.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	721	Bouwkamp (J.)	
+W	744	S.)	
+W	977	Spoelman	
+W	978	(Joh.)	
+W	1015	Vries	
+W	1012	(F.	
+W	1013	H.	
+W	1014	de)	
+W	1159	(B.)	
+!	columns	203-615,615-1012,1012-1412,1412-1827	0.00591	1415
+X	1-33,641-650	page number, header, footer
+@	1
+H	651-653	Timmerlieden en Metselaars	Timmerlieden en Metselaars
+E	654-655	Advocaat	W.			
+E	656-658	Albronda	J. J.			
+E	659-660	Algera	A.			
+E	661-662	Alsema	M.			
+E	663-664	Amerika	J.			
+E	665-666	Amerika	W.			
+E	667-668	Arnolli	J.			
+E	669-670	Bakema	J.			
+E	671-673	Bakker	E. F.			
+E	674-676	Bakker	J. E.			
+E	677-679	Barkhuis & Zonen	H.			
+E	680-683	Beek	M. v. d.			
+E	684-686	Bekkum	B. v.			
+E	687-689	Beute	H. T.			
+E	690-692	Birza	H. A.			
+E	693-695	Boekhoudt	A. P.			
+E	696-697	Bodewes	H.			
+E	698-700	Bodewes	J. J.			
+E	701-703	Bodewes	J. J.			
+E	704-705	Boelman	IJ.			
+E	706-709	Bol & Zn	H. K.			
+E	710-712	Bolhuis	L. v.			
+E	713-716	Boom	v. d.	Gebr.		
+E	717-718	Bos	H.			
+E	719-720	Bos	O.			
+E	721	Bouwkamp	J.			
+E	722-723	Brekhoff	D.			
+E	724-725	Buikema	G.			
+E	726-727	Bus	P.			
+E	728-731	Buser & Zn	J. H.			
+E	732-734	Bijl	L. J.			
+E	735-737	Dalmolen D.Tzn.	J.			
+E	738-740	Deel	A. van			
+E	741-744	Diddens Jr.	D. S.			
+E	745-746	Dieters	F.			
+E	747-748	Dieters	H.			
+E	749-751	Dingen	P. van			
+E	752-753	Drenth	J.			
+E	754-756	Duinen	J. v.			
+E	757-759	Duinen	K. v.			
+E	760-763	Duinen H.T.zn.	R. v.			
+E	764-765	Dussel	L.			
+E	766-768	Dijk	K. van			
+E	769-770	Edens	J.			
+E	771-773	Enuma	J. J.			
+E	774-775	Erenstein	K.			
+E	776-777	Erenstein	L.			
+E	778-779	Evenhuis	K.			
+E	780-781	Fokkens	M.			
+E	782-784	Fransen	G. J.			
+E	785-787	Geersinga en Postema			org	
+E	788-789	Glaudé	J.			
+E	790-794	Goot	A. J. van der			
+E	795-796	Groen	J.			
+E	797-798	Groenewold	J.			
+E	799-800	Groenhuis	J.			
+E	801-803	Haan	H. Y.			
+E	804-805	Hahn	A.			
+E	806-807	Heeringa	M.			
+E	808-811	Heide	G. v. d.			
+@	2
+H		Timmerlieden en Metselaars	Timmerlieden en Metselaars
+E	812-814	Hiddema & Jacobs		Fa	org	
+E	815-816	Hof	G.			
+E	817-819	Hof	R. A.			
+E	820-821	Hoft	D.			
+E	822-823	Holsteyn	H.			
+E	824-826	Huizen	G. van			
+E	827-828	Huizenga	H.			
+E	829-830	Jansen	J.			
+E	831-833	Jansen	J. C.			
+E	834-835	Jansen	R.			
+E	836-838	Jansen	R. J.			
+E	839-841	Kastje	K. H.			
+E	842-843	Klok	B.			
+E	844-845	Kootstra	K.			
+E	846-849	Kruse	W. C. F.			
+E	850-852	Kuiper & Zonen	G.			
+E	853-855	Kuiper	J. G.			
+E	856-857	Kuipers	J.			
+E	858-861	Laan	J. v. d.			
+E	862-866	Laan	W. H. van der			
+E	867-869	Laffra & Zn	G.			
+E	870-871	Laméris	H.			
+E	872-873	Lambeek	H.			
+E	874-875	Lantinga	T.			
+E	876-879	Lemstra	R. G. P.			
+E	880-883	Ley	J. v. d.			
+E	884-885	Luurs	S.			
+E	886-889	Meer	H. v. d.			
+E	890-891	Meersma	H.			
+E	892-893	Menninga	H.			
+E	894-895	Meijer	H.			
+E	896-897	Modderman	J.			
+E	898-901	Molen	J. v. d.			
+E	902-905	Mulder	W. J. N.			
+E	906-908	Munniks	R. R.			
+E	909-911	Nap	Ch. F.			
+E	912-915	Nap	Joh. van der			
+E	916-918	Nap Czn.	J.			
+E	919-921	Ningen	G. P.			
+E	922-923	Noorbergen	J.			
+E	924-925	Nijdam	E.			
+E	926-927	Nijholt	S.			
+E	928-929	Oegema	J.			
+E	930-931	Oosterhof	T.			
+E	932-933	Oosterhoff	J.			
+E	934-935	Oostinga	H.			
+E	936-938	Pastoor	H. J.			
+E	939-940	Pehlig	M.			
+E	941-942	Pehlig	Th.			
+E	943-944	Pentenga		Gebr.		
+E	945-947	Peters	A. W.			
+E	948-951	Postema & Zn	T. W.			
+E	952-953	Prins	T.			
+E	954-956	Raat	A. de			
+E	957-958	Rademaker	H.			
+E	959-960	Renkema	B.			
+E	961-962	Ridder	G.			
+E	963-964	Riemersma	S.			
+E	965-967	Rietsema	T. R.			
+E	968-969	Robbe	H.			
+E	970-971	Ronner	G.			
+E	972-974	Roze	B. J.			
+E	975-976	Rozema	T.			
+@	3
+H		Timmerlieden en Metselaars	Timmerlieden en Metselaars
+E	977-978	Spoelman	Joh.			
+E	979-980	Stevens	J.			
+E	981-982	Stienstra	J.			
+E	983-984	Sijbes	P.			
+E	985-986	Taai	S.			
+E	987-988	Tekelenburg	R.			
+E	989-990	Thorbrögge	L.			
+E	991-992	Tonkens	H.			
+E	993-994	Tuininga	J.			
+E	995-997	Tulp	F. K.			
+E	998-1000	Valk	A. de			
+E	1001-1002	Veendijk	E.			
+E	1003-1004	Veenhoven	G.			
+E	1005-1008	Veld	J. W. ter			
+E	1009-1011	Voorma	G. H.			
+E	1012-1015	Vries	F. H. de			
+E	1016-1018	Vries	St. de			
+E	1019-1020	Walstra	H.			
+E	1021-1022	Wanders	J.			
+E	1023-1024	Wassing	M.			
+E	1025-1028	Werf	P. van der			
+E	1029-1030	Westra	P.			
+E	1031-1033	Wiltjer	K. J.			
+E	1034-1036	Wolde	H. ten			
+E	1037-1040	Wolfgram Jr.	E. R.			
+E	1041-1045	Zee Szn	L. v. d.			
+E	1046-1048	Zorge	S. J.			
+H	1049-1051	Touwslagerijen en Touwhandelaren	Touwslagerijen en Touwhandelaren
+E	1052-1056	Abbring	S.			v/h. H. Kleve
+E	1057-1061	Baan	Sj. v. d.	Firma		
+E	1062-1063	Bonsema	A.			
+E	1064-1065	Boon	H.			
+E	1066-1067	Brands	B.			
+E	1068-1069	Cones	H.			
+E	1070-1071	Dijkstra	G.			
+E	1072-1073	Goudsmit	M.			
+E	1074-1077	Polak	H. J.	Firma		
+E	1078-1079	Roosenboom	A.			
+E	1080-1081	Waterborg	Koos			
+H	1082-1086	Tras-, Krijt-, Pel- en Roggemolenaars	Tras-, Krijt-, Pel- en Roggemolenaars
+E	1087-1089	Bakker	J. W.			
+E	1090-1092	Mees	M.	Firma		
+E	1093-1095	Switters & Terpstra		Fa.	org	
+H	1096	Tricotagefabrikanten	Tricotagefabrikanten
+E	1097-1099	Falke & Mekel		Fa.	org	
+E	1100-1102	Hasselt	J. E.			
+E	1103-1107	Muller		N.V.		Tricotagefabr. Reinier
+E	1108-1110	Nibbelke & Co.		Fa.	org	
+H	1111	Tricotage-Goederen	Tricotage-Goederen
+E	1112-1113	Bos	J.			
+E	1114-1115	Brommet	L.			
+@	4
+H		Tricotage-Goederen	Tricotage-Goederen
+E	1116-1119	Bijlenga	G. C.	Fa.		
+E	1120-1124	Hasselt	H. J. v			engros
+E	1125-1128	Hommes	J. W.	firma		
+E	1129-1131	Krammer	Andries			engros
+E	1132-1133	Looman	Jac.			
+E	1134-1135	Rijskamp	A.			
+E	1136-1138	Tiddens	W. R.			
+E	1139-1145	Veldkamp	B.	N.V.		Sajet en Tricotageh. v.h.
+E	1146-1147	Vogt & Co.			org	
+H	1148	Tuiniers	Tuiniers
+Z	1149-1150	Zie Bloemisten.
+H	1151	Tuinarchitect	Tuinarchitect
+E	1152-1154	Verdenius	J. W.			
+H	1155	Tingieters	Tingieters
+E	1156-1157	Amsing	H.			
+E	1158-1159	Stok	B.			
+A	1160	U.
+H	1161	Uitgevers	Uitgevers
+E	1162-1164	Dijk	J. D.			
+E	1165-1167	Dijk	K.	Fa.		
+E	1168-1170	Haan	Jan	Firma		
+E	1171-1172	Hazewinkel	R.			
+E	1173-1179	Heijningen Bosch & Co.			org	Uitgevers Mij. v/h v.
+E	1180-1182	Hoitsema		Fa. Gebr.		
+E	1183-1186	Jacobs' Kantoorb. en Drukkerij			org	
+E	1187-1190	Jager	A. de	Erven		
+E	1191-1194	Kamp	B. v/d	Erven		
+E	1195-1197	Noordhoff	P.	Erven		
+E	1198-1200	Oppenheim	I.	Fa.		
+E	1201-1202	Scholtens & Zoon			org	
+E	1203-1206	Spiering & Zoon	A. W.			
+E	1207-1209	Schut Azn.	H.			
+E	1210-1211	Venema	Edzo			
+E	1212-1214	Waal	M de			
+E	1215-1219	Wolters	J. B.	Fa.		Uitgevers-Mij.
+H	1220-1222	Uitzenders v. Diners	Uitzenders van Diners
+E	1223-1226	Graaf	C. v. d.			
+E	1227-1230	Nap	L. v. d.			
+E	1231-1232	Sjoerds	H.			
+E	1233-1236	Velzen	C. J. v.			
+A	1237	V.
+H	1238	Vaandelfabrikanten	Vaandelfabrikanten
+E	1239-1241	Meijer	G. E.			

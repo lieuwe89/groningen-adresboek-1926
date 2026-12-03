@@ -1,0 +1,95 @@
+# Page 0836 (printed p. 832), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0836.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	395	(F.)	
+!	columns	310-723,723-1121,1121-1520,1520-1922	-0.0015	717
+X	1-33,233-242	page number, header, footer
+@	1
+H		Zaadhandelaren	Zaadhandelaren
+E	243-245	Sluis & Groot			org	grooth.
+E	246-247	Vos	J.			
+E	248-249	Wiersum	M.			
+E	250-252	Zaadnoordijk	I.	Firma		
+H	253-255	Zadelmakers en Bekleeders	Zadelmakers en Bekleeders
+E	256-257	Breedland	F.			
+E	258-261	Geubels	H. J.	Wed.		
+E	262-263	Hensen	A.			
+E	264-266	Looman	C. H.			
+E	267-268	Meter	K.			
+E	269-272	Mulder	C. W. M.			
+E	273-274	Mulder	H.			
+E	275-280	Mulder	P. J.			Fa. H. Mulder
+E	281-283	Sterenberg	J. J.			
+E	284-287	Wald	J. P.	Fa.		
+E	288-289	Witteveen	O.			
+E	290-291	Witsenboer	G.			
+H	292	Zakkenhandel	Zakkenhandel
+E	293-294	Beer	I.			
+@	2
+H		Zakkenhandel	Zakkenhandel
+E	295-299	N.V. Ver. Zakkenfabr. Blok & Schouten			org	
+E	300-303	Noord-Nederl. Zakkenhandel		N.V.	org	
+E	304-306	Schouten	H. M.			
+E	307-310	Swaan	de	Fa. Gebr.		
+H	311	Zakkenplakkerij	Zakkenplakkerij
+E	312-315	Sanders	R. en C.			
+H	316	Zakkenverhuurders	Zakkenverhuurders
+E	317-319	Ahrens Jzn.	H.			
+E	320-321	Bakker	F.			
+E	322-324	Bakker Fzn.	H.			
+E	325-326	Bos	J.			
+E	327-329	Evenhuis Jr.	R.			
+E	330-331	Hendriks	H.			
+E	332-333	Hoekzema	S.			
+E	334-335	Meijer	Jan			
+E	336-337	Meijer	L.			
+E	338-340	Mulder & Zn	J.			
+E	341-343	Mulder	P. J.			
+@	3
+H		Zakkenverhuurders	Zakkenverhuurders
+E	344-347	Prummel & Zn	J.	Fa.		
+E	348-349	Scholte	A.			
+E	350-353	Spa	H. van der			
+E	354-356	Waterborg		fa. Gebrs.		
+E	357-359	Waterborg	J. H.			
+E	360-361	Waterborg	Koos	fa.		
+E	362-364	Wessels	K. J.			
+H	365-367	Zand- en Grindhandel	Zand- en Grindhandel
+E	368-369	Koopman	T.			
+E	370-371	Pruim	G.			
+E	372-374	Raad	W. de			
+E	375-376	Roggen	J.			
+E	377-378	Schrijver	H.			
+E	379-380	Schrijver	J.			
+E	381-383	Vries	J. de			
+H	384	Zeepzieders	Zeepzieders
+E	385-389	Bos & Zonen	T. J.	Fa.		
+H	390	Zeilmakers	Zeilmakers
+E	391-393	Baas & Zn	J.			
+@	4
+H		Zeilmakers	Zeilmakers
+E	394-395	Breedland	F.			
+E	396-397	Ewolds	B.			
+E	398-399	Ewolds	K.			
+E	400-402	Kwint Azn.	M.			
+E	403-404	Scholte	A.			
+E	405-406	Veen	B.			
+E	407-408	Walraven	L.			
+E	409-410	Waterborg		Gebr.		
+E	411-413	Waterborg	J. H.			
+E	414-416	Waterborg	Koos	fa.		
+E	417-419	Wieringa	G	Firma		
+H	420-422	Zincografie en Clichéfabriek	Zincografie en Clichéfabriek
+E	423-427	Jong	C. A. de			
+E	428-430	Nrd. Ned. Clichéfabr			org	
+H	431	Zuurstoffenfabriek	Zuurstoffenfabriek
+E	432-435	Hoeks	W A.	N.V.		

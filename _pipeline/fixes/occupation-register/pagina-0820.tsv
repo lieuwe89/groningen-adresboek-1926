@@ -1,0 +1,256 @@
+# Page 0820 (printed p. 816), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0820.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	681	(G.	
+W	774	(H.	
+W	775	J.)	
+W	879	(I.	
+W	1127	(I.)	
+W	1308	Lommert (J.)	280,1507,470,1540
+W	765	Lutgendorp (M. M. J.)	280,1540,613,1573
+!	columns	254-667,667-1064,1064-1463,1463-1877	0.00185	1352
+X	1-14,663-672	page number, header, footer
+@	1
+H		Kleermakers	Kleermakers
+X	766-768,770-772	M. J u (M. M. J.)
+X	764,769	garbled: Ï°Ë"eÏÎ orp
+E	673-676	Gort Jr.	H. J.			
+E	677-679	Groot	de	Gebr.		
+E	680-682	Groot	G. de			
+E	683-687	Haas & Co.	E. de	Fa.		
+E	688-692	Hebel	A. J. J. v.			
+E	693-695	Heikens	W. J.			
+E	696-697	Heiklaar	K.			
+E	698-699	Hekman	M.			
+E	700-701	Heller	C.			
+E	702-704	Hendriks	H. G.			
+E	705-707	Hilbrink	J. J.			
+E	708-709	Hillebrands	G.			
+E	710-711	Hindriks	N.			
+E	712-713	Hofman	C.			
+E	714-715	Hoffmann	C.			
+E	716-717	Hoft	S.			
+E	718-719	Houtman & Wierenga			org	
+E	720-721	Huiser	A.			
+E	722-724	Huiser Wzn.	W.			
+E	725-726	Huizer	B.			
+E	727-728	Hulzebos	D.			
+E	729-731	Ibelings		Fa. Gebr.		
+E	732-733	Ibelings	H.			
+E	734-735	Jans	J.			
+E	736-738	Jong	de	Gebr.		
+E	739-741	Kerremans Czn.	J.			
+E	742-743	Kisch	L.			
+E	744-745	Knot	E.			
+E	746-748	Koch	J. H.			
+E	749-750	Kolle	R.			
+E	751-752	Koolman	D.			
+E	753-754	Kramer	R.			
+E	755-757	Krone	H. Th.			
+E	758-759	Kuiken	D.			
+E	760-761	Lambeek	F.			
+E	762-763	Lindemann	W.			
+E	1308	Lommert	J.			
+E	765	Lutgendorp	M. M. J.			
+E	773-775	Meisner	H. J.			
+E	776-777	Melles	L.			
+E	778-779	Melles	P.			
+E	780-782	Meijer		Fa. Gebr.		
+E	783-785	Meijer	K. P.			
+E	786-788	Mulder	R. H.			
+E	789-790	Nuismer	A.			
+E	791-792	Reform		N.V.	org	
+E	793-794	Remmers	Anton			
+E	795-797	Rink	H. v.			
+E	798-800	Rutgers	H. M.			
+E	801-803	Rijkens	F. J.			
+E	804-805	Rijkholt	A.			
+E	806-808	Schaap	J. G.			
+E	809-811	Schmitz	F. A.			
+E	812-813	Scholtens	G.			
+E	814-815	Smit	H.			
+E	816-817	Smit	P.			
+E	818-820	Smitz	H. B.			
+E	821-822	Steenhuizen	R.			
+E	823-824	Stoffers	W.			
+E	825-827	Stuut Jr.	H.			
+E	828-830	Tekelenburg en Deuling			org	
+E	831-832	Tempel	H.			
+E	833-834	Tempel	R.			
+@	2
+H		Kleermakers	Kleermakers
+E	835-837	Tiel	A. W.			
+E	838-839	Tiessens	J.			
+E	840-841	Velthuis	H.			
+E	842-846	Vos	E.			firma J. Vos
+E	847-852	Visscher	E.			& de Valk (P. A.)
+E	853-855	Visscher	E. A.			
+E	856-861	Vries Hzn.	L. de	N.V. v/h.		
+E	862-866	Wal	H. J. v. d.			
+E	867-870	Walrecht	B. J. J.			
+E	871-873	Walstra	J. G.			
+E	874-877	Weering	H. P. van			
+E	878-880	Weering	I. van			
+E	881-882	Welbergen	J.			
+E	883-885	Westerhuis	G. J.			
+E	886-887	Willemse	D.			
+E	888-891	Wolde	H. J. v.			
+E	892-893	Wolthekker	D.			
+E	894-895	Wolthers	C.			
+E	896-898	Wijndels	J. J.			
+H	899	Kleermakersfournituren	Kleermakersfournituren
+E	900-901	Kamphuis	J.			
+E	902-903	Mooij	H.			
+E	904-907	Schröder	H. & G.	N.V.		
+E	908-909	Vegter	K.			
+E	910-911	Vogt & Co.			org	
+E	912-913	Wilken	J.			
+E	914-916	Wortman	B. J.			
+H	917-919	In klompen (Grossiers)	In klompen (Grossiers)
+E	920-921	Brugma	R.			
+E	922-923	Jagersma	A.			
+E	924-928	Kuik	D. J.	N.V. v.h.		
+E	929-932	Rubingh en Zonen	H.			
+E	933-937	Pals en Reuter		Fa.	org	Grooth.
+E	938-939	Versol	T.			
+H	940-942	Koek- en Banketbakkers	Koek- en Banketbakkers
+E	943-945	Ameshoff	A. G.			
+E	946-948	Beer	D. de			
+E	949-952	Benes	G.			„De Adelaar"
+E	953-954	Benes	J.			
+E	955-957	Biebericher	J. C.			
+E	958-960	Boer	J. de			
+E	961-963	Boer	W. de			
+E	964-966	Boerema	E. A.			
+E	967-968	Boerema	Joh.			
+E	969-970	Boerema	P.			
+E	971-972	Boerema	T			
+E	973-975	Borgman	E. G.			
+E	976-978	Bottema	G. H.			
+E	979-980	Bus	Joh.			
+E	981-985	Bijmolt	J.			firma D. Venekamp.
+E	986-987	Cleveringa	R.			
+E	988-992	Crebas	A.	Fa.		C. Zuidhof
+@	3
+H		Koek- en Banketbakkers	Koek- en Banketbakkers
+E	993-994	Dallinga	A.			
+E	995-996	Dallinga	K.			
+E	997-999	Deelman	L. J.			
+E	1000-1001	Dobbenga	H.			
+E	1002-1003	Dwarshuis	Y.			
+E	1004-1008	Dijk Tzn.	K.	N.V. v/h.		
+E	1009-1010	Dijkema	J.			
+E	1011-1012	Faber	E.			
+E	1013-1018	Faber	T. en P. C.	Gez.		
+E	1019-1021	Geerlings	H H.			
+E	1022-1023	Guibal	J			
+E	1024-1026	Guibal	J. R.			
+E	1027-1029	Haverschmidt	S.	Fa.		
+E	1030-1031	Heslinga	S.			
+E	1032-1033	Hildesheim	Ph.			
+E	1034-1035	Hoekstra	H.			
+E	1036-1038	Homan	P. A.			
+E	1039-1040	Hoogstraal	S.			
+E	1041-1046	Huisman	J. F.	Fa.		H. Vogel.
+E	1047-1049	Janzing	L. W.			
+E	1050-1051	Juistema	R.			
+E	1052-1055	Jong & Zn	B. de			
+E	1056-1057	Keuning	J.			
+E	1058-1061	Klaassens	H. J.	Fa.		
+E	1062-1063	Knol	E.			
+E	1064-1065	Knol	L.			
+E	1066-1068	Kolbé	A. J.			
+E	1069-1070	Lambeek	R.			
+E	1071-1073	Lammerts	G. H.			
+E	1074-1075	Meijer	E.			
+E	1076-1079	Meijer	J. G.	Fa.		
+E	1080-1081	Naber	J.			
+E	1082-1083	Pinto	H.			
+E	1084-1085	Reinders	R.			
+E	1086-1087	Ritzema	R.			
+E	1088-1089	Siebesma	R.			
+E	1090-1091	Simons	J.			
+E	1092-1094	Singer	J.	Fa.		
+E	1095-1097	Slogteren	H. E. v.	Wed.		
+E	1098-1101	Sloten	J. v.			engros
+E	1102-1105	Straatman	N. J. A.			
+E	1106-1107	Swabedissen	E.			
+E	1108-1109	Terpstra	M.			
+E	1110-1111	Terpstra	N.			
+E	1112-1114	„Toekomst” (Coöp. de)			org	
+E	1115-1116	Veendijk	B.			
+E	1117-1120	Velzen	C. J. van			
+E	1121-1122	Venhuizen	J.			
+E	1123-1125	Vennema	P. J.			
+E	1126-1127	West	I.			
+E	1128-1130	Westerhof & Aarts		Fa.	org	
+E	1131-1132	Westerkamp	D.			
+E	1133-1136	Wolde	M. v. d.			
+E	1137-1140	„Zelfhelp (Cöop. R. K.)			org	
+E	1141-1142	Zuidema	J.			
+E	1143-1144	Zuidhof	K.			
+H	1145-1147	Koffie. (Handelaars in)	Koffie (Handelaars in)
+E	1148-1149	Abresch & Louwerens			org	
+E	1150-1153	Bakker & Co.	D.	Fa.		
+E	1154-1155	Berkenbosch	R.			
+@	4
+H		Koffie. (Handelaars in)	Koffie (Handelaars in)
+E	1156-1158	Boer	K. de			
+E	1159-1161	Broekema	P.	Firma		
+E	1162-1164	Crebas	J.	Fa.		
+E	1165-1169	De Plantage		Firma		Fokkinga Wiersema
+E	1170-1171	Faber	R.			
+E	1172-1173	Graafhuis	W.			
+E	1174-1177	Heslinga	Hk.			„Insu- linde".
+E	1178-1179	Hoekstra	Arnold			
+E	1180-1182	Hommes	J.	Fa.		
+E	1183-1184	Jansonius	R.			
+E	1185-1188	Leeuwen	J. K. van			
+E	1189-1193	Nelle	J. v.	Erven Wed.		
+E	1194-1195	Nijverheid (De)			org	
+E	1196-1197	Onnes	W.			
+E	1198-1199	Orsel	K.			
+E	1200-1202	Smith	H.	Firma		
+E	1203-1204	Steenhuis	J.			
+E	1205-1207	Tiktak	K.	Firma		
+E	1208-1210	Zijlstra	E. J.			
+H	1211-1214	Koloniale Waren. (Handelaren in)	Koloniale Waren (Handelaren in)
+E	1215-1218	Albino M.pij		N. V.	org	
+E	1219-1220	Bakker	G.			
+E	1221-1224	Borgesius Sikkema	J.G.	Fa.		
+E	1225-1226	Catz		Gebr.		
+E	1227-1229	Crebas	J.	Fa.		
+E	1230-1233	Groningsche Handelsmpij. (Eerste)			org	
+E	1234-1237	Hopma Bzn.	G. A.			
+E	1238-1239	Kemper	H.			
+E	1240-1242	Klamer en Bus			org	
+E	1243-1244	Klamer	L.			
+E	1245-1249	Kolk & Co.	F. v. d.			
+E	1250-1252	Kuiper	W. S.			
+E	1253-1254	Landstra	H.			
+E	1255-1258	Leeuwen	H. J. v.			
+E	1259-1261	Lettinga	Nic. J.			
+E	1262-1264	Meihuizen	Hk.	Fa.		
+E	1265-1267	Meijering	G.	Fa.		
+E	1268-1271	Miedendorp	W.	Fa. Wed.		
+E	1272-1273	Modderaar	J.			
+E	1274-1276	Poelman	R. J.			
+E	1277-1279	Reijntjes	C. M.			
+E	1280-1282	Reijntjes	Jilt	Fa.		
+E	1283-1285	Schuitema	D.	Gebr.		
+E	1286-1287	Steenhuis	J.			
+E	1288-1290	Zandt	J. P.			
+H	1291-1293	Koper- en Blikslagers	Koper- en Blikslagers
+Z	1294-1297	(Zie Blik- en Kopersl.).
+H	1298-1302	Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	1303-1305	Albers	A. A.			
+E	1306-1307	Alberts	C.			

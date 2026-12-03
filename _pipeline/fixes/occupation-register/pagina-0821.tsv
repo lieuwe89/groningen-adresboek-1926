@@ -1,0 +1,274 @@
+# Page 0821 (printed p. 817), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0821.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	867	J.H.F.v.)	
+W	1209	Miedendorp	
+W	1212	W.)	
+W	1241	(F.	
+W	1242	G.)	
+!	columns	83-495,495-890,890-1284,1284-1693	0.00099	1318
+X	1-14,668-676	page number, header, footer
+@	1
+H		Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	677-678	Alberts	J.			
+E	679-681	Albino Mij. (Filialen)			org	
+E	682-683	Arends	A.			
+E	684-685	Aukes	H.			
+E	686-687	Bakker	E.			
+E	688-689	Bakker	J.			
+E	690-691	Balkema	L.			
+E	692-693	Balsters	W.			
+E	694-696	Bartelds	F. B.			
+E	697-698	Benninga	F.			
+E	699-700	Benus	J			
+E	701-703	Berends	L.	Wed.		
+E	704-705	Beuving	L.			
+E	706-707	Beuving	O.			
+E	708-709	Beving	L.			
+E	710-712	Biemolt	A.	Wed.		
+E	713-715	Bierman	G. J.			
+E	716-717	Billenkamp	G.			
+E	718-719	Birza	R.			
+E	720-721	Boekholdt	C.			
+E	722-723	Boer	A.			
+E	724-726	Boer	A. de			
+E	727-729	Boer	A. W.			
+E	730-731	Boer	Eiko			
+E	732-735	Boer	H. P. de			
+E	736-740	Boer Jr.	H. M. de			
+E	741-743	Boer	J. de			
+E	744-748	Boer	J. W. de	Wed.		
+E	749-751	Boer	Willem de			
+E	752-755	Boer	W. K. de			
+E	756-758	Boerema	G.	Wed.		
+E	759-760	Boerema	H.			
+E	761-762	Boerema	J.			
+E	763-764	Boerema	M.			
+E	765-766	Boerema	R.			
+E	767-768	Boerma	R.			
+E	769-770	Boersema	K.			
+E	771-772	Boersma	J.			
+E	773-774	Boersma	P.			
+E	775-776	Boersma—Vos	T.			
+E	777-778	Boersma	Y.			
+E	779-783	Borgesius Sikkema		fa.		D. Klamer
+E	784-785	Bosscher	E.			
+E	786-787	Bouwkamp	J.			
+E	788-789	Bouwman	A.			
+E	790-791	Bouwmeester	G.			
+E	792-794	Bremer	N. K.			
+E	795-796	Briek	K.			
+E	797-799	Brink	N. ten			
+E	800-801	Brouwer	D.			
+E	802-803	Bruins	A.			
+E	804-805	Bultje	J.			
+E	806-807	Bultje	K.			
+E	808-809	Bulthuis	R.			
+E	810-813	Buning	E. W.	Wed.		
+E	814-815	Burema	E.			
+E	816-817	Bus	W.			
+E	818-819	Bijsterveld	R.			
+E	820-822	Calcar	L. van			
+E	823-824	Cusiel	O.			
+E	825-827	Dalen	J. van			
+E	828-831	Dam	R. H. van			
+@	2
+H		Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	832-833	Dekker	J.			
+E	834-836	Dellen	J. v.			
+E	837-839	Dik	D. H.			
+E	840-842	Dikboom	L. H.			
+E	843-844	Doorenbos	E.			
+E	845-846	Dost	D.			
+E	847-848	Douma	J.			
+E	849-850	Dreise	H.			
+E	851-852	Drewes	E.			
+E	853-856	Durville	C. M. B.			
+E	857-858	Dwarshuis	J.			
+E	859-860	Dijk	J.			
+E	861-864	Dijk	P. R.	Wed.		
+E	865-867	Dijken	J. H. F. v.	Wed.		
+E	868-869	Dijkman	W.			
+E	870-871	Dijkstra	J.			
+E	872-874	Enuma	M. F.			
+E	875-876	Erenstein	H.			
+E	877-879	Erenstein	O.	Wed.		
+E	880-881	Ernst	J.			
+E	882-883	Everards	K.			
+E	884-885	Feenstra	A.			
+E	886-887	Fokkinga	J.			
+E	888-889	Folkers	F.			
+E	890-891	Folkers	J.			
+E	892-894	Folkers	L.	Wed.		
+E	895-897	Fruitema	J. M.			
+E	898-899	Geersing	R.			
+E	900-902	Geurts	J.	Wed.		
+E	903-906	Gelder	Ph. J. van			
+E	907-908	Gjaltema	T.			
+E	909-911	Glaudé Jr.	Joh.			
+E	912-913	Goldhoorn	B.			
+E	914-916	Gransbergen-Berselo	H. H.			
+E	917-918	Grimmius	H.			
+E	919-920	Guikema	H.			
+E	921-923	Harssema	R. J.			
+E	924-925	Hartholt	G.			
+E	926-927	Heebels	Jan			
+E	928-929	Heikens	J.			
+E	930-931	Hekma	D.			
+E	932-934	Heller	N. P.			
+E	935-936	Hendriks	L.			
+E	937-938	Hendriks	L.			
+E	939-940	Heijn	Albert			
+E	941-942	Hillebrink	Chr.			
+E	943-944	Hoekstra	J.			
+E	945-946	Hoekstra	Sj.			
+E	947-948	Hof	G.			
+E	949-950	Hofman	J.			
+E	951-953	Hoiting	A. G.			
+E	954-955	Holen	M.			
+E	956-957	Hollander	J.			
+E	958-959	Hollander	T.			
+E	960-961	Homan	C.			
+E	962-963	Hoogerman	H.			
+E	964-966	Hooghuis	C. J.			
+E	967-971	Hoogstraal	A.			v/h. L. Meijer
+E	972-975	Hoorn	M. M. van			
+E	976-978	Houten	J. van			
+E	979-980	Hoving	J.			
+@	3
+H		Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	981-984	Hovingh	K.	fa. Wed.		
+E	985-987	Huisman	D. F.			
+E	988-989	Huisman	H.			
+E	990-994	Jager	J. H. M. de			
+E	995-996	Jintes	J.			
+E	997-998	Jintes	W.			
+E	999-1001	Jong	R. de			
+E	1002-1004	Jonker	G.	Wed.		
+E	1005-1007	Jonkhoff		Fa. Gebr.		
+E	1008-1010	Kalsbeek	A.	Wed.		
+E	1011-1013	Kamps	M.	Mej.		
+E	1014-1017	Kempen	Ch. van	Wed.		
+E	1018-1019	Kladder	E.			
+E	1020-1024	Klamer	L. en D.	Gebr.		
+E	1025-1026	Klanke	R.			
+E	1027-1028	Klok	A.			
+E	1029-1030	Klootsema	T.			
+E	1031-1032	Knol	J.			
+E	1033-1034	Knol	P.			
+E	1035-1036	Knot	K.			
+E	1037-1038	Kok	H.			
+E	1039-1041	Kok	P.	Wed.		
+E	1042-1043	Kolbeek	A.			
+E	1044-1045	Kolthof	F.			
+E	1046-1049	Konings	H. P. J.			
+E	1050-1051	Kooistra	M.			
+E	1052-1053	Kraak	J.			
+E	1054-1056	Kramer	K.	Wed.		
+E	1057-1058	Kramer	M.			
+E	1059-1060	Krikken	J.			
+E	1061-1062	Krol	H.			
+E	1063-1065	Kroon	J.	Wed.		
+E	1066-1067	Kroon	J.			
+E	1068-1069	Kruizinga	B.			
+E	1070-1072	Kuiper	A.	Wed.		
+E	1073-1075	Kuiper	J. J.			
+E	1076-1078	Kuiper	R.	Wed.		
+E	1079-1080	Kuipers	F.			
+E	1081-1084	Laan	W. v. d.			
+E	1085-1087	Lammers	A. F.			
+E	1088-1089	Landstra	M.			
+E	1090-1095	Lange	S. en J. de	Gez.		
+E	1096-1098	Leemborg	H. M.			
+E	1099-1100	Leenes	H.			
+E	1101-1104	Leeuwen	H. J. v.			
+E	1105-1107	Legger	H. R.			
+E	1108-1109	Lem	G.			
+E	1110-1111	Levie	J.			
+E	1112-1113	Leutscher	J.			
+E	1114-1116	Lever	A. T.			
+E	1117-1120	Leijenhorst	W. J. van			
+E	1121-1128	Linden van F	J. Th. van der	Firma		
+E	1129-1131	Lingen	F. v.			
+E	1132-1134	Litmaath	J. B.			
+E	1135-1137	Logman	H. W.			
+E	1138-1139	Loode	J.			
+E	1140-1141	Lubbers		Fa.		
+E	1142-1144	Lugtenberg	D. B.			
+E	1145-1146	Luiken	E.			
+E	1147-1148	Lukken	A.			
+E	1149-1150	Luurtsema	F.			
+E	1151-1152	Luurtsema	G.			
+@	4
+H		Kruidenierswaren, Comestibles en Delicatessen (In)	Kruidenierswaren, Comestibles en Delicatessen (In)
+E	1153-1154	Maathuis	E.			
+E	1155-1156	Magermans	Chr.			
+E	1157-1159	Malta	D. H.			
+E	1160-1162	Masker	C. J.			
+E	1163-1167	Meché	A. J. v. d.			
+E	1168-1172	Meché	P. P. v. d.			
+E	1173-1177	Meché	J. H. v. d.			
+E	1178-1181	Meer	J. v. d.			
+E	1182-1183	Mellema	H.			
+E	1184-1186	Mensinga	A.	Mej.		
+E	1187-1188	Mensinga	P.			
+E	1189-1190	Merquet	K.			
+E	1191-1194	Meulen	J. v. d.			
+E	1195-1199	Meulen	S. v. d.	Wed.		
+E	1200-1203	Meijer	A. T.	Fa.		
+E	1204-1206	Meijer	H. J.			
+E	1207-1208	Meijer	L.			
+E	1209-1212	Miedendorp	W.	Firma Wed.		
+E	1213-1214	Monningh	P.			
+E	1215-1216	Muda	B.			
+E	1217-1219	Mulder	F.	Mej.		
+E	1220-1221	Mulder	F.			
+E	1222-1223	Mulder	H.			
+E	1224-1225	Mulder	H.			
+E	1226-1228	Muller	H. A.			
+E	1229-1230	Mulder	J.			
+E	1231-1233	Munstra	M.	Wed.		
+E	1234-1235	Musch	J.			
+E	1236-1239	Muijlwijck	W. L. v.			
+E	1240-1242	Nagel	F. G.			
+E	1243-1244	Nieland	H.			
+E	1245-1246	Nieman	J.			
+E	1247-1248	Niemeijer	J.			
+E	1249-1250	Nienkemper	Chr.			
+E	1251-1252	Niewold	A.			
+E	1253-1254	Noorda	H.			
+E	1255-1257	Noordhof	L. L.			
+E	1258-1259	Noorman	A.			
+E	1260-1262	Noorman	P. M.			
+E	1263-1264	Nijdam	H.			
+E	1265-1267	Nyholt	E. E.			
+E	1268-1269	Oeseburg	B.			
+E	1270-1272	Oldenborger	G. T.			
+E	1273-1275	Olthoff	J. W.			
+E	1276-1277	Oosterheert	K.			
+E	1278-1280	Oosterveld	J.	Mej.		
+E	1281-1282	Oosting	J.			
+E	1283-1284	Ottema—Thijssens	E.			
+E	1285	Patrimonium			org	
+E	1286-1287	Pekelder	G.			
+E	1288-1289	Pestman	R.			
+E	1290-1292	Pik	J. K.			
+E	1293-1295	Plaat	F.	Firma		
+E	1296-1299	Poel	J. v. d.			
+E	1300-1303	Poelman	J. A.	fa.		
+E	1304-1306	Postema	C.	Wed.		
+E	1307-1308	Postema	S.			
+E	1309-1310	Postma	H.			
+E	1311-1313	Postma	R. J.			
+E	1314-1315	Pölkerman	W.			
+E	1316-1318	Prooijen	H. van			
+E	1319-1320	Pruim	G.			

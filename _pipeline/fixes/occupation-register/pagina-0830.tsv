@@ -1,0 +1,218 @@
+# Page 0830 (printed p. 826), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0830.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	646	Welfing	
+W	650	F.)	
+W	993	(Joh.)	
+W	942	Wigboldus	1029,432,1191,467
+!	columns	209-621,621-1018,1018-1415,1415-1827	-0.00074	1404
+X	157-170,624-633	page number, header, footer
+@	1
+H		Sigarenfabrikanten	Sigarenfabrikanten
+E	634-637	Torn	R. v. d.			
+E	638-641	Tuuk	S. van der			
+E	642-643	Vos	P.			
+E	644-645	Wagenaar	F.			
+E	646-650	Welfing & Zn	F.	fa.		
+E	651-652	Westerhuis	A.			
+E	653-654	Wiest & Wijnberg			org	
+E	655-657	Wit	F. de			
+E	658-660	Wolters	Ph. J.			
+H	661	Siroopfabrikanten	Siroopfabrikanten
+E	662-667	Bijlenga	H.			v/h. W. W. Dijk
+E	668-673	Ensing & Lettinga		N.V.	org	Gron. Str.fabr. v.h.
+E	674-679	Scholten		Nml. Venn.		v/h. W. A.
+H	680	Slagers	Slagers
+Z	681-682	(Zie Vleeschhouwers.)
+H	683	Smeden	Smeden
+E	684-685	Becker	J.			
+E	686-688	Beks Gzn.	J.			
+E	689-690	Boerema	J.			
+E	691-696	Borg	H. J. H. v. d.			
+E	697-698	Boerema	P.			
+E	699-700	Boersma	S.			
+E	701-703	Bot	M. R.			
+E	704-705	Brouwer	R.			
+E	706-708	Coopman	H. L.			
+E	709-711	Dalmolen	A. T.			
+E	712-714	Dam	J. van			
+E	715-719	Drenth		Comm. Venn.		v/h. D.
+E	720-722	Drenth	J. J.			
+E	723-725	Freese	O. J.			
+E	726-729	Glansbeek	A. H. van			
+E	730-731	Hagenouw	E.			
+E	732-733	Hagenouw	J.			
+E	734-735	Huizenga	D.			
+E	736-737	Huizinga	T.			
+E	738-739	Iwema	T.			
+E	740-743	Jonas J.Hzn.	J. C.			
+E	744-746	Kalt	G. H.			
+E	747-749	Kestens	J. H.			
+E	750-751	Kleinbergen		Gebr.		
+E	752-756	Kloosterhuis	C. J. B.	Wed.		
+E	757-759	Koorenhof en Busscher			org	
+E	760-761	Korenbrander	P.			
+E	762-763	Korenbrander	J.			
+E	764-767	Kremer & Zn	J. J.	fa.		
+E	768-770	Luiken	R. H.			
+E	771-775	Meer	G. J. van der			
+E	776-777	Meffert	R.			
+E	778-779	Olthof	S.			
+E	780-781	Oswald	G.			
+E	782-783	Oswald	J.			
+E	784-785	Poll	H.			
+@	2
+H		Smeden	Smeden
+E	786-787	Poort	J.			
+E	788-790	Pot & Ter Borg		N.V.v.h.	org	
+E	791-793	Reinders	J. J.			
+E	794-795	Riemeijer	B.			
+E	796-798	Schmidt	H.	Wed.		
+E	799-802	Selis	G. A. N.			
+E	803-806	Swarte Jzn.	F. Th.			
+E	807-808	Thie	H.			
+E	809-812	Veen	S. v. d.			
+E	813-814	Venema	L.			
+E	815-816	Venema	W.			
+E	817-818	„Volharding" (De)			org	
+E	819-820	Watjer	H.			
+E	821-823	Werkman Barkmeijer & Co.			org	
+E	824-825	Wiersma	J.			
+E	826-827	Wiersum & Heidema			org	
+H	828-831	Spiegels- en Lijsten. (In)	Spiegels- en Lijsten (In)
+E	832-833	Klamer	H.			
+E	834-835	Koster	F.			
+E	836-838	Kunst Kzn.	J.			
+E	839-840	Meijer	R.			
+E	841-843	Ongering	S. S.			
+E	844-847	Stoppelman	J. S.	Fa.		
+E	848-856	Vogel	L. de	N. V. Stoomlijstenfabr. v. h.		
+E	857-859	Vogel	Ph. de			
+H	860-862	Staatsloterij (Collecteurs der)	Staatsloterij (Collecteurs der)
+E	863-865	Meijer	S. M.			
+E	866-869	Ninaber	A. K.	Wed.		
+E	870-873	Nittel	J. V. M.			
+E	874-878	Telders-Fränckle	H. J. A.	Wed.		
+E	879-881	Feenstra	B.	Mej.		
+E	882-884	Vos	J. F.			
+H	885	Stalhouders	Stalhouders
+E	886-888	Goldhoorn	J.	Wed.		
+E	889-891	Heikens	A.	Fa.		
+E	892-895	Heikens Azn.	H. J.			
+E	896-898	Nienhuis	J. C.			
+E	899-900	Piek	D.			
+E	901-903	Wolde & Zweep	v.d.	Fa.	org	
+H	904-907	Steen- en Pannenbakkers	Steen- en Pannenbakkers
+E	908-910	Graaf	H. de			
+E	911-913	Koning—Uilkens	J.	Erven		
+E	914-917	Limborgh Meijer	A. B.			
+E	918-921	Limborgh Meijer	G. C.			
+E	922-924	N.V. Gron. Steenfabr			org	
+E	925-928	Onnes & Co.	H. K.	Fa.		
+E	929-932	Niemeyer	H. H. J.			
+@	3
+H		Steen- en Pannenbakkers	Steen- en Pannenbakkers
+E	933-938	Roelfsema	R. van	N. V.		Kalk- zandsteenfabr.
+E	939-941	Sprenger	E. H.			
+E	942-944	Wigboldus	E. R.			
+H	945	Steendrukkers	Steendrukkers
+E	946-947	Beerta	J.			
+E	948-950	Casparie & Zn	W. R.	Fa.		
+E	951-953	Dingen	van	Gebr.		
+E	954-957	Hindriks en Zn	N.			
+E	958-959	Reparsky	J.			
+E	960-963	Ven & Huisinga	Van de			
+E	964-970	Weber & Co.	J. C. D. Vos	Fa.		
+E	971-975	Wolters Uitg. Mij.	J. B.			
+H	976	Steenhouwers	Steenhouwers
+E	977-978	Alders	L.			
+E	979-981	Alders	J. H.			
+E	982-984	Biemans	M. J.			
+E	985-987	Dirks	D. A.			
+E	988-989	Dobbinga	J.			
+E	990-991	Groenendaal	H.			
+E	992-993	Holsbergen	Joh.			
+E	994-995	Meijer	J.			
+E	996-999	Switters & Terpstra		N. V.	org	v/h.
+E	1000-1005	Vries Szn.	M. C. de	Fa.		
+H	1006	Stempelwaren	Stempelwaren
+E	1007-1010	Gron. Stempel- en Graveerinr			org	
+H	1011-1012	Stereotype Inr	Stereotype Inrichting
+E	1013-1014	Jos. Neve				
+H	1015	Stoffenververs	Stoffenververs
+E	1016-1019	Hoyer	C. & H.	Fa.		
+E	1020-1023	Kregten	M. T. van			
+E	1024-1026	Langen	H. de			
+E	1027-1028	Palthe		Gebr.		
+H	1029	Stucadoors	Stucadoors
+E	1030-1031	Bakema	E.			
+E	1032-1033	Birza	Jac.			
+E	1034-1035	Bleker	O.			
+E	1036-1038	Dokkum	P. v.			
+E	1039-1042	Döbken	J. D.	Erven		
+E	1043-1045	Erkelens	P. P.			
+E	1046-1048	Feitsma	M. J.			
+E	1049-1050	Folkers	L.			
+E	1051-1052	Folkers	R.			
+E	1053-1056	Gramberg Jr.	J. Ch.			
+E	1057-1066	Geerdes en Co.	G. H. Hesling en K. H. Veldkamp			
+E	1067-1068	Helder		Gebr.		
+@	4
+H		Stucadoors	Stucadoors
+E	1069-1070	Koning	K.			
+E	1071-1073	Kopp & Lesterhuis		Fa.	org	
+E	1074-1077	Lücken & Zonen	J. H.			
+E	1078-1079	Martinus	J.			
+E	1080-1081	Martinus & Zonen			org	
+E	1082-1083	Meiners		Gebr.	org	
+E	1084-1087	Meijer & Zn	A. R.			
+E	1088-1089	Nijland	A.			
+E	1090-1091	Nijland	J.			
+E	1092-1093	Nijland	M.			
+E	1094-1096	Nijman	H. J.			
+E	1097-1099	Otto	F. J.			
+E	1100-1102	Spakman & Zn	J.			
+E	1103-1105	Speckmann	J. D.			
+E	1106-1109	Speckmann Jr.	J. D.			
+E	1110-1113	Tjapkes & H. Martinus	J.			
+E	1114-1115	Tjapkes	J.			
+E	1116-1118	Wachtendorf	R. H.			
+E	1119-1121	Wempe	D. S.			
+E	1122-1123	Witte & Zn			org	
+H	1124	Suikerraffinadeurs	Suikerraffinadeurs
+E	1125-1128	Coöp. Friesch-Gron. Beetwortel Suikerfabr			org	
+E	1129-1139	Scholten	W. A.	N. V. Suikerraffinaderij en Siroopfabriek v/h.		
+H	1140-1147	Suiker- en Chocoladewerken. (Grossiers en Winkeliers in)	Suiker- en Chocoladewerken (Grossiers en Winkeliers in)
+E	1148-1149	Bennink & Evenhuis		Fa.	org	
+E	1150-1152	Bijsterveld	F.	Fa.		
+E	1153-1154	Dekens		Gebr.	org	
+E	1155-1156	Dijk	J.			
+E	1157-1158	Goodijk	W.			
+E	1159-1161	Jamin	C.	Firma		
+E	1162-1163	Klip	J.			
+E	1164-1165	Klont	A			
+E	1166-1169	Metz	A. de	Fa.		
+E	1170-1172	Mulder Hzn.	D.			
+E	1173-1174	Oosterveld & Visscher			org	
+E	1175-1176	Postma	P.			
+E	1177-1181	Prummel	D			& J. Woltjes
+E	1182-1183	Prijt	E.			
+E	1184-1186	Reenders & Co.	D.			
+E	1187-1189	Rosenboom	J. H.			
+E	1190-1192	Ruiter	Z. de			
+E	1193-1195	Tolner	F. N.			
+E	1196-1197	Veldkamp	Jac.			
+E	1198-1199	Veldkamp	K.			
+E	1200-1201	Wijnberg	A.			
+H	1202-1205	Suikerwerken. (Fabrikanten van)	Suikerwerken (Fabrikanten van)
+E	1206-1211	Coelingh & Zn	J. P.	N.V. v.h.		
+E	1212-1213	Klapdoor	B.			

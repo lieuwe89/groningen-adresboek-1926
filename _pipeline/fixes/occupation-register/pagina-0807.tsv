@@ -1,0 +1,263 @@
+# Page 0807 (printed p. 803), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0807.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	672	en	
+W	673	Mekel	
+W	671	(fa.)	
+W	867	Kruizenga	
+W	868	(P.	
+W	948	Rose	
+W	950	(A.	
+W	949	J.)	
+W	953	Schaap	
+W	954	(B.)	
+W	951	Rijploeg	895,327,980,357
+!	columns	85-495,495-889,889-1284,1284-1694	0.0044	1364
+X	1-14,640-647	page number, header, footer
+@	1
+A	648	B.
+H	649	Bakkers	Bakkers
+Z	650-653	(Zie Broodbakkers en Koek-enBanketbakkers.)
+H	654-657	Bakkersartikelen. (Handelaren in)	Bakkersartikelen (Handelaren in)
+E	658-659	Catz		Gebr.		
+E	660-662	Dethmers & Co.		fa.	org	
+E	663-665	Dommering Ezn.	W.	Fa.		
+E	666-668	Groenendijk	C. J.			
+E	669-673	ten Have en Mekel		fa.	org	
+E	674-676	Huizenga	H. J.			
+E	677-679	Klaassens	L. G.			
+E	680-681	Landstra	H.			
+E	682-684	Lettinga	Nic. J.			
+E	685-687	Meijering	G.	Fa.		
+E	688-691	Miedendorp	W.	Fa. Wed.		
+E	692-693	Rintjema	T.			
+E	694-697	Tulp	B. S.	Fa.		
+E	698-701	Vries	H. de	Wed.		
+E	702-704	Wiersema Rzn.	E.			
+E	705-706	Wristers	H.			
+E	707-709	Zandt	J. P.			
+H	710-713	Barbiers, Kappers en Kapsters	Barbiers, Kappers en Kapsters
+E	714-715	Bakema	W.			
+E	716-717	Bakker	A.			
+E	718-720	Bakker	J. W.			
+E	721-723	Bakker	O. J.			
+E	724-725	Bieleveld	J.			
+E	726-728	Bingman	H. J.			
+E	729-730	Bolmeijer	J			
+E	731-733	Boon	R. H.			
+E	734-735	Bos	H.			
+E	736-737	Bos	H.			
+E	738-739	Bos	J.			
+E	740-741	Bouman	G.			
+E	742-744	Broek	B. A.			
+E	745-747	Broek	R. A.			
+E	748-749	Carels	H.			
+E	750-752	Croese	G. B.			
+E	753-754	Dekens	P.			
+E	755-758	Desar Jr.	L. G.			
+E	759-760	Dirks	E.			
+E	761-763	Doornbos	A. H.			
+E	764-766	Doornbos	H. H.			
+E	767-769	Doornbos	Tj. H.			
+E	770-772	Draaisma	Th. W.			
+E	773-775	Dijken	G. v.			
+E	776-777	Dijkhuizen	Jac.			
+E	778-780	Dijkhuizen	J. H.			
+E	781-782	Dijkstra	B.			
+E	783-784	Eltingh	G.			
+E	785-787	Folmer	G. B.			
+E	788-789	Galliard	J.			
+E	790-791	Groeneveld	R.			
+@	2
+H		Barbiers, Kappers en Kapsters	Barbiers, Kappers en Kapsters
+E	792-793	Groenman	L.			
+E	794-795	Haumersen	H.			
+E	796-798	Haumersen Hzn.	H.			
+E	799-800	Heikens	J.			
+E	801-804	Heuckeroth	J. C. D.			
+E	805-807	Heijen	J. H.			
+E	808-809	Hindriks	H.			
+E	810-811	Hindriks	N.			
+E	812-814	Hoeksema	D. Th.			
+E	815-819	Hoeksema	C. en J.	Gebr.		
+E	820-822	Hoeve	H. ten			
+E	823-826	Hofman	G. D.	firma.		
+E	827-828	Hofstee	P.			
+E	829-830	Hofstede	J.			
+E	831-832	Jensma	J.			
+E	833-836	Jonge	R. B. de			
+E	837-838	Jonker	P.			
+E	839-840	Kalk	H.			
+E	841-842	Klaassen	A.			
+E	843-844	Klaassens	G.			
+E	845-847	Kok	A. B.			
+E	848-849	Kolhorn	G.			
+E	850-851	Kooi	L.			
+E	852-853	Krans	E.			
+E	854-857	Krans—Dubbelboer	E.	Mej.		
+E	858-859	Kremer	G.			
+E	860-862	Kremer Jr.	K.			
+E	863-864	Krüger	H.			
+E	865-866	Krüger	J.			
+E	867-869	Kruizenga	P. D.			
+E	870-873	Laan	H. v. d.			
+E	874-875	Lammerts	J.			
+E	876-877	Luytink	G.			
+E	878-880	Maar	Joh. de			
+E	881-883	Maas	Joh. de			
+E	884-885	Martens	Jac.			
+E	886-887	Martini	H.			
+E	888-889	Merenga	J.			
+E	890-891	Meijer	R.			
+E	892-894	Modderman	L. J.			
+E	895-897	Mulder	W.	Mej.		
+E	898-900	Mulder Ezn.	W.			
+E	901-902	Muntinga	F.			
+E	903-904	Nieborg	J.			
+E	905-906	Nolle	A.			
+E	907-908	Nolle	S.			
+E	909-910	Noorman	T.			
+E	911-913	Notebomer	J. L.			
+E	914-916	Orsel	W. J.			
+E	917-919	Pandora Parfum. fabr			org	
+E	920-921	Pera	D			
+E	922-924	Philippus	J. H.			
+E	925-928	Postma & Zn	J. H.			
+E	929-930	Prieger	H			
+E	931-934	Pijl	Marie v. d.			
+E	935-937	Raatjes	R. J.			
+E	938-939	Rauwerda	K.			
+E	940-941	Reinders	J.			
+E	942-943	Reints	Joh			
+E	944-945	Reitsema	R			
+E	946-947	Riga	G.			
+@	3
+H		Barbiers, Kappers en Kapsters	Barbiers, Kappers en Kapsters
+E	948-950	Rose	A. J.			
+E	951-952	Rijploeg	Jac.			
+E	953-954	Schaap	B.			
+E	955-956	Schaap	J.			
+E	957-960	Schegget	H. J. ter			
+E	961-962	Schuhmacher	A.			
+E	963-964	Schutter	G.			
+E	965-966	Slopsema	F.			
+E	967-968	Smit	K.			
+E	969-970	Smit	W.			
+E	971-972	Strating	H.			
+E	973-974	Strating	K.			
+E	975-976	Stamm	T.			
+E	977-979	Swaak	J. G.			
+E	980-982	Terpstra	J. C.			
+E	983-984	Timmer	H.			
+E	985-987	Untied	G. H.			
+E	988-990	Veenstra	G. A.			
+E	991-992	Venema	G.			
+E	993-994	Venema	J.			
+E	995-997	Veldwiesch	J. H.			
+E	998-1001	Vliegers Sr.	P. A.			
+E	1002-1006	Voort	J. G. v. d.			
+E	1007-1009	Voortman	M.	Mej.		
+E	1010-1013	Vries	J. G. de			
+E	1014-1017	Vroom	H. J. P.			
+E	1018-1021	Wal	H. v. d.			
+E	1022-1024	Walles Jr.	H.			
+E	1025-1026	Weening	D.			
+E	1027-1029	Wering	B. v.			
+E	1030-1032	Wilde	W. de			
+E	1033-1035	Wolde	W. ten			
+E	1036-1037	Woldring	J.			
+E	1038-1039	Woltjer	K.			
+E	1040-1041	Woltman	H.			
+H	1042-1045	Bedden en Matrassen. (In)	Bedden en Matrassen (In)
+E	1046-1047	Geerlings	P.			
+E	1048-1050	Greiner	A.	Fa.		
+E	1051-1053	Hofman	W.	Fa.		
+E	1054-1056	Huizinga	J. A.			
+E	1057-1063	Kramer	B. J. H.			firma H. Kramer
+E	1064-1066	Kramer	H. L.			
+E	1067-1069	Martinus		Fa. Gebr.		
+E	1070-1071	Martinus	Leo			
+E	1072-1074	Mulder	E.	Fa.		
+E	1075-1077	Niezen	G.	Mej.		
+E	1078-1081	Oosten	H. M. v.			
+E	1082-1086	't Oude Huis			org	P. Brongers
+E	1087-1092	Rodenberg	D. T.	N.V. v/h Fa.		
+E	1093-1095	Ronda	J. A.			
+E	1096-1098	Slinger	W. H.			
+E	1099-1101	Verhagen	J.	N.V.		
+E	1102-1103	Vroom	Bern.			
+E	1104-1106	Zervaas Vogel		Fa.	org	
+H	1107	Beeldhouwers	Beeldhouwers
+E	1108-1110	Dagelet	H. F.			
+@	4
+H		Beeldhouwers	Beeldhouwers
+E	1111-1112	Ekamp	B.			
+E	1113-1114	Ekamp	H.			
+E	1115-1117	Haas	L. de			
+E	1118-1119	Haver	W.			
+E	1120-1121	Havinga	F.			
+E	1122-1123	Holtkamp	H.			
+E	1124-1125	Kajan	J.			
+E	1126-1127	Magnin	S.			
+E	1128-1131	Meulen	J. v. d.			
+E	1132-1133	Meijer	G.			
+E	1134-1136	Reese	A. H.			
+E	1137-1138	Schuuring	D.			
+E	1139-1140	Schuuring	S.			
+E	1141-1142	Sierp	A.			
+H	1143-1145	Behangers en Stoffeerders	Behangers en Stoffeerders
+E	1146-1148	Adema	H. M.			
+E	1149-1150	Bakker	H.			
+E	1151-1154	Berg	B. v. d.			
+E	1155-1156	Beute	G.			
+E	1157-1158	Billenkamp	I.			
+E	1159-1162	Birza Jr.	W. J.			
+E	1163-1165	Boelens	T. L.			
+E	1166-1169	Boor	J. v. d.			
+E	1170-1173	Boor	W. v. d.			
+E	1174-1175	Brands	D.			
+E	1176-1179	Brokken	M. A. J.			
+E	1180-1181	Brongers	P.			
+E	1182-1183	Brons	W.			
+E	1184-1186	Bruse J.Czn.	J.			
+E	1187-1188	Dagelet	E.			
+E	1189-1190	Dalmolen	A.			
+E	1191-1192	Dekker	D.			
+E	1193-1195	Dekker	E.	Wed.		
+E	1196-1198	Dekker	H. J.			
+E	1199-1201	Delden	G. v.			
+E	1202-1204	Diepen	M. v.			
+E	1205-1206	Doornbos	C.			
+E	1207-1209	Draijer Jzn.	R.			
+E	1210-1212	Dijkema	T. J.			
+E	1213-1214	Fellinga	J.			
+E	1215-1216	Folkers	O.			
+E	1217-1218	Geerlings	P.			
+E	1219-1220	Geerssinga	J.			
+E	1221-1223	Giel	G. G.			
+E	1224-1226	Gerring	F.			
+E	1227-1231	Glansbeek	C. H. v.	Fa.		
+E	1232-1234	Groothuis	H. J.			
+E	1235-1236	Hartman	Jac.			
+E	1237-1241	Hebel	G. J. N. von			
+E	1242-1243	Henstra	T.			
+E	1244-1245	Heijers	S.			
+E	1246-1247	Hofman	M.			
+E	1248-1250	Hofman	W.	Fa.		
+E	1251-1252	Hollander	A.			
+E	1253-1254	Hollander	P.			
+E	1255-1257	Huizinga	J. A.			
+E	1258-1260	Jong	S. de			
+E	1261-1263	Kappelhof	F. W.			
+E	1264-1266	Klaver	J. W.			
+E	1267-1268	Knijpenga	J.			
+E	1269-1271	Kopp	J. F.			

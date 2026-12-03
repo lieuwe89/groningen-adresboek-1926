@@ -1,0 +1,244 @@
+# Page 0817 (printed p. 813), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0817.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	708	Vegter	
+W	707	(H.)	
+W	821	(I.)	
+W	913	(Tj.)	
+W	973	Lammerts	
+W	974	(Fa.	
+W	975	E.	
+W	971	L.	
+W	972	J.)	
+W	1171	(Wigbolt)	
+W	1173	(P.	
+W	1174	F.)	
+!	columns	100-512,512-904,904-1297,1297-1705	0.02392	1345
+X	1-14,630-637	page number, header, footer
+@	1
+H		Groenten, Fruit, Aardappelen en Visch. (In)	Groenten, Fruit, Aardappelen en Visch (In)
+E	638-640	Scherpenhuizen	Joh.			engros
+E	641-642	Schollema	J.			
+E	643-644	Scholma	H.			
+E	645-648	Schöman	E. F.	Wed.		
+E	649-650	Schoonveld	T.			
+E	651-654	Schut & Zn	J.			engros
+E	655-656	Seggers	J.			
+E	657-658	Sekuur	G.			
+E	659-660	Siersema	Y.			
+E	661-662	Siesling	J.			
+E	663-665	Siwers	H. J.			
+E	666-667	Spaak	M.			
+E	668-669	Spoelstra	S.			
+E	670-671	Spreeuwers	W.			
+E	672-673	Stevens	G.			
+E	674-675	Steenbergen	W.			
+E	676-677	Stienstra	E.			
+E	678-679	Stienstra	J.			
+E	680-682	Suërs	G. B.			
+E	683-684	Sijtsema	A.			
+E	685-687	Terpstra	F.	Wed.		
+E	688-689	Timmer	J.			
+E	690-693	Tuin	J. v. d.			
+E	694-695	Veening	A.			
+E	696-698	Veening	D.	Fa.		
+E	699-706	Veening	J.	voorh. N. V. firma de Wed.		
+E	707-708	Vegter	H.			
+E	709-712	Velde	J. v. d.			
+E	713-716	Velde	P. v. d.			
+E	717-718	Velthuis	J.			
+E	719-720	Visscher	H.			
+E	721-722	Visser	A.			
+E	723-725	Visser	H.	Wed.		
+E	726-728	Vlieg	R. de			
+E	729-730	Voos	H.			
+E	731-732	Vorspel	B.			
+E	733-734	Vos	G.			
+E	735-737	Vries	A. de			
+E	738-740	Vries	J. de			
+E	741-743	Vries	K. de			
+E	744-746	Vries	S. de			
+E	747-749	Walree	H. v.			
+E	750-751	Welles	K.			
+E	752-753	Wemmi	O.			
+E	754-756	Werk	J. C.			
+E	757-760	Werkema	L. G.	Wed.		
+E	761-762	Westerveld	H.			
+E	763-765	Westhoff	J. H.			
+E	766-768	Wiersema	J. G.			
+E	769-770	Wildeboer	G.			
+E	771-772	Wolda	F.			
+E	773-775	Wijk	J. v.			
+E	776-777	Zewüster	E.			
+E	778-780	Zinderen	J. v.			
+E	781-783	Zuiden	J. v.			
+E	784-785	Zuidland	H.			
+E	786-787	Zumkehr	A.			
+E	788-789	Zumkehr	H.			
+E	790-791	Zijlstra	E.			
+E	792-793	Zijlstra	J.			
+@	2
+H	794-795	Grutterswaren (In)	Grutterswaren (In)
+E	796-799	Bakker	J. W.	Fa.		
+E	800-804	Bosman	J. J.	N.V. v/h		
+E	805-808	Gruijter & Zn	P. de			
+E	809-810	Melinga	P.			
+E	811-813	Oosten	J. v.			
+E	814-816	Schuitema	D.	Gebr.		
+E	817-819	Woldijk	P. K.			
+E	820-821	Zaadnoordijk	I.			
+A	822	H.
+H	823-825	Handwerken. (In Dames)	Handwerken (In Dames)
+E	826-827	Appelhof—Bos	A.			
+E	828-830	Lambers	C. M.			
+E	831-833	Martens	T. G.			
+E	834-835	Meijer & Kingma(Dames)			org	
+E	836-837	Sievers		Gez.		
+E	838-840	Willems	G.	Mej.		
+E	841-842	Wilken	J.			
+E	843-846	Zimmermann—Dassel	M. C.	firma		
+H	847	Hardsteenfabrikanten	Hardsteenfabrikanten
+E	848-850	Martinus en Zonen			org	
+E	851-855	Witte				Kalkzandsteen-fabr. A.M.D.G.v.B.S.
+H	856-862	Heerenkleeding naar Maat, Confectie en Mode Artikelen	Heerenkleeding naar Maat, Confectie en Mode Artikelen
+E	863-864	Abeln		Gebr.		
+E	865-868	Albering	G. C.	Wed.		
+E	869-871	Bakker	P. S.			
+E	872-873	Blok	Z.			
+E	874-876	Bollegraaf	S. J.			
+E	877-879	Boerma en Weersing			org	
+E	880-882	Bos en Meijering			org	
+E	883-884	Boterweg	J.			
+E	885-888	Brenninkmeyer	C. & A.	Fa.		
+E	889-891	Bruce & Co.		Fa.	org	
+E	892-895	Brul	P. van den			
+E	896-898	Bulder	G. H.			
+E	899-901	Dam	A. van			
+E	902-904	Dam	v.	Gebr.		
+E	905-908	Dam	J. A. v			
+E	909-911	Dam & Zn	N.A. v.	Wed.		
+E	912-913	Donkerbroek	Tj.			
+E	914-918	Dwinger	G.			Firma S. Dwinger
+E	919-920	Eissing	A.			
+E	921-923	Feldbrugge		Fa. Gebrs.		
+E	924-930	N.V. Gron. Confectie-fabr. v.h. Gebr. Furda			org	
+E	931-932	Gilissen & Schomaker			org	
+E	933-935	Gombert	G. J.			
+E	936-939	Griendt	v. d.	Gebr.		
+@	3
+H		Heerenkleeding naar Maat, Confectie en Mode Artikelen	Heerenkleeding naar Maat, Confectie en Mode Artikelen
+E	940-944	Haas & Co.	E. de	Fa.		
+E	945-946	Hekman	M.			
+E	947-948	Hensen	G.			
+E	949-951	Hensen	N. C.			
+E	952-953	Houtman & Wierenga			org	
+E	954-955	Huisinga	Jac.			
+E	956-958	Ibelings		Fa. Gebr.		
+E	959-960	Jansen	Erenst			
+E	961-962	Jans	R.			
+E	963-964	Kamphuis	A.			
+E	965-966	Kerremans & Magermans			org	
+E	967-968	Kisch	Louis			
+E	969-970	Kleedingm. „Modern"			org	
+E	971-975	Lammerts	E. L. J.	Fa.		
+E	976-978	Levie		Firma Gebrs.		
+E	979-980	Marcus	E.			
+E	981-984	Meddens en Zn		Fa.		
+E	985-986	Melles	G.			
+E	987-988	Meijer	N.			
+E	989-990	Mol & Mekel			org	
+E	991-993	Peek & Cloppenburg		Firma	org	
+E	994-995	Rabbelier	A.			
+E	996-997	N.V. „Reform"			org	
+E	998-1002	Rinket Jzn.	H. C. C.			
+E	1003-1005	Schilte	G. G.			
+E	1006-1007	Stoppelman	P.			
+E	1008	Vries Hz	L. de	N.V. v. h.		
+E	1009-1012	Vries Mzn.	F. de			
+E	1013-1015	Wegman	M. J.			
+E	1016-1017	Willemse	D.			
+E	1018-1019	Wolthekker	D.			
+H	1020-1022	Heeren Modeartikelen. (In)	Heeren Modeartikelen (In)
+E	1023-1025	Amerongen	M. van			
+E	1026-1028	Au bon Marché			org	
+E	1029-1031	Bollée	H.	Firma		
+E	1032-1033	Boterweg	J.			
+E	1034-1035	Bouwman	J.			
+E	1036-1040	Dam & Spoelma	v.	Fa.	org	engros
+E	1041-1044	Doewes Azn.	E.	Fa.		
+E	1045-1047	Eelkema	F. R.			
+E	1048-1049	Galesloot	H.			
+E	1050-1053	Glansbeek	R. C. v.			
+E	1054-1055	Gorter	J.			
+E	1056-1058	Heckman	R. G.			
+E	1059-1061	Hegeman	J. H.			
+E	1062-1063	Hekman	M.			
+E	1064-1065	Huisinga	Jac.			
+E	1066-1069	Idema	W. P. T.			
+E	1070-1071	Jonkhoff	G.			
+E	1072-1074	Kuipers—Glas	H.	Fa.		
+E	1075-1077	Leemhuis	P. F.			
+E	1078-1079	Melles	P.			
+E	1080-1082	Mulder Dzn.	J.			
+E	1083-1084	Postema's Heerenmodemagazijn			org	
+E	1085-1087	Pot	H. J.			
+E	1088-1089	Robaard	M.			
+E	1090-1091	Straatman	Joh.			
+@	4
+H		Heeren Modeartikelen. (In)	Heeren Modeartikelen (In)
+E	1092-1093	Suithoff	G.			
+E	1094-1096	Talens Bzn	G.	Fa.		
+E	1097-1098	Veeger	J.			
+E	1099-1100	Walker	C.			
+E	1101-1104	Witting & Zn	H.	Fa.		
+E	1105-1107	Wreesman	J. A.			
+H	1108	Heilgymnastiek	Heilgymnastiek
+E	1109-1113	Gilse	A. P. v.	Mej.		
+E	1114-1117	Hessen	C. M. v.			
+E	1118-1121	Wering	A. v.	Mej.		
+H	1122	Hengelsport-artikelen	Hengelsport-artikelen
+E	1123-1127	Blom	T.			Firma S. Wijnberg
+H	1128-1131	Hoeden en Petten. (In)	Hoeden en Petten (In)
+E	1132-1134	Amerongen	M. van			
+E	1135-1137	Bollée	H.	Firma		
+E	1138-1139	Bolt	H.			
+E	1140-1142	Bos en Meijering			org	
+E	1143-1144	Boterweg	J.			
+E	1145-1146	Böttrich—Smit	R.			
+E	1147-1148	Bouwman	J.			
+E	1149-1150	Canninga	H.			
+E	1151-1156	Driesum's Hoeden en Pettenmag	v.	N.V.	org	
+E	1157-1158	Gorter	J.			
+E	1159-1164	Glansbeek	R. C. van	Firma Wed.		
+E	1165-1166	Hekman	M.			
+E	1167-1169	Hegeman	J. H.			
+E	1170-1171	Idema	Wigbolt			
+E	1172-1174	Leemhuis	P. F.			
+E	1175-1176	Meddens & Zn			org	
+E	1177-1178	Meiles	P.			
+E	1179-1181	Mulder Dzn.	J.			
+E	1182-1183	Peek & Cloppenburg			org	
+E	1184-1186	Pot	H. J.			
+E	1187-1192	Straatman	A.			Firma E. Doewes Azn.
+E	1193-1194	Suithoff	G.			
+E	1195-1196	Veeger	J.			
+E	1197-1198	Walker	C.			
+E	1199-1200	Weeber	E.			
+E	1201-1204	Witting & Zn	H.	Fa.		
+E	1205-1207	Wreesman	J. A.			
+H	1208-1213	Hooi en Stroo. (Handelaren in)	Hooi en Stroo (Handelaren in)
+E	1214-1216	Evenhuis	J. R.			
+E	1217-1222	Klein Hzn.	H.			Fa. D. Goudberg
+E	1223	Siccama	H.H.Huitsingh			
+H	1224	Horlogemakers	Horlogemakers
+E	1225-1226	Anholt	L.			
+E	1227-1229	Arkel	J. van			

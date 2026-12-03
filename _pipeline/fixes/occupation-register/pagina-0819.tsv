@@ -1,0 +1,220 @@
+# Page 0819 (printed p. 815), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0819.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	778	Oswald	
+W	779	(G.)	
+W	781	(Jac.)	
+W	1066	(F.	
+!	columns	79-486,486-880,880-1273,1273-1681	0.01204	1335
+X	1-14,588-595	page number, header, footer
+@	1
+H		Informatie-bureaux voor den handel	Informatie-bureaux voor den handel
+E	596-599	Lindemans (Reis- en Informatiebureau)			org	
+E	600-602	Siebers	H. J.			
+E	603-604	Soeter & Co.			org	
+E	605-608	Verleur en De Vries			org	
+H	609	Inkoopvereenigingen	Inkoopvereenigingen
+E	610-614	Coöp. Eerste Gron. Cigaretten Inkoop			org	
+E	615-618	N. Ned. Inkoop Vereen			org	
+E	619-620	N.V. Egi			org	
+H	621	Instrumentmakers	Instrumentmakers
+E	622-624	Becker	A. H.			
+E	625-626	Boekholt	H.			
+E	627-629	Halsema	Frans v.			
+E	630-631	Henkels	A.			
+E	632-634	Hopma	J. M.			
+E	635-643	Houwink Hzn.	J.	Fa.		H. A. v. d. Munnik
+E	644-645	Keip	Oscar			
+E	646-647	Kollé	L.			
+E	648-650	Mössinger	J.	Fa.		
+E	651-655	N.V. Optische Industrie v.h. Laméris			org	
+A	656	J.
+H	657	Jachtartikelen	Jachtartikelen
+E	658-659	Bennema	S.			
+E	660-661	Bolhuis	L.			
+E	662-664	Vorenkamp	H. P.			
+H	665-670	Jaeger en Wollen goed. Tricotage, Lingeries	Jaeger en Wollen goed. Tricotage, Lingeries
+E	671-672	Wedema	C.			
+E	673-675	Witte	H. I.			
+H	676	Jalouzieënfabrikanten	Jalouzieënfabrikanten
+E	677-680	Holthuis & Zn	H.	Fa.		
+E	681-683	Kortrijk	W.	Fa.		
+E	684-685	Mulder	M.			
+E	686-687	Zuidhof	J.			
+H	688	Juweliers	Juweliers
+Z	689-694	(zie in Goud, Zilver en Juweelen.)
+A	695	K.
+H	696	Kaashandelaren	Kaashandelaren
+E	697-700	Anema	N.			en gros
+E	701-703	Boer	A. W.			
+E	704	Boonstra&Hoekstra		Fa.	org	
+E	705-707	Drewes	E.	Fa.		
+E	708-710	Evenhuis	A. J.			
+@	2
+H		Kaashandelaren	Kaashandelaren
+E	711-713	Fleurke		N.V. Gebr.		
+E	714-715	Hendriks	R.			
+E	716-718	Huisinga	H. W.			
+E	719-721	Jellesma	E. A.			
+E	722-725	Maris	P. T.	Wed.		
+E	726-728	Sixma	J. Ph.			
+E	729-732	Vleugel	M. van der			
+H	733-736	Kachels en Haarden. (In)	Kachels en Haarden (In)
+E	737-738	Becker	J.			
+E	739-740	Bennema	S.			
+E	741-743	Brouwer	R.	Fa.		
+E	744-746	Frank		Fa. Gebr.		
+E	747-748	Frank	Z.			
+E	749-751	Geertsema	J.	Fa.		
+E	752-755	Glansbeek	A. H. van			
+E	756-758	Hoen	M.	Fa.		
+E	759-760	Holwerda	K.			
+E	761-762	Huizinga	T.			
+E	763-765	Jonas J.Hzn.	J. C.			
+E	766-770	Kloosterhuis	C. J. B.	Wed.		
+E	771-772	Korenbrander	P.			
+E	773-777	N.V. Adriani	v/h. J. G.			
+E	778-779	Oswald	G.			
+E	780-781	Oswald	Jac.			
+E	782-783	Remmers	J. H.	Fa. Wed.		
+E	784-786	Swarte	F. Th.			
+E	787-788	Vissel	J.			
+E	789-790	Wigboldus	E.			
+H	791-795	Kantoor- en Schrijfbehoeften. (In)	Kantoor- en Schrijfbehoeften (In)
+E	796-798	Aarts & Co.		Firma	org	
+E	799-801	Becherer	G.	fa.		
+E	802-805	Bouwman	E. F.	Wed.		
+E	806-808	Clenits	G.	Wed.		
+E	809-811	Cloetingh	P. L.			
+E	812-814	Cohen Jzn.	L.			
+E	815-817	Edzes Jr.	H.			
+E	818-819	Eissing	J.			
+E	820-822	Groof	A. de			
+E	823-825	Heuvel	A.	Wed.		
+E	826-828	Hiddema	J.	Fa.		
+E	829-833	Jacobs' Kantoorb. hand. en Drukkerij			org	
+E	834-836	Kamerlingh,	W.	Firma		
+E	837-841	Kamp	B. v. d.	Erven		
+E	842-843	Koning	H.			
+E	844-845	Lorjé	L.			
+E	846-848	Modderaar	H. J.			
+E	849-851	Oosterhuis	E. J.			
+E	852-853	Pesman	F.			
+E	854-856	Schaank Fzn.	J.			
+E	857-859	Schaank R.Szn.	M.			
+E	860-863	Schut Azn.	H.	Fa.		
+E	864-867	Sluiter	G J.	Fa		
+E	868-872	Snel	F.			Fa. Willem Kamerlingh
+E	873-874	Sprietsma		Gebr.		
+@	3
+H	875-879	Kantoormeubelen en Kantoorartikelen (In Moderne)	Kantoormeubelen en Kantoorartikelen (In Moderne)
+E	880-881	Blikman & Sartorius			org	
+E	882-884	Kuipers Visscher & Co.			org	
+E	885-886	Meijer & Kuypens			org	
+E	887-889	N.V. Handelsmij. Gestetner			org	
+E	890-894	N.V. Install.-bureau v.h. Benier & Co.			org	
+E	895-899	N.V. Remington Schrijfmachine Mij.			org	
+E	900-901	Ruys' Handelsvereenig			org	
+E	902-904	Smits	O. H.			
+E	905-907	Sijbes Kzn.	H.			
+E	908-909	Vos	Frans			
+E	910-913	Vries	A. H. de			
+E	914-916	Vries	Willem de			
+H	917	Kappers	Kappers
+Z	918-919	(zie Barbiers.)
+H	920	Kassiers	Kassiers
+E	921-922	Amsterdamsche Bank			org	
+E	923-924	Assen & Veendorp		Fa.v.	org	
+E	925	Bank-Associatie			org	
+E	926-927	Boaz Bank			org	
+E	928-931	Dam & Zn	J. v.			
+E	932-933	Geldersche Credietver			org	
+E	934-935	Groninger Bank			org	
+E	936-938	Handels- en Landb.bank			org	
+E	939-941	Hogema	A. A.			
+E	942-943	Koppius	M.			
+E	944-948	Maten & Co. (Gron. Eff. Kantoor)			org	
+E	949-950	Mesdag	G.			
+E	951-952	Mesdag & Zonen			org	
+E	953-957	Nap	A. J. v. d.			
+E	958-959	Nationale Bankvereen			org	
+E	960-962	Oppenheim's Bank	Julius.			
+E	963-965	Tichelaar & Cleveringa		Firma.	org	
+E	966-968	Wichers	N. A.			
+H	969	Karnemelkinrichtingen	Karnemelkinrichtingen
+E	970-971	Bieleveld	J.			
+E	972-976	Karnemelkinr. v/d. Bond v. Melkhandel			org	
+E	977-979	Vries	M. de			
+H	980	Kinderwagenfabr	Kinderwagenfabrieken
+E	981-982	Groenhoff		fa.		
+E	983-984	Kuilman	G.			
+E	985-988	Nanninga	H. C.	fa.		
+E	989-991	Wolde	J. ten			
+@	4
+H	992-993	Kleederen (In Gemaakte)	Kleederen (In Gemaakte)
+Z	994-999	(Zie Heerenkleeding naar maat en conf.)
+H	1000	Kleermakers	Kleermakers
+E	1001-1002	Albronda	E.			
+E	1003-1004	Alkema	J.			
+E	1005-1006	Alsema	B.			
+E	1007-1009	Alteren	H. v.			
+E	1010-1011	Alwon	A.			
+E	1012-1014	Alwon	J. C.			
+E	1015-1016	Arends	D.			
+E	1017-1018	Arends	M.			
+E	1019-1021	Arnolli	J. R.			
+E	1022-1025	Baptist Hz	J. J.			
+E	1026-1027	Barelts	G.			
+E	1028-1029	Bartelds	P.			
+E	1030-1031	Bartels	L. C.			
+E	1032-1033	Bazuin	D.			
+E	1034-1035	Becherer	B.			
+E	1036-1038	Beekmeijer	G. J.			
+E	1039-1040	Bellinga	E.			
+E	1041-1044	Berge	J. H. ten			
+E	1045-1048	Berge	J. L. ten			
+E	1049-1052	Berge	J. M. ten			
+E	1053-1055	Bierling	G. H.			
+E	1056-1057	Blaauw	J,			
+E	1058-1060	Blaauw	K. S.			
+E	1061-1062	Bleeker	J.			
+E	1063-1064	Bloemsma	F			
+E	1065-1067	Boekholt	F. J.			
+E	1068-1070	Boelens	R. Th.			
+E	1071-1072	Boerma & Weersing			org	
+E	1073-1075	Boelens	R. Th.			
+E	1076-1077	Boelens	W.			
+E	1078-1079	Boer	G.			
+E	1080-1082	Boois	J. de			
+E	1083-1084	Bos	H.			
+E	1085-1086	Boterweg	J.			
+E	1087-1089	Broekstra	P. W.			
+E	1090-1091	Broesder	H.			
+E	1092-1094	Brouwer & Zn	R.			
+E	1095-1097	Bruce & Co.		Fa.	org	
+E	1098-1101	Burch	G. v. d.			
+E	1102-1104	Brukmann	J. H.			
+E	1105-1106	Clevering	O.			
+E	1107-1109	Dagelet	F. H			
+E	1110-1113	Dagelet	J. A.	Fa.		
+E	1114-1115	Diderich	P.			
+E	1116-1118	Diephuis	J. K.			
+E	1119-1120	Dooijes	H			
+E	1121-1122	Dijkema	P.			
+E	1123-1124	Edens	A.			
+E	1125-1126	Edens	H.			
+E	1127-1131	Elmpt Jr.	J. L. v.			
+E	1132-1136	Elmpt Sr.	J. L. v.			
+E	1137-1139	Gazendam	N. L.			
+E	1140-1142	Geuken	M. W.			
+E	1143-1145	Goes	J. B.			
+E	1146-1149	Gort	J. H. G			

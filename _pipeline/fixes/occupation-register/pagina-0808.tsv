@@ -1,0 +1,203 @@
+# Page 0808 (printed p. 804), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0808.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	536	(A.)	
+W	578	(F.	
+W	660	(E.	
+W	661	J.)	
+W	821	(E.	
+W	824	d.)	
+W	935	F.	
+W	936	W.)	
+!	columns	237-650,650-1047,1047-1446,1446-1860	-0.00462	1368
+X	1-23,518-527	page number, header, footer
+@	1
+H		Behangers en Stoffeerders	Behangers en Stoffeerders
+E	528-529	Kremer	J.			
+E	530-531	Lammers	A.			
+E	532-534	Lange	H. de			
+E	535-536	Lutz	A.			
+E	537-539	Maas	M. M.			
+E	540-542	Martens	J.	Fa.		
+E	543-545	Martinus		Fa. Gebr.		
+E	546-547	Meinema	K.			
+E	548-550	Mekel	J. J.			
+E	551-553	Meijer	A. J.			
+E	554-555	Monningh	D.			
+E	556-558	Mulder	J. J.			
+E	559-561	Nanninga	R. H.			
+E	562-563	Nieveen	K.			
+E	564-566	Olthoff	T. W.			
+E	567-569	Oosten	E. van			
+E	570-571	Oosterhuis	C.			
+E	572-573	Pestman	G.			
+E	574-576	Raad	C. de			
+E	577-580	Raad	F. J. de			
+E	581-585	Reneman en Zn	J. H.			
+E	586-588	Rese	L. J.			
+E	589-591	Richters	A. D.			
+E	592-595	Rodenberg	D. T.	Fa.		
+E	596-597	Schut	J.			
+E	598-599	Selder	W.			
+E	600-601	Smit	H.			
+E	602-606	Stoel	L. A.	N.V. v/h		
+E	607-608	Venema	Jac.			
+E	609-610	Venema	S.			
+E	611-614	Vries	F. J. de			
+E	615-617	Vries	H. de			
+E	618-622	Vries	J. H. J. de			
+E	623-625	Vries	M. de			
+E	626-629	Wachters	J. B.	Firma		
+E	630-631	Weegenaar	H.			
+E	632-635	Werff	J. v. d.			
+E	636-637	Wildeboer	L.			
+E	638-640	Wiggen	K. v.			
+E	641-642	Wolfgram & Zn	E.R.	Fa.		
+E	643-646	Woude	J. v. d.			
+E	647-650	Zuidema—Nieuwenhuis		N.V. v.h.	org	
+H	651-652	Behangselpapier. (In)	Behangselpapier (In)
+E	653-655	Becherer	G.	Fa.		
+E	656-658	Berkelo	S. E.			
+E	659-661	Bierling	E. J.			
+E	662-663	Bosch	H.			
+E	664-665	Cost	Gr.			
+E	666-669	Goudsmit	A.	N.V. v/h		
+E	670-671	Hartman	Jac.			
+E	672-673	Houten	J.D. v.	N.V. v/h.		
+E	674-678	Jonge Jr.	J. J. de			
+E	679-680	Nap	Corn.			
+E	681-684	Polak	Herm. J.	Wed		
+E	685-687	Rath & Doodeheefvers		N.V.	org	
+E	688-691	Rodenberg	D. T.	Fa.		
+H	692	Betonwerkers	Betonwerkers
+E	693-696	N.V. Bredasche Beton Mij.			org	
+@	2
+H		Betonwerkers	Betonwerkers
+E	697-700	Kool & Wildeboer		N.V. v.h.	org	
+E	701-703	Vink	W. de			
+H	704-705	Bieren. (In)	Bieren (In)
+E	706-707	Alma	Th.			
+E	708-711	Phoenix Brouwerij				J. Arends
+E	712-716	Bakker & Zn	G. M.	Fa.		
+E	717-718	Beereboom	G.			
+E	719-721	Boelema	B. L.			
+E	722-723	Boelmans	H.			
+E	724-727	Boon, Haren	R. P.			
+E	728-729	Dijkema	S.			
+E	730-731	Gramsma	C.			
+E	732-733	Keizer Barbarossa		N.V.	org	
+E	734-735	Martens	G.			
+E	736-737	Mees	B.			
+E	738-739	Olberts	H.			
+E	740-743	Amstelbrouwerij				I. C. Poelman
+E	744-746	Rijpstra	S. P.			
+E	747-748	Sanders	P.			
+E	749-750	Smidt	J.			
+E	751-752	Roemers	J.			
+E	753-754	Vos	R.			
+E	755-756	Werkman	M.			
+E	757-759	Wubbolt	W. J.			
+E	760-761	Z.-H. Bierbrouwerij			org	
+H	762	Biljartfabrikanten	Biljartfabrikanten
+E	763-765	Bierling	R.			
+E	766-769	Schepper	E. J. de			
+E	770-771	Wagenaar	W.			
+H	772	Bioscopen	Bioscopen
+E	773-774	Beurs Theater			org	
+E	775-776	Bioscoop (Cinema)			org	
+E	777-778	Bioscoop (Luxor)			org	
+H	779-780	Blik- & Koperslagers	Blik- & Koperslagers
+E	781-783	Cohen	Z. S.			
+E	784-788	Ewijck & Zn	T. v.	Fa.		
+E	789-790	Graveur	J.			
+E	791-793	Hake	J. R.			
+E	794-796	Hanekamp	J. E.			
+E	797-798	Heidema	P.			
+E	799-800	Holwerda	K.			
+E	801-802	Jeronimus	J.			
+E	803-804	Jonkman	H.			
+E	805-808	Jonkman	M. M.	Fa.		
+E	809-811	Kooten	A. v.			
+E	812-815	Laan	W. v. d.			
+E	816-819	Legger en Zn	Rmt.			
+E	820-824	Leij	E. J. v. d.			
+E	825-826	Oswald	G.			
+E	827-828	Oswald	Jan			
+E	829-832	Reitsma	L. A.	Fa.		
+E	833-834	Reitsma	M.			
+E	835-838	Reijenga	J. W.			
+@	3
+X	919-921,930	e i e E
+H	839-842	Bloemisten, Tuiniers en Bloemenmagazijnen	Bloemisten, Tuiniers en Bloemenmagazijnen
+E	843-846	Abeling	A. W. J.			
+E	847-849	Ammermann	D. B.			
+E	850-851	Birza	M.			
+E	852-853	Bolhuis	W.			
+E	854-855	Bouman	F.			
+E	856-857	Bouman	O.			
+E	858-860	Buringa Azn.	P.			
+E	861-863	Calker	I. v.			
+E	864-865	Datema	B.			
+E	866-867	Doornbos	H.			
+E	868-870	Dijken	P. van			
+E	871-873	Ekkelboom	E. J.			
+E	874-875	Groenewold	C.			
+E	876-878	Groenewold Hzn.	J.			
+E	879-883	Groot	A. J. H. de			
+E	884-886	Groot	H. de			
+E	887-888	Heddes	A.			
+E	889-890	Heeres	J.			
+E	891-894	Hellinga	R. en J.			
+E	895-896	Henstra	C.			
+E	897-898	Jansen	J.			
+E	899-900	Jongstra	S.			
+E	901-902	Kiers	M.			
+E	903-907	Knokke	Th. v. d.	Mej.		
+E	908-910	Koolman	H. G.			
+E	911-912	Lokman	P.			
+E	913-914	Melissen	J.			
+E	915-916	Niemeijer	K.			
+E	917-918	Nijdam	B.			
+X	922-929	BOEKB van de eenv tot de SCHRIJF in alle modell Alle s CARTO J H G
+@	4
+H		Bloemisten, Tuiniers en Bloemenmagazijnen	Bloemisten, Tuiniers en Bloemenmagazijnen
+X	1018-1020	e L D
+E	931-932	Radelaar	H.			
+E	933-936	Reeder	M. F. W.			
+E	937-938	Roelfsema	P.			
+E	939-940	Roemers	B.			
+E	941-943	Siersma	G. J.			
+E	944-946	Siersma	J. J.			
+E	947-949	Smit	I. H.			
+E	950-952	Tetzner	C. P.			
+E	953-956	Timmer	H. J. A.			
+E	957-959	Venema Lzn.	H.			
+E	960-961	Vos	H.			
+E	962-964	Wanting	A. W.			
+E	965-966	Wichers	J.			
+E	967-968	Wortelboer	H.			
+H	969	Boekbinders	Boekbinders
+E	970-973	Abbringh	P.	N.V. v/h		
+E	974-975	Abbringh	T.			
+E	976-977	Beck	P.			
+E	978-980	Bekker en Olthoff			org	
+E	981-982	Berends	B.			
+E	983-984	Blaauw	H.			
+E	985-986	Boer	H.			
+E	987-989	Gelder	S. van			
+E	990-991	Hansma	H.			
+E	992-994	Haren	C. van			
+E	995-999	Kamerlingh	W.	Firma		Snel (F.)
+E	1000-1002	Neck	M. v.			
+E	1003-1005	Nieff	J. v.			
+E	1006-1007	Nuiver	Jac			
+X	1008-1017	INDERIJ oudigste fijnste banden FBOEKEN en. soorten NWERK AC.NUIVER ardewikerstr.13 GRONINGEN

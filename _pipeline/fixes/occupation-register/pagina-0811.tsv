@@ -1,0 +1,273 @@
+# Page 0811 (printed p. 807), read from the scan by gemini-4-hydrogen-low and tied to the words of pagina-0811.words.json.gz (Tesseract per column) by occupation_register_scan.py.
+# !  columns: x ranges at mid height 	 skew (px of x per px of y) 	 mid height
+# @  column (1-4)
+# H  heading word ids (empty: continued from the column or page before) 	 heading as printed 	 written out
+# E  word ids 	 name 	 initials 	 name_prefix 	 org 	 notes 	 old entry numbers whose hand edits this row takes over
+# D  old entry numbers 	 why no row takes over their hand edits
+# P  word ids 	 old entry number: an advertisement the old reading had as an entry, kept as it is
+# W  word id 	 text 	 x0,y0,x1,y1 (empty: the box is right): a word the OCR misread or missed, set by hand
+# A  word ids 	 letter of the alphabet above a group of headings
+# Z  word ids 	 reference under a heading (Zie ...)
+# X  word ids 	 page header, footer, advertisement, OCR noise
+# U  word ids 	 unresolved: look at the scan. The build refuses a page that has one.
+W	902	(I.)	
+W	1111	Jr.	
+W	1112	(F.	
+W	1113	A.)	
+!	columns	87-500,500-894,894-1287,1287-1706	0.00429	1350
+X	1-14,590-597	page number, header, footer
+@	1
+H		Café-Rest., Koffiehuizen en Logementen	Café-Restaurants, Koffiehuizen en Logementen
+E	598-600	Bierling	G. G.			
+E	601-602	Bloemendaal	H.			
+E	603-604	Boer	G.			
+E	605-606	Boer	G.			
+E	607-608	Boer	H.			
+E	609-612	Boer	A. K. de			
+E	613-615	Boer	B. de			
+E	616-618	Boer	H. de			
+E	619-620	Boerema	G.			
+E	621-623	Boerema	H. A.			
+E	624-625	Bolhuis	A.			
+E	626-627	Bolhuis		Gez.		
+E	628-629	Bolhuis	H.			
+E	630-631	Bolhuis	H.			
+E	632-634	Bolhuis	I. L.			
+E	635-637	Boon	J. H.			
+E	638-639	Bosma	W.			
+E	640-641	Bot	T.			
+E	642-643	Bouwman	H.			
+E	644-645	Bouwman	Jac.			
+E	646-647	Bouwman	O.			
+E	648-650	Brian	R. J.			
+E	651-654	Brian	R. J. W.			
+E	655-656	Brommet	A.			
+E	657-658	Brouwer	S.			
+E	659-660	Bultje	Jac.			
+E	661-663	Carels & Zn	J.			
+E	664-665	Caspers	J.			
+E	666-668	Coevorden	J. v.			
+E	669-671	Cohen	J. M.			
+E	672-673	Cohen—Nieweg	J.			
+E	674-675	Copinga	H.			
+E	676-678	Deest	R. van			
+E	679-681	Dertien	J.	Wed.		
+E	682-684	Dik Ezn.	G.			
+E	685-687	Dirks	H. C.			
+E	688-690	Duinen	A. v.			
+E	691-693	Duursema	P.	Wed.		
+E	694-696	Dijk	G. v.			
+E	697-698	Dijkhuis	J.			
+E	699-700	Dijksterhuis	E.			
+E	701-702	Dijkstra	H.			
+E	703-704	Dijkstra	W.			
+E	705-707	Eefting	K. J.			
+E	708-710	Eisseler	J. A.			
+E	711-712	Engels	H			
+E	713-714	Ensing	G.			
+E	715-716	Ensing J				
+E	717-718	Erenst	K.			
+E	719-721	Folkers	A. H.			
+E	722-724	Folkers Sr.	H.			
+E	725-726	Folkers	H.			
+E	727-728	Folkerts	H.			
+E	729-731	Folmer	H. A.			
+E	732-733	Gallis	F.			
+E	734-735	Gans	L.			
+E	736-737	Gessel	E.			
+E	738-739	Goijert	G.			
+E	740-741	Groeneveld	D.			
+E	742-744	Groeneveld	P.	Erven		
+E	745-746	Groenewold	B.			
+E	747-749	Groot	H. de			
+E	750-751	Groote Sociëteit			org	
+@	2
+H		Café-Rest., Koffiehuizen en Logementen	Café-Restaurants, Koffiehuizen en Logementen
+E	752-754	Gubbels	L. J.			
+E	755-757	Gunter	S. H.			
+E	758-760	Haag	R.	Mej.		
+E	761-763	Haan	D. de			
+E	764-766	Haan	F. de			
+E	767-769	Haan	H. de			
+E	770-771	Hagen	W.			
+E	772-773	Haitsma	J.			
+E	774-775	Hamming	W.			
+E	776-778	Harkema	J.	Wed.		
+E	779-780	Harms	J.			
+E	781-782	Heikens	J.			
+E	783-784	Helder	H.			
+E	785-787	Hemmen	J. v.			
+E	788-791	Hemmen	O. v.	Wed.		
+E	792-793	Hiekema	J			
+E	794-796	Hoekstra	J. G,			
+E	797-798	Hofker	K.			
+E	799-800	Hollevoet	J.			
+E	801-802	Homan	Johs.			
+E	803-804	Hommema	P.			
+E	805-806	Hoogewerf	J.			
+E	807-809	Hoove	B. ten			
+E	810-814	Hoove	J. F. C. ten			
+E	815-817	Hoove	W. ten			
+E	818-820	Hopma	R. J.			
+E	821-822	Horst	J.			
+E	823-825	Hoving Jzn.	J.			
+E	826-827	Huizinga	H.			
+E	828-829	Hummel	J.			
+E	830-832	Jansonius	E.			Suisse.
+E	833-837	Jager	J. W. de	Wed.		
+E	838-840	Jong	K. de			
+E	841-843	Jong	L. de			
+E	844-846	Jonker	J. H.			
+E	847-848	Jonker	W.			
+E	849-850	Jonker	W.			
+E	851-852	Kaesehagen	F.			
+E	853-857	Kamp	A. J. v. d.			
+E	858-861	Katholiek Leven (R.K. Vereenigingsgebouw)			org	
+E	862-864	Kerremans Azn.	Chr.			
+E	865-866	Kiers	H.			
+E	867-868	Klein	Fr.			
+E	869-870	Kloosterhuis	C.			
+E	871-873	Klune	J. A.			
+E	874-875	Koens	F.			
+E	876-877	Koenz	H.			
+E	878-879	Kohl	F.			
+E	880-881	Kolen	A.			
+E	882-884	Kollé	R. J.			
+E	885-886	Koning	D.			
+E	887-888	Koning	F.			
+E	889-891	Koops	L. B.			
+E	892-893	Korma	A.			
+E	894-895	Koster	J.			
+E	896-897	Kraaijenga	B.			
+E	898-900	Kruijer	J. R.			
+E	901-902	Kruizinga	I.			
+E	903-904	Kuipers	G.			
+E	905-907	Lanfers	H. H.			
+E	908-909	Last	J.			
+E	910-911	Ligthart	E.			
+@	3
+H		Café-Rest., Koffiehuizen en Logementen	Café-Restaurants, Koffiehuizen en Logementen
+E	912-916	Limburg	E. H. H. v.			
+E	917-919	Looman	H. H.			
+E	920-921	Lubben	H.			
+E	922-924	Luijk	J. M.			
+E	925-926	Magnin	J.			
+E	927-930	Makken	G. & J.	Gez.		
+E	931-934	Malta	G. H. v.			
+E	935-938	Malta	L. J. van			
+E	939-942	Marm	G. C. v.			
+E	943-945	Medendorp Jr.	H.			
+E	946-949	Meer	J. v. d.			
+E	950-951	Meersma	J.			
+E	952-954	Melessen	J. L.			
+E	955-956	Menninga	H.			
+E	957-958	Meijer	H.			
+E	959-961	Minck	J. W.			
+E	962-964	Muis	S. J.			
+E	965-966	Mulder	G.			
+E	967-968	Mulder	T.			
+E	969-970	Muller	J.			
+E	971-973	Nieff	J. van			
+E	974-975	Nieman	L.			
+E	976-977	Nienhuis	K.			
+E	978-980	Nienhuis	R. J.			
+E	981-982	Niestijl	J.			
+E	983-984	Noorman	U.			
+E	985-986	Nijdam	F.			
+E	987-989	Oldenborger	G. T.			
+E	990-991	Olthoff	E.			
+E	992-994	Olthoff	J. W.			
+E	995-996	Onnes	A.			
+E	997-998	Ons Huis			org	
+E	999-1000	Oosterhuis	K.			
+E	1001-1002	Otto	G.			
+E	1003-1005	Ouwinga	F. J.			
+E	1006-1008	Ouwinga	J. F.			
+E	1009-1010	Ouwinga	R.			
+E	1011-1012	Overzet	S.			
+E	1013-1015	Pelgrim	G. H.			
+E	1016-1019	Petten	J. van	Wed.		
+E	1020-1021	Pieterman	J.			
+E	1022-1025	Ploeg	H van der			
+E	1026-1028	Poll	T. S.			
+E	1029-1030	Posthumus	K.			
+E	1031-1033	Pot	J. H.			
+E	1034-1035	Pots	Joh.			
+E	1036-1038	Prins	H.	Wed.		
+E	1039-1041	Rap	A. A.			
+E	1042-1044	Raven	R. J.			
+E	1045-1047	Reitsema	K.	Wed.		
+E	1048-1049	Renkema	L.			
+E	1050-1051	Rennes	M.			
+E	1052-1053	Rienks	B.			
+E	1054-1055	Riga	G.			
+E	1056-1058	Ris	N. C.			
+E	1059-1061	Schaank	H. E.			
+E	1062-1064	Schelwald Jr.	J.			
+E	1065-1066	Schillern	J.			
+E	1067-1068	Severien	H.			
+E	1069-1070	Siccama	N.			
+E	1071-1073	Slooten	M. van			
+E	1074-1076	Smant	K. K.			
+E	1077-1078	Smidt	K.			
+@	4
+H		Café-Rest., Koffiehuizen en Logementen	Café-Restaurants, Koffiehuizen en Logementen
+E	1079-1080	Smit	H.			
+E	1081-1086	Smit	G. J. en L. R.			
+E	1087-1089	Smit	J. L.			
+E	1090-1091	Sociëteit „Amicitia"			org	
+E	1092-1094	Sociëteit „de Harmonie"			org	
+E	1095-1096	Stam	B			
+E	1097-1098	Strating	H.			
+E	1099-1100	Stud. Sociëteit			org	
+E	1101-1102	Stuvé	G.			
+E	1103-1104	Stuyvenberg	D.			
+E	1105-1107	Swart	P. S.			
+E	1108-1109	Teuben	J.			
+E	1110-1113	Thiele Jr.	F. A.			
+E	1114-1115	Toekomst (De)			org	
+E	1116-1118	Tolhuis	G. J.			
+E	1119-1120	Tooi	R.			
+E	1121-1122	Topper	A.			
+E	1123-1124	Toren	R.			
+E	1125-1126	Tuinema	W.			
+E	1127-1128	Ubels	L.			
+E	1129-1131	Uchtman	J. W.			
+E	1132-1134	Veen	H. ter			
+E	1135-1136	Veldman	J.			
+E	1137-1138	Veltman	J.			
+E	1139-1140	Visser	D.			
+E	1141-1142	Vogelzang	F.			
+E	1143-1144	Vorenkamp	E.			
+E	1145-1146	Vos	B.			
+E	1147-1148	Vos	J.			
+E	1149-1151	Vos	J. H.			
+E	1152-1154	Vries	A. de			
+E	1155-1157	Vries	C. de			
+E	1158-1161	Vries	G. P. de			
+E	1162-1164	Vries	J. de			
+E	1165-1166	Vriesema	R.			
+E	1167-1168	Waalkes	G.			
+E	1169-1171	Walker	A. B.			
+E	1172-1173	Waijer	R.			
+E	1174-1175	Weening	Th.			
+E	1176-1177	Werkman	M.			
+E	1178-1179	Westervaarder	J.			
+E	1180-1181	Westerhof	K.			
+E	1182-1183	Westhoff	B.			
+E	1184-1185	Wichers	W.			
+E	1186-1188	Wiersum	H. J.			
+E	1189-1191	Wilde	W. de			
+E	1192-1194	Wolters	C. B.			
+E	1195-1197	Wolthers	H. J.			
+E	1198-1199	Wolthoorn	W.			
+E	1200-1203	Woude	W. v. d.			
+E	1204-1206	Zeilen	J. van			
+E	1207-1208	Zorge	J.			
+E	1209-1211	Zuiden	J. A.			
+E	1212-1214	Zuidhof—Swart	M. J.			
+E	1215-1216	Zijl	P.			
+E	1217-1218	Zwart	H.			
+H	1219	Calligraaf	Calligraaf
+E	1220-1224	Erp	D. H. IJ. van			
+E	1225-1226	Wijngaard	Alex.			
