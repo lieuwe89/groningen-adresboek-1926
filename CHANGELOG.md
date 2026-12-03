@@ -2,6 +2,16 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.34.0] — 2026-12-03
+
+### Changed
+- 1926: the 36 street-register pages that carry hand edits are read again from the scan too, and replaced on the live data. That finishes the street register: every page is now the scan reading (0.32.0 did 154 pages, 0696-0698 were done by hand). The 36 pages go from 4,874 to 5,208 entries, 4,530 of them on a building (was 3,575 after 0.33.0, 987 before it). The whole street register has 27,500 entries, 24,151 on a building (88%; 38% before 0.32.0).
+- 1926: the hand edits of those pages moved with their entries. Each of the 494 edited entries was matched to its line in the new reading: 492 edit records now sit on 431 entries (the old extraction listed some lines twice), with their date; 212 entries keep "verified". Two edited entries were no line of the page and had nothing to move. Where an edit and the scan disagree the scan stands, 55 fields in all: 36 street names that were written out on top of a wrong street of the old extraction (Boterdiep entries filed under the Nieuwe Boteringestraat, Nieuwe Kijk in 't Jatstraat under Oude), two more streets and eight house numbers that scan and name register give otherwise, and three firm names spelled other than printed. The 16 hand-drawn boxes are replaced by the boxes of the reading.
+
+### Added
+- `street_register_page.py`: a page with hand edits is no longer refused when its `.tsv` names the row that takes each edit over (last column of the `E` row) or drops it (`D` row). An edit made after the build still stops the page. The old overrides file goes to the backup folder as `<page>.overrides.json`.
+- `occupations.tsv`: 673 more abbreviations written out (4,668).
+
 ## [0.33.0] — 2026-12-03
 
 ### Changed

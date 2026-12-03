@@ -54,6 +54,7 @@ HERE = Path(__file__).resolve().parent
 BOOK = "1769_19525-1926_"
 TWIN = ("twin", "twin-multi", "twin+heading")  # classes of place() that are applied
 READINGS = HERE / "street-register" / "blocked"  # scan readings of the pages street_register_page.py must skip
+# (0.34.0 rewrote those pages and moved their readings to street-register/: this fix has nothing left to do there)
 FIRST, LAST = 608, 801  # the register itself; 0606, 0607 and 0649 carry the section but are other pages
 GUARD = ("name", "address_street", "address_number", "edited_at", "pand_id")
 LOC = ("lat", "lng", "geocode_score", "geocode_type", "geocode_matched", "geocode_flags", "pand_id")
