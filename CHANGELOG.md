@@ -2,6 +2,12 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.33.0] — 2026-12-03
+
+### Changed
+- 1926: on the 36 street-register pages that carry hand edits (0.32.0 left them alone), an entry without a pand gets the street it stands under and, where the BAG has the address, its pand. 3,066 entries change and 2,777 get a pand: those pages go from 987 to 3,575 of 4,874 entries linked, the whole street register from 20,419 to 23,196 of 27,166 (75% to 85%). `_pipeline/fixes/2026-12-02-straat-leesvolgorde.py` changes entries in place: no entry is renumbered, so the overrides of these pages keep their meaning. The street is the one heading under which the scan reading of the page (`street-register/blocked/`) has the entry's surname at its house number. Without such a row it is the street where the name register lists that surname at that number, when a neighbour in reading order stands in that street too. Where both sources speak they name the same street for 2,365 of 2,540 entries; the rest is a name-register street that lost "Nieuwe", "Oude" or "Verlengde", and the scan wins. A street an admin edited stays, and so does the street of a page replaced in 0.32.0 (there an entry can only gain a pand: 189 do). Reading order alone is not applied: of the entries it would place, about 7% stand in another street on the scan. 820 persons merged with their name-register person.
+- `match_addresses.py`: the BAG index and the lookup of one address are functions (`build_vbo_index`, `find_pand`), so a fix on a live DB uses the same matcher. No change in what it matches.
+
 ## [0.32.0] — 2026-12-03
 
 ### Changed
