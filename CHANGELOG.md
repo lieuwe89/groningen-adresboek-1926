@@ -2,6 +2,20 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.35.0] — 2026-12-03
+
+### Changed
+- 1926: the occupation register (scans 0804-0836, 33 pages) is read again from the scan and replaced on the live data, the way the street register was. The old extraction read the running head ("Dagelijksche dienst op Sneek, Lemmer, ...") and surnames as occupation headings, repeated entries and skipped lines: 771 entries stood under the running head, 2,664 of the 4,906 entries under a heading the page does not give that name, and 557 different "occupations" were in use. The register now has 6,512 entries under the 278 headings the book prints. 1,839 entries stand under another occupation than the old extraction gave that name on that page, 2,431 were not there at all (lines skipped, or a name misread beyond recognition), 2,242 keep their occupation.
+- 1926: every page of the register got new word boxes. Each scan is cut into four upright column strips, Tesseract reads each strip, and every line of the reading is tied to those words. All 6,512 entry boxes sit on their own line; the words of 6,511 spell the entry's name (the one that does not is the advertisement on scan 0805, kept as the entry it was).
+- 1926: scans 0802 and 0803 are the last two pages of the street register (Zuiderpark to Zwanestraat), not occupation pages. They are read as street pages and moved to that section: 217 entries, 202 on a building (the old reading had 253 entries there, none on a building).
+- 1926: firms in the occupation register are organizations (564 entries), as in the street register; they are their own search result. The 16 banks that print their address keep it, with their building and their person.
+- 1926: a person whose only mention is in the occupation register takes its occupation from that entry again; 1,380 persons showed the old, wrong heading.
+
+### Added
+- `_pipeline/scripts/occupation_register_scan.py` cuts an occupation page into column strips (`strips`), has them read (`run`) and ties the reading to the OCR words (`align`), into `_pipeline/fixes/occupation-register/pagina-NNNN.tsv` and its words file.
+- `_pipeline/fixes/occupation_register_page.py` builds a page from its `.tsv` (`build`) and replaces it on a live DB (`apply`, the street register's). New row kinds in the `.tsv`: `W` sets a word the OCR misread or missed by hand (235 words, each checked on the scan), `P` keeps an advertisement the old reading had as an entry.
+- `street_register_page.py`: a payload may bring the page's words, moves a street page that was filed under another section, and refreshes the name and occupation of the persons an occupation page touches.
+
 ## [0.34.0] — 2026-12-03
 
 ### Changed
