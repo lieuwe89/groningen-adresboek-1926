@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.36.1] — 2026-12-04
+
+### Added
+- 1926 map: the layer panel has a switch "Verdwenen straten" that hides the vanished streets and their names. It is on by default; 1854 does not show it.
+
 ## [0.36.0] — 2026-12-04
 
 ### Added
