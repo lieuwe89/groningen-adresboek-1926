@@ -52,5 +52,49 @@ class FixPageTest(unittest.TestCase):
         self.assertEqual(fcb.fix_page(p), [])  # idempotent
 
 
+def lines_page(rows, entries):
+    ws = []
+    for li, (y, texts) in enumerate(rows):
+        x = 100
+        for t in texts:
+            ws.append(word(len(ws), x, y, t, f"l_{li}"))
+            x += 10 * len(t) + 10
+    ws += [word(500 + i, 100, 1600 + 20 * i, "Dijk", f"l_f{i}") for i in range(10)]  # body type
+    return {"section": "name_register", "dimensions": {"width": 2000, "height": 2800}, "words": ws, "entries": entries}
+
+
+def person(name, initials, occupation, street, number, ids):
+    return {"name": name, "initials": initials, "occupation": occupation, "address_street": street,
+            "address_number": number, "word_ids": [f"w_{i:04d}" for i in ids], "name_word_ids": [], "address_word_ids": []}
+
+
+class ReanchorPageTest(unittest.TestCase):
+    def test_second_reading_shares_the_box(self):
+        # page 0289: one printed line read twice; the second reading sits on another line
+        p = lines_page([(100, ["Hofman", "(J.),", "Werkman,", "Dolhuisgang", "166."]),
+                        (120, ["Hofman", "(K.),", "Smid,", "Kerkstraat", "5."])],
+                       [person("Hofman", "J.", "Werkman", "Dolhuisgang", "166", range(5)),
+                        person("Hofman", "K.", "Smid", "Kerkstraat", "5", range(5, 10)),
+                        person("Hofman", "J.", "Werkman", "Dolhuisgang", "166", range(5, 10))])
+        fcb.fix_page(p)
+        self.assertEqual(p["entries"][2]["word_ids"], p["entries"][0]["word_ids"])
+        self.assertEqual(p["entries"][1]["word_ids"], [f"w_{i:04d}" for i in range(5, 10)])
+
+    def test_right_box_gives_up_a_line_it_took_too(self):
+        # page 0224: Dijk (W.)'s box ran on over the next printed entry, whose own box is elsewhere
+        p = lines_page([(100, ["Dijk", "(W.),", "Muziekleeraar,", "Jatstraat", "28a."]),
+                        (120, ["Dijk", "(Wed.", "W.", "F.),", "Korreweg", "66a."]),
+                        (140, ["Dijk", "(B.),", "Smid,", "Tuinbouwstr.", "140a."])],
+                       [person("Dijk", "W.", "Muziekleeraar", "Jatstraat", "28a", range(11)),
+                        person("Dijk", "Wed. W. F.", None, "Korreweg", "66a", range(11, 16)),
+                        person("Dijk", "B.", "Smid", "Tuinbouwstr.", "140a", range(11, 16))])
+        fcb.fix_page(p)
+        w, wed, b = p["entries"]
+        self.assertEqual(w["word_ids"], [f"w_{i:04d}" for i in range(5)])
+        self.assertEqual(wed["word_ids"], [f"w_{i:04d}" for i in range(5, 11)])
+        self.assertEqual(b["word_ids"], [f"w_{i:04d}" for i in range(11, 16)])
+        self.assertEqual(fcb.fix_page(p), [])
+
+
 if __name__ == "__main__":
     unittest.main()

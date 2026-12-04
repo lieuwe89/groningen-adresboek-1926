@@ -102,6 +102,22 @@ def _mangled_but_own(entry: dict, box: list[dict]) -> bool:
             and difflib.SequenceMatcher(None, max(surnames, key=len), norm(box[0].get("text"))).ratio() >= 0.5)
 
 
+def _rest_confirms(entry: dict, box: list[dict], other_number: bool, other_initials: bool) -> bool:
+    """One key misread ("Arkema (1.)" for I., "3828" for 3826) on a line where the other key is the
+    entry's to the letter and every word of its street and occupation is printed: its own line."""
+    if other_number and other_initials:
+        return False
+    texts = [norm(w.get("text")) for w in box]
+    if other_number:
+        bracket = re.search(r"\(([^)]*)\)", " ".join(w.get("text") or "" for w in box[:6]))
+        if not bracket or norm(bracket.group(1)) not in _own_initials(entry):
+            return False
+    elif not set(re.findall(r"\d+", entry.get("address_number") or "")) <= set(re.findall(r"\d+", " ".join(texts))):
+        return False
+    rest = [t for t in tokens(entry.get("address_street")) + tokens(entry.get("occupation")) if len(t) >= 3]
+    return bool(rest) and all(any(same(t, x) for x in texts) or t in "".join(texts) for t in rest)
+
+
 def names_match(entry: dict, words: dict[str, dict]) -> bool | None:
     """Do the words of the entry spell its name? None when the name has no word of four letters."""
     wanted = name_tokens(entry)
@@ -111,7 +127,9 @@ def names_match(entry: dict, words: dict[str, dict]) -> bool | None:
     texts = [norm(words[w].get("text")) for w in ids]
     joined = "".join(texts)  # a name hyphenated over two lines
     hits = sum(t in joined or any(same(t, x) for x in texts) for t in wanted)
-    if _other_number(entry, [words[w] for w in ids]) or _other_initials(entry, [words[w] for w in ids]):
+    box = [words[w] for w in ids]
+    other_number, other_initials = _other_number(entry, box), _other_initials(entry, box)
+    if (other_number or other_initials) and not _rest_confirms(entry, box, other_number, other_initials):
         return False  # a namesake's line: same surname, another house number or other initials
     if hits * 2 >= len(wanted) or _mangled_but_own(entry, [words[w] for w in ids]):
         return True
@@ -272,7 +290,10 @@ def pick(entry: dict, lines: list[list[dict]], word_height: float, taken: set[st
         return None
     got, old = free[0][1], entry.get("word_ids") or []
     if merge_old and set(got) & set(old):  # the old words were the entry's own, short of its name (or of an OCR line cut in two)
-        return sorted(set(got) | (set(old) - taken))
+        # never above the new place: an entry starts at its surname (page 0429: the line above was the namesake's)
+        top = {w["id"]: w["bbox"][1] for line in lines for w in line}
+        first = min(top[w] for w in got)
+        return sorted(set(got) | {w for w in set(old) - taken if top.get(w, first) >= first - 0.5 * word_height})
     return got
 
 

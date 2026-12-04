@@ -29,7 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
 from columns import AD_TYPE, BLOWN_UP, BODY_TYPE, NAME_COLUMN_WINDOW, _name_in_capitals, drop_far_lines, drop_lines_of_others  # noqa: E402
-from reanchor import names_match, pick, rows_of, split_ids  # noqa: E402
+from reanchor import candidates, names_match, norm, pick, rows_of, split_ids  # noqa: E402
 
 ID_TO_BBOX = {"word_ids": "entry_bbox", "name_word_ids": "name_bbox", "address_word_ids": "address_bbox"}
 
@@ -147,20 +147,46 @@ def reanchor_page(entries: list[dict], words: dict, word_height: float, fields: 
     blown = [blown_up(e) and not institutional for e in shown]
     ok = [False if b and good else good for good, b in zip(ok, blown)]
     big = big or [False] * len(entries)  # an oversized box holds no words: it ran over its neighbours
-    taken = {w for e, good, b in zip(entries, ok, big) if good is not False and not b for w in e.get("word_ids") or []}
     rows = rows_of(words, word_height)
+    moved = set()
+    # A second reading of an entry printed once (Hofman (J.), Werkman, Dolhuisgang 166 four times on
+    # page 0289) shares the box of the reading that holds its line.
+    key = lambda e: tuple(norm(e.get(f)) for f in ("name", "initials", "occupation", "address_street", "address_number"))
+    for i, e in enumerate(shown):  # not institutional: one person sits on several boards
+        if ok[i] is False and not institutional:
+            twin = next((j for j, o in enumerate(shown) if ok[j] and not big[j] and key(o) == key(e)), None)
+            if twin is not None:
+                entries[i].update({f: list(entries[twin].get(f) or []) for f in ID_TO_BBOX})
+                moved.add(i)
+    # A right box holds only the place its own name points to: a line it took too is free.
+    def core(i: int) -> set[str]:
+        own = set(entries[i].get("word_ids") or [])
+        if institutional:  # a board's names carry no own place to point to
+            return own
+        best = sorted(candidates(shown[i], rows, word_height), key=lambda c: -c[0])
+        return set(best[0][1]) if best and set(best[0][1]) <= own and best[0][0] >= 2 else own
+    taken = set().union(*[core(i) for i, (good, b) in enumerate(zip(ok, big)) if good is not False and not b])
     picks = {i: pick(e, rows, word_height, taken, merge_old and not blown[i] and not big[i])
-             for i, (e, good) in enumerate(zip(shown, ok)) if good is False}
+             for i, (e, good) in enumerate(zip(shown, ok)) if good is False and i not in moved}
     claims: dict[str, int] = {}
     for got in picks.values():
         for w in got or []:
             claims[w] = claims.get(w, 0) + 1
-    moved = set()
     for i, got in picks.items():
         if not got or any(claims[w] > 1 for w in got):  # two entries want the same words: neither gets them
             continue
         if not names_match({**shown[i], "word_ids": got}, words):  # a firm name found by one of its words only
             continue
+        # a right box that held these words gives them up, and must still spell its own name
+        holders = [j for j, good in enumerate(ok) if j != i and good is not False and not big[j]
+                   and set(got) & set(entries[j].get("word_ids") or [])]
+        if any(names_match({**shown[j], "word_ids": [w for w in entries[j]["word_ids"] if w not in got]}, words) is False
+               for j in holders):
+            continue
+        for j in holders:
+            for f in ID_TO_BBOX:
+                entries[j][f] = [w for w in entries[j].get(f) or [] if w not in got]
+            moved.add(j)  # its box shrinks: y from its words
         entries[i]["word_ids"] = got
         entries[i]["name_word_ids"], entries[i]["address_word_ids"] = split_ids(shown[i], got, words)
         moved.add(i)

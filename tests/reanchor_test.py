@@ -78,6 +78,16 @@ class NamesMatchTest(unittest.TestCase):
         self.assertFalse(reanchor.names_match(entry("Hasselt", "H. van", word_ids=ids(lines, 0, 0, 1, 2)), words))
         self.assertTrue(reanchor.names_match(entry("Hasselt", "S.", word_ids=ids(lines, 0, 0, 1, 2)), words))
 
+    def test_one_misread_key_with_the_rest_confirming_passes(self):
+        # page 0131: "Arkema (1.)" for I.; page 0303: "Raamsteeg 3828" for 3826
+        words, lines = page((100, [(100, "Arkema"), (170, "(1.),"), (220, "Bakker,"), (300, "Verl."), (350, "Heereweg"), (450, "83.")]),
+                            (120, [(100, "Huizinga"), (190, "(D.),"), (240, "Houtstekkn.,"), (370, "Raamsteeg"), (480, "3828.")]))
+        self.assertTrue(reanchor.names_match(entry("Arkema", "I.", "83", "Bakker", "Verl. Heereweg", ids(lines, 0, *range(6))), words))
+        self.assertTrue(reanchor.names_match(entry("Huizinga", "D.", "3826", "Houtstekkn.", "Raamsteeg", ids(lines, 1, *range(5))), words))
+        # both keys off, or the street another: still a namesake's line
+        self.assertFalse(reanchor.names_match(entry("Arkema", "I.", "85", "Bakker", "Verl. Heereweg", ids(lines, 0, *range(6))), words))
+        self.assertFalse(reanchor.names_match(entry("Huizinga", "D.", "3826", "Houtstekkn.", "Kerkstraat", ids(lines, 1, *range(5))), words))
+
     def test_no_long_name_word(self):
         self.assertIsNone(reanchor.names_match(entry("Bos"), {}))
 
@@ -143,6 +153,13 @@ class PickTest(unittest.TestCase):
         hopma = entry("Hopma Bzn.", "G. A.", "55a", "Grossier", "Mesdagstraat",
                       word_ids=ids(lines, 0, 1, 2, 3, 4) + ids(lines, 1, 0, 1) + ids(lines, 2, 0, 1, 2))
         self.assertEqual(reanchor.pick(hopma, lines, H, set()), sorted(words))
+
+    def test_old_words_above_the_new_place_go(self):
+        # page 0429: the box held the namesake's "Borstelm.kn., Zwarteweg 45." above its own surname
+        words, lines = page((100, [(100, "Oosterveld"), (200, "(O.),"), (260, "Borstelm.kn.,"), (400, "Zwarteweg"), (510, "45.")]),
+                            (120, [(100, "Oosterveld"), (200, "(W.),"), (260, "Melkslijter,"), (390, "Leeuwarderstr."), (540, "50.")]))
+        w = entry("Oosterveld", "W.", "50", "Melkslijter", "Leeuwarderstr.", word_ids=ids(lines, 0, 2, 3, 4) + ids(lines, 1, 0))
+        self.assertEqual(reanchor.pick(w, lines, H, set()), sorted(ids(lines, 1, 0, 1, 2, 3, 4)))
 
     def test_two_printed_rows_under_one_line_id(self):
         words, _ = page((100, [(100, "Smit"), (150, "(B.),"), (200, "Werkman,"), (300, "Westerbinnensingel"), (500, "37.")]),
