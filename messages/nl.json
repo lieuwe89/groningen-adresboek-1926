@@ -92,7 +92,8 @@
     "modern": "Modern (geen overlay)",
     "opacity": "Transparantie",
     "buildings": "Adresgebouwen",
-    "only1926": "Alleen panden ≤ 1926"
+    "only1926": "Alleen panden ≤ 1926",
+    "vanishedStreets": "Verdwenen straten"
   },
   "BuildingPanel": {
     "title": "§ 4: Gebouw",

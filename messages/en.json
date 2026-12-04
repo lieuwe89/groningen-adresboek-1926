@@ -92,7 +92,8 @@
     "modern": "Modern (no overlay)",
     "opacity": "Transparency",
     "buildings": "Address Buildings",
-    "only1926": "Only buildings ≤ 1926"
+    "only1926": "Only buildings ≤ 1926",
+    "vanishedStreets": "Vanished streets"
   },
   "BuildingPanel": {
     "title": "§ 4: Building",

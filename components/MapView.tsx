@@ -40,6 +40,7 @@ function ensureCogProtocol() {
 interface Props {
   buildingsVisible: boolean;
   only1926: boolean; // when true, show only buildings with bouwjaar <= 1926
+  vanishedVisible: boolean;
   historicId: string | null; // id from HISTORIC_MAPS, or null = no overlay
   historicOpacity: number; // 0..1
   onBuildingClick: (pand_id: string) => void;
@@ -49,6 +50,7 @@ interface Props {
 export default function MapView({
   buildingsVisible,
   only1926,
+  vanishedVisible,
   historicId,
   historicOpacity,
   onBuildingClick,
@@ -57,6 +59,7 @@ export default function MapView({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<MLMap | null>(null);
   const [ready, setReady] = useState(false);
+  const vanishedPopupRef = useRef<maplibregl.Popup | null>(null);
 
   // Hover highlight: track hovered pand id via feature-state.
   const hoveredRef = useRef<string | null>(null);
@@ -287,7 +290,8 @@ export default function MapView({
               why.textContent = String(p.reden);
               box.append(why);
             }
-            new maplibregl.Popup({ className: "vanished-popup", maxWidth: "260px" }).setLngLat(e.lngLat).setDOMContent(box).addTo(map);
+            vanishedPopupRef.current?.remove();
+            vanishedPopupRef.current = new maplibregl.Popup({ className: "vanished-popup", maxWidth: "260px" }).setLngLat(e.lngLat).setDOMContent(box).addTo(map);
           });
         } catch (err) { console.warn("vanished streets layer skipped:", err); }
       }
@@ -338,6 +342,16 @@ export default function MapView({
       }
     }
   }, [focusPandId, ready]);
+
+  // Vanished streets toggle. The layers exist once `ready` is set (added before it in the load handler).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !ready) return;
+    if (!vanishedVisible) vanishedPopupRef.current?.remove();
+    for (const id of ["vanished-line", "vanished-label", "vanished-hit"]) {
+      if (map.getLayer(id)) map.setLayoutProperty(id, "visibility", vanishedVisible ? "visible" : "none");
+    }
+  }, [vanishedVisible, ready]);
 
   // Respond to building visibility toggle.
   useEffect(() => {

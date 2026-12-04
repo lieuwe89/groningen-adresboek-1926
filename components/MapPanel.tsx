@@ -23,6 +23,7 @@ interface Props {
 export default function MapPanel({ searchOpen, scanOpen, onOpenSearch, onOpenScan, focusPandId }: Props) {
   const [buildingsOn, setBuildingsOn] = useState(true);
   const [only1926, setOnly1926] = useState(false);
+  const [vanishedOn, setVanishedOn] = useState(true);
   const defaultMap = HISTORIC_MAPS.find((m) => m.default);
   const [historicId, setHistoricId] = useState<string | null>(defaultMap?.id ?? null);
   // A default layer is the base map itself: fully opaque. An overlay starts slightly see-through.
@@ -43,6 +44,7 @@ export default function MapPanel({ searchOpen, scanOpen, onOpenSearch, onOpenSca
       <MapView
         buildingsVisible={buildingsOn}
         only1926={only1926}
+        vanishedVisible={vanishedOn}
         historicId={historicId}
         historicOpacity={historicOpacity}
         onBuildingClick={setActivePand}
@@ -221,6 +223,9 @@ export default function MapPanel({ searchOpen, scanOpen, onOpenSearch, onOpenSca
           <LayerRow label={t('buildings')} on={buildingsOn} onChange={setBuildingsOn} />
           {buildingsOn && BOOK.builtBeforeFilter && (
             <LayerRow label={t('only1926')} on={only1926} onChange={setOnly1926} />
+          )}
+          {BOOK.vanishedStreets && (
+            <LayerRow label={t('vanishedStreets')} on={vanishedOn} onChange={setVanishedOn} />
           )}
         </div>
       </div>
