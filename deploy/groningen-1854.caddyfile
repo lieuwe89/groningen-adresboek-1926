@@ -9,10 +9,14 @@ groningen-1854.lieuwejongsma.nl {
 		file_server
 	}
 
-	# The 1832 cadastre layers get replaced when the extraction improves: cache for a day, not forever.
+	# The 1832 cadastre layers get replaced when the extraction improves. Tile sets get a new directory
+	# name, so a day is fine for them; the parcel file keeps its name, so browsers ask each time (ETag, 304).
 	handle_path /maps/* {
 		root * /srv/data/groningen-1854/maps
-		header Cache-Control "public, max-age=86400"
+		@geojson path *.geojson
+		@tegels not path *.geojson
+		header @geojson Cache-Control "no-cache"
+		header @tegels Cache-Control "public, max-age=86400"
 		file_server
 	}
 

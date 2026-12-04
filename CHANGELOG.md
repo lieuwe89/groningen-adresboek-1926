@@ -2,6 +2,14 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.36.2] — 2026-12-04
+
+### Added
+- 1854 map: the gasworks of 1854 east of the Boterdiep (two gasholders, the works and two sheds, labelled "Gasfabriek (1854)"). It was built after the cadastre of 1832; the outline is traced from the town plan of Tietsema (1857) and squared, so it is approximate. Data only: the parcel file on the data volume (`~/projects/Kadaster`, `gasfabriek_1857.py`).
+
+### Fixed
+- 1854 map: a parcel file swapped on the data volume without a release stayed invisible for up to a day, because the URL only changes with the app version and Caddy sent `max-age=86400`. `deploy/groningen-1854.caddyfile` now sends `no-cache` for `/maps/*.geojson` (the browser revalidates, mostly a 304); tile sets keep a day, they get a new directory name. This release itself moves the URL to `?v=0.36.2`.
+
 ## [0.36.1] — 2026-12-04
 
 ### Added
