@@ -697,7 +697,7 @@ NORMALIZATION_MAP = {
     "Grote Raamstraat": "Raamstraat",
     "Jansstraat": "Nieuwe Sint Jansstraat",
     "Zuidersingelstraat": "Ubbo Emmiusstraat",
-    "Molenstraat": "Helper Molenstraat",
+    # No "Molenstraat" here: the book prints it as its own street (Rademarkt-Radebinnensingel, vanished 1970).
     "Kruisstraat": "Grote Kruisstraat",
     "Mesdagstraat": "H.W. Mesdagstraat",
     "Veemarkt": "Veemarktstraat",

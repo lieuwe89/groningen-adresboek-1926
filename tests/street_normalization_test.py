@@ -102,6 +102,13 @@ class StreetNormalizationTest(unittest.TestCase):
             match_addresses.parse_book_address(voor + " 9a"),
         )
 
+    def test_molenstraat_is_not_helper_molenstraat(self):
+        # Scan 0722 prints three headings: Molenstraat (city centre, vanished 1970), Helper and Kleine Molenstraat.
+        self.assertEqual("Molenstraat", normalize_streets.normalized_street("Molenstr.", None))
+        self.assertIsNone(normalize_streets.normalized_street("Molenstraat", None))
+        self.assertEqual("Helper Molenstraat", normalize_streets.normalized_street("Helper Molenstr.", None))
+        self.assertEqual("Kleine Molenstraat", normalize_streets.normalized_street("Molenstraat (Kleine)", None))
+
     def test_pdok_query_aliases_include_bulk_ocr_corrections(self):
         examples = {
             "Musschengang 1": "mussengang 1",
