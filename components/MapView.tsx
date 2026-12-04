@@ -12,6 +12,7 @@ import packageJson from "@/package.json";
 
 const GRONINGEN_CENTER: [number, number] = [6.5665, 53.2194];
 const MAP_POS_KEY = `grn${BOOK.id}-map-pos`;
+const VANISHED_COLOR = "#e58a78"; // apart from the building accent of either book
 
 // Keep only footprints whose BAG bouwjaar is <= 1926. `to-number` with a high
 // fallback drops features with missing/null bouwjaar (they sort above 1926).
@@ -255,6 +256,41 @@ export default function MapView({
           hoveredRef.current = null;
         }
       });
+
+      // Streets of the book that are gone today, traced by hand over the period map.
+      // Optional layer: the map works without it.
+      if (BOOK.vanishedStreets) {
+        try {
+          const r = await fetch(`${asset(BOOK.vanishedStreets)}?v=${packageJson.version}`);
+          if (!r.ok) throw new Error(`HTTP ${r.status}`);
+          map.addSource("vanished", { type: "geojson", data: await r.json() });
+          map.addLayer({ id: "vanished-line", type: "line", source: "vanished",
+            paint: { "line-color": VANISHED_COLOR, "line-width": 2.5, "line-dasharray": [2, 1.5] } });
+          map.addLayer({ id: "vanished-label", type: "symbol", source: "vanished", minzoom: 15,
+            layout: { "symbol-placement": "line-center", "text-field": ["get", "naam"], "text-font": ["Noto Sans Regular"], "text-size": 11, "text-offset": [0, -0.9] },
+            paint: { "text-color": VANISHED_COLOR, "text-halo-color": "#1a1a1a", "text-halo-width": 1.4 } });
+          // A dashed 2.5 px line is hard to hit: a wide transparent line takes the pointer.
+          map.addLayer({ id: "vanished-hit", type: "line", source: "vanished",
+            paint: { "line-color": VANISHED_COLOR, "line-width": 14, "line-opacity": 0 } });
+          map.on("mouseenter", "vanished-hit", () => { map.getCanvas().style.cursor = "pointer"; });
+          map.on("mouseleave", "vanished-hit", () => { map.getCanvas().style.cursor = ""; });
+          map.on("click", "vanished-hit", (e) => {
+            const p = e.features?.[0]?.properties;
+            if (!p) return;
+            // DOM nodes, not setHTML: the texts come from a data file.
+            const box = document.createElement("div");
+            const name = document.createElement("strong");
+            name.textContent = String(p.naam);
+            box.append(name);
+            if (p.reden) {
+              const why = document.createElement("p");
+              why.textContent = String(p.reden);
+              box.append(why);
+            }
+            new maplibregl.Popup({ className: "vanished-popup", maxWidth: "260px" }).setLngLat(e.lngLat).setDOMContent(box).addTo(map);
+          });
+        } catch (err) { console.warn("vanished streets layer skipped:", err); }
+      }
 
       setReady(true);
     });

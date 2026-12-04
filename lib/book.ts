@@ -25,6 +25,8 @@ export interface Book {
   vectorBase: { parcels: string; attribution: string } | null;
   /** Header "Blad" value; null hides it. */
   sheetLabel: string | null;
+  /** Streets that are gone today (GeoJSON lines under /maps with `naam` and `reden`); null = no layer. */
+  vanishedStreets: string | null;
 }
 
 const BOOKS: Record<string, Book> = {
@@ -43,6 +45,7 @@ const BOOKS: Record<string, Book> = {
     mapAccent: "#e8b84c",
     vectorBase: null,
     sheetLabel: "A-Z",
+    vanishedStreets: "/maps/verdwenen_straten_1926.geojson",
   },
   "1854": {
     id: "1854",
@@ -68,6 +71,7 @@ const BOOKS: Record<string, Book> = {
         'Plattegrond 1857 en minuutplans 1832: <a href="https://www.beeldbankgroningen.nl">Groninger Archieven</a> · percelen &copy; <a href="https://hisgis.nl">HisGIS</a> (ODbL)',
     },
     sheetLabel: null,
+    vanishedStreets: null,
   },
 };
 

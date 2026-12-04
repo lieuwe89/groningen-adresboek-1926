@@ -61,3 +61,7 @@ html[data-book="1854"] .book-fonts {
   --font-hand: var(--font-abril), Georgia, serif;
   font-family: var(--font-sans);
 }
+
+/* Popup of a vanished street: maplibre draws a white card, the page text colour is light. */
+.vanished-popup .maplibregl-popup-content { color: #222; font-size: 13px; line-height: 1.4; padding: 10px 12px; }
+.vanished-popup .maplibregl-popup-content p { margin: 4px 0 0; }
