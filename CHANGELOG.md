@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.35.2] — 2026-12-04
+
+### Fixed
+- 1926: the city-centre Molenstraat (Rademarkt to Radebinnensingel, pulled down in 1970 for the police headquarters) was merged into the Helper Molenstraat: `normalize_streets.py` mapped "Molenstraat" to "Helper Molenstraat", although the book prints both under their own heading (scan 0722). On the live data 52 entries stood on buildings in Helpman; they now carry "Molenstraat" and no building, like the other vanished streets. Two name-register entries (Y. Marringa, Wed. J. de Vries) do live in the Helper Molenstraat: the word "Helper" had landed in the occupation and is back in the street. The mapping is removed; `_pipeline/fixes/2026-12-04-molenstraat-centrum.py` repaired the live database (applied 2026-12-04).
+
 ## [0.35.1] — 2026-12-03
 
 ### Fixed
