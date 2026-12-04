@@ -2,6 +2,11 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.36.0] — 2026-12-04
+
+### Added
+- 1926 map: streets of the book that are gone today, as a dashed line with the name along it. A click opens a popup with the name and why the street vanished. Twelve streets to start with, traced by hand in RustGIS over the period map (source of the reasons: the Grunnlink claims). The lines were traced over the town plan of 1924, which lies 12 to 20 m off; they are shifted 12 m east and 16 m north and can still be 5 to 10 m off. The data is `/maps/verdwenen_straten_1926.geojson` on the data volume (`Book.vanishedStreets`); 1854 has no such layer.
+
 ## [0.35.2] — 2026-12-04
 
 ### Fixed
