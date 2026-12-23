@@ -2,6 +2,14 @@
 
 All notable changes to this project. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project uses semver-style `MAJOR.MINOR.PATCH` with a leading `0.` while the data model is still settling.
 
+## [0.37.0] — 2026-12-23
+
+### Added
+- Both books: a "Tip" button in the header. Visitors report a mistake or add information; the current page and entry are stored with it, name and email are optional. Tips are kept in `feedback.sqlite` on the data volume and read at `/nl/admin/tips`. `deploy/meld-tips.sh` sends a daily ntfy push when new tips wait.
+
+### Changed
+- Phones: the Info button in the header shows only its icon, so that the Tip button fits on the same row.
+
 ## [0.36.2] — 2026-12-04
 
 ### Added

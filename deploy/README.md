@@ -126,3 +126,7 @@ Then delete `fly.toml` and `.github/workflows/fly-deploy.yml`. Remove `FLY_API_T
 - Replace `playground-gallery/groningen-1926/index.php` with a 301-only `.htaccess`.
 - Update gallery `index.html` link to `https://groningen-1926.lieuwejongsma.nl/`.
 - Bump gallery `VERSION` and the boot-line label.
+
+## Visitor tips and the ntfy push
+
+The "Tip" button stores tips in `/srv/data/groningen-<year>/feedback.sqlite` (created on first use). Read and close them at `/nl/admin/tips`. `deploy/meld-tips.sh` serves both books: it sits in `~/bin/` on the VPS and runs daily at 09:00 from the user's crontab. After a change: `scp deploy/meld-tips.sh contabo:bin/`.

@@ -145,5 +145,19 @@
     "name_register": "Name register",
     "street_register": "Street register",
     "occupation_register": "Occupation register"
+  },
+  "Feedback": {
+    "button": "Tip",
+    "title": "Report a mistake or tip",
+    "intro": "Spotted a mistake, or know more about an entry? Tell me here. The page you are viewing is sent along.",
+    "message": "Your mistake or tip",
+    "name": "Name (optional)",
+    "email": "Email (optional)",
+    "privacy": "I only use your name and email address to reply to your tip.",
+    "send": "Send",
+    "close": "Close",
+    "thanks": "Thank you! Your tip has arrived.",
+    "error": "Sending failed. Please try again later.",
+    "rate": "You have sent many tips. Please try again in an hour."
   }
 }

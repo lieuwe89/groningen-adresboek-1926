@@ -145,5 +145,19 @@
     "name_register": "Naamregister",
     "street_register": "Stratenregister",
     "occupation_register": "Beroepenregister"
+  },
+  "Feedback": {
+    "button": "Tip",
+    "title": "Fout of tip doorgeven",
+    "intro": "Zie je een fout of weet je meer over een vermelding? Geef het hier door. De pagina die je nu bekijkt stuur ik automatisch mee.",
+    "message": "Je fout of tip",
+    "name": "Naam (niet verplicht)",
+    "email": "E-mail (niet verplicht)",
+    "privacy": "Je naam en e-mailadres gebruik ik alleen om op je tip te reageren.",
+    "send": "Versturen",
+    "close": "Sluiten",
+    "thanks": "Dank je! Je tip is aangekomen.",
+    "error": "Versturen is niet gelukt. Probeer het later nog eens.",
+    "rate": "Je hebt al veel tips gestuurd. Probeer het over een uur nog eens."
   }
 }

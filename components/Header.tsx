@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import SectionJump from "./SectionJump";
+import FeedbackButton from "./FeedbackButton";
 import { useTranslations, useLocale } from 'next-intl';
 import { useIsAdminRoute } from "@/lib/AdminContext";
 import { buildPageModeHref } from "@/lib/entryRouteTargets";
@@ -83,7 +84,7 @@ export default function Header({ activeIdx = -1, currentSearch = "" }: HeaderPro
         >
           {t('description')}
         </div>
-        <div className="flex gap-[20px] mt-[5px] items-end max-md:order-3 max-md:mt-0 max-md:flex-1 max-md:basis-[55%]">
+        <div className="flex gap-[20px] mt-[5px] items-end max-md:order-3 max-md:mt-0 max-md:flex-1 max-md:basis-[38%] max-md:min-w-0">
           <SectionJump currentStem={stem} isInfo={isInfo} />
           {BOOK.sheetLabel && <Meta label={t('labelSheet')} value={BOOK.sheetLabel} className="max-md:hidden" />}
         </div>
@@ -102,6 +103,7 @@ export default function Header({ activeIdx = -1, currentSearch = "" }: HeaderPro
             }
           }}
         />
+        <FeedbackButton />
         <div className="flex gap-[2px] max-md:order-2">
           <button 
             onClick={() => switchLocale('nl')}
@@ -139,6 +141,23 @@ export default function Header({ activeIdx = -1, currentSearch = "" }: HeaderPro
             }}
           >
             {t('stats')}
+          </Link>
+        )}
+        {isAdmin && (
+          <Link
+            href={`/${locale}/admin/tips`}
+            prefetch={false}
+            className="uppercase font-bold transition-colors hover:bg-bp-amber/15 max-md:order-5"
+            style={{
+              fontSize: 9,
+              letterSpacing: "0.18em",
+              border: "1px solid color-mix(in srgb, var(--color-bp-ink-dim) 53%, transparent)",
+              color: "var(--color-bp-amber)",
+              background: "transparent",
+              padding: "3px 9px",
+            }}
+          >
+            Tips
           </Link>
         )}
         {isAdmin ? (
@@ -195,6 +214,7 @@ function InfoBtn({ label, active, onClick }: { label: string; active: boolean; o
     <button
       id="tour-info"
       onClick={onClick}
+      aria-label={label}
       className="flex items-center gap-[5px] uppercase font-bold transition-colors hover:bg-bp-amber/15 max-md:order-4 max-md:!py-[7px]"
       style={{
         fontSize: 9,
@@ -205,12 +225,13 @@ function InfoBtn({ label, active, onClick }: { label: string; active: boolean; o
         padding: "3px 9px",
       }}
     >
-      <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+      <svg width="9" height="9" className="max-md:w-[13px] max-md:h-[13px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
         <circle cx="12" cy="12" r="10" />
         <line x1="12" y1="8" x2="12" y2="8.5" strokeLinecap="round" />
         <line x1="12" y1="11" x2="12" y2="16" strokeLinecap="round" />
       </svg>
-      {label}
+      {/* Phones: icon only, so the tip button fits on the same row. */}
+      <span className="max-md:hidden">{label}</span>
     </button>
   );
 }
